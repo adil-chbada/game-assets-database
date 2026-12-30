@@ -2,12 +2,12 @@
 """project.py <world> <new folder> : the world without its model files, ready for the phone export."""
 import os,sys,shutil,re
 src,dst=sys.argv[1:3]
-top={'.git','build','docs','tools','library_tools','man_hoodie','t_bald','.godot'}
+top={'.git','build','docs','tools','library_tools','man_hoodie','t_bald','.godot','.agents','.vercel','play','addons'}
 bad={'glb','gltf','bin','obj','tscn','scn','res','meshlib','tres','jpg','png','webp','hdr','exr'}
 for d,ds,fs in os.walk(src):
     r=os.path.relpath(d,src)
     if r=='.': ds[:]=[x for x in ds if x not in top]
-    ds[:]=[x for x in ds if x!='original']
+    ds[:]=[x for x in ds if x not in ('original','history')]
     big=r.startswith(('model_library','planets'))
     for f in fs:
         e=f[:-7] if f.endswith('.import') else f
