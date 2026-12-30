@@ -1,0 +1,64 @@
+{
+ "id": "zellige_fountain",
+ "name_ar": "نافورة زليج مغربي",
+ "name_en": "Zellige Courtyard Fountain",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 5 Signature Pack (v2.0)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave5_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "مغامرة، RPG، قصة",
+ "height": 0.82,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "zellige_fountain.tscn",
+ "verdict": "موديل Wave 5 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 5 PBR v2.0",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T21:38:07",
+   "file": "zellige_fountain.glb",
+   "bytes": 282796.0,
+   "changes": [
+    "موديل Wave 5 Signature Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [],
+   "tris": 200,
+   "verts": 312.0,
+   "bones": 0,
+   "surfaces": 6,
+   "vram": {
+    "textures": 786432,
+    "meshes": 14976,
+    "total": 801408,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic"
+ ]
+}

@@ -1,8 +1,14 @@
 {
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "api/_data/**"
+    }
+  },
   "rewrites": [
     { "source": "/", "destination": "/docs/catalog.html" },
     { "source": "/play", "destination": "/play/index.html" },
-    { "source": "/play/", "destination": "/play/index.html" }
+    { "source": "/play/", "destination": "/play/index.html" },
+    { "source": "/api/openapi.json", "destination": "/api/openapi" }
   ],
   "headers": [
     {

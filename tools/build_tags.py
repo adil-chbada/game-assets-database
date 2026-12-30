@@ -521,7 +521,7 @@ def main() -> None:
         tax["custom"] = extra
 
     out = {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "model_count": len(catalog),
         "tag_count": len(by_tag),
         "taxonomy": tax,
@@ -594,7 +594,7 @@ def main() -> None:
             for tg in sorted_ptags:
                 p_by_tag[tg].append(spec)
     p_out = {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "piece_count": len(p_catalog),
         "tag_count": len(p_by_tag),
         "by_tag": {k: sorted(v) for k, v in sorted(p_by_tag.items())},

@@ -188,6 +188,54 @@ TOOLS = [
             "required": ["pitch"],
         },
     },
+    {
+        "name": "generate_playable_level",
+        "description": "1-sentence Playable Level Generator: turns a level prompt (e.g. 'rainy Moroccan alley leading to a boss courtyard with 3 guards and a getaway car') into a ready-to-play Godot 4.8 .tscn scene with lighting, navmesh, hero, guards, boss, props, and getaway vehicle.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "prompt": {"type": "string", "description": "One-sentence level description."},
+                "out_dir": {"type": "string", "description": "Optional output directory (default /tmp/kawakib_levels)."},
+            },
+            "required": ["prompt"],
+        },
+    },
+    {
+        "name": "find_similar_visual",
+        "description": "Visual Similarity Search: find 3D models visually matching a given model ID or external screenshot/concept-art image path by color palette & silhouette.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "id": {"type": "string", "description": "Source Kawakib model ID."},
+                "image_path": {"type": "string", "description": "Optional path to an external PNG/JPG/WebP reference image."},
+                "limit": {"type": "integer", "description": "Max matches to return (default 8)."},
+            },
+        },
+    },
+    {
+        "name": "get_quality_report",
+        "description": "Get automated 0-100 quality scores (A+ to C) and the prioritized Upgrade Queue across all Kawakib models, or inspect a single model's score breakdown.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "id": {"type": "string", "description": "Optional single model ID to inspect."},
+                "limit": {"type": "integer", "description": "Max upgrade-queue items to return (default 15)."},
+            },
+        },
+    },
+    {
+        "name": "reskin_model",
+        "description": "1-Click Procedural PBR Reskinning Studio: generate a themed PBR skin variant (desert_camo, cyberpunk_neon, rusted_apocalypse, moroccan_zellige, arctic_frost, royal_gold, shadow_stealth) preserving UVs, rig, and animations.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "id": {"type": "string", "description": "Kawakib model ID to reskin."},
+                "theme": {"type": "string", "description": "Theme: desert_camo, cyberpunk_neon, rusted_apocalypse, moroccan_zellige, arctic_frost, royal_gold, or shadow_stealth."},
+                "out_path": {"type": "string", "description": "Optional output .glb path (defaults to /tmp/kawakib_reskins/...)."},
+            },
+            "required": ["id", "theme"],
+        },
+    },
 ]
 
 SYNONYMS = {
@@ -356,6 +404,40 @@ def call_tool(name: str, args: dict) -> dict:
         rc, out = run_take(cmd)
         return {"isError": rc != 0, "content": [{"type": "text", "text": out}]}
 
+    if name == "generate_playable_level":
+        out_dir = str(args.get("out_dir") or "/tmp/kawakib_levels")
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_level.py"), str(args["prompt"]), "--out", out_dir], capture_output=True, text=True)
+        return {"isError": r.returncode != 0, "content": [{"type": "text", "text": (r.stdout + r.stderr).strip()}]}
+
+    if name == "find_similar_visual":
+        cmd = [sys.executable, os.path.join(ROOT, "tools", "visual_search.py"), "--limit", str(int(args.get("limit", 8)))]
+        if args.get("image_path"):
+            cmd += ["--image", str(args["image_path"])]
+        elif args.get("id"):
+            cmd += ["--similar", str(args["id"])]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        return {"isError": r.returncode != 0, "content": [{"type": "text", "text": (r.stdout + r.stderr).strip()}]}
+
+    if name == "get_quality_report":
+        qp = os.path.join(ROOT, "docs", "quality_scores.json")
+        if not os.path.isfile(qp):
+            subprocess.run([sys.executable, os.path.join(ROOT, "tools", "score_quality.py")], check=False)
+        qd = json.load(open(qp, encoding="utf-8"))
+        if args.get("id"):
+            mid = str(args["id"])
+            res = {"id": mid, "quality": qd.get("scores", {}).get(mid)}
+        else:
+            lim = int(args.get("limit", 15))
+            res = {"avg_score": qd.get("avg_score"), "grades": qd.get("grades"), "upgrade_queue": qd.get("upgrade_queue_top50", [])[:lim]}
+        return {"isError": False, "content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False, indent=2)}]}
+
+    if name == "reskin_model":
+        cmd = [sys.executable, os.path.join(ROOT, "tools", "reskin_model.py"), str(args["id"]), str(args["theme"])]
+        if args.get("out_path"):
+            cmd += ["--out", str(args["out_path"])]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        return {"isError": r.returncode != 0, "content": [{"type": "text", "text": (r.stdout + r.stderr).strip()}]}
+
     return {"isError": True, "content": [{"type": "text", "text": f"Unknown tool: {name}"}]}
 
 
@@ -383,7 +465,7 @@ def main() -> None:
                 "result": {
                     "protocolVersion": "2024-11-05",
                     "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "kawakib-mcp", "version": "1.6.0"},
+                    "serverInfo": {"name": "kawakib-mcp", "version": "2.0.0"},
                 },
             })
         elif method == "notifications/initialized":

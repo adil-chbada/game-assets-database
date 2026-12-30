@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/mint_tea_set/mint_tea_set.glb" id="1"]
+
+[node name="MintTeaSet" type="Node3D"]
+metadata/model_id = "mint_tea_set"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/greenhouse_shed/greenhouse_shed.glb" id="1"]
+
+[node name="GreenhouseShed" type="Node3D"]
+metadata/model_id = "greenhouse_shed"
+
+[node name="Model" parent="." instance=ExtResource("1")]

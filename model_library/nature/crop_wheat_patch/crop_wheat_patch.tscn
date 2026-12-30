@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/crop_wheat_patch/crop_wheat_patch.glb" id="1"]
+
+[node name="CropWheatPatch" type="Node3D"]
+metadata/model_id = "crop_wheat_patch"
+
+[node name="Model" parent="." instance=ExtResource("1")]

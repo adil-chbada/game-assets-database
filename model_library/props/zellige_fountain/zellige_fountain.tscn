@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/zellige_fountain/zellige_fountain.glb" id="1"]
+
+[node name="ZelligeFountain" type="Node3D"]
+metadata/model_id = "zellige_fountain"
+
+[node name="Model" parent="." instance=ExtResource("1")]

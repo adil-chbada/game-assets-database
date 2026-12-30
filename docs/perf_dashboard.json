@@ -1,30 +1,30 @@
 {
   "latest": {
-    "version": "1.6.0",
-    "timestamp": "2026-12-30T03:34:33",
-    "total_entries": 651,
-    "standalone_models": 552,
-    "animated_models": 269,
+    "version": "2.0.0",
+    "timestamp": "2026-12-30T21:39:24",
+    "total_entries": 663,
+    "standalone_models": 564,
+    "animated_models": 274,
     "multi_version_models": 549,
     "models_with_archived_history": 37,
-    "total_tris": 2165780,
-    "avg_tris": 3923.5,
-    "total_vram_mb": 761.32,
-    "avg_vram_mb": 1.38,
+    "total_tris": 2171636,
+    "avg_tris": 3850.4,
+    "total_vram_mb": 769.31,
+    "avg_vram_mb": 1.36,
     "by_style": {
-      "realistic": 366,
-      "cartoon": 249,
-      "anime": 36
+      "realistic": 372,
+      "cartoon": 253,
+      "anime": 38
     },
     "by_kind": {
       "people": 147,
       "animals": 63,
-      "nature": 73,
-      "creatures": 42,
+      "nature": 75,
+      "creatures": 45,
       "machines": 13,
       "vehicles": 29,
-      "props": 169,
-      "buildings": 16,
+      "props": 174,
+      "buildings": 18,
       "kits": 57,
       "places": 42
     },
@@ -107,6 +107,87 @@
         "vehicles": 29,
         "props": 169,
         "buildings": 16,
+        "kits": 57,
+        "places": 42
+      },
+      "heaviest_vram": [
+        {
+          "id": "factory_hall",
+          "kind": "buildings",
+          "vram_mb": 11.66,
+          "tris": 42938
+        },
+        {
+          "id": "factory_office",
+          "kind": "buildings",
+          "vram_mb": 10.07,
+          "tris": 25808
+        },
+        {
+          "id": "warehouse",
+          "kind": "buildings",
+          "vram_mb": 9.4,
+          "tris": 9029
+        },
+        {
+          "id": "apart_rose",
+          "kind": "buildings",
+          "vram_mb": 8.94,
+          "tris": 36440
+        },
+        {
+          "id": "apart_white",
+          "kind": "buildings",
+          "vram_mb": 8.58,
+          "tris": 26928
+        },
+        {
+          "id": "apart_brick",
+          "kind": "buildings",
+          "vram_mb": 8.45,
+          "tris": 23505
+        },
+        {
+          "id": "apart_ochre",
+          "kind": "buildings",
+          "vram_mb": 8.13,
+          "tris": 15527
+        },
+        {
+          "id": "apart_blue",
+          "kind": "buildings",
+          "vram_mb": 8.02,
+          "tris": 12734
+        }
+      ],
+      "regressions": []
+    },
+    {
+      "version": "2.0.0",
+      "timestamp": "2026-12-30T21:32:59",
+      "total_entries": 663,
+      "standalone_models": 564,
+      "animated_models": 274,
+      "multi_version_models": 549,
+      "models_with_archived_history": 37,
+      "total_tris": 2171636,
+      "avg_tris": 3850.4,
+      "total_vram_mb": 769.31,
+      "avg_vram_mb": 1.36,
+      "by_style": {
+        "realistic": 372,
+        "cartoon": 253,
+        "anime": 38
+      },
+      "by_kind": {
+        "people": 147,
+        "animals": 63,
+        "nature": 75,
+        "creatures": 45,
+        "machines": 13,
+        "vehicles": 29,
+        "props": 174,
+        "buildings": 18,
         "kits": 57,
         "places": 42
       },

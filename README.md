@@ -2,7 +2,7 @@
 
 A world that works as a database of 3D models. One planet per style; walk in, look, compare, pick, take out.
 
-Version 1.6.0 — **651 entries** (**57 modular kits** with ~4,905 pieces, **42 playable places**, **10 planets**, **33 procedural sounds**, **118 semantic tags**, **27 origin lines**, **59 multiverse concepts**). Open the folder in Godot 4.8 and press play (with automatic Software-GPU Auto-Guard on llvmpipe/low-end systems), or browse in any browser with live 3D GLB preview, in-browser version compare, 1-click ZIP pack export, shareable URLs, and Perf Dashboard via `python3 tools/serve_catalog.py` ([docs/catalog.html](docs/catalog.html)).
+Version 2.0.0 — **663 entries** (**57 modular kits** with ~4,905 pieces, **42 playable places**, **10 planets**, **33 procedural sounds**, **118 semantic tags**, **27 origin lines**, **59 multiverse concepts**). Live Browser 3D Studio + REST/OpenAPI API + Godot 4.8 WebAssembly World at https://game-assets-database.vercel.app (and `/play/`), or open locally in Godot 4.8 / Windows `.exe` / Android `.apk`.
 
 ## Keys
 

@@ -1,5 +1,24 @@
 # Kawakib Changelog
 
+## v2.0.0 (2026-12-30) — Wave 5: AI-Native 3D Platform (All 20 Platform Upgrades)
+
+### AI, Level Generation & Visual Intelligence
+- **1-Sentence Playable Level Generator (`tools/build_level.py`, `take.py --build-level`, MCP `generate_playable_level`)**: Turns natural-language prompts into ready-to-play Godot 4.8 `.tscn` levels with lighting, navmesh, hero, guards, boss, props, and getaway vehicles.
+- **Visual Similarity Search (`tools/visual_search.py`, `model_library/visual_index.json`, MCP `find_similar_visual`)**: 52-dim palette + silhouette embeddings across all 663 models supporting model-to-model and external image queries.
+- **1-Click Procedural PBR Reskinning Studio (`tools/reskin_model.py`, `take.py --reskin`, MCP `reskin_model`)**: 7 PBR themes (`desert_camo`, `cyberpunk_neon`, `rusted_apocalypse`, `moroccan_zellige`, `arctic_frost`, `royal_gold`, `shadow_stealth`) with non-destructive `history/` archiving.
+- **Automated Quality Score (`0–100`, `A+`–`C`) & Upgrade Queue (`tools/score_quality.py`, `docs/quality_scores.json`, MCP `get_quality_report`)**: Grades all 663 models and prioritizes improvement candidates.
+- **MCP Server v2.0.0 (`tools/kawakib_mcp.py`)**: Expanded to **18 native stdio MCP tools**.
+
+### Multi-Engine Pipelines, Ingest, LODs & Content Expansion
+- **12 Wave 5 Signature Models (`tools/make_wave5_assets.py` → 663 entries)**: Moroccan/MENA Pack (`moroccan_riad_arch`, `zellige_fountain`, `souk_carpet_stall`, `mint_tea_set`), Boss Arena Monsters (`desert_djinn_boss`, `mecha_dragon_boss`, `frost_titan_boss`), Cozy Farming (`crop_wheat_patch`, `crop_pumpkin_patch`, `greenhouse_shed`), and FPS Reloadable Weapons (`fps_tactical_rifle`, `fps_sci_fi_plasma`).
+- **Universal Model Ingestor (`tools/ingest_model.py`)**, **Auto-LOD Pyramid (`tools/generate_lods.py`, `--with-lods`)**, **Safe Repo Diet (`tools/optimize_repo_diet.py`)**, **Ragdoll & Hitbox Profile (`--ragdoll`)**, **Smart Audio & VFX Juice (`--with-juice`)**, **Multi-Engine Prefab Exporters (`--format unity|unreal|blender|r3f`)**, **On-Demand Cloud Exporter (`world/exporter.gd`, `tools/build_win.sh --lite`)**, **Live Engine Bridge (`tools/engine_bridge.py`)**, and **Automated MP4/GIF Demo Reel Exporter (`tools/make_demo_reel.py`)**.
+
+### Web Studio v3, Vercel REST/OpenAPI API & CI/CD
+- **Browser Studio v3 (`docs/catalog.html`, `https://game-assets-database.vercel.app`)**: Added In-Browser Three.js Debug & Stress Lab (Wireframe, Bone X-Ray, UV Checker, 1 m Ruler, Treadmill, WASD Arena, 1×–100× Crowd FPS HUD, 360° PNG Strip), **1:1 Multi-Model Stage**, **4,905 Modular Kit Pieces Browser**, **Visually Similar** strip, **Quality Grade badges**, **⚡ Send to Engine**, Saved Collections, Issue Flagging & Community PR Submission.
+- **Serverless REST + OpenAPI 3.1 API (`api/search.js`, `api/cast.js`, `api/lineage.js`, `api/pieces.js`, `api/similar.js`, `api/openapi.js`)** + **GitHub Actions CI (`.github/workflows/ci.yml`)**.
+
+---
+
 ## v1.6.0 (2026-12-30) — Wave 4: Studio Pro, Organic v4, Spritesheets, Cast Builder & Prefab Composer
 
 ### Engine & 3D Studio Pro

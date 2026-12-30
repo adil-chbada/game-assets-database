@@ -649,5 +649,17 @@
  "props/medina_stall",
  "props/brass_lantern",
  "people/medieval_knight",
- "people/medieval_archer"
+ "people/medieval_archer",
+ "buildings/moroccan_riad_arch",
+ "props/zellige_fountain",
+ "props/souk_carpet_stall",
+ "props/mint_tea_set",
+ "creatures/desert_djinn_boss",
+ "creatures/mecha_dragon_boss",
+ "creatures/frost_titan_boss",
+ "nature/crop_wheat_patch",
+ "nature/crop_pumpkin_patch",
+ "buildings/greenhouse_shed",
+ "props/fps_tactical_rifle",
+ "props/fps_sci_fi_plasma"
 ]

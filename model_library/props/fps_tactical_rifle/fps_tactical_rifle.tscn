@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/fps_tactical_rifle/fps_tactical_rifle.glb" id="1"]
+
+[node name="FpsTacticalRifle" type="Node3D"]
+metadata/model_id = "fps_tactical_rifle"
+
+[node name="Model" parent="." instance=ExtResource("1")]

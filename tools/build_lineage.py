@@ -594,7 +594,7 @@ def main() -> None:
         }
 
     out = {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "model_count": len(nodes),
         "line_count": len(lines_out),
         "concept_count": len(concepts_out),

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/moroccan_riad_arch/moroccan_riad_arch.glb" id="1"]
+
+[node name="MoroccanRiadArch" type="Node3D"]
+metadata/model_id = "moroccan_riad_arch"
+
+[node name="Model" parent="." instance=ExtResource("1")]

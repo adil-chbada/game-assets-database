@@ -1,0 +1,37 @@
+name: Kawakib Asset CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: pip install pillow
+      - name: Rebuild metadata, quality scores, perf dashboard & visual index
+        run: |
+          python3 tools/build_tags.py
+          python3 tools/build_lineage.py
+          python3 tools/build_timeline.py
+          python3 tools/perf_regression.py
+          python3 tools/score_quality.py
+          python3 tools/visual_search.py --build
+          python3 tools/build_catalog_html.py
+      - name: Validate repository integrity (0 errors, 0 warnings)
+        run: python3 .agents/skills/kawakib-dev/scripts/verify_kawakib.py --strict
+      - name: Upload QA & Perf Dashboards
+        uses: actions/upload-artifact@v4
+        with:
+          name: kawakib-qa-dashboards
+          path: |
+            docs/perf_dashboard.json
+            docs/quality_scores.json
+            docs/catalog.html

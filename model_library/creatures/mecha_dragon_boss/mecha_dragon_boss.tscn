@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/mecha_dragon_boss/mecha_dragon_boss.glb" id="1"]
+
+[node name="MechaDragonBoss" type="Node3D"]
+metadata/model_id = "mecha_dragon_boss"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,101 @@
+{
+ "id": "desert_djinn_boss",
+ "name_ar": "بوس جني الصحراء",
+ "name_en": "Desert Djinn Boss",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 5 Signature Pack (v2.0)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave5_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "الأكشن، RPG، قتال بوس",
+ "height": 3.13,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.6
+  },
+  "walk": {
+   "loop": true,
+   "speed": 2.2,
+   "seconds": 0.8
+  },
+  "attack": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.9
+  },
+  "death": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.9
+  }
+ },
+ "face_shapes": [],
+ "scene": "desert_djinn_boss.tscn",
+ "verdict": "موديل Wave 5 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 5 PBR v2.0",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T21:38:07",
+   "file": "desert_djinn_boss.glb",
+   "bytes": 245084.0,
+   "changes": [
+    "موديل Wave 5 Signature Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "idle",
+    "walk"
+   ],
+   "tris": 880,
+   "verts": 732.0,
+   "bones": 0,
+   "surfaces": 14,
+   "vram": {
+    "textures": 589824,
+    "meshes": 35136,
+    "total": 624960,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "boss",
+  "can_melee",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "realistic",
+  "walkable"
+ ]
+}

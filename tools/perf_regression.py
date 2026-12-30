@@ -51,7 +51,7 @@ def main() -> None:
     top_vram.sort(reverse=True)
     standalone = sum(c for k, c in by_kind.items() if k not in ("kits", "places"))
     snap = {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "timestamp": datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
         "total_entries": len(idx),
         "standalone_models": standalone,

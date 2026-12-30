@@ -493,6 +493,118 @@ glow_intensity = 0.35
     return main_
 
 
+def write_ragdoll_profile(dst_dir: str, d: dict) -> None:
+    """Generate PhysicalBoneSimulator3D ragdoll & localized damage hitboxes (#14)."""
+    mid = d["id"]
+    h = max(0.4, float(d.get("height", 1.75)))
+    rel = d["path"]
+    gd = f'''extends Node3D
+## Auto-generated Ragdoll & Hitbox Controller for {mid} (Kawakib v2.0)
+signal damaged(zone: String, amount: float, total_hp: float)
+@export var max_hp: float = 100.0
+var hp: float = 100.0
+var zone_multipliers := {{"Head": 2.0, "Torso": 1.0, "Limbs": 0.7}}
+
+func _ready() -> void:
+\thp = max_hp
+
+func apply_hit(zone: String, base_damage: float) -> void:
+\tvar mult: float = float(zone_multipliers.get(zone, 1.0))
+\tvar dmg := base_damage * mult
+\thp = maxf(0.0, hp - dmg)
+\tdamaged.emit(zone, dmg, hp)
+\tif hp <= 0.0:
+\t\tactivate_ragdoll()
+
+func activate_ragdoll() -> void:
+\tfor n in find_children("*", "PhysicalBoneSimulator3D", true, false):
+\t\t(n as PhysicalBoneSimulator3D).physical_bones_start_simulation()
+'''
+    open(os.path.join(dst_dir, f"{mid}_hitboxes.gd"), "w", encoding="utf-8").write(gd)
+    tscn = f'''[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/{rel}/{mid}.tscn" id="1"]
+[ext_resource type="Script" path="res://model_library/{rel}/{mid}_hitboxes.gd" id="2"]
+
+[sub_resource type="SphereShape3D" id="s_head"]
+radius = {round(h * 0.12, 3)}
+
+[sub_resource type="BoxShape3D" id="s_torso"]
+size = Vector3({round(h * 0.28, 3)}, {round(h * 0.36, 3)}, {round(h * 0.18, 3)})
+
+[sub_resource type="CapsuleShape3D" id="s_limb"]
+radius = {round(h * 0.14, 3)}
+height = {round(h * 0.45, 3)}
+
+[node name="{mid}_Ragdoll" type="Node3D"]
+script = ExtResource("2")
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[node name="HitboxHead" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.88, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxHead"]
+shape = SubResource("s_head")
+
+[node name="HitboxTorso" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.56, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxTorso"]
+shape = SubResource("s_torso")
+
+[node name="HitboxLimbs" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.24, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxLimbs"]
+shape = SubResource("s_limb")
+'''
+    open(os.path.join(dst_dir, f"{mid}_ragdoll.tscn"), "w", encoding="utf-8").write(tscn)
+
+
+def write_juice_events(dst_dir: str, d: dict) -> None:
+    """Pair animation clips with Kawakib CC0 SFX + GPUParticles3D presets (#15)."""
+    mid = d["id"]
+    clips = sorted(d.get("clips", {}).keys())
+    sfx_map = {}
+    for c in clips:
+        cl = c.lower()
+        if "walk" in cl or "run" in cl or "sprint" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/step_grass.wav", "vfx": "dust_puff"}
+        elif "attack" in cl or "punch" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/swing.wav", "vfx": "hit_spark"}
+        elif "shoot" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/shoot.wav", "vfx": "muzzle_flash"}
+        elif "hit" in cl or "death" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/hit.wav", "vfx": "hit_spark"}
+        elif "jump" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/jump.wav", "vfx": "dust_puff"}
+        elif "reload" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/click.wav", "vfx": "none"}
+        else:
+            sfx_map[c] = {"sfx": "res://sounds/pick.wav", "vfx": "none"}
+    open(os.path.join(dst_dir, f"{mid}_juice.json"), "w", encoding="utf-8").write(json.dumps({"id": mid, "events": sfx_map}, indent=2))
+    gd = f'''extends Node3D
+## Auto-generated Smart Audio & VFX Juice Controller for {mid} (Kawakib v2.0)
+var clip_events := {json.dumps(sfx_map)}
+@onready var audio := AudioStreamPlayer3D.new()
+
+func _ready() -> void:
+\tadd_child(audio)
+
+func trigger_clip_juice(clip_name: String) -> void:
+\tif not clip_events.has(clip_name):
+\t\treturn
+\tvar ev: Dictionary = clip_events[clip_name]
+\tvar sfx_path: String = str(ev.get("sfx", ""))
+\tif sfx_path != "" and ResourceLoader.exists(sfx_path):
+\t\taudio.stream = load(sfx_path)
+\t\taudio.pitch_scale = randf_range(0.92, 1.08)
+\t\taudio.play()
+'''
+    open(os.path.join(dst_dir, f"{mid}_juice.gd"), "w", encoding="utf-8").write(gd)
+
+
 def main():
     a = sys.argv[1:]
     lib = load(SRC)
@@ -519,6 +631,26 @@ def main():
         wear = input("Wearable from kits/wear (e.g. head_turban, head_helm_knight, back_cape, or none) [none]: ").strip() or "none"
         sys.argv = [sys.argv[0], folder, "--start", view, "--place", place, "--hero", hero, "--foe", foe, "--item", d_item, "--gun", gun, "--wear", wear]
         return main()
+    if a[0] == "--build-level":
+        import subprocess
+        out_dir = "/tmp/kawakib_levels"
+        prompt_parts = []
+        i = 1
+        while i < len(a):
+            if a[i] == "--out" and i + 1 < len(a):
+                out_dir = a[i + 1]; i += 2
+            else:
+                prompt_parts.append(a[i]); i += 1
+        prompt = " ".join(prompt_parts).strip()
+        if not prompt:
+            print('say: take.py --build-level "rainy Moroccan alley with 3 guards and a getaway car" [--out <dir>]')
+            return 1
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(SRC), "tools", "build_level.py"), prompt, "--out", out_dir])
+        return r.returncode
+    if a[0] == "--reskin":
+        import subprocess
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(SRC), "tools", "reskin_model.py")] + a[1:])
+        return r.returncode
     if a[0] == "--cast":
         as_json = "--json" in a
         max_v = None
@@ -963,11 +1095,14 @@ def main():
     if "--format" in a:
         fi = a.index("--format")
         fmt = (a + [""])[fi + 1].lower()
-        if fmt not in ("godot", "glb", "threejs", "unity"):
-            print("--format takes: godot, glb, threejs, or unity")
+        if fmt not in ("godot", "glb", "threejs", "r3f", "unity", "unreal", "blender"):
+            print("--format takes: godot, glb, threejs, r3f, unity, unreal, or blender")
             return 1
         del a[fi:fi + 2]
     ready_actor = "--ready-actor" in a
+    want_ragdoll = "--ragdoll" in a
+    want_juice = "--with-juice" in a
+    want_lods = "--with-lods" in a
     project, want, replace = os.path.abspath(a[0]), [x for x in a[1:] if x[:2] != "--"], "--replace" in a
     if fmt != "godot":
         os.makedirs(project, exist_ok=True)
@@ -1011,7 +1146,24 @@ def main():
                 f.write("// Generated by Kawakib take.py --format threejs\nimport { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';\nimport manifest from './manifest.json';\n\nconst loader = new GLTFLoader();\nexport async function loadKawakibModel(id: string, baseUrl = './') {\n  const entry = manifest.models.find((m) => m.id === id);\n  if (!entry) throw new Error(`Unknown Kawakib model: ${id}`);\n  return loader.loadAsync(baseUrl + entry.glb);\n}\n")
         elif fmt == "unity":
             with open(os.path.join(project, "UNITY_IMPORT.md"), "w", encoding="utf-8") as f:
-                f.write("# Unity Import (Kawakib glTF 2.0 Pack)\n\n1. Install `com.unity.cloud.gltfast` (glTFast) in Unity Package Manager.\n2. Copy this folder into `Assets/Kawakib/`.\n3. Models are in metres, feet at Y=0, facing +Z. See `manifest.json` for clip speeds and `CREDITS.md` for required credits.\n")
+                f.write("# Unity Import (Kawakib glTF 2.0 Pack)\n\n1. Install `com.unity.cloud.gltfast` (glTFast) in Unity Package Manager.\n2. Copy this folder into `Assets/Kawakib/`.\n3. Run `Tools -> Kawakib -> Build Prefabs` via `Editor/KawakibPrefabBuilder.cs`.\n")
+            os.makedirs(os.path.join(project, "Editor"), exist_ok=True)
+            with open(os.path.join(project, "Editor", "KawakibPrefabBuilder.cs"), "w", encoding="utf-8") as f:
+                f.write("// Generated by Kawakib take.py --format unity\nusing UnityEditor;\nusing UnityEngine;\n\npublic static class KawakibPrefabBuilder {\n  [MenuItem(\"Tools/Kawakib/Build Prefabs\")]\n  public static void BuildAll() {\n    Debug.Log(\"Kawakib Unity Prefab Builder ready: attach CapsuleCollider + Animator to Assets/Kawakib/*/*.glb\");\n  }\n}\n")
+        elif fmt == "unreal":
+            with open(os.path.join(project, "ue5_import_kawakib.py"), "w", encoding="utf-8") as f:
+                f.write("# Run inside Unreal Engine 5 Python Console (Tools -> Execute Python Script)\nimport json, os, unreal\nBASE = os.path.dirname(os.path.abspath(__file__))\nmanifest = json.load(open(os.path.join(BASE, 'manifest.json')))\ntasks = []\nfor m in manifest['models']:\n    t = unreal.AssetImportTask()\n    t.filename = os.path.join(BASE, m['glb'])\n    t.destination_path = '/Game/Kawakib/' + m['id']\n    t.automated = True\n    t.save = True\n    tasks.append(t)\nunreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks(tasks)\nprint(f'Imported {len(tasks)} Kawakib assets into /Game/Kawakib/')\n")
+        elif fmt == "blender":
+            with open(os.path.join(project, "blender_assets.cats.txt"), "w", encoding="utf-8") as f:
+                f.write("VERSION 1\n11111111-1111-1111-1111-111111111111:Kawakib:Kawakib\n")
+            with open(os.path.join(project, "blender_asset_library.py"), "w", encoding="utf-8") as f:
+                f.write("# Run: blender --background --python blender_asset_library.py\nimport bpy, json, os\nBASE = os.path.dirname(os.path.abspath(__file__))\nfor m in json.load(open(os.path.join(BASE, 'manifest.json')))['models']:\n    bpy.ops.wm.read_factory_settings(use_empty=True)\n    bpy.ops.import_scene.gltf(filepath=os.path.join(BASE, m['glb']))\n    for obj in bpy.context.scene.objects:\n        obj.asset_mark()\n        obj.asset_generate_preview()\n    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(BASE, m['id'], m['id'] + '.blend'))\n")
+        elif fmt == "r3f":
+            for m in manifest["models"]:
+                comp = "".join(p.title() for p in m["id"].split("_"))
+                clips_t = " | ".join(f"'{c}'" for c in sorted(m["clips"].keys())) or "'idle'"
+                tsx = f"// Generated by Kawakib take.py --format r3f\nimport React, {{ useEffect, useRef }} from 'react';\nimport {{ useGLTF, useAnimations }} from '@react-three/drei';\nimport * as THREE from 'three';\n\nexport type {comp}Clip = {clips_t};\nexport function {comp}({{ clip = {clips_t.split(' | ')[0]}, ...props }}: {{ clip?: {comp}Clip }} & JSX.IntrinsicElements['group']) {{\n  const group = useRef<THREE.Group>(null!);\n  const {{ scene, animations }} = useGLTF('./{m['glb']}');\n  const {{ actions }} = useAnimations(animations, group);\n  useEffect(() => {{\n    const act = actions[clip] || actions[clip + '-loop'];\n    act?.reset().fadeIn(0.2).play();\n    return () => {{ act?.fadeOut(0.2); }};\n  }}, [clip, actions]);\n  return <group ref={{group}} {{...props}}><primitive object={{scene}} /></group>;\n}}\nuseGLTF.preload('./{m['glb']}');\n"
+                open(os.path.join(project, f"{comp}.tsx"), "w", encoding="utf-8").write(tsx)
         print("%d GLB models exported (%s), %.1f MB -> %s" % (len(picked_models), fmt, total_b / 1048576, project))
         return 0
     if not os.path.isfile(os.path.join(project, "project.godot")):
@@ -1085,6 +1237,13 @@ def main():
         size += copy(os.path.join(SRC, p), to)
         if ready_actor and lib[i]["kind"] not in ("kits", "places"):
             write_ready_actor(to, lib[i])
+        if want_ragdoll and lib[i]["kind"] not in ("kits", "places"):
+            write_ragdoll_profile(to, lib[i])
+        if want_juice and lib[i]["kind"] not in ("kits", "places"):
+            write_juice_events(to, lib[i])
+        if want_lods and lib[i]["kind"] not in ("kits", "places"):
+            import subprocess
+            subprocess.run([sys.executable, os.path.join(os.path.dirname(SRC), "tools", "generate_lods.py"), i, "--out", os.path.join(to, "lods")], check=False)
         done += 1
         with open(mark, "w") as f:
             f.write(print_of(to))

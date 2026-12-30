@@ -655,6 +655,18 @@ Video memory, triangles, draws and bones are read by Godot from the files, so th
 | Moroccan brass lantern | realistic | past | 144 | 4 | 0 | 0.4 | CC0 1.0 |
 | Medieval knight | realistic | past | 476 → 1,904 | 18 | 0 | 1.0 → 1.0 | CC0 1.0 |
 | Medieval archer | realistic | past | 464 | 17 | 0 | 1.0 | CC0 1.0 |
+| Moroccan Riad Arch | realistic | past | 240 | 17 | 0 | 0.8 | CC0 1.0 |
+| Zellige Courtyard Fountain | realistic | past | 200 | 6 | 0 | 0.8 | CC0 1.0 |
+| Souk Carpet Stall | realistic | past | 228 | 12 | 0 | 1.0 | CC0 1.0 |
+| Moroccan Mint Tea Set | realistic | present | 672 | 12 | 0 | 0.6 | CC0 1.0 |
+| Desert Djinn Boss | realistic | past | 880 | 14 | 0 | 0.6 | CC0 1.0 |
+| Anime Mecha Dragon Boss | anime | future | 904 | 16 | 0 | 0.6 | CC0 1.0 |
+| Frost Titan Boss | cartoon | past | 880 | 14 | 0 | 0.6 | CC0 1.0 |
+| Golden Wheat Crop Patch | cartoon | any | 780 | 33 | 0 | 0.6 | CC0 1.0 |
+| Cozy Pumpkin Crop Patch | cartoon | any | 796 | 13 | 0 | 0.6 | CC0 1.0 |
+| Cozy Farm Greenhouse | cartoon | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| FPS Tactical Rifle | realistic | present | 100 | 6 | 0 | 0.6 | CC0 1.0 |
+| Anime Sci-Fi Plasma Carbine | anime | future | 100 | 6 | 0 | 0.6 | CC0 1.0 |
 
 ## Together
 

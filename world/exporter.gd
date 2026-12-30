@@ -1,6 +1,8 @@
 class_name Exporter
 extends RefCounted
 ## Puts the picked models in a folder that drops into any Godot 4 project.
+## Supports both local model_library/ copy and On-Demand Cloud Export (GitHub Raw) for Lite builds.
+const CLOUD_BASE := "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/"
 
 static func raw_root() -> String:
 	if OS.has_feature("editor") or not OS.has_feature("template"):
@@ -9,10 +11,16 @@ static func raw_root() -> String:
 	return beside if DirAccess.dir_exists_absolute(beside) else ""
 
 static func can_copy() -> bool:
-	return not OS.has_feature("web") and raw_root() != ""
+	return not OS.has_feature("web")
+
+static func is_cloud_mode() -> bool:
+	return raw_root() == ""
 
 static func has_originals() -> bool:
-	return Lib.picks.keys().any(func(id: String) -> bool: return DirAccess.dir_exists_absolute(raw_root().path_join(Lib.models[id].path).path_join("original")))
+	var r := raw_root()
+	if r == "":
+		return false
+	return Lib.picks.keys().any(func(id: String) -> bool: return DirAccess.dir_exists_absolute(r.path_join(Lib.models[id].path).path_join("original")))
 
 static func default_folder() -> String:
 	var d := OS.get_system_dir(OS.SYSTEM_DIR_DOCUMENTS)
@@ -23,14 +31,14 @@ static func default_folder() -> String:
 ## Returns {ok, folder, files, bytes, error}.
 static func run(ids: Array, folder: String, with_originals: bool) -> Dictionary:
 	var root := raw_root()
-	if root == "":
-		return {"ok": false, "error": "ملفات المكتبة ما كايناش حدا اللعبة"}
 	var stamp := Time.get_datetime_string_from_system().replace(":", "").replace("T", "-").left(15)
 	var base := folder.path_join("pack-" + stamp)
 	var out := base.path_join("model_library")
 	var sum := {"ok": true, "folder": base, "files": 0, "bytes": 0, "error": ""}
 	if DirAccess.make_dir_recursive_absolute(out) != OK:
 		return {"ok": false, "error": "ما قدرتش نكتب فـ " + folder}
+	if root == "":
+		return _run_cloud_export(ids, base, out, sum)
 	_copy(root.path_join("shared"), out.path_join("shared"), sum, [])
 	var index: Array = []
 	# a place brings what it is built of: whole models and surfaces, and the pieces of the kits it uses
@@ -158,3 +166,32 @@ static func readme(ids: Array) -> String:
 		var d: Dictionary = Lib.models[id]
 		s += "| %s | %s | %d | %s |\n" % [id, d.name_en, d.versions[-1].tris, ", ".join(PackedStringArray(d.clips.keys()))]
 	return s
+
+## Cloud export fallback when local model_library/ is not bundled beside Kawakib.exe (Lite build).
+static func _run_cloud_export(ids: Array, base: String, out: String, sum: Dictionary) -> Dictionary:
+	var ps := "# Kawakib Cloud Export Script (Windows PowerShell)\n"
+	var sh := "#!/bin/bash\n# Kawakib Cloud Export Script (Linux/macOS)\nset -e\n"
+	var manifest := []
+	for id: String in ids:
+		if not Lib.models.has(id):
+			continue
+		var d: Dictionary = Lib.models[id]
+		var rel: String = d.path
+		var dst_dir := out.path_join(rel)
+		DirAccess.make_dir_recursive_absolute(dst_dir)
+		var url_glb := CLOUD_BASE + rel + "/" + id + ".glb"
+		var url_json := CLOUD_BASE + rel + "/model.json"
+		var url_tscn := CLOUD_BASE + rel + "/" + id + ".tscn"
+		manifest.append({"id": id, "path": rel, "glb_url": url_glb, "tscn_url": url_tscn, "json_url": url_json})
+		ps += "New-Item -ItemType Directory -Force -Path \"model_library/%s\" | Out-Null\n" % rel
+		ps += "Invoke-WebRequest -Uri \"%s\" -OutFile \"model_library/%s/%s.glb\"\n" % [url_glb, rel, id]
+		ps += "Invoke-WebRequest -Uri \"%s\" -OutFile \"model_library/%s/model.json\"\n" % [url_json, rel]
+		sh += "mkdir -p \"model_library/%s\"\n" % rel
+		sh += "curl -fsSL \"%s\" -o \"model_library/%s/%s.glb\"\n" % [url_glb, rel, id]
+		sh += "curl -fsSL \"%s\" -o \"model_library/%s/model.json\"\n" % [url_json, rel]
+	_write(base.path_join("download_from_github.ps1"), ps, sum)
+	_write(base.path_join("download_from_github.sh"), sh, sum)
+	_write(out.path_join("cloud_manifest.json"), JSON.stringify({"cloud_base": CLOUD_BASE, "models": manifest}, " "), sum)
+	_write(out.path_join("CREDITS.md"), credits(ids), sum)
+	_write(out.path_join("README.md"), readme(ids) + "\n> Lite Build Cloud Mode: run `download_from_github.ps1` (Windows) or `bash download_from_github.sh` (Linux/macOS) to download the selected `.glb` files from GitHub.\n", sum)
+	return sum

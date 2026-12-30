@@ -147,7 +147,7 @@ def main() -> None:
     ]
 
     out = {
-        "version": "1.6.0",
+        "version": "2.0.0",
         "event_count": len(events),
         "latest_date": days[0]["date"] if days else "",
         "days": days,
