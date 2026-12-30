@@ -272,7 +272,7 @@ func _bring(what: String, tell: Callable) -> bool:
 	return true
 
 func _get_file(file: String, tell: Callable) -> Variant:
-	var base: String = JavaScriptBridge.eval("new URL('.', document.baseURI).href", true)
+	var base: String = JavaScriptBridge.eval("window.KAWAKIB_PACK_BASE || new URL('.', document.baseURI).href", true)
 	for attempt in 3:
 		var h := HTTPRequest.new()
 		h.use_threads = false

@@ -13,11 +13,19 @@ html,body{margin:0;height:100%;background:#0b1322;color:#f2f4f8;font:17px/1.6 sy
 #bar{width:min(320px,70vw);height:6px;border-radius:3px;background:#22304a;overflow:hidden}
 #bar i{display:block;height:100%;width:0;background:#e8b45a}
 #say{min-height:1.6em;color:#a9b4c6}
+#back{position:fixed;top:10px;left:10px;z-index:99;padding:6px 12px;border-radius:8px;background:rgba(15,23,38,.78);border:1px solid rgba(125,211,252,.35);color:#e2e8f0;text-decoration:none;font-size:13px;backdrop-filter:blur(6px)}
+#back:hover{background:rgba(30,41,59,.95)}
 </style>
 </head>
 <body>
+<a id="back" href="/">← Catalog</a>
 <canvas id="canvas" tabindex="0"></canvas>
 <div id="wait"><h1>كواكب الموديلات</h1><div id="bar"><i></i></div><div id="say">كنوجدو العالم</div></div>
+<script>
+window.KAWAKIB_PACK_BASE = (location.hostname === 'localhost' || location.hostname === '127.0.0.1')
+  ? ''
+  : 'https://raw.githubusercontent.com/adil-chbada/game-assets-database/web-packs/';
+</script>
 <script src="$GODOT_URL"></script>
 <script>
 {

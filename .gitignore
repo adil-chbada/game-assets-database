@@ -1,6 +1,7 @@
 .godot/
 .vercel/
 build/
+play/
 __pycache__/
 *.pyc
 *.apk
