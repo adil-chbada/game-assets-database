@@ -1,0 +1,81 @@
+{
+ "id": "car_sedan_wreck",
+ "name_ar": "طوموبيل خردة",
+ "name_en": "Wrecked saloon car",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 1.403,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_sedan_wreck.tscn",
+ "verdict": "لألعاب الزومبي ونهاية العالم",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_sedan_wreck.glb",
+   "bytes": 803620.0,
+   "changes": [
+    "خدينا طوموبيل قديمة من المكتبة",
+    "الصدا فين كيكون بصح: التحت، فوق الرويضات والسقف",
+    "رويضات مفشوشين وضو مهرس"
+   ],
+   "clips": [],
+   "tris": 15338,
+   "verts": 8551.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 699960,
+    "meshes": 522260,
+    "total": 1222220,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "paint": [
+  0.26,
+  0.304,
+  0.381
+ ],
+ "hair": false,
+ "size": [
+  2.12,
+  1.4,
+  4.9
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "horror",
+  "paintable",
+  "present",
+  "realistic",
+  "survival",
+  "urban",
+  "vehicle",
+  "vehicles",
+  "wreck",
+  "zombie"
+ ]
+}

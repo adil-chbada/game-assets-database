@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/boar/boar.glb" id="1_ilggr"]
+
+[node name="Boar" type="Node3D" unique_id=2074132396]
+metadata/model_id = "boar"
+
+[node name="Model" parent="." unique_id=1375006113 instance=ExtResource("1_ilggr")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1061235068]
+autoplay = &"idle"
+
+[editable path="Model"]

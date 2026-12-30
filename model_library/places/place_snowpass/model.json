@@ -1,0 +1,103 @@
+{
+ "id": "place_snowpass",
+ "name_ar": "طريق فالجبل بالثلج",
+ "name_en": "Snowy mountain pass",
+ "kind": "places",
+ "style": "realistic",
+ "era": "any",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Dario Barresi، Dario Barresi, Rico Cilliers، Jack Mava، James Ray Cock، Jenelle van Heerden, Rico Cilliers، Kless Gyzen، Rico Cilliers، Rico Cilliers, Rob Tuytel، Rob Tuytel، Sebastian Platen",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_snowpass.tscn",
+ "group": "places",
+ "games": "المغامرة، البقاء، القتال",
+ "things": 107,
+ "uses": [
+  "boulder",
+  "branches",
+  "cliff_long",
+  "crate_long",
+  "crate_military",
+  "fire_pit",
+  "lantern_wood",
+  "log",
+  "log_big",
+  "moss_rock_tall",
+  "rock_block",
+  "rock_tall",
+  "stump",
+  "tree_fir",
+  "tree_fir_tall"
+ ],
+ "kits": {},
+ "materials": [
+  "terrain_snow"
+ ],
+ "spots": 7,
+ "walk": 2229,
+ "low": -0.482296288013458,
+ "light": "day",
+ "around": "#c4d0de",
+ "under": "realistic",
+ "verdict": "كيصلح لـ المغامرة، البقاء، القتال",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_snowpass.tscn",
+   "bytes": 297085,
+   "changes": [
+    "ركبناه من 107 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 486707,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 216,
+   "vram": {
+    "textures": 26957968,
+    "meshes": 2144268,
+    "total": 29102236,
+    "texture_count": 60,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "any",
+  "cc0",
+  "driving",
+  "fantasy",
+  "fighting",
+  "places",
+  "playable_map",
+  "realistic",
+  "rpg",
+  "snow",
+  "survival",
+  "winter"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "dungeon",
+ "name_ar": "سرداب",
+ "name_en": "Dungeon",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/modular-dungeon-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "modular-dungeon-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "dungeon.tscn",
+ "group": "dungeon",
+ "pieces": 39,
+ "show": [
+  {
+   "id": "corridor_junction",
+   "size": [
+    4.01,
+    4.05,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "gate_metal_bars",
+   "size": [
+    4.4,
+    4.4,
+    1.4
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "room_wide_variation",
+   "size": [
+    20.0,
+    4.23,
+    12.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "template_floor_detail_a",
+   "size": [
+    4.0,
+    0.2,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "template_wall_half",
+   "size": [
+    2.0,
+    4.05,
+    1.81
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    -0.9
+   ]
+  }
+ ],
+ "verdict": "39 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/dungeon.zip",
+   "bytes": 987366,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 68418,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 42,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "dungeon.tscn",
+   "bytes": 1892537,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 68418,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 42,
+   "vram": {
+    "textures": 174776,
+    "meshes": 3965440,
+    "total": 4140216,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "dungeon",
+  "fantasy",
+  "horror",
+  "kits",
+  "medieval",
+  "modular_kit",
+  "past",
+  "rpg"
+ ]
+}

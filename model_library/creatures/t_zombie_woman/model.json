@@ -1,0 +1,332 @@
+{
+ "author": "Quaternius",
+ "clips": {
+  "arms_crossed": {
+   "loop": true,
+   "seconds": 2.5,
+   "speed": 0.0
+  },
+  "attack": {
+   "loop": false,
+   "seconds": 2.0,
+   "speed": 0.0
+  },
+  "carry": {
+   "loop": true,
+   "seconds": 1.25,
+   "speed": 0.275
+  },
+  "cheer": {
+   "loop": false,
+   "seconds": 1.875,
+   "speed": 0.0
+  },
+  "crouch": {
+   "loop": true,
+   "seconds": 2.917,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "loop": true,
+   "seconds": 2.0,
+   "speed": 0.305
+  },
+  "dance": {
+   "loop": true,
+   "seconds": 1.0,
+   "speed": 0.0
+  },
+  "death": {
+   "loop": false,
+   "seconds": 2.417,
+   "speed": 0.0
+  },
+  "eat": {
+   "loop": false,
+   "seconds": 1.333,
+   "speed": 0.0
+  },
+  "get_up": {
+   "loop": false,
+   "seconds": 1.542,
+   "speed": 0.0
+  },
+  "hit": {
+   "loop": false,
+   "seconds": 0.333,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "loop": false,
+   "seconds": 0.417,
+   "speed": 0.0
+  },
+  "idle": {
+   "loop": true,
+   "seconds": 1.333,
+   "speed": 0.0
+  },
+  "interact": {
+   "loop": false,
+   "seconds": 2.0,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "loop": true,
+   "seconds": 2.5,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "loop": false,
+   "seconds": 1.25,
+   "speed": 0.0
+  },
+  "jump_start": {
+   "loop": false,
+   "seconds": 1.333,
+   "speed": 0.0
+  },
+  "kneel_work": {
+   "loop": false,
+   "seconds": 5.208,
+   "speed": 0.0
+  },
+  "knockback": {
+   "loop": false,
+   "seconds": 0.875,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "loop": false,
+   "seconds": 0.833,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "loop": true,
+   "seconds": 0.167,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "loop": true,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "loop": false,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "loop": false,
+   "seconds": 0.625,
+   "speed": 0.0
+  },
+  "punch": {
+   "loop": false,
+   "seconds": 0.875,
+   "speed": 0.0
+  },
+  "push": {
+   "loop": true,
+   "seconds": 2.667,
+   "speed": 0.18
+  },
+  "roll": {
+   "loop": false,
+   "seconds": 1.5,
+   "speed": 0.0
+  },
+  "run": {
+   "loop": true,
+   "seconds": 0.917,
+   "speed": 3.31
+  },
+  "sit": {
+   "loop": true,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "sprint": {
+   "loop": true,
+   "seconds": 0.667,
+   "speed": 3.67
+  },
+  "talk": {
+   "loop": true,
+   "seconds": 2.917,
+   "speed": 0.0
+  },
+  "throw": {
+   "loop": false,
+   "seconds": 1.542,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "loop": true,
+   "seconds": 1.25,
+   "speed": 0.0
+  },
+  "walk": {
+   "loop": true,
+   "seconds": 1.333,
+   "speed": 0.589
+  },
+  "yes": {
+   "loop": true,
+   "seconds": 2.5,
+   "speed": 0.0
+  }
+ },
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "undead",
+ "hair": true,
+ "hair_level": 0.0225,
+ "height": 1.711,
+ "id": "t_zombie_woman",
+ "kind": "creatures",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "moves_from": [
+  "Universal Animation Library 1 and 2, Quaternius, CC0",
+  "Ultimate Animated Character Pack"
+ ],
+ "name_ar": "زومبية كرتون",
+ "name_en": "Cartoon zombie woman",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "t_zombie_woman.tscn",
+ "source": "Ultimate Animated Character Pack",
+ "source_file": "FBX/Zombie_Female.fbx",
+ "source_page": "https://opengameart.org/content/animated-characters-pack",
+ "style": "cartoon",
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "hair_dye",
+  "horror",
+  "monster",
+  "present",
+  "survival",
+  "tower_defense",
+  "undead",
+  "walkable",
+  "zombie"
+ ],
+ "verdict": "مزيان للمجموعات الكبار، خفيف",
+ "versions": [
+  {
+   "bones": 32.0,
+   "bytes": 1193484.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "death",
+    "idle",
+    "pick_up",
+    "punch",
+    "hit",
+    "Shoot_OneHanded",
+    "SitDown",
+    "StandUp",
+    "cheer",
+    "walk",
+    "carry"
+   ],
+   "date": "2026-12-28",
+   "file": "original/t_zombie_woman_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 8.0,
+   "tris": 9750.0,
+   "v": 0.0,
+   "verts": 5023.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 763020.0,
+    "texture_count": 0.0,
+    "textures": 0.0,
+    "total": 763020.0
+   }
+  },
+  {
+   "bones": 19.0,
+   "bytes": 1583652.0,
+   "changes": [
+    "زدنا ليه صباط، الأصل بلا رجلين",
+    "المواد كاملين ولاو وحدة",
+    "32 عظم ولاو 19 بسميات Godot",
+    "زدنا ليه حركات ديال الزومبي"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sprint",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "dance",
+    "sit",
+    "talk",
+    "interact",
+    "pick_up",
+    "attack",
+    "yes",
+    "throw",
+    "arms_crossed",
+    "roll",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "push",
+    "kneel_work",
+    "torch_idle",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload",
+    "eat",
+    "cheer",
+    "carry"
+   ],
+   "date": "2026-12-28",
+   "file": "t_zombie_woman.glb",
+   "label": "ديالنا",
+   "surfaces": 1.0,
+   "tris": 10086.0,
+   "v": 1.0,
+   "verts": 5195.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 698436.0,
+    "texture_count": 1.0,
+    "textures": 776.0,
+    "total": 699212.0
+   }
+  }
+ ]
+}

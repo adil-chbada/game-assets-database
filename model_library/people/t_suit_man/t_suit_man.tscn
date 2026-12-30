@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_suit_man/t_suit_man_hairmask.png" id="1_f4apq"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_suit_man/t_suit_man.glb" id="2_sblru"]
+
+[node name="TSuitMan" type="Node3D" unique_id=2134568434]
+metadata/model_id = "t_suit_man"
+metadata/hair_mask = ExtResource("1_f4apq")
+metadata/hair_level = 0.1671
+
+[node name="Model" parent="." unique_id=1396147914 instance=ExtResource("2_sblru")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1191359188]
+autoplay = &"idle"
+
+[editable path="Model"]

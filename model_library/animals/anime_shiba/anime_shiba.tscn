@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/anime_shiba/anime_shiba.glb" id="1"]
+
+[node name="AnimeShiba" type="Node3D"]
+metadata/model_id = "anime_shiba"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/hair.gdshader" id="1_7lf12"]
+[ext_resource type="Texture2D" path="res://model_library/people/woman_dress/woman_dress_hair.png" id="2_0u33y"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7lf12")
+shader_parameter/albedo_tex = ExtResource("2_0u33y")
+shader_parameter/tint = null
+shader_parameter/dye = null
+shader_parameter/cutoff = null
+shader_parameter/roughness = null

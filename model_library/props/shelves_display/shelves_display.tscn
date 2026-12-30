@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/shelves_display/shelves_display.glb" id="1_ga6sw"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_6023h"]
+points = PackedVector3Array(-0.1971508, -0.012350798, -0.5470507, 0.1867, 1.5230525, 0.5325296, 0.1867, 1.5230525, -0.5150597, -0.1971508, 1.5685507, -0.5470507, -0.1848, 1.5191475, 0.52978396, 0.1867, 0.033147514, 0.5325296, 0.1867, 0.033147514, -0.5150597, -0.1848, 0.037052393, 0.52978396)
+
+[node name="ShelvesDisplay" type="Node3D" unique_id=1646507249]
+metadata/model_id = "shelves_display"
+
+[node name="Model" parent="." unique_id=1433321463 instance=ExtResource("1_ga6sw")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=938923895]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=525008308]
+shape = SubResource("ConvexPolygonShape3D_6023h")
+
+[editable path="Model"]

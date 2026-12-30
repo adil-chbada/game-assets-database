@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/pilot/pilot.glb" id="1_xgko4"]
+
+[node name="Pilot" type="Node3D" unique_id=1666918597]
+metadata/model_id = "pilot"
+
+[node name="Model" parent="." unique_id=2065284791 instance=ExtResource("1_xgko4")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=167413771]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/rack_worn/rack_worn.glb" id="1_yqog3"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_vuwgs"]
+points = PackedVector3Array(0.43489498, 1.8594483, 0.2995, -0.45081934, 0.030876825, -0.3005, -0.44613308, 0.040551715, 0.2995, -0.45081934, 1.8691231, -0.3005, 0.43958125, 0.030876825, -0.3005, 0.43958125, 1.8691231, -0.3005, 0.43489498, 0.040551715, 0.2995, -0.44613308, 1.8594483, 0.2995)
+
+[node name="RackWorn" type="Node3D" unique_id=195368648]
+metadata/model_id = "rack_worn"
+
+[node name="Model" parent="." unique_id=1392773025 instance=ExtResource("1_yqog3")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1000570761]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1254348406]
+shape = SubResource("ConvexPolygonShape3D_vuwgs")
+
+[editable path="Model"]

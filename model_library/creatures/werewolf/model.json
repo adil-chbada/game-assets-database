@@ -1,0 +1,225 @@
+{
+ "id": "werewolf",
+ "name_ar": "مستذئب",
+ "name_en": "Werewolf beast",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib UV procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 2.21,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.76
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 4.19
+  },
+  "attack": {
+   "seconds": 0.65,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "werewolf.tscn",
+ "verdict": "صايبناه حنا بتيكستور UV وخفيف للعب",
+ "group": "horror",
+ "size": [
+  0.96,
+  2.19,
+  0.43
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/werewolf_v1.glb",
+   "bytes": 46216,
+   "changes": [
+    "موديل جديد بتيكستور UV مدمج فـ GLB"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 408,
+   "verts": 645,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 40224,
+    "total": 302368,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/werewolf_v2.glb",
+   "bytes": 46232.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 408,
+   "verts": 645.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 40224,
+    "total": 302368,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:08",
+   "file": "history/werewolf_v3.glb",
+   "bytes": 68116.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 408,
+   "verts": 645.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 458752,
+    "meshes": 40224,
+    "total": 498976,
+    "texture_count": 7,
+    "lods": 1
+   }
+  },
+  {
+   "v": 4.0,
+   "label": "النسخة 4، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "werewolf.glb",
+   "bytes": 132944.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 1632 مثلث)",
+    "إضافة حركات جديدة من بنك الحركات: jump, cheer"
+   ],
+   "clips": [
+    "attack",
+    "cheer",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 1632,
+   "verts": 1541.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 458752,
+    "meshes": 73968,
+    "total": 532720,
+    "texture_count": 7,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_talk",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "graveyard",
+  "horror",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "realistic",
+  "rpg",
+  "walkable"
+ ]
+}

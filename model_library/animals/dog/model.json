@@ -1,0 +1,150 @@
+{
+ "id": "dog",
+ "name_ar": "كلب",
+ "name_en": "German shepherd",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Dog_GermanShepard_01/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 0.875,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.825,
+   "stretch": 1.029,
+   "drop": 0.06
+  },
+  "trot": {
+   "seconds": 0.367,
+   "loop": true,
+   "speed": 2.111,
+   "stretch": 1.027,
+   "drop": 0.06
+  },
+  "run": {
+   "seconds": 0.333,
+   "loop": true,
+   "speed": 4.578,
+   "stretch": 1.265,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 0.933,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "dog.tscn",
+ "verdict": "كيمشي وكيجري مزيان",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/dog_v0.glb",
+   "bytes": 3130320.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 2232,
+   "verts": 1118.0,
+   "bones": 35,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 71692,
+    "total": 8460340,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "dog.glb",
+   "bytes": 733820.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 2232,
+   "verts": 1118.0,
+   "bones": 35,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 84952,
+    "total": 1657856,
+    "texture_count": 3,
+    "lods": 7
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "city",
+  "combat",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "pet",
+  "present",
+  "realistic",
+  "story",
+  "walkable"
+ ]
+}

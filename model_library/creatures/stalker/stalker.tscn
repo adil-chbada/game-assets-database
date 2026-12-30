@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/stalker/stalker.glb" id="1_0ksyt"]
+[ext_resource type="Material" path="res://model_library/creatures/stalker/stalker_hair.tres" id="2_kyi5h"]
+
+[node name="Stalker" type="Node3D" unique_id=340011878]
+metadata/model_id = "stalker"
+
+[node name="Model" parent="." unique_id=1490222014 instance=ExtResource("1_0ksyt")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1490222014, 269702176) index="0" unique_id=463465359]
+surface_material_override/1 = ExtResource("2_kyi5h")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1897671480]
+autoplay = &"idle"
+
+[editable path="Model"]

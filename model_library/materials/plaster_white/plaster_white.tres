@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_white/plaster_white_color.jpg" id="1_kr1wu"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_white/plaster_white_normal.jpg" id="2_qm01v"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_white/plaster_white_orm.jpg" id="3_jdite"]
+
+[resource]
+resource_name = "plaster_white"
+albedo_texture = ExtResource("1_kr1wu")
+roughness_texture = ExtResource("3_jdite")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_qm01v")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

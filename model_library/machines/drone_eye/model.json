@@ -1,0 +1,170 @@
+{
+ "id": "drone_eye",
+ "name_ar": "درون بعين وحدة",
+ "name_en": "One-eyed drone",
+ "kind": "machines",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Sci-Fi Essentials Kit (standard)",
+ "source_page": "https://opengameart.org/content/sci-fi-essentials-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "glTF/Enemy_EyeDrone.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.725,
+ "flies": true,
+ "clips": {
+  "idle": {
+   "seconds": 3.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 3.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "charge": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "flip": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.25,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "drone_eye.tscn",
+ "verdict": "طاير فالهوا، ما كيمشيش",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/drone_eye_v0.glb",
+   "bytes": 4678588.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack",
+    "flip",
+    "charge",
+    "hit",
+    "idle",
+    "look_around"
+   ],
+   "tris": 3530,
+   "verts": 3279.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 168448,
+    "total": 8557096,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/drone_eye_v1.glb",
+   "bytes": 1878316.0,
+   "changes": [
+    "نقصنا التصاور من 2048 لـ 1024",
+    "جوج قطع ولاو وحدة",
+    "خلينا الضو ديال الماكينة"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "attack",
+    "charge",
+    "flip",
+    "hit"
+   ],
+   "tris": 3530.0,
+   "verts": 3279.0,
+   "bones": 8.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 2796256.0,
+    "meshes": 185668.0,
+    "total": 2981924.0,
+    "texture_count": 4.0,
+    "lods": 3.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "drone_eye.glb",
+   "bytes": 1139408.0,
+   "changes": [
+    "نقصنا تصاور الحفر والمعدن لـ 512: نفس الشكل والذاكرة أقل"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "attack",
+    "charge",
+    "flip",
+    "hit"
+   ],
+   "tris": 3530,
+   "verts": 3279.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1223392,
+    "meshes": 185668,
+    "total": 1409060,
+    "texture_count": 4,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "drone",
+  "enemy",
+  "future",
+  "machines",
+  "mobile_friendly",
+  "robot",
+  "scifi",
+  "space"
+ ]
+}

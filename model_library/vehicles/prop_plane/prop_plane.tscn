@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/prop_plane/prop_plane.glb" id="1"]
+
+[node name="PropPlane" type="Node3D"]
+metadata/model_id = "prop_plane"
+
+[node name="Model" parent="." instance=ExtResource("1")]

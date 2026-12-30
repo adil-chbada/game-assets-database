@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/demon/demon.glb" id="1_tbb3o"]
+[ext_resource type="Material" path="res://model_library/creatures/demon/demon_hair.tres" id="2_iwfqq"]
+
+[node name="Demon" type="Node3D" unique_id=295511516]
+metadata/model_id = "demon"
+
+[node name="Model" parent="." unique_id=1580793642 instance=ExtResource("1_tbb3o")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1580793642, 141457835) index="0" unique_id=203853382]
+surface_material_override/1 = ExtResource("2_iwfqq")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1766435938]
+autoplay = &"idle"
+
+[editable path="Model"]

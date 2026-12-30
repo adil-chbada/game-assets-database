@@ -1,0 +1,98 @@
+{
+ "id": "grenade",
+ "name_ar": "كرناد",
+ "name_en": "Stick grenade",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "singaii (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/stick_grenade",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "stick_grenade/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.379,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "grenade.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/grenade_v0.glb",
+   "bytes": 1899852.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4612,
+   "verts": 2935.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 74632,
+    "total": 2171824,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "grenade.glb",
+   "bytes": 203348.0,
+   "changes": [
+    "نقصنا المثلثات من 4,612 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1458.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 59684,
+    "total": 452940,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.08,
+  0.38,
+  0.08
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fps",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "pickup",
+  "props",
+  "realistic",
+  "survival",
+  "zombie"
+ ]
+}

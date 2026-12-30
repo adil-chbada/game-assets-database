@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mini_male_e/mini_male_e.glb" id="1_hpvre"]
+
+[node name="MiniMaleE" type="Node3D" unique_id=90811393]
+metadata/model_id = "mini_male_e"
+
+[node name="Model" parent="." unique_id=1430807498 instance=ExtResource("1_hpvre")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=437699504]
+autoplay = &"idle"
+
+[editable path="Model"]

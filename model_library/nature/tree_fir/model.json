@@ -1,0 +1,85 @@
+{
+ "id": "tree_fir",
+ "name_ar": "شجرة ديال الصنوبر",
+ "name_en": "Young fir",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/fir_sapling_medium",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "fir_sapling_medium/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 8.787,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tree_fir.tscn",
+ "verdict": "خفيفة بزاف، الوراق كيبانو أكثف شوية من الأصل",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/tree_fir_v0.glb",
+   "bytes": 37666620.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 685046,
+   "verts": 779700.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 20660096,
+    "total": 24854480,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "tree_fir.glb",
+   "bytes": 1914700.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "الجذع والغصان تنقصو",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "tris": 3787,
+   "verts": 4532.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 192694,
+    "total": 3338502,
+    "texture_count": 5,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

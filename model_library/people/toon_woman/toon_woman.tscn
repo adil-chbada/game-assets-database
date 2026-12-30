@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/toon_woman/toon_woman_hairmask.png" id="1_n5k13"]
+[ext_resource type="PackedScene" path="res://model_library/people/toon_woman/toon_woman.glb" id="2_cea0x"]
+
+[node name="ToonWoman" type="Node3D" unique_id=1205168746]
+metadata/model_id = "toon_woman"
+metadata/hair_mask = ExtResource("1_n5k13")
+metadata/hair_level = 0.0149
+
+[node name="Model" parent="." unique_id=2123936301 instance=ExtResource("2_cea0x")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1591314008]
+autoplay = &"idle"
+
+[editable path="Model"]

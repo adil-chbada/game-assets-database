@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/alien_eyes/alien_eyes.glb" id="1_5e1g2"]
+
+[node name="AlienEyes" type="Node3D" unique_id=1851581028]
+metadata/model_id = "alien_eyes"
+
+[node name="Model" parent="." unique_id=27352470 instance=ExtResource("1_5e1g2")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1350522352]
+autoplay = &"idle"
+
+[editable path="Model"]

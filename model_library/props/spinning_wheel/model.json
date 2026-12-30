@@ -1,0 +1,95 @@
+{
+ "id": "spinning_wheel",
+ "name_ar": "ناعورة ديال الغزل",
+ "name_en": "Spinning wheel",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Sofia Pahaoja (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/spinning_wheel_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-tools-and-equipment",
+ "source_file": "spinning_wheel_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.965,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "spinning_wheel.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/spinning_wheel_v0.glb",
+   "bytes": 2152864.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 52023,
+   "verts": 35380.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 1331702,
+    "total": 3428894,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "spinning_wheel.glb",
+   "bytes": 386880.0,
+   "changes": [
+    "نقصنا المثلثات من 52,023 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2576,
+   "verts": 1475.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 193880,
+    "total": 587136,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.49,
+  0.97,
+  1.02
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

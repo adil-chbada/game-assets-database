@@ -1,0 +1,94 @@
+{
+ "id": "ceiling_fan",
+ "name_ar": "فانتيلاتور ديال السقف",
+ "name_en": "Ceiling fan",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/ceiling_fan",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "ceiling_fan/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.516,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "ceiling_fan.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/ceiling_fan_v0.glb",
+   "bytes": 1884032.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 16356,
+   "verts": 11153.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 285496,
+    "total": 3081752,
+    "texture_count": 4,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "ceiling_fan.glb",
+   "bytes": 255896.0,
+   "changes": [
+    "نقصنا المثلثات من 16,356 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1383.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 568032,
+    "meshes": 87768,
+    "total": 655800,
+    "texture_count": 4,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.46,
+  0.52,
+  1.46
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

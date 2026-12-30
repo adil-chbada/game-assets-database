@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/anime_katana/anime_katana.glb" id="1"]
+
+[node name="AnimeKatana" type="Node3D"]
+metadata/model_id = "anime_katana"
+
+[node name="Model" parent="." instance=ExtResource("1")]

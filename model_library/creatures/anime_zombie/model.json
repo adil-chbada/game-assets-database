@@ -1,0 +1,160 @@
+{
+ "id": "anime_zombie",
+ "name_ar": "زومبي أنمي",
+ "name_en": "Anime zombie",
+ "kind": "creatures",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib PBR Studio (v1.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave3_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.69,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.8,
+   "loop": true,
+   "speed": 1.65
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 4.4
+  },
+  "attack": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.45,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "anime_zombie.tscn",
+ "verdict": "موديل PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، PBR v1.5",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:24:10",
+   "file": "history/anime_zombie_v1.glb",
+   "bytes": 319636.0,
+   "changes": [
+    "موديل جديد لسد ثغرات مصفوفة العوالم والحقب",
+    "خامات PBR كاملة (Albedo + Normal + MetallicRoughness) وحركات -loop"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 440,
+   "verts": 714.0,
+   "bones": 0,
+   "surfaces": 15,
+   "vram": {
+    "textures": 983040,
+    "meshes": 34272,
+    "total": 1017312,
+    "texture_count": 15,
+    "lods": 0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "anime_zombie.glb",
+   "bytes": 396052.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 1760 مثلث)",
+    "إضافة حركات جديدة من بنك الحركات: jump, cheer"
+   ],
+   "clips": [
+    "attack",
+    "cheer",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 1760,
+   "verts": 1722.0,
+   "bones": 0,
+   "surfaces": 15,
+   "vram": {
+    "textures": 983040,
+    "meshes": 82656,
+    "total": 1065696,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "anime",
+  "can_jump",
+  "can_melee",
+  "can_talk",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "horror",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "survival",
+  "undead",
+  "walkable",
+  "zombie"
+ ]
+}

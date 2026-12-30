@@ -1,0 +1,234 @@
+{
+ "air": [
+  [
+   "wind",
+   -18
+  ],
+  [
+   "birds",
+   -21
+  ]
+ ],
+ "id": "anime",
+ "order": 3,
+ "name_ar": "كوكب الأنمي",
+ "name_en": "Anime planet",
+ "about": "شخصيات مرسومة وشجر الساكورا",
+ "style": "anime",
+ "eras": [
+  "past",
+  "present",
+  "future"
+ ],
+ "ball": {
+  "land_a": "#e79ab8",
+  "land_b": "#8fd0a0",
+  "sea": "#3c7fd0",
+  "air": "#ffd9ec",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 47.0
+ },
+ "accent": "#ff7fa8",
+ "sky": {
+  "type": "toon",
+  "top": "#3f8be6",
+  "middle": "#8fcdf8",
+  "low": "#ffe3ec",
+  "cloud": "#ffffff",
+  "cloud_shade": "#c9d8f6",
+  "cloudiness": 0.6
+ },
+ "sun": {
+  "yaw": 146,
+  "pitch": -42,
+  "color": "#fff1e0",
+  "energy": 1.3
+ },
+ "ambient": {
+  "energy": 0.8,
+  "color": "#cfd6f6"
+ },
+ "fog": {
+  "color": "#cfe0f8",
+  "density": 0.002,
+  "aerial": 0.15
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.02,
+  "white": 4.0,
+  "saturation": 1.1,
+  "contrast": 1.0
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#63b487",
+  "grass_b": "#86cf97",
+  "path_a": "#f0e2d8",
+  "path_b": "#dcc6c4",
+  "rock_a": "#a9a6c4",
+  "hills": 8.0,
+  "seed": 29
+ },
+ "simple": {
+  "sun": 0.78,
+  "ambient_energy": 0.9,
+  "web": 0.47
+ },
+ "start_as": "anime_boy",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.0,
+   "wander": 2.4
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 88,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  },
+  {
+   "kind": "creatures",
+   "angle": 35,
+   "spread": 70,
+   "from": 18,
+   "rows": 1,
+   "gap": 5.5,
+   "wander": 2.6
+  },
+  {
+   "kind": "animals",
+   "angle": 300,
+   "spread": 60,
+   "from": 16,
+   "rows": 1,
+   "gap": 5.0,
+   "wander": 3.0
+  },
+  {
+   "kind": "vehicles",
+   "angle": 115,
+   "spread": 60,
+   "from": 22,
+   "rows": 1,
+   "gap": 6.0,
+   "wander": 0.0
+  },
+  {
+   "kind": "props",
+   "angle": 75,
+   "spread": 55,
+   "from": 19,
+   "rows": 1,
+   "gap": 4.2,
+   "wander": 0.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "sakura",
+   "count": 46,
+   "from": 30,
+   "to": 118,
+   "scale": [
+    0.8,
+    1.25
+   ],
+   "solid": 0.45,
+   "shade": 2.6
+  },
+  {
+   "id": "sakura_small",
+   "count": 46,
+   "from": 24,
+   "to": 112,
+   "scale": [
+    0.8,
+    1.25
+   ],
+   "solid": 0.35,
+   "shade": 2.2
+  },
+  {
+   "id": "anime_tree",
+   "count": 44,
+   "from": 50,
+   "to": 136,
+   "scale": [
+    0.8,
+    1.3
+   ],
+   "solid": 0.4,
+   "shade": 2.6
+  },
+  {
+   "id": "anime_bush",
+   "count": 110,
+   "from": 22,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.3
+   ],
+   "shade": 0.9
+  },
+  {
+   "id": "toon_flowers",
+   "count": 140,
+   "from": 12,
+   "to": 85,
+   "scale": [
+    0.7,
+    1.2
+   ]
+  },
+  {
+   "id": "anime_rock",
+   "count": 36,
+   "from": 32,
+   "to": 125,
+   "scale": [
+    0.5,
+    1.8
+   ],
+   "solid": 0.9,
+   "shade": 1.2
+  }
+ ],
+ "grass": {
+  "id": "anime_blades",
+  "count": 20000,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.25
+  ],
+  "tint_a": "#ffffff",
+  "tint_b": "#e8fff0",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "petals": {
+  "color": "#ffc4d8",
+  "count": 260
+ },
+ "kinds": [
+  "people",
+  "animals",
+  "creatures",
+  "vehicles",
+  "nature",
+  "props"
+ ]
+}

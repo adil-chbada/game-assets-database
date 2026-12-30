@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_unevenbrick_basecolor.png" id="1_jcpoj"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_unevenbrick_normal.png" id="2_t7ttp"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_unevenbrick_roughness.png" id="3_nsdol"]
+
+[resource]
+resource_name = "MI_UnevenBrick"
+albedo_texture = ExtResource("1_jcpoj")
+roughness_texture = ExtResource("3_nsdol")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_t7ttp")

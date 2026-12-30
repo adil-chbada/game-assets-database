@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_bee/monster_bee.glb" id="1_j7y04"]
+
+[node name="MonsterBee" type="Node3D" unique_id=913671326]
+metadata/model_id = "monster_bee"
+
+[node name="Model" parent="." unique_id=841593986 instance=ExtResource("1_j7y04")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1165268267]
+autoplay = &"idle"
+
+[editable path="Model"]

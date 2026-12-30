@@ -1,0 +1,92 @@
+{
+ "id": "picture_tall",
+ "name_ar": "كادر طويل",
+ "name_en": "Tall picture frame",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/hanging_picture_frame_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-decor-and-art",
+ "source_file": "hanging_picture_frame_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.841,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "picture_tall.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/picture_tall_v0.glb",
+   "bytes": 1007132.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2586,
+   "verts": 2217.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 4893448,
+    "meshes": 50988,
+    "total": 4944436,
+    "texture_count": 7,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "picture_tall.glb",
+   "bytes": 218088.0,
+   "changes": [
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2586,
+   "verts": 2217.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 1004992,
+    "meshes": 64308,
+    "total": 1069300,
+    "texture_count": 8,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.59,
+  0.84,
+  0.02
+ ],
+ "tags": [
+  "cc0",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

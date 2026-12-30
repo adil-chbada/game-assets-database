@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_urban/textures/planks.png" id="1_3fh4x"]
+
+[resource]
+resource_name = "planks"
+albedo_texture = ExtResource("1_3fh4x")

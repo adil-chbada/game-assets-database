@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/rock_tall/rock_tall.glb" id="1_ofwdv"]
+
+[node name="RockTall" type="Node3D" unique_id=1702417760]
+metadata/model_id = "rock_tall"
+
+[node name="Model" parent="." unique_id=1748873385 instance=ExtResource("1_ofwdv")]
+
+[editable path="Model"]

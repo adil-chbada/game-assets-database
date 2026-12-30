@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_medieval/textures/tree.png" id="1_tbetd"]
+
+[resource]
+resource_name = "tree"
+transparency = 1
+albedo_texture = ExtResource("1_tbetd")
+roughness = 0.1

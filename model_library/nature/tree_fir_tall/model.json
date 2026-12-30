@@ -1,0 +1,87 @@
+{
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "plants",
+ "hair": false,
+ "height": 14.745,
+ "id": "tree_fir_tall",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-2",
+ "moves_from": [],
+ "name_ar": "صنوبر عالي",
+ "name_en": "Tall fir",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "tree_fir_tall.tscn",
+ "source": "Poly Haven",
+ "source_file": "fir_tree_01/1k/",
+ "source_page": "https://polyhaven.com/a/fir_tree_01",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "14 متر، للغابة الكبيرة",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 43432436.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/tree_fir_tall_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 4.0,
+   "tris": 505494.0,
+   "v": 0.0,
+   "verts": 630314.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 18671700.0,
+    "texture_count": 6.0,
+    "textures": 4194384.0,
+    "total": 22866084.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 2578812.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "من 505,494 مثلث لـ 7,042",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "tree_fir_tall.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 7042.0,
+   "v": 1.0,
+   "verts": 6812.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 383536.0,
+    "texture_count": 8.0,
+    "textures": 4194424.0,
+    "total": 4577960.0
+   }
+  }
+ ]
+}

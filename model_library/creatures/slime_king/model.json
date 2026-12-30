@@ -1,0 +1,134 @@
+{
+ "id": "slime_king",
+ "name_ar": "ملك العجينة",
+ "name_en": "Slime king",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "changed_from_ours",
+ "author": "Quaternius",
+ "source": "Animated Monster Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-monsters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Slime.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 2.61,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.833,
+   "loop": true,
+   "speed": 1.6,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "attack": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "slime_king.tscn",
+ "verdict": "عدو كبير لآخر المرحلة",
+ "group": "boss",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "../slime/original/slime_v0.glb",
+   "bytes": 192664.0,
+   "changes": [
+    "هي نفس الأصلية ديال وحش العجينة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "idle",
+    "walk"
+   ],
+   "tris": 1440,
+   "verts": 726.0,
+   "bones": 16,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 113328,
+    "total": 113328,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "slime_king.glb",
+   "bytes": 209344.0,
+   "changes": [
+    "خدينا وحش العجينة من المكتبة",
+    "زدنا ليه تاج، كبرناه 3 مرات وبدلنا اللون"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "attack",
+    "death"
+   ],
+   "tris": 1524,
+   "verts": 782.0,
+   "bones": 12,
+   "surfaces": 1,
+   "vram": {
+    "textures": 200,
+    "meshes": 148772,
+    "total": 148972,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "boss",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "rpg",
+  "tower_defense",
+  "walkable"
+ ]
+}

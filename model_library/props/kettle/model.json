@@ -1,0 +1,95 @@
+{
+ "id": "kettle",
+ "name_ar": "بوييوار",
+ "name_en": "Kettle",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "SV Garip (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/vintage_electric_kettle",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "vintage_electric_kettle/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.305,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "kettle.tscn",
+ "verdict": "واجد للماب",
+ "group": "kitchen",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/kettle_v0.glb",
+   "bytes": 3673972.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 14838,
+   "verts": 10237.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 253684,
+    "total": 3049940,
+    "texture_count": 4,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "kettle.glb",
+   "bytes": 427068.0,
+   "changes": [
+    "نقصنا المثلثات من 14,838 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 888.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 65010,
+    "total": 851522,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.32,
+  0.31,
+  0.25
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

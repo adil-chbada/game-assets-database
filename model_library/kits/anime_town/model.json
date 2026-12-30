@@ -1,0 +1,143 @@
+{
+ "id": "anime_town",
+ "name_ar": "زنقة ومدرسة ديال الأنمي",
+ "name_en": "Anime street and school",
+ "kind": "kits",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Godot",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_anime_kit.gd",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "anime_town.tscn",
+ "group": "city",
+ "pieces": 45,
+ "show": [
+  {
+   "id": "shop",
+   "size": [
+    9.8,
+    7.03,
+    8.52
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.56
+   ]
+  },
+  {
+   "id": "gate_bars",
+   "size": [
+    2.9,
+    1.54,
+    0.08
+   ],
+   "low": 0.1,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "mirror",
+   "size": [
+    0.78,
+    3.29,
+    0.19
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.05
+   ]
+  },
+  {
+   "id": "pavement",
+   "size": [
+    4.0,
+    0.21,
+    2.13
+   ],
+   "low": -0.08,
+   "at": [
+    0.0,
+    0.07
+   ]
+  },
+  {
+   "id": "blackboard",
+   "size": [
+    3.73,
+    1.31,
+    0.08
+   ],
+   "low": 0.89,
+   "at": [
+    0.0,
+    0.04
+   ]
+  }
+ ],
+ "verdict": "45 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "anime_town.tscn",
+   "bytes": 329196,
+   "changes": [
+    "صايبناه كامل من الصفر: ديور، حانوت، مدرسة، أعمدة، قسم",
+    "الألوان والآجور والقرمود محسوبين بالكود، بلا حتى تصويرة وحدة",
+    "كل قطعة مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب"
+   ],
+   "clips": [],
+   "tris": 9480,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 175,
+   "vram": {
+    "textures": 0,
+    "meshes": 583084,
+    "total": 583084,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "anime",
+  "cc0",
+  "city",
+  "education",
+  "furniture",
+  "indoor",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "school",
+  "story",
+  "urban"
+ ]
+}

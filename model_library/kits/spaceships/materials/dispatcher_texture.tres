@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/spaceships/textures/dispatcher_purple.png" id="1_lsriq"]
+
+[resource]
+resource_name = "dispatcher/Texture"
+albedo_texture = ExtResource("1_lsriq")
+roughness = 0.75

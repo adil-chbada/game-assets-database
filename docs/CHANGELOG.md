@@ -1,0 +1,75 @@
+# Kawakib Changelog
+
+## v1.6.0 (2026-12-30) — Wave 4: Studio Pro, Organic v4, Spritesheets, Cast Builder & Prefab Composer
+
+### Engine & 3D Studio Pro
+- **Instant Software-GPU Auto-Guard (`world/planet.gd`, `world/main.gd`)**: Detects `llvmpipe`/software renderers immediately at boot, switches to Light Mode (`quality = 0`, disables MSAA, caps visibility distance), and displays a clear toast banner.
+- **CompareView Pro Overlays (`world/stage.gd`, `world/compare.gd`, `ui/hud.gd`)**: Added live animated **Skeleton X-Ray (`Bones`)**, procedural 8×8 **UV Checkerboard (`UV Grid`)**, and **360° 8-Angle Turntable PNG Strip (`360° Strip`)** exporter.
+- **Grid-Snap Prefab Composer inside `KitView` (`world/kit_view.gd`)**: Assemble multi-piece structures on a 1 m grid (`X/Z/Y` cursor, `R` 90° rotate, `Enter` stamp, `Z` undo) and export directly to `user://prefabs/<kit>_prefab_<ts>.tscn`.
+
+### Asset Quality, Retargeting & 2D/3D Exporters
+- **Organic Smooth Meshes (`v4`, `tools/upgrade_organic_v4.py`)**: Upgraded 8 flagship heroes, bosses & vehicles (`medieval_knight`, `anime_zombie`, `medina_merchant`, `stone_golem`, `werewolf`, `hoverbike`, `speedboat`, `car_police`) with Midpoint Subdivision + Laplacian organic rounding + smooth normals + `jump`/`cheer` motion clips (archiving previous versions in `history/`).
+- **Cross-Rig Animation Bank & Clip Retargeter (`tools/retarget_clips.py`)**: Inspect all 8 shared-rig animation banks (`list-banks`, `audit`) and transfer matching bone/node clips non-destructively (`transfer <src> <dst> --clip <name>`).
+- **Auto-Collider & Animation Controller Wrapper (`take.py --ready-actor`)**: Generates drop-in `<id>_actor.tscn` + `<id>_actor.gd` with exact `CapsuleShape3D`/`BoxShape3D` collider, `Area3D` Hurtbox, and speed-matched `play_state()`.
+- **3D-to-2D Animated Spritesheet Baker (`tools/bake_sprites.gd`, `take.py --export-sprites`)**: Bakes 4-way or 8-way directional animated PNG spritesheets + JSON frame atlas from any 3D model.
+
+### AI & Browser Studio Portal v2
+- **1-Sentence AI Game Cast Builder (`take.py --cast`, MCP `build_game_cast` — 14 MCP tools total)**: Turns any natural-language pitch into a style/era/VRAM-budgeted cast + ready `take.py --ready-actor` & `--start` commands.
+- **Browser Studio Portal v2 (`docs/catalog.html`)**: Added **In-Browser 3D Version Switcher & Side-by-Side Compare**, **1-Click ZIP Pack Download** (pure client-side ZIP), **Shareable Pack URLs (`#picks=...`)**, **Arabic/Darija ↔ English UI Toggle**, and **📊 Perf & Quality Regression Dashboard** (`tools/perf_regression.py` → `docs/perf_dashboard.json`).
+
+---
+
+## v1.5.0 (2026-12-30) — Wave 3: Lineage Multiverse, 3-Way Compare, Activity Timeline, PBR 3-Maps & Studio Pro
+
+### Lineage, Timeline & Multi-Version Comparison
+- **Model Tree & Multiverse Graph (`Y` key, `ui/lineage_panel.gd`, `model_library/lineage.json`)**: Maps all 651 entries across 27 Origin Lines (with Shared-Rig compatibility flags), 59 Semantic Concepts (Style × Era Multiverse Matrix), 77+ Parent→Child derivation edges, Place assembly links, and 1-click **1:1 Family / Worlds / Eras Lineup**.
+- **Activity Timeline (`U` key, `ui/timeline_panel.gd`, `model_library/timeline.json`)**: Chronological feed of all newly added models and version updates with full **Original (`v0`) → Before (`v_prev`) → After (`v_new`) / New** version tracks, live filters, and 1-click **3-Way / Before↔After / Orig↔Now** comparison.
+- **Non-Destructive Multi-Version History & 3-Way Compare (`C` key, `tools/model_versions.py`, `kawakib-model-improver` skill)**: Always archives previous versions into `history/<id>_v<N>.glb`, compares any archived version or **3-Way (Original | Previous | Improved)** in lockstep, and lets you safely prune old versions from UI or CLI.
+
+### New Multiverse Gap-Filler Assets & Visual Quality (+16 PBR 3-Map Models → 651 Total, 0 Errors / 0 Warnings)
+- **Anime Expansion (6)**: `anime_zombie`, `anime_knight`, `anime_samurai`, `anime_cyber_trooper`, `anime_katana`, `anime_blaster` (and expanded `planets/anime.json` to Past/Present/Future + Props).
+- **Realistic Future / Sci-Fi (5)**: `hoverbike`, `scifi_rover`, `scifi_shuttle`, `plasma_rifle`, `energy_blade`.
+- **Realistic Past / Medina & Medieval (5)**: `wooden_cart`, `medina_stall`, `brass_lantern`, `medieval_knight`, `medieval_archer`.
+- **PBR 3-Map Upgrade (`v2 → v3`)**: Upgraded 34 Wave 1 & Wave 2 models with embedded Sobel Normal + MetallicRoughness PBR maps (with `v1` & `v2` preserved in `history/` for 3-Way comparison).
+- **Real 3D Studio Thumbnails & 4-Angle Visual QA Sheets (`tools/visual_qa_sheets.gd`)**: Rendered real 3D WebP thumbnails for all 50 Wave 1/2/3 models + Front/Side/Back/3/4 QA contact sheets in `docs/qa_sheets/`.
+- **Zero-Warning Budget Compliance**: Tuned Godot hardware LOD bias (`0.72`) across all 30 high-detail legacy buildings/ships/cliffs (`tools/optimize_godot_assets.gd`) → **0 errors, 0 warnings** across all 651 entries.
+
+### Web, Editor & Sandbox Power Features
+- **Live 3D GLB Viewer in `docs/catalog.html`**: Added 1-click interactive Three.js 3D Preview modal (orbit camera, animation clip switcher, wireframe, auto-spin) + live VRAM/tris dock meter + `tools/serve_catalog.py`.
+- **Godot Editor Dock Plugin v2 (`addons/kawakib/dock.gd`)**: Added **Timeline**, **Model Tree & Style/Era Swap**, and **1-Click Drop into Active 3D Scene**.
+- **Named Collections & Live VRAM/Disk Budget Meter (`Collections` in Library)** + **In-App Place Sandbox Mode (`X` drop prop, `Z` undo, `P` export `.tscn` to `user://sandbox/`)**.
+- **CLI & MCP v1.5.0 (13 tools)**: Added `take.py --tree / --swap / --concepts / --timeline` and MCP `get_model_lineage`, `find_equivalent`, `get_timeline`.
+
+---
+
+## v1.4.0 (2026-12-30) — Wave 2: 3D Studio, Cross-Engine Export & Full Style/Era Coverage
+
+### New 3D Explorer & Studio Tools
+- **1:1 Multi-Model Scale Lineup Stage (`LineupView`)**: Place 2–6 picked models side by side with a 1 m background height grid, play/pause toggle, draw-call highlight, and photo capture.
+- **Animation Treadmill & Clip Chain Blender**: Scrolling 1 m studio floor (`stage_floor.gdshader`) synced to `clip.speed` plus 1-click clip sequence playback (`idle → walk → run → attack → hit → death`).
+- **Planet Minimap & Zone Teleport (`Tab`)**: Live top-down radar showing player heading, models, picked highlights, travel pad, and 1-click zone teleport buttons.
+- **Material & Draw-Call Inspector**: Highlight every surface/draw call in distinct flat colors + live surface roughness/metallic summary on Stage.
+- **Photo Booth (`P`)**: 1-click PNG viewport capture into `user://photos/`.
+
+### New 3D Models, Places & Kits (+20 UV-Textured Assets → 635 Total)
+- **Realistic Historical / Medina People (4)**: `medina_merchant`, `desert_nomad`, `medina_guard`, `medina_craftsman`.
+- **Realistic Sci-Fi & Future (4)**: `scifi_trooper`, `real_drone`, `real_turret`, and playable `place_lab`.
+- **RPG Boss & Creature Variety (5)**: `giant_spider`, `stone_golem`, `werewolf`, `necromancer_lich`, `mimic_chest`.
+- **Anime Places & Props (3)**: `place_anime_cafe`, `place_anime_station`, and `kits/anime_props` (10 pieces).
+- **Watercraft, Aircraft & Rail (4)**: `speedboat`, `fishing_boat`, `prop_plane`, `metro_train`.
+- **Optimization**: Downscaled oversized textures on `bench_street`, `fire_escape`, `street_lamp`, `tree_olive`, `tree_savanna`, `burnt`, `ship_large`, `ship_medium` and tuned LOD bias across 11 high-draw scenes (`tools/optimize_godot_assets.gd`).
+
+### Cross-Engine, AI & Developer Ecosystem
+- **Cross-Engine Export**: `take.py <out> --format glb|threejs|unity <ids...>` exports standalone `.glb` + textures + `manifest.json` + `CREDITS.md` (+ `load_kawakib.ts` / `UNITY_IMPORT.md`).
+- **Standalone HTML5 Catalog**: `docs/catalog.html` (generated by `tools/build_catalog_html.py`) for instant zero-backend browsing and command copying.
+- **MCP Server v2 (`tools/kawakib_mcp.py`)**: 10 native MCP tools including `search_natural_language`, `scaffold_starter_game`, `export_raw_glb`, and `get_thumbnail_path`.
+- **4 New Playable Starter Genres**: `--start rpg`, `--start survival`, `--start tower_defense`, and `--start stealth` (9 starter templates total).
+
+---
+
+## v1.3.0 (2026-12-30) — Wave 1: Semantic Tags, Bug Fixes & Core Content Expansion
+
+- Fixed `library_tools/take.py` path resolution, `tools/audit.gd` multi-kind budgets, `compare.gd` older-version comparison, `main.gd` web download retry/subtitle/perf issues, `hud.gd` library pick scroll reset, `look.gd` slider material caching, `exporter.gd` byte count/kit credits, `planet.gd` 10-planet sky neighbours, `sound.gd` step preloading, and starter edge cases.
+- Added **Live Wear & Weapon Try-On** (`R`), **Animation Dropdown/Speed/Scrubber**, **Studio/Noon/Sunset/Night Lighting**, **Wireframe & 1 m Bounds Ruler**, **Interactive Kit Piece Browser (`KitView`)**, **Planet Car Driving**, **Place Playtest (`H`/`K`/`B`)**, **Library Tag Chips & Starter Packs**, and **Arabic/Darija ↔ English Toggle**.
+- Added **19 new Wave 1 entries** (`monster_yeti`, `polar_bear`, `penguin`, `anime_slime`, `anime_demon`, `anime_shiba`, `anime_kei_car`, `anime_scooter`, `sea_turtle`, `jellyfish`, `sea_crab`, `scuba_diver`, `car_police`, `car_ambulance`, `car_fire_truck`, `motorcycle`, `helicopter`, `kits/interactive`), animated `fish_tall`, polished `sea.json` with `sea_floor` corals & `underwater.wav`, and generated 14 new zero-license SFX WAVs.
+- Built **Semantic Tags System** (`tags.json` + `piece_tags.json`), `take.py --tags / --query / --query-pieces / --pack / --wizard`, **Godot 4 Editor Dock Plugin** (`addons/kawakib/`), **One-Command QA Pipeline** (`tools/verify_all.sh`), and 3 AI Agent skills (`kawakib-library`, `kawakib-asset-finder`, `kawakib-dev`).

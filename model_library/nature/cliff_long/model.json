@@ -1,0 +1,85 @@
+{
+ "author": "Dario Barresi, Rico Cilliers (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "rocks",
+ "hair": false,
+ "height": 7.185,
+ "id": "cliff_long",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-3",
+ "moves_from": [],
+ "name_ar": "جرف طويل",
+ "name_en": "Long cliff",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "cliff_long.tscn",
+ "source": "Poly Haven",
+ "source_file": "namaqualand_cliff_02/1k/",
+ "source_page": "https://polyhaven.com/a/namaqualand_cliff_02",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "20 متر، القطعة الأساسية ديال وادي",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 8510616.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/cliff_long_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 1.0,
+   "tris": 194080.0,
+   "v": 0.0,
+   "verts": 105256.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 4020304.0,
+    "texture_count": 3.0,
+    "textures": 2097192.0,
+    "total": 6117496.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1299996.0,
+   "changes": [
+    "نقصنا المثلثات من 194,080 لـ 9,000، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "cliff_long.glb",
+   "label": "ديالنا",
+   "surfaces": 1.0,
+   "tris": 9000.0,
+   "v": 1.0,
+   "verts": 4646.0,
+   "vram": {
+    "lods": 1.0,
+    "meshes": 349920.0,
+    "texture_count": 3.0,
+    "textures": 1572904.0,
+    "total": 1922824.0
+   }
+  }
+ ]
+}

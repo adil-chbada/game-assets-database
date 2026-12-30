@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/woman_abaya/woman_abaya.glb" id="1_86gs2"]
+[ext_resource type="Material" path="res://model_library/people/woman_abaya/woman_abaya_hair.tres" id="2_v2p5i"]
+
+[node name="WomanAbaya" type="Node3D" unique_id=469002157]
+metadata/model_id = "woman_abaya"
+
+[node name="Model" parent="." unique_id=30399078 instance=ExtResource("1_86gs2")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(30399078, 738864593) index="0" unique_id=868704775]
+surface_material_override/1 = ExtResource("2_v2p5i")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=384883087]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_5bwp3"]
+
+[resource]
+resource_name = "ink_road"
+render_priority = 0
+shader = ExtResource("1_5bwp3")
+shader_parameter/color = Color(0.49803922, 0.5254902, 0.627451, 1)
+shader_parameter/line = Color(0.4627451, 0.49019608, 0.59607846, 1)
+shader_parameter/pattern = 6
+shader_parameter/size = Vector2(1.6, 1.6)
+shader_parameter/glow = null
+shader_parameter/shade = null

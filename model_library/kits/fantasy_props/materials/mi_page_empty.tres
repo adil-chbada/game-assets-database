@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/fantasy_props/textures/t_page_noise.png" id="1_iip7g"]
+
+[resource]
+resource_name = "MI_Page_Empty"
+albedo_texture = ExtResource("1_iip7g")
+roughness = 0.75

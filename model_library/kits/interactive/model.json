@@ -1,0 +1,123 @@
+{
+ "id": "interactive",
+ "name_ar": "قطع تفاعلية متحركة: صناديق، أزرار، فخاخ",
+ "name_en": "Interactive animated props: chests, levers, traps, platforms",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.2,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "kit.json",
+ "verdict": "8 قطع متحركة جاهزة بـ LibraryInteractive: صندوق كنز، زر، رافعة، فخ، كاميرا، منصة متحركة وصناديق كيتهرسو",
+ "group": "items",
+ "show": [
+  {
+   "id": "treasure_chest",
+   "size": [
+    0.9,
+    0.62,
+    0.56
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "lever_switch",
+   "size": [
+    0.34,
+    0.72,
+    0.34
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "floor_button",
+   "size": [
+    0.76,
+    0.18,
+    0.76
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "security_camera",
+   "size": [
+    0.32,
+    0.36,
+    0.44
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-30",
+   "file": "kit.json",
+   "bytes": 12000,
+   "changes": [
+    "8 قطع تفاعلية متحركة مع سكريبت LibraryInteractive"
+   ],
+   "clips": [],
+   "tris": 192,
+   "verts": 384,
+   "bones": 0,
+   "surfaces": 16,
+   "vram": {
+    "textures": 0,
+    "meshes": 24000,
+    "total": 24000,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "any",
+  "cartoon",
+  "cc0",
+  "dungeon",
+  "fantasy",
+  "kits",
+  "modular_kit",
+  "pickup",
+  "platformer",
+  "rpg"
+ ],
+ "pieces": 8
+}

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/boy_orange/boy_orange_hairmask.png" id="1_mjqrq"]
+[ext_resource type="PackedScene" path="res://model_library/people/boy_orange/boy_orange.glb" id="2_n107t"]
+
+[node name="BoyOrange" type="Node3D" unique_id=571560045]
+metadata/model_id = "boy_orange"
+metadata/hair_mask = ExtResource("1_mjqrq")
+metadata/hair_level = 0.0105
+
+[node name="Model" parent="." unique_id=853697141 instance=ExtResource("2_n107t")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1431770591]
+autoplay = &"idle"
+
+[editable path="Model"]

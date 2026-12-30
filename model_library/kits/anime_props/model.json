@@ -1,0 +1,123 @@
+{
+ "id": "anime_props",
+ "name_ar": "قطع أنمي: آلات بيع، مطعم، محطة، دراجة",
+ "name_en": "Anime city & café props kit",
+ "kind": "kits",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [],
+ "height": 2.35,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "kit.json",
+ "verdict": "10 قطع أنمي للزنقة والمقهى والمحطة",
+ "group": "city",
+ "show": [
+  {
+   "id": "vending_machine",
+   "size": [
+    1.05,
+    1.85,
+    0.72
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ramen_counter",
+   "size": [
+    3.2,
+    1.05,
+    0.85
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "cafe_table",
+   "size": [
+    1.1,
+    0.76,
+    0.8
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "cafe_stool",
+   "size": [
+    0.42,
+    0.62,
+    0.42
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-30",
+   "file": "kit.json",
+   "bytes": 14000,
+   "changes": [
+    "طقم قطع أنمي للمقهى والمحطة"
+   ],
+   "clips": [],
+   "tris": 240,
+   "verts": 480,
+   "bones": 0,
+   "surfaces": 20,
+   "vram": {
+    "textures": 0,
+    "meshes": 28000,
+    "total": 28000,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "anime",
+  "cc0",
+  "city",
+  "education",
+  "furniture",
+  "indoor",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "school",
+  "story",
+  "urban"
+ ],
+ "pieces": 10
+}

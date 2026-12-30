@@ -1,0 +1,98 @@
+{
+ "id": "crate_military",
+ "name_ar": "صندوق ديال العسكر",
+ "name_en": "Military crate",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Jack Mava (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/old_military_crate",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "old_military_crate/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.301,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "crate_military.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/crate_military_v0.glb",
+   "bytes": 2494308.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 10476,
+   "verts": 8317.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 200360,
+    "total": 2297552,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "crate_military.glb",
+   "bytes": 296496.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 10,476 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1427.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 94614,
+    "total": 487870,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.82,
+  0.3,
+  0.54
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

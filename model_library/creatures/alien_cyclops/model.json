@@ -1,0 +1,173 @@
+{
+ "id": "alien_cyclops",
+ "name_ar": "فضائي بعين وحدة",
+ "name_en": "One-eyed alien",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Modular SciFi MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/modular-sci-fi-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "glTF/Aliens/Alien_Cyclop.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "الوقفة من نفس الباقة، CC0",
+  "6 حركات صايبناهم حنا (tools/moves.py)"
+ ],
+ "height": 1.017,
+ "flies": true,
+ "clips": {
+  "idle": {
+   "seconds": 3.375,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 1.1,
+   "measured": -1.739,
+   "slip": 0.46
+  },
+  "attack": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 3.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.583,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "alien_cyclops.tscn",
+ "verdict": "دابا كيتحرك وكيضرب وكيموت، مزيان لعدو طاير",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/alien_cyclops_v0.glb",
+   "bytes": 99988.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 2084,
+   "verts": 1046.0,
+   "bones": 8,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 72024,
+    "total": 72024,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/alien_cyclops_v1.glb",
+   "bytes": 98992.0,
+   "changes": [
+    "الألوان درناهم حنا، الأصل كيجي بلا لون",
+    "جوج مواد ولاو وحدة"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 2084.0,
+   "verts": 1046.0,
+   "bones": 8.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 104.0,
+    "meshes": 75144.0,
+    "total": 75248.0,
+    "texture_count": 1.0,
+    "lods": 8.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "alien_cyclops.glb",
+   "bytes": 156528.0,
+   "changes": [
+    "كانت عندو حركة وحدة: زدنا 6، المشي والضربة والموت وغيرهم"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "look_around",
+    "death",
+    "cheer"
+   ],
+   "tris": 2084,
+   "verts": 1046.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 104,
+    "meshes": 75144,
+    "total": 75248,
+    "texture_count": 1,
+    "lods": 8
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "alien",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "can_talk",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "future",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "scifi",
+  "space",
+  "tower_defense",
+  "walkable"
+ ]
+}

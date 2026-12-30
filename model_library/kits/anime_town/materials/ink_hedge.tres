@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_c8jfu"]
+
+[resource]
+resource_name = "ink_hedge"
+render_priority = 0
+shader = ExtResource("1_c8jfu")
+shader_parameter/color = Color(0.36078432, 0.67058825, 0.32156864, 1)
+shader_parameter/line = Color(0.2901961, 0.58431375, 0.28627452, 1)
+shader_parameter/pattern = 6
+shader_parameter/size = Vector2(0.3, 0.3)
+shader_parameter/glow = null
+shader_parameter/shade = null

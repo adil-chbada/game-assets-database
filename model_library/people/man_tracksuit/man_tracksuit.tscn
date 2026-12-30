@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_tracksuit/man_tracksuit_hairmask.png" id="1_28ftr"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_tracksuit/man_tracksuit.glb" id="2_omx64"]
+[ext_resource type="Material" path="res://model_library/people/man_tracksuit/man_tracksuit_hair.tres" id="3_fab5c"]
+
+[node name="ManTracksuit" type="Node3D" unique_id=1200278968]
+metadata/model_id = "man_tracksuit"
+metadata/hair_mask = ExtResource("1_28ftr")
+metadata/hair_level = 0.005
+
+[node name="Model" parent="." unique_id=1624953088 instance=ExtResource("2_omx64")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1624953088, 660499643) index="0" unique_id=1212667491]
+surface_material_override/1 = ExtResource("3_fab5c")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=374851394]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/planter_long/planter_long.glb" id="1_tljou"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_w23gn"]
+points = PackedVector3Array(-0.60805005, 0.41089198, -0.22382015, 0.60972214, 0.46694443, 0.19312447, 0.5622256, 0.44913322, -0.225611, 0.5809707, 0.001459554, 0.22206266, -0.56099117, 0.46694443, 0.23284444, -0.6185837, 0.0063297106, -0.22777027, -0.6325512, 0.0010918905, 0.22243032, 0.56033, 0.009199837, -0.22490014, -0.6603222, 0.46694443, -0.20370224, 0.47073334, 0.46694443, -0.24342221, 0.57833123, 0.43625027, 0.22107285, -0.6117958, 0.448747, 0.21464702, -0.59480345, 0.4308916, -0.22580315, 0.5898311, 0.46694443, 0.21298446)
+
+[node name="PlanterLong" type="Node3D" unique_id=415293482]
+metadata/model_id = "planter_long"
+
+[node name="Model" parent="." unique_id=564041189 instance=ExtResource("1_tljou")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1680394717]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=419018668]
+shape = SubResource("ConvexPolygonShape3D_w23gn")
+
+[editable path="Model"]

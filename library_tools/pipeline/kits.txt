@@ -1,0 +1,54 @@
+# id|repo k(enney)/q(uaternius)|folder|kinds of file|ar|en|group|era|for
+nature|k|nature-kit/|/GLTF format/.*glb|الطبيعة: شجر، صخور، تضاريس|Nature: trees, rocks, terrain|nature|present|
+city_roads|k|city-kit-roads/|glb|طرق المدينة|City roads|city|present|
+city_commercial|k|city-kit-commercial/|glb|عمارات ومحلات|Offices and shops|city|present|
+city_suburban|k|city-kit-suburban/|glb|ديور الحي|Suburban houses|city|present|
+city_industrial|k|city-kit-industrial/|glb|معامل ومستودعات|Factories and warehouses|city|present|
+retro_urban|k|retro-urban-kit/|glb|زنقة قديمة قطعة بقطعة|Old street, piece by piece|city|present|
+building|k|building-kit/|glb|بناية قطعة بقطعة|A building, piece by piece|building|present|
+cars|k|car-kit/|glb|سيارات وكاميونات|Cars and trucks|vehicles|present|
+toy_cars|k|toy-car-kit/|glb|سيارات لعب وحلبة|Toy cars and track|racing|present|
+racing|k|racing-kit/|glTF format/.*gltf|حلبة السباق|Race track|racing|present|
+trains|k|train-kit/|glb|قطارات وسكة|Trains and rails|vehicles|present|
+boats|k|watercraft-kit/|glb|مراكب|Boats|vehicles|present|
+coaster|k|coaster-kit/|glb|مدينة الملاهي|Theme park|park|present|
+minigolf|k|minigolf-kit/|glb|ميني غولف|Mini golf|sport|present|
+marble|k|marble-kit/|glb|مسار الكرة|Marble run|puzzle|present|
+skate|k|mini-skate/|glb|حلبة السكيت|Skate park|sport|present|
+arcade|k|mini-arcade/|glb|قاعة الألعاب|Arcade hall|building|present|
+shop|k|mini-shop/|glb|حانوت|Small shop|building|present|
+food|k|food-kit/|glb|ماكلة ومطبخ|Food and kitchen|food|present|
+platformer|k|platformer-kit-0/|glb|لعبة القفز|Platformer|platformer|present|
+tower_defense|k|tower-defense-kit/|glb|الدفاع بالأبراج|Tower defence|strategy|past|
+hexagon|k|hexagon-kit/|glb|خريطة سداسية|Hexagon map|strategy|past|
+factory|k|factory-kit/|glb|معمل وسيور ناقلة|Factory and belts|factory|present|
+prototype|k|prototype-kit/|glb|قطع التجريب|Prototype pieces|prototype|present|
+survival|k|survival-kit/|glb|البقاء والتخييم|Survival and camping|survival|present|
+graveyard|k|graveyard-kit/|glb|مقبرة ورعب|Graveyard and horror|horror|past|
+holiday|k|holiday-kit/|glb|الثلج والأعياد|Snow and holidays|winter|present|
+castle|k|castle-kit/|glb|قلعة وحصار|Castle and siege|castle|past|
+retro_medieval|k|retro-medieval-kit/|glb|القرون الوسطى قطعة بقطعة|Middle ages, piece by piece|castle|past|
+fantasy_town|k|fantasy-town-kit/|glb|مدينة خيالية|Fantasy town|village|past|
+dungeon|k|modular-dungeon-kit/|glb|سرداب|Dungeon|dungeon|past|
+cave|k|modular-cave-kit/|glb|مغارة|Cave|dungeon|past|
+pirate|k|pirate-kit/|glb|قراصنة وجزر|Pirates and islands|pirate|past|
+space|k|space-kit-remade/|glb|قاعدة فالفضاء|Space base|space|future|
+space_station|k|space-station-kit/|glb|محطة فضائية من الداخل|Inside a space station|space|future|
+blasters|k|blaster-kit/|glb|أسلحة ليزر|Blasters|weapons|future|
+village|q|medieval-village-megakit/|/glTF/.*gltf|قرية قديمة مفصلة|Detailed old village|village|past|
+fantasy_props|q|fantasy-props-megakit/|/glTF/.*gltf|حوايج الدار القديمة|Old household things|village|past|
+scifi|q|modular-sci-fi-megakit/|/glTF/.*gltf|سفينة من الداخل، مفصلة|Detailed ship interior|space|future|
+scifi_things|q|sci-fi-essentials-kit/|/glTF/.*gltf|حوايج المستقبل|Things of the future|space|future|
+interior|q|lowpoly-house-interior-pack/|/FBX/.*fbx|أثاث الدار|House furniture|building|present|
+crops|q|lowpoly-crops-pack/|/FBX/.*fbx|زراعة وغلة|Crops and farming|farm|present|
+rpg_items|q|low-poly-rpg-pack/|/FBX/.*fbx|حوايج ألعاب المغامرة|Adventure game items|items|past|
+guns|q|low-poly-guns-pack/|/FBX/.*fbx|أسلحة نارية|Guns|weapons|present|
+turrets|q|lowpoly-steampunk-turrets/|/FBX/.*fbx|مدافع الدفاع|Turrets|strategy|past|
+buildings|q|lowpoly-buildings-pack/|Finished Textured Buildings/FBX/.*fbx|عمارات كاملة|Whole buildings|city|present|
+transport|q|lowpoly-public-transport/|/FBX/.*fbx|النقل العمومي|Public transport|vehicles|present|
+spaceships|q|lowpoly-spaceships-pack/|/files/.*fbx|مراكب ديال الفضاء|Spaceships|space|future|
+old_ships|q|lowpoly-ship-pack/|/files/.*fbx|مراكب الشراع والفلوكات|Sailing ships and boats|pirates|past|
+board_games|m|board_games/|glb|ألعاب الطاولة: شطرنج، ورق، نرد|Board games: chess, cards, dice|board|present|
+sports|m|sports/|glb|الرياضة: كرات، مرمى، ملاعب|Sports: balls, goals, fields|sport|present|
+sea_floor|m|sea_floor/|glb|قاع البحر: مرجان، عشب، صدف|Sea floor: corals, weeds, shells|sea|any|
+wear|m|wear/|glb|حوايج كيتلبسو: كاسكات، عمايم، نظارات، شنط|Things to wear: helmets, hats, glasses, bags|wear|any|

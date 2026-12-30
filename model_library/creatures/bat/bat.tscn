@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/bat/bat.glb" id="1_gv6r8"]
+
+[node name="Bat" type="Node3D" unique_id=1701509126]
+metadata/model_id = "bat"
+
+[node name="Model" parent="." unique_id=1052035179 instance=ExtResource("1_gv6r8")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1788077862]
+autoplay = &"idle"
+
+[editable path="Model"]

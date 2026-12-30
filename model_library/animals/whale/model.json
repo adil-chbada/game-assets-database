@@ -1,0 +1,131 @@
+{
+ "id": "whale",
+ "name_ar": "حوت كبير",
+ "name_en": "Whale",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Fish Pack",
+ "source_page": "https://opengameart.org/content/animated-fish",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Whale.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 1.439,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.792,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 2.792,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.8,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "whale.tscn",
+ "verdict": "طولو 13 متر",
+ "group": "water",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/whale_v0.glb",
+   "bytes": 67368.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 452,
+   "verts": 226.0,
+   "bones": 17,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 31620,
+    "total": 31620,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "whale.glb",
+   "bytes": 111520.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "swim",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 451,
+   "verts": 226.0,
+   "bones": 13,
+   "surfaces": 1,
+   "vram": {
+    "textures": 152,
+    "meshes": 39558,
+    "total": 39710,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 4.0,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

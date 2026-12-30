@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/horse_white/horse_white.glb" id="1_f3m31"]
+
+[node name="HorseWhite" type="Node3D" unique_id=1459028826]
+metadata/model_id = "horse_white"
+
+[node name="Model" parent="." unique_id=2027327866 instance=ExtResource("1_f3m31")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1129184745]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,93 @@
+{
+ "id": "cement_bag",
+ "name_ar": "خنشة ديال السيما",
+ "name_en": "Cement bag",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "PierreB3D (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/cement_bag",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "cement_bag/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.18,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cement_bag.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cement_bag_v0.glb",
+   "bytes": 1741892.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 844,
+   "verts": 538.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 13672,
+    "total": 2110864,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cement_bag.glb",
+   "bytes": 129340.0,
+   "changes": [
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 844,
+   "verts": 538.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 18628,
+    "total": 411884,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.46,
+  0.18,
+  0.7
+ ],
+ "tags": [
+  "cc0",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban"
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/toon_wolf/toon_wolf.glb" id="1_y20ah"]
+
+[node name="ToonWolf" type="Node3D" unique_id=2054074649]
+metadata/model_id = "toon_wolf"
+
+[node name="Model" parent="." unique_id=1362454415 instance=ExtResource("1_y20ah")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1925842455]
+autoplay = &"idle"
+
+[editable path="Model"]

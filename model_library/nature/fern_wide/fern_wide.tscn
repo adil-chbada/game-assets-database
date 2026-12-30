@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/fern_wide/fern_wide.glb" id="1_di08s"]
+
+[node name="FernWide" type="Node3D" unique_id=956112265]
+metadata/model_id = "fern_wide"
+
+[node name="Model" parent="." unique_id=198811659 instance=ExtResource("1_di08s")]
+
+[editable path="Model"]

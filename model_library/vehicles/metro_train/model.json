@@ -1,0 +1,100 @@
+{
+ "id": "metro_train",
+ "name_ar": "عربة المترو",
+ "name_en": "Modern metro train car",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib UV procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 3.225,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "metro_train.tscn",
+ "verdict": "صايبناه حنا بتيكستور UV وخفيف للعب",
+ "group": "vehicles",
+ "size": [
+  2.8,
+  3.19,
+  12.06
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/metro_train_v1.glb",
+   "bytes": 7984,
+   "changes": [
+    "موديل جديد بتيكستور UV مدمج فـ GLB"
+   ],
+   "clips": [],
+   "tris": 60,
+   "verts": 120,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262144,
+    "meshes": 6720,
+    "total": 268864,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:09",
+   "file": "metro_train.glb",
+   "bytes": 10632.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [],
+   "tris": 60,
+   "verts": 120.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 458752,
+    "meshes": 6720,
+    "total": 465472,
+    "texture_count": 7,
+    "lods": 1
+   }
+  }
+ ],
+ "paint": "#e4eaf2",
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "paintable",
+  "present",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

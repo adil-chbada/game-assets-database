@@ -1,0 +1,97 @@
+{
+ "id": "trash_bag",
+ "name_ar": "ميكة ديال الزبل",
+ "name_en": "Trash bag",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Benny Weimer (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/trashbag",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "trashbag/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.575,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "trash_bag.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/trash_bag_v0.glb",
+   "bytes": 1827148.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4482,
+   "verts": 2482.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 66620,
+    "total": 2163812,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "trash_bag.glb",
+   "bytes": 219152.0,
+   "changes": [
+    "نقصنا المثلثات من 4,482 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 51104,
+    "total": 444360,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.53,
+  0.57,
+  0.46
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

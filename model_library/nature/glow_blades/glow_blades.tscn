@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/glow_blades/glow_blades.glb" id="1_gx6qe"]
+[ext_resource type="Material" path="res://model_library/nature/glow_blades/glow_blades_leaves0.tres" id="2_nd0fp"]
+
+[node name="GlowBlades" type="Node3D" unique_id=913499899]
+metadata/model_id = "glow_blades"
+
+[node name="Model" parent="." unique_id=1649748542 instance=ExtResource("1_gx6qe")]
+
+[node name="glow_blades" parent="Model" index="0" unique_id=70696584]
+surface_material_override/0 = ExtResource("2_nd0fp")
+
+[editable path="Model"]

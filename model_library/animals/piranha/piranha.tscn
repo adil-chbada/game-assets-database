@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/piranha/piranha.glb" id="1_xkw8t"]
+
+[node name="Piranha" type="Node3D" unique_id=1333169249]
+metadata/model_id = "piranha"
+
+[node name="Model" parent="." unique_id=1773124211 instance=ExtResource("1_xkw8t")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2117170082]
+autoplay = &"idle"
+
+[editable path="Model"]

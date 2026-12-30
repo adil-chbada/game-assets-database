@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_garage/kit_factory_garage_color.jpg" id="1_dnarh"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_garage/kit_factory_garage_orm.jpg" id="2_p184y"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_garage/kit_factory_garage_normal.jpg" id="3_kf2nu"]
+
+[resource]
+resource_name = "kit_factory_garage"
+albedo_texture = ExtResource("1_dnarh")
+metallic = 1.0
+metallic_texture = ExtResource("2_p184y")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_p184y")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_kf2nu")
+texture_filter = 5

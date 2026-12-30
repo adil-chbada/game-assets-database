@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/sign_wet/sign_wet.glb" id="1_ddfdd"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rjhdx"]
+points = PackedVector3Array(-0.14371443, 0.53652, -0.04102846, -0.13886738, 0.05577861, 0.16580191, 0.13069296, 0.003961644, -0.17915137, 0.11573335, 0.6028255, 0.023786161, -0.1503, 0.0054375944, -0.17833301, 0.14285462, 0.53654426, -0.04102215, 0.14869098, 0.0069684535, 0.17852718, -0.11659966, 0.6028255, 0.023786161, -0.14936095, 0.007375706, 0.1783265, 0.1498, 0.004679065, -0.17873657, -0.10584667, 0.60825616, -0.02236386, -0.14210406, 0.53402805, 0.04167539, 0.14124447, 0.5340521, 0.041669156, 0.11704506, 0.60607845, -0.02293421, -0.14050128, 0.05272199, -0.16663778, 0.13641053, 0.56951445, -0.03246088, -0.11791169, 0.60607845, -0.02293421, 0.10385879, 0.6049789, 0.023222182, 0.13487302, 0.5666521, 0.033204146, 0.13966317, 0.05272199, -0.16663778, 0.10503641, 0.60825616, -0.02236386, -0.10466937, 0.6049789, 0.023222182)
+
+[node name="SignWet" type="Node3D" unique_id=2005082065]
+metadata/model_id = "sign_wet"
+
+[node name="Model" parent="." unique_id=808359829 instance=ExtResource("1_ddfdd")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=761315646]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1358642404]
+shape = SubResource("ConvexPolygonShape3D_rjhdx")
+
+[editable path="Model"]

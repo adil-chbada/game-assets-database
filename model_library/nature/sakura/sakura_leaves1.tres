@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/foliage.gdshader" id="1_dkwsf"]
+[ext_resource type="Texture2D" path="res://model_library/nature/sakura/sakura_m1_c.png" id="2_d6s1c"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_dkwsf")
+shader_parameter/albedo_tex = ExtResource("2_d6s1c")
+shader_parameter/use_normal = null
+shader_parameter/tint = null
+shader_parameter/cutoff = null
+shader_parameter/roughness = null
+shader_parameter/wind = 0.7
+shader_parameter/wind_speed = null
+shader_parameter/backlight = Color(0.32, 0.36, 0.12, 1)
+shader_parameter/glow = null
+shader_parameter/snow = null
+shader_parameter/fade_from = null
+shader_parameter/fade_to = null

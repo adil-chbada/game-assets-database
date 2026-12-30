@@ -1,0 +1,96 @@
+{
+ "id": "flashlight",
+ "name_ar": "بيل",
+ "name_en": "Flashlight",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Omar M. El-Safy (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/vintage_flashlight",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-lighting",
+ "source_file": "vintage_flashlight/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.144,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "flashlight.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/flashlight_v0.glb",
+   "bytes": 3052408.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 10562,
+   "verts": 7169.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 208632,
+    "total": 3004888,
+    "texture_count": 4,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "flashlight.glb",
+   "bytes": 380276.0,
+   "changes": [
+    "نقصنا المثلثات من 10,562 لـ 3,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 3500,
+   "verts": 1847.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 97620,
+    "total": 884132,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.1,
+  0.14,
+  0.31
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "horror",
+  "indoor",
+  "lighting",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "weapon"
+ ]
+}

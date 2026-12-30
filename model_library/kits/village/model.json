@@ -1,0 +1,155 @@
+{
+ "id": "village",
+ "name_ar": "قرية قديمة مفصلة",
+ "name_en": "Detailed old village",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/medieval-village-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "medieval-village-megakit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "village.tscn",
+ "group": "village",
+ "pieces": 176,
+ "show": [
+  {
+   "id": "door_1_round",
+   "size": [
+    1.12,
+    2.32,
+    0.12
+   ],
+   "low": 0.03,
+   "at": [
+    0.51,
+    0.0
+   ]
+  },
+  {
+   "id": "overhang_side_plaster_short_r",
+   "size": [
+    0.48,
+    6.12,
+    1.44
+   ],
+   "low": 0.0,
+   "at": [
+    0.93,
+    0.4
+   ]
+  },
+  {
+   "id": "roof_front_brick4",
+   "size": [
+    4.4,
+    3.07,
+    1.13
+   ],
+   "low": -0.13,
+   "at": [
+    0.02,
+    0.23
+   ]
+  },
+  {
+   "id": "stair_interior_rails",
+   "size": [
+    1.72,
+    3.93,
+    4.56
+   ],
+   "low": 0.02,
+   "at": [
+    0.0,
+    -2.04
+   ]
+  },
+  {
+   "id": "wall_unevenbrick_straight",
+   "size": [
+    2.0,
+    3.12,
+    0.41
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    -0.11
+   ]
+  }
+ ],
+ "verdict": "176 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/village.zip",
+   "bytes": 1824946,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 117880,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 299,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "village.tscn",
+   "bytes": 18798838,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 12 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 117880,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 299,
+   "vram": {
+    "textures": 14505608,
+    "meshes": 4959126,
+    "total": 19464734,
+    "texture_count": 22,
+    "lods": 9
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "fantasy",
+  "kits",
+  "medieval",
+  "modular_kit",
+  "past",
+  "rpg"
+ ]
+}

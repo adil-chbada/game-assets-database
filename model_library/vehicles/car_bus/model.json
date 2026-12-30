@@ -1,0 +1,80 @@
+{
+ "id": "car_bus",
+ "name_ar": "طوبيس",
+ "name_en": "City bus",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 3.17,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_bus.tscn",
+ "verdict": "طوله 10 متر ونص",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_bus.glb",
+   "bytes": 742012.0,
+   "changes": [
+    "صاوبناها من الصفر بالأرقام، بلا ماركة",
+    "الرويضات بوحدهم: كيدورو وكيتلواو",
+    "الصباغة كتاخد أي لون، والغبرة كتقدر تنقص ولا تزاد"
+   ],
+   "clips": [],
+   "tris": 16908,
+   "verts": 9879.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 700152,
+    "meshes": 535520,
+    "total": 1235672,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "paint": [
+  0.854,
+  0.843,
+  0.798
+ ],
+ "hair": false,
+ "size": [
+  2.95,
+  3.17,
+  10.9
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

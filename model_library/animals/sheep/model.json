@@ -1,0 +1,157 @@
+{
+ "id": "sheep",
+ "name_ar": "حولي",
+ "name_en": "Sheep",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Sheep_White_01/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 1.031,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "graze": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.767,
+   "loop": true,
+   "speed": 0.948,
+   "stretch": 1.143,
+   "drop": 0.06
+  },
+  "trot": {
+   "seconds": 0.4,
+   "loop": true,
+   "speed": 2.425,
+   "stretch": 1.001,
+   "drop": 0.06
+  },
+  "run": {
+   "seconds": 0.367,
+   "loop": true,
+   "speed": 5.26,
+   "stretch": 1.449,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 0.933,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "sheep.tscn",
+ "verdict": "الصوف كيبان مزيان من قريب",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/sheep_v0.glb",
+   "bytes": 2873104.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 2186,
+   "verts": 1095.0,
+   "bones": 30,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 71152,
+    "total": 8459800,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "sheep.glb",
+   "bytes": 792068.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 2186,
+   "verts": 1095.0,
+   "bones": 29,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 84124,
+    "total": 1657028,
+    "texture_count": 3,
+    "lods": 7
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

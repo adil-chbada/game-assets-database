@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/terrain.gdshader" id="1_ohqyd"]
+[ext_resource type="Texture2D" path="res://model_library/materials/sand/sand_color.jpg" id="2_or5su"]
+[ext_resource type="Texture2D" path="res://model_library/materials/sand/sand_normal.jpg" id="3_5lkyu"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rocky_ground/rocky_ground_color.jpg" id="4_cn6fx"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rocky_ground/rocky_ground_normal.jpg" id="5_ea0fh"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rock_wall/rock_wall_color.jpg" id="6_ys8br"]
+
+[resource]
+resource_name = "terrain_desert"
+render_priority = 0
+shader = ExtResource("1_ohqyd")
+shader_parameter/ground_c = ExtResource("2_or5su")
+shader_parameter/ground_n = ExtResource("3_5lkyu")
+shader_parameter/path_c = ExtResource("4_cn6fx")
+shader_parameter/path_n = ExtResource("5_ea0fh")
+shader_parameter/rock_c = ExtResource("6_ys8br")
+shader_parameter/ground_tint = Color(0.9529412, 0.8235294, 0.6431373, 1)
+shader_parameter/other_tint = Color(0.9019608, 0.7254902, 0.5411765, 1)
+shader_parameter/path_tint = Color(1.15, 1.35, 1.45, 1)
+shader_parameter/rock_tint = Color(1.55, 1.75, 1.95, 1)
+shader_parameter/ground_size = null
+shader_parameter/path_size = null
+shader_parameter/rock_size = null
+shader_parameter/wet = 0.0

@@ -1,0 +1,103 @@
+{
+ "id": "place_defence",
+ "name_ar": "لوحة الدفاع بالأبراج",
+ "name_en": "Tower defence board",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_defence.tscn",
+ "group": "places",
+ "games": "الدفاع بالأبراج، الاستراتيجية",
+ "things": 149,
+ "uses": [],
+ "kits": {
+  "tower_defense": {
+   "enemy_ufo_a": 1,
+   "enemy_ufo_b": 1,
+   "enemy_ufo_c": 1,
+   "enemy_ufo_d": 1,
+   "tile": 76,
+   "tile_corner_square": 11,
+   "tile_crystal": 3,
+   "tile_hill": 3,
+   "tile_rock": 4,
+   "tile_spawn": 1,
+   "tile_spawn_end": 1,
+   "tile_straight": 24,
+   "tile_tree": 17,
+   "tower_round_build_a": 1,
+   "tower_round_build_b": 1,
+   "tower_round_build_c": 1,
+   "tower_square_build_a": 1,
+   "tower_square_build_b": 1
+  }
+ },
+ "materials": [
+  "toon_earth"
+ ],
+ "spots": 15,
+ "walk": 707,
+ "low": -1.29999995231628,
+ "light": "day",
+ "around": "#a9d8f5",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ الدفاع بالأبراج، الاستراتيجية",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_defence.tscn",
+   "bytes": 40082,
+   "changes": [
+    "ركبناه من 149 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 22820,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 150,
+   "vram": {
+    "textures": 174776,
+    "meshes": 440196,
+    "total": 614972,
+    "texture_count": 1,
+    "lods": 2
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "medieval",
+  "past",
+  "places",
+  "playable_map",
+  "strategy",
+  "tower_defense"
+ ]
+}

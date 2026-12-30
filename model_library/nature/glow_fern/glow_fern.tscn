@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/glow_fern/glow_fern.glb" id="1_mkcxc"]
+[ext_resource type="Material" path="res://model_library/nature/glow_fern/glow_fern_leaves0.tres" id="2_oxc04"]
+
+[node name="GlowFern" type="Node3D" unique_id=1875995409]
+metadata/model_id = "glow_fern"
+
+[node name="Model" parent="." unique_id=193991646 instance=ExtResource("1_mkcxc")]
+
+[node name="glow_fern" parent="Model" index="0" unique_id=1033283741]
+surface_material_override/0 = ExtResource("2_oxc04")
+
+[editable path="Model"]

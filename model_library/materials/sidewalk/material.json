@@ -1,0 +1,20 @@
+{
+ "id": "sidewalk",
+ "name_ar": "تروطوار",
+ "name_en": "Pavement 02",
+ "use": "ground",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Charlotte Baglioni, Dario Barresi (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/pavement_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-3",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

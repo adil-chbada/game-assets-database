@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/anime_blades/anime_blades.glb" id="1_y70nb"]
+[ext_resource type="Material" path="res://model_library/nature/anime_blades/anime_blades_leaves0.tres" id="2_xiwb1"]
+
+[node name="AnimeBlades" type="Node3D" unique_id=1730093714]
+metadata/model_id = "anime_blades"
+
+[node name="Model" parent="." unique_id=875954927 instance=ExtResource("1_y70nb")]
+
+[node name="anime_blades" parent="Model" index="0" unique_id=694766844]
+surface_material_override/0 = ExtResource("2_xiwb1")
+
+[editable path="Model"]

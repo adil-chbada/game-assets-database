@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/school_desk/school_desk.glb" id="1_bncl2"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_na21i"]
+points = PackedVector3Array(0.34150872, 0.8733299, 0.2646666, -0.34621722, 0.010233958, -0.27476838, -0.34905556, 0.0067405934, 0.23901756, 0.35521615, 0.008963425, 0.23776728, -0.3364992, 0.8772042, -0.26419917, 0.35422269, 0.076983094, -0.28560555, -0.34618473, 0.8614297, 0.27483886, 0.35639206, 0.87498385, -0.24934801, 0.35244137, 0.012378551, -0.273428, 0.3682722, 0.8614297, 0.26079485, -0.36030555, 0.8614297, 0.26079485, 0.34357715, 0.87597775, -0.26347104, -0.34618473, 0.076983094, -0.28560555, 0.35422269, 0.8614297, 0.27483886, -0.3501285, 0.8770799, -0.250527, -0.34911114, 0.8758278, 0.25261533, 0.35521087, 0.8735301, 0.25125122, -0.33441588, 0.8745367, 0.26542082)
+
+[node name="SchoolDesk" type="Node3D" unique_id=291377647]
+metadata/model_id = "school_desk"
+
+[node name="Model" parent="." unique_id=1017957135 instance=ExtResource("1_bncl2")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=321344509]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=3223088]
+shape = SubResource("ConvexPolygonShape3D_na21i")
+
+[editable path="Model"]

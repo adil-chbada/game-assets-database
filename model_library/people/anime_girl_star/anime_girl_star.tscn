@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_girl_star/anime_girl_star_hairmask.png" id="1_l0j4m"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_girl_star/anime_girl_star.glb" id="2_7vjnv"]
+[ext_resource type="Material" path="res://model_library/people/anime_girl_star/anime_girl_star_drawn0.tres" id="3_7k7qe"]
+[ext_resource type="Material" path="res://model_library/people/anime_girl_star/anime_girl_star_drawn1.tres" id="4_ecdg1"]
+
+[node name="AnimeGirlStar" type="Node3D" unique_id=1230512797]
+metadata/model_id = "anime_girl_star"
+metadata/hair_mask = ExtResource("1_l0j4m")
+metadata/hair_level = 0.5602
+
+[node name="Model" parent="." unique_id=2118919945 instance=ExtResource("2_7vjnv")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(2118919945, 230744097) index="0" unique_id=542231639]
+surface_material_override/0 = ExtResource("3_7k7qe")
+surface_material_override/1 = ExtResource("4_ecdg1")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1165858153]
+autoplay = &"idle"
+
+[editable path="Model"]

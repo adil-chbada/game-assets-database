@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_soldier/t_soldier.glb" id="1_j7baq"]
+
+[node name="TSoldier" type="Node3D" unique_id=1726439981]
+metadata/model_id = "t_soldier"
+
+[node name="Model" parent="." unique_id=650885183 instance=ExtResource("1_j7baq")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=946284871]
+autoplay = &"idle"
+
+[editable path="Model"]

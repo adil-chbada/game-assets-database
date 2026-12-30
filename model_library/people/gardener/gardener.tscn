@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/gardener/gardener_hairmask.png" id="1_l7482"]
+[ext_resource type="PackedScene" path="res://model_library/people/gardener/gardener.glb" id="2_mdhas"]
+[ext_resource type="Material" path="res://model_library/people/gardener/gardener_hair.tres" id="3_ojk8w"]
+
+[node name="Gardener" type="Node3D" unique_id=1638246270]
+metadata/model_id = "gardener"
+metadata/hair_mask = ExtResource("1_l7482")
+metadata/hair_level = 0.0238
+
+[node name="Model" parent="." unique_id=792833091 instance=ExtResource("2_mdhas")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(792833091, 547899175) index="0" unique_id=2081374087]
+surface_material_override/1 = ExtResource("3_ojk8w")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1742655169]
+autoplay = &"idle"
+
+[editable path="Model"]

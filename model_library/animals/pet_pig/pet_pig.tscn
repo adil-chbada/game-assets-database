@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/pet_pig/pet_pig.glb" id="1_bodvh"]
+
+[node name="PetPig" type="Node3D" unique_id=520246271]
+metadata/model_id = "pet_pig"
+
+[node name="Model" parent="." unique_id=972443496 instance=ExtResource("1_bodvh")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=144421479]
+autoplay = &"idle"
+
+[editable path="Model"]

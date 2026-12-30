@@ -1,0 +1,369 @@
+{
+ "knight": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "mage": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "barbarian": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "ranger": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "skeleton_warrior": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "skeleton_mage": {
+  "ground": "all",
+  "ground_skip": [
+   "spawn"
+  ]
+ },
+ "toon_cat": {
+  "yaw": -90
+ },
+ "monster_cactus": {
+  "ground": "whole"
+ },
+ "monster_ghost": {
+  "ground": "all"
+ },
+ "mech_tall": {
+  "file": "/home/user/dl/src/q3/animated-mech-pack/**/FBX/George.fbx",
+  "tex": "/home/user/dl/src/q3/animated-mech-pack/**/Textures/George_Texture.png",
+  "height": 3.1,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "dance": "Dance",
+   "wave": "Hello",
+   "jump": "Jump",
+   "kick": "Kick",
+   "punch": "Punch",
+   "attack": "SwordSlash",
+   "shoot": "Shoot",
+   "pick_up": "Pickup",
+   "hit": "HitRecieve_1",
+   "death": "Death",
+   "yes": "Yes",
+   "no": "No"
+  },
+  "texsize": 1024,
+  "smooth": 35
+ },
+ "mech_antenna": {
+  "file": "/home/user/dl/src/q3/animated-mech-pack/**/FBX/Stan.fbx",
+  "tex": "/home/user/dl/src/q3/animated-mech-pack/**/Textures/Stan_Texture.png",
+  "height": 3.0,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "dance": "Dance",
+   "wave": "Hello",
+   "jump": "Jump",
+   "kick": "Kick",
+   "punch": "Punch",
+   "attack": "SwordSlash",
+   "shoot": "Shoot",
+   "pick_up": "Pickup",
+   "hit": "HitRecieve_1",
+   "death": "Death",
+   "yes": "Yes",
+   "no": "No"
+  },
+  "texsize": 1024,
+  "smooth": 35
+ },
+ "mech_heavy": {
+  "file": "/home/user/dl/src/q3/animated-mech-pack/**/FBX/Mike.fbx",
+  "tex": "/home/user/dl/src/q3/animated-mech-pack/**/Textures/Mike_Texture.png",
+  "height": 2.6,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "dance": "Dance",
+   "wave": "Hello",
+   "jump": "Jump",
+   "kick": "Kick",
+   "punch": "Punch",
+   "attack": "SwordSlash",
+   "shoot": "Shoot",
+   "pick_up": "Pickup",
+   "hit": "HitRecieve_1",
+   "death": "Death",
+   "yes": "Yes",
+   "no": "No"
+  },
+  "texsize": 1024,
+  "smooth": 35
+ },
+ "mech_scout": {
+  "file": "/home/user/dl/src/q3/animated-mech-pack/**/FBX/Leela.fbx",
+  "tex": "/home/user/dl/src/q3/animated-mech-pack/**/Textures/Leela_Texture.png",
+  "height": 2.4,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "dance": "Dance",
+   "wave": "Hello",
+   "jump": "Jump",
+   "kick": "Kick",
+   "punch": "Punch",
+   "attack": "SwordSlash",
+   "shoot": "Shoot",
+   "pick_up": "Pickup",
+   "hit": "HitRecieve_1",
+   "death": "Death",
+   "yes": "Yes",
+   "no": "No"
+  },
+  "texsize": 1024,
+  "smooth": 35,
+  "ground": "all"
+ },
+ "rpg_wizard": {
+  "file": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/FBX/Wizard.fbx",
+  "tex": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Wizard_Texture.png",
+  "tex2": {
+   "Wizard_Staff": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Wizard_Staff_Texture.png"
+  },
+  "loose": {
+   "Wizard_Staff": "Staff"
+  },
+  "height": 1.62,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "roll": "Roll",
+   "punch": "Punch",
+   "pick_up": "PickUp",
+   "hit": "RecieveHit",
+   "death": "Death",
+   "cast": "Spell1",
+   "cast_big": "Spell2",
+   "attack": "Staff_Attack",
+   "idle_alert": "Idle_Attacking"
+  },
+  "texsize": 512,
+  "smooth": 40
+ },
+ "rpg_warrior": {
+  "file": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/FBX/Warrior.fbx",
+  "tex": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Warrior_Texture.png",
+  "tex2": {
+   "Warrior_Sword": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Warrior_Sword_Texture.png"
+  },
+  "loose": {
+   "Warrior_Sword": "Sword"
+  },
+  "height": 1.62,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "roll": "Roll",
+   "punch": "Punch",
+   "pick_up": "PickUp",
+   "hit": "RecieveHit",
+   "death": "Death",
+   "attack": "Sword_Attack",
+   "attack_fast": "Sword_AttackFast",
+   "idle_alert": "Idle_Attacking"
+  },
+  "texsize": 512,
+  "smooth": 40
+ },
+ "rpg_rogue": {
+  "file": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/FBX/Rogue.fbx",
+  "tex": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Rogue_Texture.png",
+  "tex2": {
+   "Rogue_Dagger": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Rogue_Dagger_Texture.png"
+  },
+  "loose": {
+   "Rogue_Dagger": "Dagger"
+  },
+  "height": 1.62,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "roll": "Roll",
+   "punch": "Punch",
+   "pick_up": "PickUp",
+   "hit": "RecieveHit",
+   "death": "Death",
+   "attack": "Dagger_Attack",
+   "attack_fast": "Dagger_Attack2",
+   "idle_alert": "Attacking_Idle"
+  },
+  "texsize": 512,
+  "smooth": 40
+ },
+ "rpg_cleric": {
+  "file": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/FBX/Cleric.fbx",
+  "tex": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Cleric_Texture.png",
+  "tex2": {
+   "Cleric_Staff": "/home/user/dl/src/q3/lowpoly-rpg-characters/**/Textures/Cleric_Staff_Texture.png"
+  },
+  "loose": {
+   "Cleric_Staff": "Staff"
+  },
+  "height": 1.62,
+  "clips": {
+   "idle": "Idle",
+   "walk": "Walk",
+   "run": "Run",
+   "roll": "Roll",
+   "punch": "Punch",
+   "pick_up": "PickUp",
+   "hit": "RecieveHit",
+   "death": "Death",
+   "cast": "Spell1",
+   "cast_big": "Spell2",
+   "attack": "Staff_Attack",
+   "idle_alert": "Attack_Idle"
+  },
+  "texsize": 512,
+  "smooth": 40
+ },
+ "drone_eye": {
+  "file": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/Enemy_EyeDrone.gltf",
+  "tex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_BaseColor.png",
+  "ntex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Normal.png",
+  "otex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_ORM.png",
+  "etex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Emissive.png",
+  "height": 0.95,
+  "clips": {
+   "idle": "Idle",
+   "look_around": "Look",
+   "attack": "Attack",
+   "charge": "Charging",
+   "flip": "BackFlip",
+   "hit": "Hit"
+  },
+  "texsize": 1024,
+  "smooth": 40,
+  "whole": true,
+  "lift": 1.25,
+  "mapsize": 512
+ },
+ "drone_crab": {
+  "file": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/Enemy_QuadShell.gltf",
+  "tex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_BaseColor.png",
+  "ntex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Normal.png",
+  "otex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_ORM.png",
+  "etex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Emissive.png",
+  "height": 0.95,
+  "clips": {
+   "idle": "Idle",
+   "look_around": "Look",
+   "walk": "Walk",
+   "run": "Run",
+   "attack": "Attack",
+   "charge": "Charge",
+   "hit": "Hit",
+   "turn_off": "TurnOff"
+  },
+  "texsize": 1024,
+  "smooth": 40,
+  "whole": true,
+  "mapsize": 512
+ },
+ "drone_big": {
+  "file": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/Enemy_Trilobite.gltf",
+  "tex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Large_BaseColor.png",
+  "ntex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Large_Normal.png",
+  "otex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Large_ORM.png",
+  "etex": "/home/user/dl/src/q3/sci-fi-essentials-kit/sci-fi_essentials_kit_models/glTF/T_Enemies_Large_Emissive.png",
+  "height": 2.15,
+  "clips": {
+   "idle": "Idle",
+   "look_around": "Look",
+   "walk": "Walk",
+   "run": "Run",
+   "attack": "Attack",
+   "hit": "Hit",
+   "turn_off": "TurnOff"
+  },
+  "texsize": 1024,
+  "smooth": 40,
+  "whole": true,
+  "mapsize": 512
+ },
+ "alien_cyclops": {
+  "file": "/home/user/dl/src/q3/modular-sci-fi-megakit/**/glTF/Aliens/Alien_Cyclop.gltf",
+  "height": 1.9,
+  "clips": {
+   "idle": "Alien_Idle"
+  },
+  "texsize": 512,
+  "smooth": 50,
+  "lift": 0.15,
+  "colour": {
+   "M_Alien_Orange": [
+    0.62,
+    0.17,
+    0.05
+   ],
+   "M_Alien_Eyes": [
+    0.9,
+    0.75,
+    0.2
+   ],
+   "M_Alien_Body_Blue": [
+    0.06,
+    0.22,
+    0.5
+   ]
+  }
+ },
+ "alien_eyes": {
+  "file": "/home/user/dl/src/q3/modular-sci-fi-megakit/**/glTF/Aliens/Alien_Oculichrysalis.gltf",
+  "height": 1.5,
+  "clips": {
+   "idle": "Alien_Idle"
+  },
+  "texsize": 512,
+  "smooth": 50,
+  "lift": 0.95,
+  "colour": {
+   "M_Alien_Orange": [
+    0.62,
+    0.17,
+    0.05
+   ],
+   "M_Alien_Eyes": [
+    0.9,
+    0.75,
+    0.2
+   ],
+   "M_Alien_Body_Blue": [
+    0.06,
+    0.22,
+    0.5
+   ]
+  },
+  "tris": 3400
+ }
+}

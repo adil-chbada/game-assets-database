@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_panda/monster_panda.glb" id="1_al7q7"]
+
+[node name="MonsterPanda" type="Node3D" unique_id=1990170102]
+metadata/model_id = "monster_panda"
+
+[node name="Model" parent="." unique_id=465550998 instance=ExtResource("1_al7q7")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1167060843]
+autoplay = &"idle"
+
+[editable path="Model"]

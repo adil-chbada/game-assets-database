@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/log_big/log_big.glb" id="1_wtfyv"]
+
+[node name="LogBig" type="Node3D" unique_id=1089693144]
+metadata/model_id = "log_big"
+
+[node name="Model" parent="." unique_id=1430611498 instance=ExtResource("1_wtfyv")]
+
+[editable path="Model"]

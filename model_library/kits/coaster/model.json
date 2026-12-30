@@ -1,0 +1,154 @@
+{
+ "id": "coaster",
+ "name_ar": "مدينة الملاهي",
+ "name_en": "Theme park",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/coaster-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "coaster-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "coaster.tscn",
+ "group": "park",
+ "pieces": 183,
+ "show": [
+  {
+   "id": "coaster_flume_straight_skew_left_side",
+   "size": [
+    1.75,
+    1.75,
+    7.2
+   ],
+   "low": -2.54,
+   "at": [
+    0.13,
+    3.6
+   ]
+  },
+  {
+   "id": "coaster_monorail_looping",
+   "size": [
+    2.19,
+    7.24,
+    7.25
+   ],
+   "low": -1.8,
+   "at": [
+    -0.9,
+    0.0
+   ]
+  },
+  {
+   "id": "coaster_mouse_straight",
+   "size": [
+    0.9,
+    0.18,
+    7.2
+   ],
+   "low": -1.8,
+   "at": [
+    0.0,
+    3.6
+   ]
+  },
+  {
+   "id": "coaster_wood_straight_bend_large",
+   "size": [
+    1.8,
+    7.28,
+    7.28
+   ],
+   "low": -1.88,
+   "at": [
+    0.0,
+    3.64
+   ]
+  },
+  {
+   "id": "station_gate",
+   "size": [
+    2.7,
+    1.13,
+    1.8
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "183 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/coaster.zip",
+   "bytes": 1247509,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 75846,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 193,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "coaster.tscn",
+   "bytes": 2850807,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 75846,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 193,
+   "vram": {
+    "textures": 174776,
+    "meshes": 4129434,
+    "total": 4304210,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "kits",
+  "modular_kit",
+  "present"
+ ]
+}

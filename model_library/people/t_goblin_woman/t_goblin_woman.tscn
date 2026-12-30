@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_goblin_woman/t_goblin_woman_hairmask.png" id="1_sdxkb"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_goblin_woman/t_goblin_woman.glb" id="2_em4ie"]
+
+[node name="TGoblinWoman" type="Node3D" unique_id=1617347038]
+metadata/model_id = "t_goblin_woman"
+metadata/hair_mask = ExtResource("1_sdxkb")
+metadata/hair_level = 0.0154
+
+[node name="Model" parent="." unique_id=81077546 instance=ExtResource("2_em4ie")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=532914740]
+autoplay = &"idle"
+
+[editable path="Model"]

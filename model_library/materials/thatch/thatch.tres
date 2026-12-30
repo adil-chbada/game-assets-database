@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/thatch/thatch_color.jpg" id="1_deidh"]
+[ext_resource type="Texture2D" path="res://model_library/materials/thatch/thatch_normal.jpg" id="2_nxi45"]
+[ext_resource type="Texture2D" path="res://model_library/materials/thatch/thatch_orm.jpg" id="3_sscqp"]
+
+[resource]
+resource_name = "thatch"
+albedo_texture = ExtResource("1_deidh")
+roughness_texture = ExtResource("3_sscqp")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_nxi45")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

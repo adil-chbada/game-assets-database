@@ -1,0 +1,156 @@
+{
+ "id": "castle",
+ "name_ar": "قلعة وحصار",
+ "name_en": "Castle and siege",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/castle-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "castle-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "castle.tscn",
+ "group": "castle",
+ "pieces": 76,
+ "show": [
+  {
+   "id": "flag_wide",
+   "size": [
+    0.43,
+    3.46,
+    2.19
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "siege_tower",
+   "size": [
+    7.86,
+    10.72,
+    4.84
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tower_square_base",
+   "size": [
+    4.0,
+    4.04,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tower_top",
+   "size": [
+    4.0,
+    0.52,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "wall_narrow_stairs",
+   "size": [
+    3.86,
+    5.24,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "76 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/castle.zip",
+   "bytes": 373304,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 22095,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 104,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "castle.tscn",
+   "bytes": 754808,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 22095,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 104,
+   "vram": {
+    "textures": 174776,
+    "meshes": 1206796,
+    "total": 1381572,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "castle",
+  "cc0",
+  "fantasy",
+  "kits",
+  "medieval",
+  "modular_kit",
+  "past",
+  "rpg"
+ ]
+}

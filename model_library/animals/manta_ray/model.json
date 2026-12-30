@@ -1,0 +1,168 @@
+{
+ "id": "manta_ray",
+ "name_ar": "سمكة مانتا",
+ "name_en": "Manta ray",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 0.26,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 2.4
+  },
+  "attack": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.6,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "manta_ray.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "water",
+ "size": [
+  2.44,
+  0.24,
+  1.88
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/manta_ray_v1.glb",
+   "bytes": 15464,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 264,
+   "verts": 285,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 21792,
+    "total": 21792,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/manta_ray_v2.glb",
+   "bytes": 65608.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, swim",
+    "إضافة خرائط UV (3 أسطح) وتيكستور PNG إجرائي (1 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 264,
+   "verts": 285.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262144,
+    "meshes": 21792,
+    "total": 283936,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:56",
+   "file": "manta_ray.glb",
+   "bytes": 86176.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 1 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 264,
+   "verts": 285.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 196608,
+    "meshes": 21792,
+    "total": 218400,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.6,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

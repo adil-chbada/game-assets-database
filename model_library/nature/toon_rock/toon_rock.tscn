@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/toon_rock/toon_rock.glb" id="1_8r7sy"]
+
+[node name="ToonRock" type="Node3D" unique_id=1323859677]
+metadata/model_id = "toon_rock"
+
+[node name="Model" parent="." unique_id=940442410 instance=ExtResource("1_8r7sy")]
+
+[editable path="Model"]

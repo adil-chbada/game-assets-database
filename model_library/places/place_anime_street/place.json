@@ -1,0 +1,49 @@
+{
+ "counts": {
+  "sakura": 7,
+  "sakura_small": 3
+ },
+ "draws": 50,
+ "id": "place_anime_street",
+ "kits": {},
+ "low": -0.899999976158142,
+ "materials": [
+  "ink_awning",
+  "ink_block",
+  "ink_blue",
+  "ink_dark",
+  "ink_frame",
+  "ink_glass",
+  "ink_glass_warm",
+  "ink_grass",
+  "ink_green",
+  "ink_hedge",
+  "ink_kerb",
+  "ink_lamp",
+  "ink_line",
+  "ink_metal",
+  "ink_pave",
+  "ink_petals",
+  "ink_red",
+  "ink_road",
+  "ink_roof_blue",
+  "ink_roof_grey",
+  "ink_roof_red",
+  "ink_wall_blue",
+  "ink_wall_cream",
+  "ink_wall_rose",
+  "ink_wall_white",
+  "ink_water",
+  "ink_wood",
+  "ink_wood_dark",
+  "ink_yellow"
+ ],
+ "spots": 10,
+ "things": 10,
+ "tris": 55728,
+ "uses": [
+  "sakura",
+  "sakura_small"
+ ],
+ "walk": 383
+}

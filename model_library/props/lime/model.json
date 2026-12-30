@@ -1,0 +1,94 @@
+{
+ "id": "lime",
+ "name_ar": "حامضة خضرا",
+ "name_en": "Lime",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Oliver Harries (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/food_lime_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-food-and-kitchen",
+ "source_file": "food_lime_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.075,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "lime.tscn",
+ "verdict": "واجد للماب",
+ "group": "food",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/lime_v0.glb",
+   "bytes": 976760.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 8100,
+   "verts": 4375.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 119032,
+    "total": 2216224,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "lime.glb",
+   "bytes": 58088.0,
+   "changes": [
+    "نقصنا المثلثات من 8,100 لـ 700، والضو باقي ديال الأصل",
+    "التصاور ولاو 256 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 700,
+   "verts": 352.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 98344,
+    "meshes": 17952,
+    "total": 116296,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.06,
+  0.08,
+  0.06
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

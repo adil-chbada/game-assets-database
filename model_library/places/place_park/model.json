@@ -1,0 +1,155 @@
+{
+ "id": "place_park",
+ "name_ar": "مدينة الملاهي",
+ "name_en": "Theme park",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_park.tscn",
+ "group": "places",
+ "games": "المحاكاة، الإدارة، ألعاب صغيرة",
+ "things": 144,
+ "uses": [],
+ "kits": {
+  "arcade": {
+   "air_hockey": 1,
+   "basketball_game": 1,
+   "claw_machine": 1,
+   "prize_wheel": 1,
+   "ticket_machine": 1,
+   "vending_machine": 1
+  },
+  "city_roads": {
+   "light_curved": 6
+  },
+  "coaster": {
+   "bench": 6,
+   "coaster_steel_corner_large": 4,
+   "coaster_steel_straight": 6,
+   "coaster_steel_straight_hill_complete": 4,
+   "coaster_train": 2,
+   "coaster_train_front": 1,
+   "ride_entrance": 1,
+   "stall_drinks": 1,
+   "stall_food": 1,
+   "stall_information": 1,
+   "stall_toilets": 1,
+   "station_fence": 4,
+   "support_small": 4,
+   "support_small_bottom": 6,
+   "tree": 3,
+   "tree_large": 3
+  },
+  "fantasy_town": {
+   "fountain_round": 1
+  },
+  "minigolf": {
+   "ball_red": 1,
+   "bump": 1,
+   "castle": 1,
+   "club_red": 1,
+   "flag_blue": 1,
+   "flag_red": 1,
+   "hole_round": 1,
+   "hole_square": 1,
+   "start": 2,
+   "straight": 5,
+   "tunnel_wide": 1,
+   "windmill": 1
+  },
+  "nature": {
+   "tree_blocks": 12,
+   "tree_default": 11,
+   "tree_fat": 10,
+   "tree_oak": 7
+  },
+  "racing": {
+   "overheadroundcolored": 1
+  },
+  "skate": {
+   "benches": 1,
+   "character_skate_boy": 1,
+   "character_skate_girl": 1,
+   "half_pipe": 2,
+   "obstacle_box": 1,
+   "rail_curve": 1,
+   "rail_low": 1,
+   "ramp": 1
+  },
+  "trains": {
+   "track_detailed": 14,
+   "train_carriage_coal": 1,
+   "train_locomotive_a": 1
+  }
+ },
+ "materials": [
+  "toon_grass",
+  "toon_pave",
+  "toon_stone"
+ ],
+ "spots": 8,
+ "walk": 2417,
+ "low": -0.768729627132416,
+ "light": "day",
+ "around": "#8fcf66",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ المحاكاة، الإدارة، ألعاب صغيرة",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_park.tscn",
+   "bytes": 68448,
+   "changes": [
+    "ركبناه من 144 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 34852,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 168,
+   "vram": {
+    "textures": 1223432,
+    "meshes": 1019124,
+    "total": 2242556,
+    "texture_count": 7,
+    "lods": 6
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "management",
+  "places",
+  "playable_map",
+  "present"
+ ]
+}

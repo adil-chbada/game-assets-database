@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_03_cables.png" id="1_honi5"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_03_orm.png" id="2_idn42"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_03_normal.png" id="3_wuseg"]
+
+[resource]
+resource_name = "MI_Trim_03_Dark"
+albedo_texture = ExtResource("1_honi5")
+metallic = 1.0
+metallic_texture = ExtResource("2_idn42")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_idn42")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_wuseg")

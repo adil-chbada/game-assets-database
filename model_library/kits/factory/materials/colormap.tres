@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/factory/textures/colormap.png" id="1_gt1qc"]
+
+[resource]
+resource_name = "colormap"
+albedo_texture = ExtResource("1_gt1qc")

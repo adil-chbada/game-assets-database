@@ -1,0 +1,40 @@
+{
+ "counts": {},
+ "draws": 250,
+ "id": "place_shop",
+ "kits": {
+  "shop": {
+   "bottle_return": 1,
+   "cash_register": 1,
+   "cash_register_self": 1,
+   "character_employee": 1,
+   "clothing_rack": 1,
+   "display_bread": 1,
+   "display_cans": 1,
+   "display_flowers": 1,
+   "display_fruit": 2,
+   "floor": 56,
+   "freezer": 2,
+   "freezers_standing": 3,
+   "gacha_machine": 1,
+   "hand_truck": 1,
+   "shelf_bags": 4,
+   "shelf_boxes": 5,
+   "shelf_end": 3,
+   "shopping_basket": 1,
+   "shopping_cart": 2,
+   "wall": 26,
+   "wall_door_rotate": 1,
+   "wall_window": 3
+  }
+ },
+ "low": -0.350000023841858,
+ "materials": [
+  "toon_pave"
+ ],
+ "spots": 6,
+ "things": 118,
+ "tris": 22658,
+ "uses": [],
+ "walk": 293
+}

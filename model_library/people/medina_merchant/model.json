@@ -1,0 +1,231 @@
+{
+ "id": "medina_merchant",
+ "name_ar": "تاجر المدينة القديمة",
+ "name_en": "Medina merchant",
+ "kind": "people",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib UV procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.829,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.46
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 3.47
+  },
+  "attack": {
+   "seconds": 0.65,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "medina_merchant.tscn",
+ "verdict": "صايبناه حنا بتيكستور UV وخفيف للعب",
+ "group": "old times",
+ "size": [
+  0.79,
+  1.81,
+  0.38
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/medina_merchant_v1.glb",
+   "bytes": 43268,
+   "changes": [
+    "موديل جديد بتيكستور UV مدمج فـ GLB"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 444,
+   "verts": 741,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 45024,
+    "total": 307168,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/medina_merchant_v2.glb",
+   "bytes": 43284.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 444,
+   "verts": 741.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 45024,
+    "total": 307168,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:06",
+   "file": "history/medina_merchant_v3.glb",
+   "bytes": 47848.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 444,
+   "verts": 741.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 458752,
+    "meshes": 45024,
+    "total": 503776,
+    "texture_count": 7,
+    "lods": 1
+   }
+  },
+  {
+   "v": 4.0,
+   "label": "النسخة 4، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "medina_merchant.glb",
+   "bytes": 119896.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 1776 مثلث)",
+    "إضافة حركات جديدة من بنك الحركات: jump, cheer"
+   ],
+   "clips": [
+    "attack",
+    "cheer",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 1776,
+   "verts": 1739.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 458752,
+    "meshes": 83472,
+    "total": 542224,
+    "texture_count": 7,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_talk",
+  "cc0",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "desert",
+  "elder",
+  "hero",
+  "low_poly",
+  "management",
+  "market",
+  "medieval",
+  "mobile_friendly",
+  "npc",
+  "open_world",
+  "past",
+  "people",
+  "realistic",
+  "rpg",
+  "story",
+  "survival",
+  "walkable",
+  "worker"
+ ]
+}

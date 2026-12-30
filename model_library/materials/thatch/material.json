@@ -1,0 +1,20 @@
+{
+ "id": "thatch",
+ "name_ar": "سقف ديال القصب",
+ "name_en": "Reed Roof 04",
+ "use": "roof",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/reed_roof_04",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-organic",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/man_qamis/man_qamis.glb" id="1_b1ocv"]
+
+[node name="ManQamis" type="Node3D" unique_id=1999477572]
+metadata/model_id = "man_qamis"
+
+[node name="Model" parent="." unique_id=1760463038 instance=ExtResource("1_b1ocv")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1850984860]
+autoplay = &"idle"
+
+[editable path="Model"]

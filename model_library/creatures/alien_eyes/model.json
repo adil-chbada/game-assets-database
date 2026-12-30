@@ -1,0 +1,173 @@
+{
+ "id": "alien_eyes",
+ "name_ar": "فضائي بستة العينين",
+ "name_en": "Many-eyed alien",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Modular SciFi MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/modular-sci-fi-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "glTF/Aliens/Alien_Oculichrysalis.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "الوقفة من نفس الباقة، CC0",
+  "6 حركات صايبناهم حنا (tools/moves.py)"
+ ],
+ "height": 1.594,
+ "flies": true,
+ "clips": {
+  "idle": {
+   "seconds": 3.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 1.4,
+   "measured": -0.778,
+   "slip": 0.314
+  },
+  "attack": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 3.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.583,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "alien_eyes.tscn",
+ "verdict": "دابا كيتحرك وكيضرب وكيموت، مزيان لعدو طاير",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/alien_eyes_v0.glb",
+   "bytes": 259664.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 6440,
+   "verts": 3230.0,
+   "bones": 9,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 213616,
+    "total": 213616,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/alien_eyes_v1.glb",
+   "bytes": 265728.0,
+   "changes": [
+    "الألوان درناهم حنا، الأصل كيجي بلا لون",
+    "جوج مواد ولاو وحدة"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 6440.0,
+   "verts": 3230.0,
+   "bones": 9.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 104.0,
+    "meshes": 232248.0,
+    "total": 232352.0,
+    "texture_count": 1.0,
+    "lods": 10.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "alien_eyes.glb",
+   "bytes": 209680.0,
+   "changes": [
+    "كانت عندو حركة وحدة: زدنا 6، المشي والضربة والموت وغيرهم",
+    "نقصنا المثلثات من 6440 لـ 3400"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "look_around",
+    "death",
+    "cheer"
+   ],
+   "tris": 3398,
+   "verts": 1709.0,
+   "bones": 9,
+   "surfaces": 1,
+   "vram": {
+    "textures": 104,
+    "meshes": 122724,
+    "total": 122828,
+    "texture_count": 1,
+    "lods": 9
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "alien",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "can_talk",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "future",
+  "mobile_friendly",
+  "monster",
+  "scifi",
+  "space",
+  "tower_defense",
+  "walkable"
+ ]
+}

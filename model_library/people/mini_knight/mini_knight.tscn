@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mini_knight/mini_knight.glb" id="1_ybjv4"]
+
+[node name="MiniKnight" type="Node3D" unique_id=1727191965]
+metadata/model_id = "mini_knight"
+
+[node name="Model" parent="." unique_id=1042307497 instance=ExtResource("1_ybjv4")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=639443679]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/car_paint.gdshader" id="1_1xci7"]
+[ext_resource type="Texture2D" path="res://model_library/vehicles/car_bus_wreck/car_bus_wreck_paintmask.jpg" id="2_jdhv6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1xci7")
+shader_parameter/paint = Color(0.854, 0.843, 0.798, 1)
+shader_parameter/mask_tex = ExtResource("2_jdhv6")
+shader_parameter/dust = null
+shader_parameter/rust = null
+shader_parameter/rust_deep = null
+shader_parameter/dirt = null

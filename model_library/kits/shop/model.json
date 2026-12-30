@@ -1,0 +1,157 @@
+{
+ "id": "shop",
+ "name_ar": "حانوت",
+ "name_en": "Small shop",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/mini-shop",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "mini-shop",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "shop.tscn",
+ "group": "building",
+ "pieces": 30,
+ "show": [
+  {
+   "id": "cash_register",
+   "size": [
+    1.8,
+    1.18,
+    1.7
+   ],
+   "low": 0.0,
+   "at": [
+    0.05,
+    0.05
+   ]
+  },
+  {
+   "id": "display_flowers",
+   "size": [
+    1.6,
+    1.26,
+    1.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "floor",
+   "size": [
+    2.0,
+    0.0,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "mannequin",
+   "size": [
+    1.16,
+    1.44,
+    0.71
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.09
+   ]
+  },
+  {
+   "id": "wall_corner",
+   "size": [
+    1.6,
+    2.0,
+    1.6
+   ],
+   "low": 0.0,
+   "at": [
+    -0.2,
+    0.2
+   ]
+  }
+ ],
+ "verdict": "30 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/shop.zip",
+   "bytes": 297042,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 13697,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 86,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "shop.tscn",
+   "bytes": 513527,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 3 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 13697,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 86,
+   "vram": {
+    "textures": 174776,
+    "meshes": 801758,
+    "total": 976534,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "furniture",
+  "indoor",
+  "kits",
+  "management",
+  "modular_kit",
+  "present",
+  "urban"
+ ]
+}

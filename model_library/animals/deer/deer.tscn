@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/deer/deer.glb" id="1_1kl8b"]
+
+[node name="Deer" type="Node3D" unique_id=20248384]
+metadata/model_id = "deer"
+
+[node name="Model" parent="." unique_id=1280632845 instance=ExtResource("1_1kl8b")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=766822474]
+autoplay = &"idle"
+
+[editable path="Model"]

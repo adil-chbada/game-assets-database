@@ -1,0 +1,96 @@
+{
+ "id": "barrel_steel",
+ "name_ar": "برميل ديال الحديد",
+ "name_en": "Steel barrel",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Jorge Camacho (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/Barrel_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "Barrel_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.88,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "barrel_steel.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/barrel_steel_v0.glb",
+   "bytes": 692988.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2682,
+   "verts": 2052.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 49500,
+    "total": 2146692,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "barrel_steel.glb",
+   "bytes": 244336.0,
+   "changes": [
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2682,
+   "verts": 2052.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 63012,
+    "total": 456268,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.56,
+  0.88,
+  0.56
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

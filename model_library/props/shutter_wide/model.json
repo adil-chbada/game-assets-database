@@ -1,0 +1,94 @@
+{
+ "id": "shutter_wide",
+ "name_ar": "ريدو عريض",
+ "name_en": "Wide shutter",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "MP (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/rollershutter_window_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "rollershutter_window_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.851,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "shutter_wide.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/shutter_wide_v0.glb",
+   "bytes": 1548088.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 552,
+   "verts": 747.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 17936,
+    "total": 2115128,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "shutter_wide.glb",
+   "bytes": 466992.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 552,
+   "verts": 747.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 20900,
+    "total": 1593804,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  2.1,
+  1.85,
+  0.3
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/marble/marble_color.jpg" id="1_ysl7l"]
+[ext_resource type="Texture2D" path="res://model_library/materials/marble/marble_normal.jpg" id="2_dmqfu"]
+[ext_resource type="Texture2D" path="res://model_library/materials/marble/marble_orm.jpg" id="3_jvsel"]
+
+[resource]
+resource_name = "marble"
+albedo_texture = ExtResource("1_ysl7l")
+roughness_texture = ExtResource("3_jvsel")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_dmqfu")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/business_man/business_man_hairmask.png" id="1_0gu65"]
+[ext_resource type="PackedScene" path="res://model_library/people/business_man/business_man.glb" id="2_4p5jb"]
+[ext_resource type="Material" path="res://model_library/people/business_man/business_man_hair.tres" id="3_twu3t"]
+
+[node name="BusinessMan" type="Node3D" unique_id=199245238]
+metadata/model_id = "business_man"
+metadata/hair_mask = ExtResource("1_0gu65")
+metadata/hair_level = 0.0109
+
+[node name="Model" parent="." unique_id=1872620674 instance=ExtResource("2_4p5jb")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1872620674, 1042686781) index="0" unique_id=999667273]
+surface_material_override/1 = ExtResource("3_twu3t")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2068428738]
+autoplay = &"idle"
+
+[editable path="Model"]

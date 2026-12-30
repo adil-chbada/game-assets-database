@@ -1,0 +1,157 @@
+{
+ "id": "trains",
+ "name_ar": "قطارات وسكة",
+ "name_en": "Trains and rails",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/train-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "train-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "trains.tscn",
+ "group": "vehicles",
+ "pieces": 103,
+ "show": [
+  {
+   "id": "railroad_damaged_straight_bend_large",
+   "size": [
+    2.05,
+    8.0,
+    8.0
+   ],
+   "low": -2.0,
+   "at": [
+    0.0,
+    4.0
+   ]
+  },
+  {
+   "id": "railroad_rail_straight_bump_down",
+   "size": [
+    1.4,
+    1.2,
+    8.0
+   ],
+   "low": -3.0,
+   "at": [
+    0.0,
+    4.0
+   ]
+  },
+  {
+   "id": "railroad_straight_skew_right_side",
+   "size": [
+    1.99,
+    1.99,
+    8.0
+   ],
+   "low": -2.99,
+   "at": [
+    -0.01,
+    4.0
+   ]
+  },
+  {
+   "id": "train_carriage_wood",
+   "size": [
+    2.4,
+    3.15,
+    5.4
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "train_electric_subway_a",
+   "size": [
+    2.7,
+    3.14,
+    5.2
+   ],
+   "low": 0.0,
+   "at": [
+    -0.18,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "103 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/trains.zip",
+   "bytes": 1033977,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 75409,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 207,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "trains.tscn",
+   "bytes": 2195997,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 75409,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 207,
+   "vram": {
+    "textures": 174776,
+    "meshes": 4376244,
+    "total": 4551020,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "driving",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "urban",
+  "vehicle"
+ ]
+}

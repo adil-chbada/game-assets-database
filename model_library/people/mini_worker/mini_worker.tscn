@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mini_worker/mini_worker.glb" id="1_uutvf"]
+
+[node name="MiniWorker" type="Node3D" unique_id=1686637476]
+metadata/model_id = "mini_worker"
+
+[node name="Model" parent="." unique_id=388700264 instance=ExtResource("1_uutvf")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=246437805]
+autoplay = &"idle"
+
+[editable path="Model"]

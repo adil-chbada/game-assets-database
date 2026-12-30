@@ -1,0 +1,94 @@
+{
+ "id": "power_box",
+ "name_ar": "كونطور",
+ "name_en": "Power box",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers, Yann Kervran (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/power_box_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-industrial-and-infrastructure",
+ "source_file": "power_box_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.503,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "power_box.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/power_box_v0.glb",
+   "bytes": 2728168.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 21272,
+   "verts": 20452.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 458080,
+    "total": 2555272,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "power_box.glb",
+   "bytes": 261520.0,
+   "changes": [
+    "نقصنا المثلثات من 21,272 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1497,
+   "verts": 839.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 76534,
+    "total": 469790,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.46,
+  0.5,
+  0.4
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_old_gentleman/t_old_gentleman_hairmask.png" id="1_ecnve"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_old_gentleman/t_old_gentleman.glb" id="2_woy6t"]
+
+[node name="TOldGentleman" type="Node3D" unique_id=1515494101]
+metadata/model_id = "t_old_gentleman"
+metadata/hair_mask = ExtResource("1_ecnve")
+metadata/hair_level = 0.3325
+
+[node name="Model" parent="." unique_id=1264622973 instance=ExtResource("2_woy6t")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1520325312]
+autoplay = &"idle"
+
+[editable path="Model"]

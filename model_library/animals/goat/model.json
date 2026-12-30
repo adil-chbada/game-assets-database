@@ -1,0 +1,157 @@
+{
+ "id": "goat",
+ "name_ar": "معزة",
+ "name_en": "White goat",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Goat_White_01/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 0.936,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "graze": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.844,
+   "stretch": 0.998,
+   "drop": 0.036
+  },
+  "trot": {
+   "seconds": 0.367,
+   "loop": true,
+   "speed": 2.158,
+   "stretch": 0.993,
+   "drop": 0.036
+  },
+  "run": {
+   "seconds": 0.333,
+   "loop": true,
+   "speed": 4.682,
+   "stretch": 1.291,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 0.933,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "goat.tscn",
+ "verdict": "خفيفة ومفصلة",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/goat_v0.glb",
+   "bytes": 3574836.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 2536,
+   "verts": 1270.0,
+   "bones": 32,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 86628,
+    "total": 8475276,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "goat.glb",
+   "bytes": 845740.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 2536,
+   "verts": 1270.0,
+   "bones": 32,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 101688,
+    "total": 1674592,
+    "texture_count": 3,
+    "lods": 7
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

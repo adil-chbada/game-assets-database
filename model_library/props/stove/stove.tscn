@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/stove/stove.glb" id="1_yfd4i"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_xs3co"]
+points = PackedVector3Array(-0.24450211, 0.008111224, -0.40180767, 0.21406578, 0.7158045, 0.16096167, 0.25267097, 0.8453734, 0.12122664, 0.2543, 0.023686042, -0.46583983, -0.2438166, 0.8494197, -0.46681717, -0.24462575, 0.007902999, 0.11165575, -0.24272293, 0.8475779, 0.12267302, 0.25328636, 0.84640974, -0.46455947, 0.24714959, 5.551115e-17, 0.103103, -0.24569999, 0.019351525, -0.46919617, -0.2031745, 0.7163073, 0.16151048, 0.25227445, 0.104891196, 0.120788544, 0.24693811, 0.0003759522, -0.4064, -0.24349487, 0.10163214, 0.12352593, 0.2543, 0.023686042, 0.10998983, -0.16577931, 0.007463294, 0.11193055)
+
+[node name="Stove" type="Node3D" unique_id=123525273]
+metadata/model_id = "stove"
+
+[node name="Model" parent="." unique_id=1401589244 instance=ExtResource("1_yfd4i")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=619374859]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=58594817]
+shape = SubResource("ConvexPolygonShape3D_xs3co")
+
+[editable path="Model"]

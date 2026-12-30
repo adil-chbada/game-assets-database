@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_yeti/monster_yeti.glb" id="1"]
+
+[node name="MonsterYeti" type="Node3D"]
+metadata/model_id = "monster_yeti"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

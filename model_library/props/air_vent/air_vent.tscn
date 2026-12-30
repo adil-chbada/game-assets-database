@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/air_vent/air_vent.glb" id="1_kwm7q"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_75woe"]
+points = PackedVector3Array(-0.26381373, -0.004381746, -0.042681746, 0.2619086, 0.40750152, 0.02742619, -0.26381373, 0.40750152, 0.02742619, 0.2619086, 0.0131460875, 0.02742619, 0.27947658, 0.0131460875, -0.042681746, -0.26381373, 0.42502934, -0.042681746, -0.26381373, 0.0131460875, 0.02742619, 0.2619086, 0.42502934, -0.042681746, -0.28138173, 0.40750152, -0.042681746, 0.2619086, -0.004381746, -0.042681746, 0.27947658, 0.40750152, -0.042681746, -0.28138173, 0.0131460875, -0.042681746)
+
+[node name="AirVent" type="Node3D" unique_id=110324136]
+metadata/model_id = "air_vent"
+
+[node name="Model" parent="." unique_id=1139004883 instance=ExtResource("1_kwm7q")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1931451251]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1316169855]
+shape = SubResource("ConvexPolygonShape3D_75woe")
+
+[editable path="Model"]

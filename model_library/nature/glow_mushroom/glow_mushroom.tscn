@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/glow_mushroom/glow_mushroom.glb" id="1_tpou0"]
+
+[node name="GlowMushroom" type="Node3D" unique_id=1003363547]
+metadata/model_id = "glow_mushroom"
+
+[node name="Model" parent="." unique_id=144436077 instance=ExtResource("1_tpou0")]
+
+[editable path="Model"]

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/mini_alien/mini_alien.glb" id="1_tre5h"]
+
+[node name="MiniAlien" type="Node3D" unique_id=1353303884]
+metadata/model_id = "mini_alien"
+
+[node name="Model" parent="." unique_id=442718562 instance=ExtResource("1_tre5h")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1167895015]
+autoplay = &"idle"
+
+[editable path="Model"]

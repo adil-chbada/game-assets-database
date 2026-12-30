@@ -1,0 +1,147 @@
+{
+ "id": "car_police",
+ "name_ar": "طوموبيل البوليس",
+ "name_en": "Police cruiser",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.65,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_police.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "vehicles",
+ "size": [
+  1.93,
+  1.64,
+  4.77
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/car_police_v1.glb",
+   "bytes": 28884,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 0,
+    "meshes": 39424,
+    "total": 39424,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/car_police_v2.glb",
+   "bytes": 432120.0,
+   "changes": [
+    "إضافة خرائط UV (10 أسطح) وتيكستور PNG إجرائي (6 خامات) لتحسين الواقعية"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 262144,
+    "meshes": 39424,
+    "total": 301568,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:03",
+   "file": "history/car_police_v3.glb",
+   "bytes": 593276.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 6 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 1179648,
+    "meshes": 39424,
+    "total": 1219072,
+    "texture_count": 18,
+    "lods": 1
+   }
+  },
+  {
+   "v": 4.0,
+   "label": "النسخة 4، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "car_police.glb",
+   "bytes": 658624.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 1280 مثلث)"
+   ],
+   "clips": [],
+   "tris": 1280,
+   "verts": 1608.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 1179648,
+    "meshes": 77184,
+    "total": 1256832,
+    "texture_count": 18,
+    "lods": 1
+   }
+  }
+ ],
+ "paint": "#1d2638",
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

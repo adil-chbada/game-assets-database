@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/snow/snow_color.jpg" id="1_q7gd1"]
+[ext_resource type="Texture2D" path="res://model_library/materials/snow/snow_normal.jpg" id="2_yktuf"]
+[ext_resource type="Texture2D" path="res://model_library/materials/snow/snow_orm.jpg" id="3_3t2hc"]
+
+[resource]
+resource_name = "snow"
+albedo_texture = ExtResource("1_q7gd1")
+roughness_texture = ExtResource("3_3t2hc")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_yktuf")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+texture_filter = 5

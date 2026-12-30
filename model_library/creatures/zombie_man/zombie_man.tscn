@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/zombie_man/zombie_man.glb" id="1_hqaej"]
+[ext_resource type="Material" path="res://model_library/creatures/zombie_man/zombie_man_hair.tres" id="2_cyb70"]
+
+[node name="ZombieMan" type="Node3D" unique_id=347639596]
+metadata/model_id = "zombie_man"
+
+[node name="Model" parent="." unique_id=1485242206 instance=ExtResource("1_hqaej")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1485242206, 1535580791) index="0" unique_id=2024882471]
+surface_material_override/1 = ExtResource("2_cyb70")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1558783242]
+autoplay = &"idle"
+
+[editable path="Model"]

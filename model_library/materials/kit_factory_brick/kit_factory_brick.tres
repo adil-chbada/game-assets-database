@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_brick/kit_factory_brick_color.jpg" id="1_xjuqe"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_brick/kit_factory_brick_normal.jpg" id="2_5rrkk"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_factory_brick/kit_factory_brick_orm.jpg" id="3_wswto"]
+
+[resource]
+resource_name = "kit_factory_brick"
+albedo_texture = ExtResource("1_xjuqe")
+roughness_texture = ExtResource("3_wswto")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_5rrkk")
+texture_filter = 5

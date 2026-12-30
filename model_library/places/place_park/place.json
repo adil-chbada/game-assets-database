@@ -1,0 +1,88 @@
+{
+ "counts": {},
+ "draws": 168,
+ "id": "place_park",
+ "kits": {
+  "arcade": {
+   "air_hockey": 1,
+   "basketball_game": 1,
+   "claw_machine": 1,
+   "prize_wheel": 1,
+   "ticket_machine": 1,
+   "vending_machine": 1
+  },
+  "city_roads": {
+   "light_curved": 6
+  },
+  "coaster": {
+   "bench": 6,
+   "coaster_steel_corner_large": 4,
+   "coaster_steel_straight": 6,
+   "coaster_steel_straight_hill_complete": 4,
+   "coaster_train": 2,
+   "coaster_train_front": 1,
+   "ride_entrance": 1,
+   "stall_drinks": 1,
+   "stall_food": 1,
+   "stall_information": 1,
+   "stall_toilets": 1,
+   "station_fence": 4,
+   "support_small": 4,
+   "support_small_bottom": 6,
+   "tree": 3,
+   "tree_large": 3
+  },
+  "fantasy_town": {
+   "fountain_round": 1
+  },
+  "minigolf": {
+   "ball_red": 1,
+   "bump": 1,
+   "castle": 1,
+   "club_red": 1,
+   "flag_blue": 1,
+   "flag_red": 1,
+   "hole_round": 1,
+   "hole_square": 1,
+   "start": 2,
+   "straight": 5,
+   "tunnel_wide": 1,
+   "windmill": 1
+  },
+  "nature": {
+   "tree_blocks": 12,
+   "tree_default": 11,
+   "tree_fat": 10,
+   "tree_oak": 7
+  },
+  "racing": {
+   "overheadroundcolored": 1
+  },
+  "skate": {
+   "benches": 1,
+   "character_skate_boy": 1,
+   "character_skate_girl": 1,
+   "half_pipe": 2,
+   "obstacle_box": 1,
+   "rail_curve": 1,
+   "rail_low": 1,
+   "ramp": 1
+  },
+  "trains": {
+   "track_detailed": 14,
+   "train_carriage_coal": 1,
+   "train_locomotive_a": 1
+  }
+ },
+ "low": -0.768729627132416,
+ "materials": [
+  "toon_grass",
+  "toon_pave",
+  "toon_stone"
+ ],
+ "spots": 8,
+ "things": 144,
+ "tris": 34852,
+ "uses": [],
+ "walk": 2417
+}

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_normal.jpg" id="1_als2c"]
+
+[resource]
+resource_name = "cloth_ochre"
+cull_mode = 2
+albedo_color = Color(0.7254902, 0.50980395, 0.18431373, 1)
+roughness = 0.95
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("1_als2c")
+backlight_enabled = true
+backlight = Color(0.39901963, 0.28039217, 0.101372555, 0.55)

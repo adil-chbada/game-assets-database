@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/car_paint.gdshader" id="1_mvyas"]
+[ext_resource type="Texture2D" path="res://model_library/vehicles/car_4x4/car_4x4_paintmask.jpg" id="2_g5v10"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_mvyas")
+shader_parameter/paint = Color(0.373, 0.41, 0.323, 1)
+shader_parameter/mask_tex = ExtResource("2_g5v10")
+shader_parameter/dust = null
+shader_parameter/rust = null
+shader_parameter/rust_deep = null
+shader_parameter/dirt = null

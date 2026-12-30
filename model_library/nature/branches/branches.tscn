@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/branches/branches.glb" id="1_7qc0x"]
+
+[node name="Branches" type="Node3D" unique_id=423674213]
+metadata/model_id = "branches"
+
+[node name="Model" parent="." unique_id=1425450378 instance=ExtResource("1_7qc0x")]
+
+[editable path="Model"]

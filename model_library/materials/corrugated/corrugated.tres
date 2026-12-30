@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/corrugated/corrugated_color.jpg" id="1_3hm6f"]
+[ext_resource type="Texture2D" path="res://model_library/materials/corrugated/corrugated_orm.jpg" id="2_b8yu0"]
+[ext_resource type="Texture2D" path="res://model_library/materials/corrugated/corrugated_normal.jpg" id="3_3pps7"]
+
+[resource]
+resource_name = "corrugated"
+albedo_texture = ExtResource("1_3hm6f")
+metallic = 1.0
+metallic_texture = ExtResource("2_b8yu0")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_b8yu0")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_3pps7")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

@@ -1,0 +1,155 @@
+{
+ "id": "platformer",
+ "name_ar": "لعبة القفز",
+ "name_en": "Platformer",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/platformer-kit-0",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "platformer-kit-0",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "platformer.tscn",
+ "group": "platformer",
+ "pieces": 153,
+ "show": [
+  {
+   "id": "block_grass_large_slope_steep",
+   "size": [
+    2.08,
+    1.22,
+    1.86
+   ],
+   "low": -0.03,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "block_moving_blue",
+   "size": [
+    1.0,
+    0.5,
+    1.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "block_snow_overhang_large_slope_narrow",
+   "size": [
+    1.08,
+    0.78,
+    2.01
+   ],
+   "low": -0.01,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "fence_corner",
+   "size": [
+    0.99,
+    0.4,
+    0.99
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rocks",
+   "size": [
+    0.65,
+    0.4,
+    0.66
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "153 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/platformer.zip",
+   "bytes": 759204,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 25041,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 164,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "platformer.tscn",
+   "bytes": 974839,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 25041,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 164,
+   "vram": {
+    "textures": 174776,
+    "meshes": 1605366,
+    "total": 1780142,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "pickup",
+  "platformer",
+  "present"
+ ]
+}

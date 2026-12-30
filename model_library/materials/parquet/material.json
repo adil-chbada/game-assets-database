@@ -1,0 +1,20 @@
+{
+ "id": "parquet",
+ "name_ar": "باركي مضفور",
+ "name_en": "Herringbone Parquet",
+ "use": "floor",
+ "metres": 1.6,
+ "origin": "downloaded_changed",
+ "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/herringbone_parquet",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-wood-2",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

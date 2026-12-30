@@ -1,0 +1,59 @@
+{
+ "counts": {},
+ "draws": 149,
+ "id": "place_snow",
+ "kits": {
+  "holiday": {
+   "bench": 1,
+   "cabin_overhang_door_rotate": 1,
+   "cabin_roof_snow": 9,
+   "cabin_roof_snow_chimney": 1,
+   "cabin_wall": 7,
+   "cabin_wall_roof": 4,
+   "cabin_wall_wreath": 1,
+   "cabin_window_a": 1,
+   "cabin_window_b": 1,
+   "cabin_window_c": 2,
+   "cabin_window_large": 1,
+   "candy_cane_red": 2,
+   "floor_wood": 10,
+   "lantern": 2,
+   "nutcracker": 1,
+   "present_a_cube": 1,
+   "present_a_round": 1,
+   "present_b_rectangle": 1,
+   "reindeer": 2,
+   "rocks_large": 13,
+   "rocks_medium": 8,
+   "sled": 1,
+   "sled_long": 1,
+   "snow_pile": 2,
+   "snowman": 1,
+   "snowman_hat": 1,
+   "train_locomotive": 1,
+   "train_wagon": 1,
+   "trainset_rail_straight": 9,
+   "tree_decorated_snow": 1,
+   "tree_snow_a": 16,
+   "tree_snow_b": 16,
+   "tree_snow_c": 17
+  },
+  "interior": {
+   "bed_king": 1,
+   "bookshelf": 1,
+   "carpet_round": 1,
+   "chair_2": 2,
+   "fireplace": 1,
+   "table_roundsmall": 1
+  }
+ },
+ "low": -0.350000023841858,
+ "materials": [
+  "toon_snow"
+ ],
+ "spots": 5,
+ "things": 144,
+ "tris": 43859,
+ "uses": [],
+ "walk": 3075
+}

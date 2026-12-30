@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/worker_hivis/worker_hivis.glb" id="1_f2tfd"]
+
+[node name="WorkerHivis" type="Node3D" unique_id=1002590181]
+metadata/model_id = "worker_hivis"
+
+[node name="Model" parent="." unique_id=137681952 instance=ExtResource("1_f2tfd")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=704403165]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,155 @@
+{
+ "id": "city_roads",
+ "name_ar": "طرق المدينة",
+ "name_en": "City roads",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/city-kit-roads",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "city-kit-roads",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "city_roads.tscn",
+ "group": "city",
+ "pieces": 95,
+ "show": [
+  {
+   "id": "electricity_pole",
+   "size": [
+    4.63,
+    4.2,
+    1.71
+   ],
+   "low": 0.0,
+   "at": [
+    -0.06,
+    0.0
+   ]
+  },
+  {
+   "id": "road_crossroad_barrier",
+   "size": [
+    8.0,
+    0.64,
+    8.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "road_intersection_path",
+   "size": [
+    8.0,
+    0.16,
+    8.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "road_slant_curve_barrier",
+   "size": [
+    16.0,
+    4.64,
+    8.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "sign_highway",
+   "size": [
+    1.06,
+    5.66,
+    8.0
+   ],
+   "low": 0.0,
+   "at": [
+    -0.33,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "95 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/city_roads.zip",
+   "bytes": 351634,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 17146,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 97,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "city_roads.tscn",
+   "bytes": 679848,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 17146,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 97,
+   "vram": {
+    "textures": 174776,
+    "meshes": 934586,
+    "total": 1109362,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "urban"
+ ]
+}

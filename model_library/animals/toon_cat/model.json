@@ -1,0 +1,212 @@
+{
+ "id": "toon_cat",
+ "name_ar": "مش كرتون",
+ "name_en": "Cartoon cat",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Cat.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والقلسة وكلشي الباقي صايبناهم حنا (tools/moves.py)",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.419,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.293,
+   "measured": 0.29,
+   "slip": 0.0
+  },
+  "run": {
+   "seconds": 0.417,
+   "loop": true,
+   "speed": 1.124,
+   "measured": 1.133,
+   "slip": 0.0
+  },
+  "sit": {
+   "seconds": 3.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit_down": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wash": {
+   "seconds": 2.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.958,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "stretch": {
+   "seconds": 2.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "lie": {
+   "seconds": 3.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.2,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_cat.tscn",
+ "verdict": "ولا مش بصح: ألوان، عينين، وكيقلس ويغسل وجهو",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/toon_cat_v0.glb",
+   "bytes": 155348.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "tris": 807,
+   "verts": 406.0,
+   "bones": 34,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 62406,
+    "total": 62406,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/toon_cat_v1.glb",
+   "bytes": 145448.0,
+   "changes": [
+    "جوج ولا 3 مواد ولاو وحدة",
+    "39 عظم ولاو أقل",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "tris": 807.0,
+   "verts": 406.0,
+   "bones": 20.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 200.0,
+    "meshes": 78060.0,
+    "total": 78260.0,
+    "texture_count": 1.0,
+    "lods": 1.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "toon_cat.glb",
+   "bytes": 367648.0,
+   "changes": [
+    "كان كيمشي على جنبو: دابا كيشوف لقدام",
+    "النسخة 1 كانت بيضا كاملة بالغلط: ولا ليموني بخطوط وعينين خضرين ونيف",
+    "كانو عندو جوج حركات: دابا 10، المشية والجري صايبناهم من جديد باش الرجل ما تزلقش"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "sit_down",
+    "wash",
+    "jump",
+    "eat",
+    "stretch",
+    "lie",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 857,
+   "verts": 461.0,
+   "bones": 20,
+   "surfaces": 1,
+   "vram": {
+    "textures": 392,
+    "meshes": 82324,
+    "total": 82716,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_sit",
+  "cartoon",
+  "cc0",
+  "city",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "pet",
+  "present",
+  "story",
+  "walkable"
+ ]
+}

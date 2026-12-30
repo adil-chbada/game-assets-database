@@ -1,0 +1,115 @@
+{
+ "air": [
+  [
+   "wind",
+   -20
+  ],
+  [
+   "birds",
+   -17
+  ]
+ ],
+ "id": "sets",
+ "order": 10,
+ "name_ar": "كوكب الماب",
+ "name_en": "Maps planet",
+ "about": "أماكن واجدة كتدخل ليها، وأطقم ديال القطع لكل نوع ديال الألعاب",
+ "style": "cartoon",
+ "eras": [
+  "present"
+ ],
+ "ball": {
+  "land_a": "#7a6bb0",
+  "land_b": "#e0c078",
+  "sea": "#3a3f8f",
+  "air": "#dccfff",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 77.0
+ },
+ "accent": "#c79bff",
+ "sky": {
+  "type": "toon",
+  "top": "#2a74d8",
+  "middle": "#79c6f4",
+  "low": "#fdeecb",
+  "cloudiness": 0.52
+ },
+ "sun": {
+  "yaw": 140,
+  "pitch": -48,
+  "color": "#fff3d6",
+  "energy": 1.35
+ },
+ "ambient": {
+  "energy": 0.75,
+  "color": "#c4d8f2"
+ },
+ "fog": {
+  "color": "#bfe0f5",
+  "density": 0.0022,
+  "aerial": 0.2
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.0,
+  "white": 4.0,
+  "saturation": 1.12,
+  "contrast": 1.0
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#5fae38",
+  "grass_b": "#7cc447",
+  "path_a": "#ecd09a",
+  "path_b": "#dcb87c",
+  "rock_a": "#9b94a6",
+  "hills": 7.0,
+  "seed": 12,
+  "flat": true
+ },
+ "simple": {
+  "sun": 0.78,
+  "ambient_energy": 0.9,
+  "web": 0.47
+ },
+ "start_as": "toon_man",
+ "zones": [
+  {
+   "kind": "places",
+   "by": "style",
+   "wide": 22,
+   "from": -3,
+   "gap": 1.0,
+   "lane": 3.4
+  },
+  {
+   "kind": "kits",
+   "by": "group",
+   "wide": 22,
+   "from": -18,
+   "gap": 1.0,
+   "lane": 3.4
+  }
+ ],
+ "scatter": [],
+ "grass": {
+  "id": "toon_blades",
+  "count": 6400,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.25
+  ],
+  "tint_a": "#ffffff",
+  "tint_b": "#eaffd0",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "only_kinds": [
+  "places",
+  "kits"
+ ]
+}

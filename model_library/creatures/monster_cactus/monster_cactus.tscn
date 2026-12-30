@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_cactus/monster_cactus.glb" id="1_c2kjn"]
+
+[node name="MonsterCactus" type="Node3D" unique_id=1846914554]
+metadata/model_id = "monster_cactus"
+
+[node name="Model" parent="." unique_id=1677230853 instance=ExtResource("1_c2kjn")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=137607816]
+autoplay = &"idle"
+
+[editable path="Model"]

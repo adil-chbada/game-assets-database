@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/terrain.gdshader" id="1_vlcqc"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_field/grass_field_color.jpg" id="2_v7i88"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_field/grass_field_normal.jpg" id="3_ngyfp"]
+[ext_resource type="Texture2D" path="res://model_library/materials/dirt/dirt_color.jpg" id="4_fep7b"]
+[ext_resource type="Texture2D" path="res://model_library/materials/dirt/dirt_normal.jpg" id="5_aapvx"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rock_wall/rock_wall_color.jpg" id="6_vc2rp"]
+
+[resource]
+resource_name = "terrain_field"
+render_priority = 0
+shader = ExtResource("1_vlcqc")
+shader_parameter/ground_c = ExtResource("2_v7i88")
+shader_parameter/ground_n = ExtResource("3_ngyfp")
+shader_parameter/path_c = ExtResource("4_fep7b")
+shader_parameter/path_n = ExtResource("5_aapvx")
+shader_parameter/rock_c = ExtResource("6_vc2rp")
+shader_parameter/ground_tint = Color(0.6627451, 0.8117647, 0.5882353, 1)
+shader_parameter/other_tint = Color(0.9372549, 0.8901961, 0.7372549, 1)
+shader_parameter/path_tint = Color(0.9098039, 0.84705883, 0.76862746, 1)
+shader_parameter/rock_tint = Color(1.5, 1.9, 2.4, 1)
+shader_parameter/ground_size = null
+shader_parameter/path_size = null
+shader_parameter/rock_size = null
+shader_parameter/wet = 0.0

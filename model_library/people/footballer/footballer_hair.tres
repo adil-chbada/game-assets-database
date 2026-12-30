@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/hair.gdshader" id="1_rkjcx"]
+[ext_resource type="Texture2D" path="res://model_library/people/footballer/footballer_hair.png" id="2_tgauv"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_rkjcx")
+shader_parameter/albedo_tex = ExtResource("2_tgauv")
+shader_parameter/tint = null
+shader_parameter/dye = null
+shader_parameter/cutoff = null
+shader_parameter/roughness = null

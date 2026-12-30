@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/zombie_woman/zombie_woman.glb" id="1_fvmiq"]
+[ext_resource type="Material" path="res://model_library/creatures/zombie_woman/zombie_woman_hair.tres" id="2_06634"]
+
+[node name="ZombieWoman" type="Node3D" unique_id=1204916967]
+metadata/model_id = "zombie_woman"
+
+[node name="Model" parent="." unique_id=733754238 instance=ExtResource("1_fvmiq")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(733754238, 1181461052) index="0" unique_id=842821821]
+surface_material_override/1 = ExtResource("2_06634")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1165541821]
+autoplay = &"idle"
+
+[editable path="Model"]

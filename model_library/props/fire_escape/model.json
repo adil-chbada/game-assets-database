@@ -1,0 +1,95 @@
+{
+ "author": "Juniix (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "street",
+ "hair": false,
+ "height": 4.777,
+ "id": "fire_escape",
+ "kind": "props",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "moves_from": [],
+ "name_ar": "دروج ديال الإغاثة",
+ "name_en": "Fire escape",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "fire_escape.tscn",
+ "size": [
+  4.79,
+  4.78,
+  1.41
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_fire_escape/1k/",
+ "source_page": "https://polyhaven.com/a/modular_fire_escape",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 4775300.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/fire_escape_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 10690.0,
+   "v": 0.0,
+   "verts": 13102.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 280780.0,
+    "texture_count": 6.0,
+    "textures": 4194384.0,
+    "total": 4475164.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 2137448.0,
+   "changes": [
+    "كان مفرق قطع قطع: ركبناه",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب",
+    "نقصنا حجم 6 تصاور لـ 512px باش نخففو VRAM",
+    "نقصنا حجم 3 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "fire_escape.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 10690.0,
+   "v": 1.0,
+   "verts": 13102.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 327472.0,
+    "texture_count": 9.0,
+    "textures": 294919.0,
+    "total": 622391.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_goblin/t_goblin.glb" id="1_nxwct"]
+
+[node name="TGoblin" type="Node3D" unique_id=249081545]
+metadata/model_id = "t_goblin"
+
+[node name="Model" parent="." unique_id=628171949 instance=ExtResource("1_nxwct")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1401178973]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,102 @@
+{
+ "id": "place_arcade",
+ "name_ar": "قاعة الألعاب",
+ "name_en": "Arcade hall",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_arcade.tscn",
+ "group": "places",
+ "games": "ألعاب صغيرة، الإدارة",
+ "things": 75,
+ "uses": [],
+ "kits": {
+  "arcade": {
+   "air_hockey": 1,
+   "arcade_machine": 5,
+   "basketball_game": 1,
+   "cash_register": 1,
+   "character_employee": 1,
+   "character_gamer": 2,
+   "claw_machine": 2,
+   "column": 2,
+   "dance_machine": 1,
+   "floor": 30,
+   "pinball": 3,
+   "prize_wheel": 1,
+   "prizes": 1,
+   "ticket_machine": 1,
+   "vending_machine": 1,
+   "wall": 19,
+   "wall_door_rotate": 1,
+   "wall_window": 2
+  }
+ },
+ "materials": [
+  "toon_pave"
+ ],
+ "spots": 5,
+ "walk": 259,
+ "low": -0.350000023841858,
+ "light": "inside",
+ "around": "#5a6170",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ ألعاب صغيرة، الإدارة",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_arcade.tscn",
+   "bytes": 24691,
+   "changes": [
+    "ركبناه من 75 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 12261,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 98,
+   "vram": {
+    "textures": 174776,
+    "meshes": 381404,
+    "total": 556180,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "indoor",
+  "places",
+  "playable_map",
+  "present"
+ ]
+}

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_fort_plaster/kit_fort_plaster_color.jpg" id="1_6xgrw"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_fort_plaster/kit_fort_plaster_normal.jpg" id="2_kleya"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_fort_plaster/kit_fort_plaster_orm.jpg" id="3_5qbdk"]
+
+[resource]
+resource_name = "kit_fort_plaster"
+albedo_texture = ExtResource("1_6xgrw")
+roughness_texture = ExtResource("3_5qbdk")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_kleya")
+texture_filter = 5

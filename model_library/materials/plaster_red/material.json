@@ -1,0 +1,20 @@
+{
+ "id": "plaster_red",
+ "name_ar": "جبص حمر",
+ "name_en": "Red Plaster Weathered",
+ "use": "wall",
+ "metres": 2.5,
+ "origin": "downloaded_changed",
+ "author": "Amal Kumar (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/red_plaster_weathered",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-concrete-3",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

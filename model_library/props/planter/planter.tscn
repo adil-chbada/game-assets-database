@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/planter/planter.glb" id="1_2aajs"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1dbgu"]
+points = PackedVector3Array(0.3808375, 0.10418337, 0.20699298, -0.44112694, 0.12801516, -0.19693367, -0.45281604, 0.4209087, 0.20503737, 0.43286562, 0.4145127, -0.19601715, -0.4451023, 0.030622557, 0.20166291, 0.3731537, -0.007038906, -0.19434129, 0.44358855, 0.4195391, 0.20375921, -0.4394359, 0.4146367, -0.19614115, 0.44444773, 0.028327262, 0.20413505, -0.40388682, 0.0027998982, -0.18511872, -0.39406723, 0.007880271, 0.19707362, 0.4456768, 0.027828049, -0.187976, 0.38731894, 0.008109248, 0.19685993, -0.4460684, 0.030230151, -0.18538937, 0.3817602, 0.41635552, -0.1979, -0.42197934, 0.034513492, -0.19430715, -0.07188423, 0.41635552, -0.1979, 0.4293806, 0.0479426, -0.19438384, 0.394844, 0.3336426, -0.19758399, 0.39895725, 0.0020879367, -0.18582374, 0.3676685, 0.10417668, 0.20700552, 0.38070852, 0.11747699, 0.20692624)
+
+[node name="Planter" type="Node3D" unique_id=1408169490]
+metadata/model_id = "planter"
+
+[node name="Model" parent="." unique_id=2110464482 instance=ExtResource("1_2aajs")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2056940669]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1187190553]
+shape = SubResource("ConvexPolygonShape3D_1dbgu")
+
+[editable path="Model"]

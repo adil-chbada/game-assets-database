@@ -1,0 +1,327 @@
+{
+ "id": "business_woman",
+ "name_ar": "امرأة بالطايور",
+ "name_en": "Woman in a suit",
+ "kind": "people",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Professions/Business_Female_01/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.74,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 4.467,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.2,
+   "loop": true,
+   "speed": 1.214
+  },
+  "walk_fast": {
+   "seconds": 1.033,
+   "loop": true,
+   "speed": 1.53
+  },
+  "run": {
+   "seconds": 0.767,
+   "loop": true,
+   "speed": 2.765
+  },
+  "sprint": {
+   "seconds": 0.7,
+   "loop": true,
+   "speed": 5.379
+  },
+  "talk": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "wave": {
+   "seconds": 5.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 5.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "clap": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_start": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 1.267,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.867,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "roll": {
+   "seconds": 1.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 1.633,
+   "loop": false,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "crouch": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.717
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kneel_work": {
+   "seconds": 5.2,
+   "loop": false,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "seconds": 1.267,
+   "loop": true,
+   "speed": 0.0
+  },
+  "carry": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.996
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.598
+  },
+  "pistol_idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.633,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "business_woman.tscn",
+ "verdict": "مزيانة للمكتب",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/business_woman_v0.glb",
+   "bytes": 10756932.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run"
+   ],
+   "tris": 8966,
+   "verts": 4822.0,
+   "bones": 80,
+   "surfaces": 3,
+   "vram": {
+    "textures": 22369728,
+    "meshes": 348468,
+    "total": 22718196,
+    "texture_count": 7,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "business_woman.glb",
+   "bytes": 5213728.0,
+   "changes": [
+    "جمعنا المواد فوحدة ولا جوج",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "نقصنا العظام من 80 لـ 55 بسميات Godot",
+    "زدنا 36 حركة: المشية، الضربة، المسدس، الهزة والدفعة"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 8966,
+   "verts": 4822.0,
+   "bones": 55,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4543912,
+    "meshes": 399948,
+    "total": 4943860,
+    "texture_count": 4,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": true,
+ "hair_level": 0.007,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "hair_dye",
+  "hero",
+  "mit",
+  "npc",
+  "open_world",
+  "people",
+  "present",
+  "realistic",
+  "story",
+  "survival",
+  "walkable"
+ ]
+}

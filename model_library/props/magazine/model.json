@@ -1,0 +1,99 @@
+{
+ "id": "magazine",
+ "name_ar": "شارجور ديال المسدس",
+ "name_en": "Pistol magazine",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Mateusz Sadek (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/service_pistol",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "service_pistol/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.107,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "magazine.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/magazine_v0.glb",
+   "bytes": 2561788.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 9094,
+   "verts": 8471.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 196052,
+    "total": 2293244,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "magazine.glb",
+   "bytes": 192264.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 9,094 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 256 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1292.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 98344,
+    "meshes": 83156,
+    "total": 181500,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.06,
+  0.11,
+  0.02
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "firearm",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "pickup",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "zombie"
+ ]
+}

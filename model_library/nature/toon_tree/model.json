@@ -1,0 +1,84 @@
+{
+ "id": "toon_tree",
+ "name_ar": "شجرة كرتون",
+ "name_en": "Cartoon tree",
+ "kind": "nature",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Stylized Nature MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/stylized-nature-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "glTF/CommonTree_1.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [],
+ "height": 7.022,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "toon_tree.tscn",
+ "verdict": "الألوان والشكل ديالو من أحسن ما لقينا فالكرتون",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/toon_tree_v0.glb",
+   "bytes": 8888720.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 6265,
+   "verts": 9458.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 6990560,
+    "meshes": 263990,
+    "total": 7254550,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "toon_tree.glb",
+   "bytes": 893336.0,
+   "changes": [
+    "نقصنا التصاور من 2048 لـ 1024 ولا أقل",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "tris": 6265,
+   "verts": 9458.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 291302,
+    "total": 3087558,
+    "texture_count": 3,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cartoon",
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "survival"
+ ]
+}

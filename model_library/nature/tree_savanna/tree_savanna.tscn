@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/tree_savanna/tree_savanna.glb" id="1_blrct"]
+[ext_resource type="Material" path="res://model_library/nature/tree_savanna/tree_savanna_leaves2.tres" id="2_xobdu"]
+
+[node name="TreeSavanna" type="Node3D" unique_id=1313993634]
+metadata/model_id = "tree_savanna"
+
+[node name="Model" parent="." unique_id=777316448 instance=ExtResource("1_blrct")]
+
+[node name="Tree" parent="Model" index="0" unique_id=1872115267]
+surface_material_override/2 = ExtResource("2_xobdu")
+
+[editable path="Model"]

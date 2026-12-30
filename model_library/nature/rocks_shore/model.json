@@ -1,0 +1,86 @@
+{
+ "id": "rocks_shore",
+ "name_ar": "حجر ديال الشط",
+ "name_en": "Shore rocks",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/coast_land_rocks_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature",
+ "source_file": "coast_land_rocks_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.382,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "rocks_shore.tscn",
+ "verdict": "كيتحط حدا الما",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/rocks_shore_v0.glb",
+   "bytes": 39685016.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 1291146,
+   "verts": 662707.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 34054196,
+    "total": 36151388,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "rocks_shore.glb",
+   "bytes": 1237236.0,
+   "changes": [
+    "نقصنا المثلثات من 1,291,146 لـ 4,999، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4999,
+   "verts": 2561.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 231396,
+    "total": 1804300,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "beach",
+  "cc0",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

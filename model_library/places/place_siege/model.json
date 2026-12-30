@@ -1,0 +1,129 @@
+{
+ "id": "place_siege",
+ "name_ar": "قلعة محاصرة",
+ "name_en": "Castle under siege",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney، Quaternius",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_siege.tscn",
+ "group": "places",
+ "games": "الحرب، الاستراتيجية، الدفاع",
+ "things": 110,
+ "uses": [],
+ "kits": {
+  "castle": {
+   "bridge_draw": 1,
+   "flag_banner_long": 2,
+   "gate": 1,
+   "rocks_large": 11,
+   "rocks_small": 10,
+   "siege_ballista": 1,
+   "siege_catapult": 1,
+   "siege_catapult_demolished": 1,
+   "siege_ram": 1,
+   "siege_tower": 1,
+   "siege_tower_demolished": 1,
+   "siege_trebuchet": 1,
+   "tower_hexagon_base": 1,
+   "tower_hexagon_mid": 1,
+   "tower_hexagon_roof": 1,
+   "tower_square_base": 4,
+   "tower_square_mid_windows": 4,
+   "tower_square_top_roof": 4,
+   "tree_large": 15,
+   "tree_small": 8,
+   "wall": 25,
+   "wall_doorway": 1
+  },
+  "fantasy_props": {
+   "anvil_log": 1,
+   "barrel": 2,
+   "crate_wooden": 1,
+   "dummy": 2,
+   "stall_empty": 1,
+   "weaponstand": 1,
+   "workbench": 1
+  },
+  "graveyard": {
+   "hay_bale": 1
+  },
+  "survival": {
+   "campfire_pit": 1,
+   "tent_canvas": 3
+  }
+ },
+ "materials": [
+  "toon_grass",
+  "toon_pave",
+  "toon_road"
+ ],
+ "spots": 8,
+ "walk": 3476,
+ "low": -0.595943987369537,
+ "light": "day",
+ "around": "#8fcf66",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ الحرب، الاستراتيجية، الدفاع",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_siege.tscn",
+   "bytes": 68102,
+   "changes": [
+    "ركبناه من 110 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 42356,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 155,
+   "vram": {
+    "textures": 8913096,
+    "meshes": 1140094,
+    "total": 10053190,
+    "texture_count": 15,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "cartoon",
+  "castle",
+  "cc0",
+  "fantasy",
+  "medieval",
+  "past",
+  "places",
+  "playable_map",
+  "rpg",
+  "strategy",
+  "tower_defense"
+ ]
+}

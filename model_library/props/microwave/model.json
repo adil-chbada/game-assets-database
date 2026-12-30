@@ -1,0 +1,94 @@
+{
+ "id": "microwave",
+ "name_ar": "ميكرو أوند",
+ "name_en": "Microwave",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Adam Nekola (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/vintage_microwave",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "vintage_microwave/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.526,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "microwave.tscn",
+ "verdict": "واجد للماب",
+ "group": "kitchen",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/microwave_v0.glb",
+   "bytes": 2788604.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 8120,
+   "verts": 5893.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 143248,
+    "total": 2939504,
+    "texture_count": 4,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "microwave.glb",
+   "bytes": 316512.0,
+   "changes": [
+    "نقصنا المثلثات من 8,120 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1384.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 110822,
+    "total": 897334,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.07,
+  0.53,
+  0.75
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic"
+ ]
+}

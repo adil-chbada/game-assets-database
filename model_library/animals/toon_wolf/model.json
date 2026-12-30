@@ -1,0 +1,186 @@
+{
+ "id": "toon_wolf",
+ "name_ar": "ديب كرتون",
+ "name_en": "Cartoon wolf",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Wolf.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والقلسة وكلشي الباقي صايبناهم حنا (tools/moves.py)",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.848,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "run": {
+   "seconds": 0.417,
+   "loop": true,
+   "speed": 2.275,
+   "measured": 2.303,
+   "slip": 0.007
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.593,
+   "measured": 0.588,
+   "slip": 0.003
+  },
+  "sit": {
+   "seconds": 3.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit_down": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wash": {
+   "seconds": 2.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.958,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "stretch": {
+   "seconds": 2.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "lie": {
+   "seconds": 3.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.2,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_wolf.tscn",
+ "verdict": "مزيان للعدو فالغابة والثلج",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_wolf_v0.glb",
+   "bytes": 139048.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "Walking"
+   ],
+   "tris": 622,
+   "verts": 313.0,
+   "bones": 34,
+   "surfaces": 1,
+   "vram": {
+    "textures": 0,
+    "meshes": 49740,
+    "total": 49740,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_wolf.glb",
+   "bytes": 348428.0,
+   "changes": [
+    "لوناه من جديد، الأصل بلون واحد",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "run",
+    "walk",
+    "sit",
+    "sit_down",
+    "wash",
+    "jump",
+    "eat",
+    "stretch",
+    "lie",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 662,
+   "verts": 357.0,
+   "bones": 20,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 65256,
+    "total": 65552,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_jump",
+  "can_melee",
+  "can_sit",
+  "cartoon",
+  "cc0",
+  "combat",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

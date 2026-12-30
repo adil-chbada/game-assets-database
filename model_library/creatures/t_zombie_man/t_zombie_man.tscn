@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/t_zombie_man/t_zombie_man.glb" id="1_s001u"]
+
+[node name="TZombieMan" type="Node3D" unique_id=1380542118]
+metadata/model_id = "t_zombie_man"
+
+[node name="Model" parent="." unique_id=1793442143 instance=ExtResource("1_s001u")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2128436286]
+autoplay = &"idle"
+
+[editable path="Model"]

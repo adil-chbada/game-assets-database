@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/skeleton_mage/skeleton_mage.glb" id="1_ff8d6"]
+
+[node name="SkeletonMage" type="Node3D" unique_id=356479676]
+metadata/model_id = "skeleton_mage"
+
+[node name="Model" parent="." unique_id=659497236 instance=ExtResource("1_ff8d6")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1949298385]
+autoplay = &"idle"
+
+[editable path="Model"]

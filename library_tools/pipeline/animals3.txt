@@ -1,0 +1,11 @@
+Bird_Chicken_Brown_01 hen
+Bird_Duck_Male_01 duck
+Bird_Goose_White_01 goose
+Bird_Sparrow_01 sparrow
+Bull_Brown_01 bull
+Camel_TwoHump_01 camel_two
+Cow_Brown_01 cow
+Dog_Beagle_01 dog_beagle
+Donkey_Grey_01 donkey
+Pig_Pink_01 pig
+Sheep_White_01 sheep

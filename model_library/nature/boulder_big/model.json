@@ -1,0 +1,86 @@
+{
+ "id": "boulder_big",
+ "name_ar": "صخرة كبيرة صفرا",
+ "name_en": "Large yellow boulder",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Dario Barresi, Jenelle van Heerden (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/namaqualand_boulder_03",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-3",
+ "source_file": "namaqualand_boulder_03/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.468,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "boulder_big.tscn",
+ "verdict": "3 أمتار، مزيانة للصحرا",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/boulder_big_v0.glb",
+   "bytes": 4009628.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 64826,
+   "verts": 33166.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 919660,
+    "total": 3016852,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "boulder_big.glb",
+   "bytes": 805040.0,
+   "changes": [
+    "نقصنا المثلثات من 64,826 لـ 2,600، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1301.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 65708,
+    "total": 1638612,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

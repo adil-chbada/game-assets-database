@@ -1,0 +1,263 @@
+{
+ "id": "boy_orange",
+ "name_ar": "ولد بالتيشورت الليموني",
+ "name_en": "Boy in an orange shirt",
+ "kind": "people",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Children/Male_Child_02/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.425,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 4.633,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.2,
+   "loop": true,
+   "speed": 0.799
+  },
+  "walk_fast": {
+   "seconds": 1.067,
+   "loop": true,
+   "speed": 1.181
+  },
+  "run": {
+   "seconds": 0.733,
+   "loop": true,
+   "speed": 2.275
+  },
+  "sprint": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 4.613
+  },
+  "talk": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "wave": {
+   "seconds": 2.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 5.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "clap": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_start": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 1.267,
+   "loop": false,
+   "speed": 0.0
+  },
+  "roll": {
+   "seconds": 1.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.433,
+   "loop": false,
+   "speed": 0.0
+  },
+  "crouch": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.545
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kneel_work": {
+   "seconds": 5.2,
+   "loop": false,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "seconds": 1.267,
+   "loop": true,
+   "speed": 0.0
+  },
+  "carry": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.758
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.455
+  }
+ },
+ "face_shapes": [],
+ "scene": "boy_orange.tscn",
+ "verdict": "حركات بلا سلاح ولا ضرب",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/boy_orange_v0.glb",
+   "bytes": 5914444.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run"
+   ],
+   "tris": 7310,
+   "verts": 3677.0,
+   "bones": 80,
+   "surfaces": 2,
+   "vram": {
+    "textures": 16777296,
+    "meshes": 258084,
+    "total": 17035380,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "boy_orange.glb",
+   "bytes": 3545784.0,
+   "changes": [
+    "جمعنا المواد فوحدة ولا جوج",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "نقصنا العظام من 80 لـ 55 بسميات Godot",
+    "زدنا 18 حركة، بلا سلاح ولا ضرب"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "roll",
+    "pick_up",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push"
+   ],
+   "tris": 7310,
+   "verts": 3677.0,
+   "bones": 55,
+   "surfaces": 1,
+   "vram": {
+    "textures": 3145784,
+    "meshes": 301404,
+    "total": 3447188,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": true,
+ "hair_level": 0.0105,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_sit",
+  "can_talk",
+  "child",
+  "customizable",
+  "education",
+  "hair_dye",
+  "hero",
+  "mit",
+  "npc",
+  "people",
+  "present",
+  "realistic",
+  "school",
+  "story",
+  "walkable"
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_brick_basecolor.png" id="1_8lnbv"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_brick_normal.png" id="2_oqpam"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_brick_roughness.png" id="3_3shd6"]
+
+[resource]
+resource_name = "MI_Brick"
+albedo_texture = ExtResource("1_8lnbv")
+roughness_texture = ExtResource("3_3shd6")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_oqpam")

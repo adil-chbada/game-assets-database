@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/sea_crab/sea_crab.glb" id="1"]
+
+[node name="SeaCrab" type="Node3D"]
+metadata/model_id = "sea_crab"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

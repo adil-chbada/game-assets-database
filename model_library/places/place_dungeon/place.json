@@ -1,0 +1,50 @@
+{
+ "counts": {},
+ "draws": 90,
+ "id": "place_dungeon",
+ "kits": {
+  "dungeon": {
+   "corridor": 8,
+   "corridor_corner": 1,
+   "corridor_end": 1,
+   "gate": 4,
+   "gate_door_window": 1,
+   "gate_metal_bars": 1,
+   "room_large": 1,
+   "room_small": 2,
+   "room_wide": 1,
+   "template_wall": 9
+  },
+  "fantasy_props": {
+   "barrel": 2,
+   "barrel_apples": 1,
+   "bench": 1,
+   "bookcase_2": 1,
+   "bucket_wooden_1": 1,
+   "cage_small": 1,
+   "candlestick_stand": 2,
+   "candlestick_triple": 1,
+   "cauldron": 1,
+   "chair_1": 2,
+   "chest_wood": 1,
+   "crate_metal": 1,
+   "crate_wooden": 1,
+   "dummy": 2,
+   "key_gold": 1,
+   "scroll_1": 1,
+   "shelf_small_bottles": 1,
+   "table_large": 1,
+   "torch_metal": 8,
+   "vase_4": 1,
+   "vase_rubble_medium": 1,
+   "weaponstand": 1
+  }
+ },
+ "low": -0.0524315908551216,
+ "materials": [],
+ "spots": 10,
+ "things": 62,
+ "tris": 99399,
+ "uses": [],
+ "walk": 1077
+}

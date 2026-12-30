@@ -1,0 +1,93 @@
+{
+ "id": "sofa_leather",
+ "name_ar": "كنبة ديال الجلد",
+ "name_en": "Leather sofa",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kirill Sannikov (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/sofa_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "sofa_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.709,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "sofa_leather.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/sofa_leather_v0.glb",
+   "bytes": 424680.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2728,
+   "verts": 1828.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 45728,
+    "total": 2142920,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "sofa_leather.glb",
+   "bytes": 398968.0,
+   "changes": [
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2728,
+   "verts": 1828.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 61064,
+    "total": 1633968,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.81,
+  0.71,
+  0.82
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

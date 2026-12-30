@@ -1,0 +1,135 @@
+{
+ "id": "monster_dragon",
+ "name_ar": "تنين صغير",
+ "name_en": "Little dragon",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Cute Animated Monsters Pack",
+ "source_page": "https://opengameart.org/content/textured-cute-monster-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "FBX/YellowDragon.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.265,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "fly": {
+   "seconds": 1.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "bite": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "monster_dragon.tscn",
+ "verdict": "خفيف وفيه شخصية",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/monster_dragon_v0.glb",
+   "bytes": 369848.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "bite",
+    "death",
+    "idle",
+    "hit"
+   ],
+   "tris": 1592,
+   "verts": 865.0,
+   "bones": 23,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 72032,
+    "total": 246808,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "monster_dragon.glb",
+   "bytes": 360992.0,
+   "changes": [
+    "حيدنا العظام اللي ما كيديرو والو",
+    "سميات الحركات توحدو"
+   ],
+   "clips": [
+    "idle",
+    "fly",
+    "bite",
+    "death",
+    "hit"
+   ],
+   "tris": 1592,
+   "verts": 865.0,
+   "bones": 17,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 80672,
+    "total": 255448,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "rpg",
+  "tower_defense"
+ ]
+}

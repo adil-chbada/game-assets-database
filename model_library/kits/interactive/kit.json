@@ -1,0 +1,111 @@
+{
+ "folder": "interactive",
+ "materials": 2,
+ "pieces": [
+  {
+   "id": "treasure_chest",
+   "size": [
+    0.9,
+    0.62,
+    0.56
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "lever_switch",
+   "size": [
+    0.34,
+    0.72,
+    0.34
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "floor_button",
+   "size": [
+    0.76,
+    0.18,
+    0.76
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "security_camera",
+   "size": [
+    0.32,
+    0.36,
+    0.44
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "spike_trap",
+   "size": [
+    1.2,
+    0.48,
+    1.2
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "moving_platform",
+   "size": [
+    2.2,
+    0.28,
+    2.2
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "destructible_crate",
+   "size": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "destructible_barrel",
+   "size": [
+    0.66,
+    0.96,
+    0.66
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "tris": 192
+}

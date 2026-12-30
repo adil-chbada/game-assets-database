@@ -1,0 +1,153 @@
+{
+ "id": "place_town",
+ "name_ar": "مدينة كرتونية",
+ "name_en": "Cartoon town",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_town.tscn",
+ "group": "places",
+ "games": "السياقة، المحاكاة، العالم المفتوح",
+ "things": 205,
+ "uses": [],
+ "kits": {
+  "cars": {
+   "ambulance": 1,
+   "delivery": 1,
+   "firetruck": 1,
+   "garbage_truck": 1,
+   "hatchback_sports": 1,
+   "police": 1,
+   "sedan": 1,
+   "suv": 1,
+   "taxi": 1,
+   "truck": 1,
+   "van": 1
+  },
+  "city_commercial": {
+   "building_a": 1,
+   "building_c": 1,
+   "building_f": 1,
+   "building_i": 1,
+   "building_j": 1,
+   "building_l": 1,
+   "building_n": 1,
+   "building_skyscraper_a": 1
+  },
+  "city_roads": {
+   "construction_barrier": 1,
+   "construction_cone": 2,
+   "dumpster": 1,
+   "light_square": 14,
+   "road_bend": 4,
+   "road_crossing": 9,
+   "road_crossroad_path": 2,
+   "road_intersection_path": 6,
+   "road_sign_stop": 1,
+   "road_sign_street": 1,
+   "road_straight": 34,
+   "traffic_light": 2
+  },
+  "city_suburban": {
+   "building_type_a": 1,
+   "building_type_e": 1,
+   "building_type_h": 2,
+   "building_type_k": 1,
+   "building_type_o": 1,
+   "path_long": 2,
+   "tree_large": 2,
+   "tree_small": 2
+  },
+  "coaster": {
+   "bench": 4
+  },
+  "fantasy_town": {
+   "fountain_round": 1
+  },
+  "nature": {
+   "flower_purplea": 5,
+   "flower_redb": 1,
+   "flower_yellowb": 10,
+   "grass_large": 2,
+   "plant_bush": 8,
+   "tree_default": 11,
+   "tree_detailed": 15,
+   "tree_fat": 16,
+   "tree_oak": 13,
+   "tree_pinerounda": 11
+  }
+ },
+ "materials": [
+  "toon_grass",
+  "toon_pave"
+ ],
+ "spots": 10,
+ "walk": 6004,
+ "low": -0.340000003576279,
+ "light": "day",
+ "around": "#8fcf66",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ السياقة، المحاكاة، العالم المفتوح",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_town.tscn",
+   "bytes": 113868,
+   "changes": [
+    "ركبناه من 205 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 78769,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 262,
+   "vram": {
+    "textures": 1048656,
+    "meshes": 3122296,
+    "total": 4170952,
+    "texture_count": 6,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "driving",
+  "management",
+  "open_world",
+  "places",
+  "playable_map",
+  "present",
+  "racing",
+  "urban"
+ ]
+}

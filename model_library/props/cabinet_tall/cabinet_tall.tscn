@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/cabinet_tall/cabinet_tall.glb" id="1_7ih4q"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_2peoc"]
+points = PackedVector3Array(-0.5062308, 0.04861892, -0.5538, 0.459145, 0.04861892, -0.5538, 0.45924786, 2.5202444, -0.5538781, -0.5331857, 2.5889857, -0.16663532, -0.48587725, 0.10072399, 0.090399995, -0.5062576, 2.5200496, -0.5538204, 0.43879148, 0.10072399, 0.090399995, 0.48609996, 2.5889857, -0.16663532, -0.5331857, 1.2030764, 0.11878064, -0.08460422, 0.020481467, 0.15957603, 0.48609996, 1.2030764, 0.11878064, -0.16611914, 0.5098663, 0.20037138, -0.24773383, 0.4689991, 0.20037138, -0.16611914, 0.4689991, 0.20037138, -0.24773383, 0.5098663, 0.20037138)
+
+[node name="CabinetTall" type="Node3D" unique_id=562318455]
+metadata/model_id = "cabinet_tall"
+
+[node name="Model" parent="." unique_id=1516884907 instance=ExtResource("1_7ih4q")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=996883991]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=220516732]
+shape = SubResource("ConvexPolygonShape3D_2peoc")
+
+[editable path="Model"]

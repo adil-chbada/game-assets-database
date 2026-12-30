@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/old_blades/old_blades.glb" id="1_wtwn3"]
+[ext_resource type="Material" path="res://model_library/nature/old_blades/old_blades_leaves0.tres" id="2_ih2pi"]
+
+[node name="OldBlades" type="Node3D" unique_id=597324946]
+metadata/model_id = "old_blades"
+
+[node name="Model" parent="." unique_id=624060847 instance=ExtResource("1_wtwn3")]
+
+[node name="old_blades" parent="Model" index="0" unique_id=1843884931]
+surface_material_override/0 = ExtResource("2_ih2pi")
+
+[editable path="Model"]

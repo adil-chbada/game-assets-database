@@ -1,0 +1,98 @@
+{
+ "author": "PierreB3D (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "market",
+ "hair": false,
+ "height": 0.264,
+ "id": "crate_bread",
+ "kind": "props",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "moves_from": [],
+ "name_ar": "صندوق بلاستيك صغير",
+ "name_en": "Small plastic crate",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "crate_bread.tscn",
+ "size": [
+  0.3,
+  0.26,
+  0.41
+ ],
+ "source": "Poly Haven",
+ "source_file": "plastic_crate_01/1k/",
+ "source_page": "https://polyhaven.com/a/plastic_crate_01",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "food",
+  "fps",
+  "management",
+  "market",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 3249124.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/crate_bread_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 1.0,
+   "tris": 18320.0,
+   "v": 0.0,
+   "verts": 21250.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 485968.0,
+    "texture_count": 3.0,
+    "textures": 2097192.0,
+    "total": 2583160.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 738900.0,
+   "changes": [
+    "نقصنا المثلثات من 18,320 لـ 7,000، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "crate_bread.glb",
+   "label": "ديالنا",
+   "surfaces": 1.0,
+   "tris": 7000.0,
+   "v": 1.0,
+   "verts": 2974.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 517076.0,
+    "texture_count": 3.0,
+    "textures": 393256.0,
+    "total": 910332.0
+   }
+  }
+ ]
+}

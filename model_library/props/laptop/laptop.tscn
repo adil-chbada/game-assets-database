@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/laptop/laptop.glb" id="1_70kpr"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ntfh3"]
+points = PackedVector3Array(-0.3221718, 0.004690159, -0.2086453, 0.32836586, 0.5434166, -0.1546754, 0.32836586, 0.06819476, 0.27925792, -0.3328659, 0.06819476, 0.27925792, -0.32250988, 0.5434166, -0.1546754, 0.31800672, 0.0044127787, -0.2088965, -0.31314462, 0.0038405114, 0.23185696, -0.31958842, 0.51256233, -0.19678317, 0.30864322, 0.0038416893, 0.23185606, 0.3149533, 0.5124589, -0.19668607, -0.3328659, 0.078539655, -0.21666586, 0.30680224, 0.015398396, 0.2705804, -0.3238035, 0.53591186, -0.18975626, -0.31066716, 0.015920863, 0.27008867, 0.31989115, 0.5363985, -0.19016024, -0.32304013, 0.014008516, 0.26185608, 0.31843397, 0.014093077, 0.26177981)
+
+[node name="Laptop" type="Node3D" unique_id=895557226]
+metadata/model_id = "laptop"
+
+[node name="Model" parent="." unique_id=1890275572 instance=ExtResource("1_70kpr")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=787525598]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1990533880]
+shape = SubResource("ConvexPolygonShape3D_ntfh3")
+
+[editable path="Model"]

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_dress/woman_dress_hairmask.png" id="1_py7dn"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_dress/woman_dress.glb" id="2_7ktkx"]
+[ext_resource type="Material" path="res://model_library/people/woman_dress/woman_dress_hair.tres" id="3_mjcvo"]
+
+[node name="WomanDress" type="Node3D" unique_id=642546592]
+metadata/model_id = "woman_dress"
+metadata/hair_mask = ExtResource("1_py7dn")
+metadata/hair_level = 0.0115
+
+[node name="Model" parent="." unique_id=1414199360 instance=ExtResource("2_7ktkx")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1414199360, 1626022675) index="0" unique_id=438423497]
+surface_material_override/1 = ExtResource("3_mjcvo")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=808817822]
+autoplay = &"idle"
+
+[editable path="Model"]

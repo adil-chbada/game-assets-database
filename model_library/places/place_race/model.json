@@ -1,0 +1,122 @@
+{
+ "id": "place_race",
+ "name_ar": "حلبة السباق",
+ "name_en": "Race track",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_race.tscn",
+ "group": "places",
+ "games": "السباق",
+ "things": 171,
+ "uses": [],
+ "kits": {
+  "cars": {
+   "kart_oobi": 1,
+   "kart_oopi": 1,
+   "race": 1,
+   "race_future": 1
+  },
+  "nature": {
+   "plant_bush": 4,
+   "plant_bushlarge": 11,
+   "rock_largea": 7,
+   "rock_smalla": 8,
+   "tree_cone": 11,
+   "tree_default": 13,
+   "tree_detailed": 12,
+   "tree_fat": 15,
+   "tree_oak": 14,
+   "tree_pinerounda": 5
+  },
+  "racing": {
+   "barrierwall": 14,
+   "billboard": 3,
+   "flagcheckers": 3,
+   "flaggreen": 3,
+   "flagred": 4,
+   "grandstand": 3,
+   "grandstandcovered": 2,
+   "lightcolored": 6,
+   "overheadroundcolored": 1,
+   "pitsgarage": 3,
+   "radarequipment": 1,
+   "roadbump": 1,
+   "roadcornerlarge": 6,
+   "roadstart": 1,
+   "roadstartpositions": 1,
+   "roadstraight": 2,
+   "roadstraightlong": 11,
+   "tent": 1,
+   "tentclosed": 1
+  }
+ },
+ "materials": [
+  "toon_grass"
+ ],
+ "spots": 13,
+ "walk": 5179,
+ "low": -0.350000023841858,
+ "light": "day",
+ "around": "#8fcf66",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ السباق",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_race.tscn",
+   "bytes": 95921,
+   "changes": [
+    "ركبناه من 171 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 30558,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 201,
+   "vram": {
+    "textures": 207576,
+    "meshes": 709100,
+    "total": 916676,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "tags": [
+  "arena",
+  "cartoon",
+  "cc0",
+  "driving",
+  "places",
+  "playable_map",
+  "present",
+  "racing"
+ ]
+}

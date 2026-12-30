@@ -1,0 +1,98 @@
+{
+ "author": "James Ray Cock, Nicolò Zubbini, Rico Cilliers (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "past",
+ "face_shapes": [],
+ "flies": false,
+ "group": "vehicles",
+ "hair": false,
+ "height": 24.658,
+ "id": "ship_medium",
+ "kind": "vehicles",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-vehicles-and-transport",
+ "moves_from": [],
+ "name_ar": "باخرة قديمة",
+ "name_en": "Old ship",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "ship_medium.tscn",
+ "size": [
+  24.07,
+  24.66,
+  6.81
+ ],
+ "source": "Poly Haven",
+ "source_file": "dutch_ship_medium/1k/",
+ "source_page": "https://polyhaven.com/a/dutch_ship_medium",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "medieval",
+  "ocean",
+  "past",
+  "pirate",
+  "realistic",
+  "ship",
+  "vehicle",
+  "vehicles"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 9756296.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/ship_medium_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 69162.0,
+   "v": 0.0,
+   "verts": 64544.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 2223272.0,
+    "texture_count": 9.0,
+    "textures": 6291576.0,
+    "total": 8514848.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 3530096.0,
+   "changes": [
+    "نقصنا المثلثات من 69,162 لـ 36,399، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب",
+    "نقصنا حجم 6 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "ship_medium.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 36399.0,
+   "v": 1.0,
+   "verts": 24190.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 1753954.0,
+    "texture_count": 9.0,
+    "textures": 1179678.0,
+    "total": 2933632.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "author": "Quaternius",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "downloaded": "2026-12-27",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "hair": false,
+ "height": 9.088,
+ "id": "toon_twisted",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "moves_from": [],
+ "name_ar": "شجرة حمرا ملوية",
+ "name_en": "Twisted red tree",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "toon_twisted.tscn",
+ "source": "Stylized Nature MegaKit (standard)",
+ "source_file": "glTF/TwistedTree_1.gltf",
+ "source_page": "https://opengameart.org/content/stylized-nature-megakit",
+ "style": "cartoon",
+ "tags": [
+  "cartoon",
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "survival"
+ ],
+ "verdict": "الألوان والشكل ديالو من أحسن ما لقينا فالكرتون",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 11172432.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-27",
+   "file": "original/toon_twisted_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 2.0,
+   "tris": 9564.0,
+   "v": 0.0,
+   "verts": 14064.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 554824.0,
+    "texture_count": 3.0,
+    "textures": 6990560.0,
+    "total": 7545384.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1132016.0,
+   "changes": [
+    "نقصنا التصاور من 2048 لـ 1024 ولا أقل",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "date": "2026-12-27",
+   "file": "toon_twisted.glb",
+   "label": "ديالنا",
+   "surfaces": 2.0,
+   "tris": 9564.0,
+   "v": 1.0,
+   "verts": 14064.0,
+   "vram": {
+    "lods": 7.0,
+    "meshes": 655494.0,
+    "texture_count": 3.0,
+    "textures": 2796256.0,
+    "total": 3451750.0
+   }
+  }
+ ]
+}

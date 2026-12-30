@@ -1,0 +1,98 @@
+# أكشن والزومبي (كاميرا من الفوق ولا من اللور)
+بطل واقعي كيحارب|6|m('people','realistic',clip='pistol_shoot')
+زومبيات واقعيين|6|m('creatures','realistic')
+زومبيات كرتون|2|m('creatures','cartoon','undead')
+سلاحات|10|kit('guns')+m('props','realistic',pat='pistol|rifle|magazine|grenade|axe|machete|crowbar|bat$|katana|sledge')
+زنقة ودار باش تلعب فيهم|4|[i for i in L if i in('place_street','place_house','place_workshop','place_metro','place_souk')]
+مؤثرات: نار، دخان، انفجار|6|piece('effects','fire|smoke|explosion|sparks|blood|muzzle')
+# إطلاق النار من عين اللاعب
+سلاحات بالتفاصيل|6|piece('guns','.')
+يدين كيشدو السلاح|1|m(pat='fps_arms|hands_')
+عسكر وبوليس|4|m('people',pat='soldier|police|guard')
+قاعدة ومتاريس|5|m('props',pat='barrier|crate|sandbag|fence')
+# بقاء (survival)
+غابة، صحرا، ثلج، شاطئ|4|[i for i in L if i in('place_forest','place_canyon','place_beach','place_snowpass')]
+حيوانات للصيد وللخطر|6|m('animals',pat='wolf|deer|fox|pig|bull|goat|shark|hen')
+أدوات وتخييم|20|piece('survival','.')
+ماكلة|10|m('props',pat='apple|banana|bread|onion|potato|lemon|lime|pear|avocado|pomegranate')+piece('food','.')[:10]
+# رعب
+وحوش واقعيين: ضخم، طويل، محروق، عفريت|4|kit('stalker','brute','burnt','demon')
+دار، مترو، مقبرة|3|[i for i in L if i in('place_house','place_metro','place_graveyard')]
+وحوش كيخوفو|6|m('creatures',pat='skeleton|zombie|ghost|bat|demon|cyclops|eyes')
+ضو وحوايج ديال الليل|4|m('props',pat='flashlight|lamp|lantern|candle|light')
+# مغامرة وسيوف (RPG)
+كاسكات، تيجان، سلهام وعمايم كيتلبسو|1|kit('wear')
+أبطال: فارس، ساحر، رامي|8|m('people','cartoon',pat='knight|mage|ranger|wizard|witch|viking|elf|rpg_|barbarian')
+أعداء صغار|6|m('creatures','cartoon')
+عدو كبير (boss)|2|m('creatures',group='boss')
+قلعة، مغارة، ضيعة قديمة|4|kit('castle','dungeon','village','cave','fantasy_town')
+كنوز، كتوبة، دوا|20|piece('rpg_items','.')
+سحر وشفا (مؤثرات)|3|piece('effects','magic|heal|portal|shield')
+# بلاتفورم
+قطع ديال القفز|40|piece('platformer','.')
+مكان واجد|1|[i for i in L if i=='place_platformer']
+بطل كرتون|10|m('people','cartoon',clip='jump_start')
+حوايج كيتجمعو|4|piece('platformer','coin|jewel|heart|star|key')
+# سياقة وسباق
+طوموبيلات كرتون|15|piece('cars','.')
+طوموبيلات واقعيين|4|m('vehicles','realistic',pat='car|van|truck|taxi|bus')
+سيركوي|20|piece('racing','.')
+طريق وحلبة واجدين|2|[i for i in L if i in('place_race','place_country')]
+دخان ديال الروايد|1|piece('effects','dust|tyre')
+# عالم مفتوح ومدينة
+عمارات|20|piece('city_commercial','.')+piece('city_suburban','.')+m('buildings')
+طرقان|15|piece('city_roads','.')
+ناس ديال الزنقة|20|m('people','realistic')
+ناس كرتون ديال الزنقة|10|m('people','cartoon','town')+m('people','cartoon','work')
+حافلات وقطارات|5|kit('transport','trains')+piece('transport','.')
+# استراتيجية وبناء
+قطع سداسية|40|piece('hexagon','.')
+معمل وسيور|30|piece('factory','.')
+جيش|3|m('people',group='army')
+# الدفاع بالأبراج
+أبراج|10|piece('tower_defense','tower|weapon')
+مدافع|4|piece('turrets','.')
+أعداء خفاف|4|m('creatures','cartoon',clip='walk')
+مكان واجد|1|[i for i in L if i=='place_defence']
+# الضيعة والمحاكاة
+حيوانات ديال الضيعة|8|m('animals',pat='cow|sheep|goat|hen|rooster|duck|goose|horse|donkey|pig|llama')
+غلة وخضرة|15|piece('crops','.')
+ضيعة واجدة|1|[i for i in L if i=='place_farm']
+# الإدارة: محل، مطعم، قهوة
+محل ومطعم|3|kit('shop','food','interior')
+خدامة|3|m('people',pat='chef|cook|waiter|seller')
+ماكلة وماعن|40|piece('food','.')
+# قتال
+لاعبين ديال القتال|4|m('people',group='martial')
+حركات: ضربة، ركلة، دفاع|10|m('people',clip='punch')
+ركلة|4|m('people',clip='kick')
+حلبة|1|[i for i in L if i in('place_ring','place_arena')]
+# رياضة
+كرات|4|piece('sports','ball')
+مرمى وسلة وشبكة|3|piece('sports','goal|hoop|net')
+ملعب واجد|1|[i for i in L if i=='place_pitch']
+لاعب بلباس الرياضة|2|m('people',pat='player|sport|tracksuit')
+مينيگولف وسكيت|2|kit('minigolf','skate')
+# طاولة: شطرنج، ضامة، ورق، زهر
+شطرنج|12|piece('board_games','chess')
+نرد وضامة ودومينو|4|piece('board_games','dice|checker|domino|card')
+# الفضاء
+مراكب ديال الفضاء|8|piece('spaceships','.')
+محطة من الداخل ومن برا|2|kit('space','space_station','scifi')
+فضائيين وروبوات|6|m('machines')+m('creatures',pat='alien')
+# البحر والقراصنة
+مراكب|6|piece('boats','.')
+قراصنة|2|m('people',group='pirates')
+حوت|6|m('animals',group='water')
+قاع البحر: مرجان وعشب|8|piece('sea_floor','.')
+مكان فقاع البحر|1|[i for i in L if i=='place_seabed']
+# قصة وتعلم
+أماكن ديال الأنمي: زنقة، مدرسة، قسم|3|m('places','anime')
+قسم، دار، سوق|3|[i for i in L if i in('place_classroom','place_house','place_souk')]
+دراري وكبار فالسن|4|m('people','realistic',pat='boy|girl|old|elder|grand|kid|teen')
+أنمي|5|m('people','anime')
+كيهضرو وكيجلسو|20|m('people',clip='talk')
+# ألعاب صغيرة للتلفون
+حيوانات مربعين خفاف|10|m('animals',group='cube')
+ناس صغار خفاف بزاف|8|m('people',group='mini')
+گولي ومدينة ملاهي|2|kit('marble','coaster','arcade')

@@ -1,0 +1,431 @@
+{
+ "id": "skeleton_warrior",
+ "name_ar": "هيكل عظمي محارب",
+ "name_en": "Skeleton warrior",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Kay Lousberg",
+ "source": "KayKit : Skeletons Character Pack 1.0",
+ "source_page": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+ "mirror": "",
+ "source_file": "Characters/gltf/Skeleton_Warrior.glb",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "KayKit by Kay Lousberg, www.kaylousberg.com (not required)",
+ "moves_from": [
+  "KayKit, CC0"
+ ],
+ "height": 1.854,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.083,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.083,
+   "loop": true,
+   "speed": 0.465,
+   "measured": 0.465,
+   "slip": 0.506
+  },
+  "walk_fast": {
+   "seconds": 1.583,
+   "loop": true,
+   "speed": 0.41,
+   "measured": -0.401,
+   "slip": 0.254
+  },
+  "walk_back": {
+   "seconds": 1.083,
+   "loop": true,
+   "speed": -0.362,
+   "measured": -0.362,
+   "slip": 0.61
+  },
+  "run": {
+   "seconds": 0.792,
+   "loop": true,
+   "speed": 3.433,
+   "measured": 3.433,
+   "slip": 0.227
+  },
+  "jump_start": {
+   "seconds": 0.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 1.083,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 0.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack_chop": {
+   "seconds": 1.083,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack_spin": {
+   "seconds": 2.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 1.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kick": {
+   "seconds": 0.917,
+   "loop": false,
+   "speed": 0.0
+  },
+  "block": {
+   "seconds": 1.083,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cast": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cast_shoot": {
+   "seconds": 0.917,
+   "loop": false,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.375,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "interact": {
+   "seconds": 1.292,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 1.292,
+   "loop": false,
+   "speed": 0.0
+  },
+  "use_item": {
+   "seconds": 1.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 3.583,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit_floor": {
+   "seconds": 4.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "dodge": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "spawn": {
+   "seconds": 3.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "taunt": {
+   "seconds": 1.042,
+   "loop": false,
+   "speed": 0.0
+  },
+  "idle_alert": {
+   "seconds": 4.25,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "skeleton_warrior.tscn",
+ "verdict": "العينين كيضويو، زوين للعدو",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/skeleton_warrior_v0.glb",
+   "bytes": 3846824.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack_chop",
+    "1H_Melee_Attack_Jump_Chop",
+    "attack",
+    "1H_Melee_Attack_Slice_Horizontal",
+    "1H_Melee_Attack_Stab",
+    "1H_Ranged_Aiming",
+    "1H_Ranged_Reload",
+    "1H_Ranged_Shoot",
+    "1H_Ranged_Shooting",
+    "2H_Melee_Attack_Chop",
+    "2H_Melee_Attack_Slice",
+    "attack_spin",
+    "2H_Melee_Attack_Spinning",
+    "2H_Melee_Attack_Stab",
+    "2H_Melee_Idle",
+    "2H_Ranged_Aiming",
+    "2H_Ranged_Reload",
+    "2H_Ranged_Shoot",
+    "2H_Ranged_Shooting",
+    "Block",
+    "Block_Attack",
+    "Block_Hit",
+    "block",
+    "cheer",
+    "death",
+    "Death_B",
+    "Death_C_Skeletons",
+    "Death_C_Skeletons_Resurrect",
+    "Dodge_Backward",
+    "dodge",
+    "Dodge_Left",
+    "Dodge_Right",
+    "Dualwield_Melee_Attack_Chop",
+    "Dualwield_Melee_Attack_Slice",
+    "Dualwield_Melee_Attack_Stab",
+    "hit",
+    "Hit_B",
+    "idle",
+    "Idle_B",
+    "idle_alert",
+    "interact",
+    "Jump_Full_Long",
+    "Jump_Full_Short",
+    "jump_air",
+    "jump_land",
+    "jump_start",
+    "Lie_Down",
+    "Lie_Idle",
+    "Lie_StandUp",
+    "pick_up",
+    "run",
+    "Running_B",
+    "Running_C",
+    "Running_Strafe_Left",
+    "Running_Strafe_Right",
+    "Sit_Chair_Down",
+    "sit",
+    "Sit_Chair_StandUp",
+    "Sit_Floor_Down",
+    "sit_floor",
+    "Sit_Floor_StandUp",
+    "Skeletons_Awaken_Floor",
+    "Skeletons_Awaken_Floor_Long",
+    "Skeletons_Awaken_Standing",
+    "Spawn_Air",
+    "Spawn_Ground",
+    "spawn",
+    "Spellcast_Long",
+    "Spellcast_Raise",
+    "cast_shoot",
+    "Spellcast_Summon",
+    "cast",
+    "taunt",
+    "Taunt_Longer",
+    "throw",
+    "Unarmed_Idle",
+    "kick",
+    "punch",
+    "Unarmed_Melee_Attack_Punch_B",
+    "use_item",
+    "walk",
+    "Walking_B",
+    "walk_back",
+    "walk_fast",
+    "Walking_D_Skeletons"
+   ],
+   "tris": 5934,
+   "verts": 6117.0,
+   "bones": 41,
+   "surfaces": 10,
+   "vram": {
+    "textures": 699064,
+    "meshes": 348928,
+    "total": 1047992,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/skeleton_warrior_v1.glb",
+   "bytes": 1059296.0,
+   "changes": [
+    "حيدنا السلاحات الزايدين وخلينا غير اللي فيديه",
+    "6 د القطع ديال الجسم ولاو وحدة",
+    "41 عظم ولاو 23",
+    "خلينا 25 حركة من 76 بسميات موحدة",
+    "السلاح والقبعة والكاب قطع بوحدهم: تقدر تحيدهم",
+    "نقصنا التصويرة من 1024 لـ 512"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "walk_fast",
+    "walk_back",
+    "run",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "attack",
+    "attack_chop",
+    "attack_spin",
+    "punch",
+    "kick",
+    "block",
+    "cast",
+    "cast_shoot",
+    "throw",
+    "hit",
+    "death",
+    "cheer",
+    "interact",
+    "pick_up",
+    "use_item",
+    "sit",
+    "sit_floor",
+    "dodge",
+    "spawn",
+    "taunt",
+    "idle_alert"
+   ],
+   "tris": 5934.0,
+   "verts": 6117.0,
+   "bones": 21.0,
+   "surfaces": 3.0,
+   "vram": {
+    "textures": 174776.0,
+    "meshes": 373076.0,
+    "total": 547852.0,
+    "texture_count": 1.0,
+    "lods": 3.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "skeleton_warrior.glb",
+   "bytes": 1062692.0,
+   "changes": [
+    "الرجلين كانو كيدخلو فالأرض فالمشية والرمية: طلعناهم"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "walk_fast",
+    "walk_back",
+    "run",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "attack",
+    "attack_chop",
+    "attack_spin",
+    "punch",
+    "kick",
+    "block",
+    "cast",
+    "cast_shoot",
+    "throw",
+    "hit",
+    "death",
+    "cheer",
+    "interact",
+    "pick_up",
+    "use_item",
+    "sit",
+    "sit_floor",
+    "dodge",
+    "spawn",
+    "taunt",
+    "idle_alert"
+   ],
+   "tris": 5934,
+   "verts": 6117.0,
+   "bones": 21,
+   "surfaces": 3,
+   "vram": {
+    "textures": 174776,
+    "meshes": 373076,
+    "total": 547852,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_sit",
+  "can_talk",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "horror",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "rpg",
+  "survival",
+  "tower_defense",
+  "undead",
+  "walkable",
+  "zombie"
+ ]
+}

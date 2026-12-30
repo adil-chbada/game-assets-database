@@ -1,0 +1,86 @@
+{
+ "id": "glow_mushroom",
+ "name_ar": "فكيع كبير كيضوي",
+ "name_en": "Giant glowing mushroom",
+ "kind": "nature",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "changed_from_ours",
+ "author": "Quaternius",
+ "source": "Stylized Nature MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/stylized-nature-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "glTF/Mushroom_Common.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [],
+ "height": 1.427,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "glow_mushroom.tscn",
+ "verdict": "كبرناه 3 مرات",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "../toon_mushroom/original/toon_mushroom_v0.glb",
+   "bytes": 1233064.0,
+   "changes": [
+    "هي نفس الأصلية ديال فكيع كرتون"
+   ],
+   "clips": [],
+   "tris": 880,
+   "verts": 555.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 699064,
+    "meshes": 14160,
+    "total": 713224,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "glow_mushroom.glb",
+   "bytes": 110792.0,
+   "changes": [
+    "خدينا فكيع كرتون وبدلنا ليها الألوان لهاد الكوكب"
+   ],
+   "clips": [],
+   "tris": 880,
+   "verts": 555.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 18780,
+    "total": 193556,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cartoon",
+  "cc0",
+  "future",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "scifi",
+  "space",
+  "survival"
+ ]
+}

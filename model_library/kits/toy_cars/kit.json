@@ -1,0 +1,1397 @@
+{
+	"folder": "toy-car-kit",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate_finish",
+			"low": 0.0,
+			"size": [
+				6.2,
+				4.65,
+				1.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate",
+			"low": 0.0,
+			"size": [
+				6.2,
+				4.65,
+				1.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "item_banana",
+			"low": 0.0,
+			"size": [
+				1.27,
+				0.98,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "item_box",
+			"low": 0.0,
+			"size": [
+				1.78,
+				1.78,
+				1.78
+			]
+		},
+		{
+			"at": [
+				-0.53,
+				0.2
+			],
+			"id": "item_coin_bronze",
+			"low": 0.0,
+			"size": [
+				1.06,
+				1.06,
+				0.4
+			]
+		},
+		{
+			"at": [
+				-0.53,
+				0.2
+			],
+			"id": "item_coin_gold",
+			"low": 0.0,
+			"size": [
+				1.06,
+				1.06,
+				0.4
+			]
+		},
+		{
+			"at": [
+				-0.53,
+				0.2
+			],
+			"id": "item_coin_silver",
+			"low": 0.0,
+			"size": [
+				1.06,
+				1.06,
+				0.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "smoke",
+			"low": -0.66,
+			"size": [
+				1.45,
+				1.32,
+				1.45
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports_clamp",
+			"low": -0.4,
+			"size": [
+				4.8,
+				1.4,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports_diagonal",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports_wide_clamp",
+			"low": -0.4,
+			"size": [
+				8.8,
+				1.4,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports_wide_diagonal",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports_wide",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "supports",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.4
+			],
+			"id": "track_narrow_cap_back",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.4
+			],
+			"id": "track_narrow_cap_front",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				-7.4,
+				8.6
+			],
+			"id": "track_narrow_corner_large_ramp",
+			"low": -4.0,
+			"size": [
+				18.8,
+				5.2,
+				18.8
+			]
+		},
+		{
+			"at": [
+				-7.4,
+				8.6
+			],
+			"id": "track_narrow_corner_large",
+			"low": -4.0,
+			"size": [
+				18.8,
+				1.2,
+				18.8
+			]
+		},
+		{
+			"at": [
+				-3.4,
+				4.6
+			],
+			"id": "track_narrow_corner_small_ramp",
+			"low": -4.0,
+			"size": [
+				10.8,
+				5.2,
+				10.8
+			]
+		},
+		{
+			"at": [
+				-3.4,
+				4.6
+			],
+			"id": "track_narrow_corner_small",
+			"low": -4.0,
+			"size": [
+				10.8,
+				1.2,
+				10.8
+			]
+		},
+		{
+			"at": [
+				-4.0,
+				8.0
+			],
+			"id": "track_narrow_curve",
+			"low": -4.0,
+			"size": [
+				12.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.6
+			],
+			"id": "track_narrow_straight_bend_large",
+			"low": -4.0,
+			"size": [
+				4.0,
+				16.8,
+				16.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "track_narrow_straight_bend",
+			"low": -4.0,
+			"size": [
+				4.0,
+				8.8,
+				8.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_narrow_straight_bump_down",
+			"low": -5.99,
+			"size": [
+				4.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_narrow_straight_bump_up",
+			"low": -4.0,
+			"size": [
+				4.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.88
+			],
+			"id": "track_narrow_straight_hill_beginning",
+			"low": -4.0,
+			"size": [
+				4.0,
+				4.85,
+				17.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_narrow_straight_hill_complete_half",
+			"low": -4.0,
+			"size": [
+				4.0,
+				3.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_narrow_straight_hill_complete",
+			"low": -4.0,
+			"size": [
+				4.0,
+				5.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.98
+			],
+			"id": "track_narrow_straight_hill_end",
+			"low": -4.57,
+			"size": [
+				4.0,
+				5.77,
+				17.65
+			]
+		},
+		{
+			"at": [
+				0.16,
+				8.0
+			],
+			"id": "track_narrow_straight_skew_left_side",
+			"low": -6.0,
+			"size": [
+				4.33,
+				4.33,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.17,
+				8.0
+			],
+			"id": "track_narrow_straight_skew_left",
+			"low": -5.41,
+			"size": [
+				4.33,
+				3.68,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.16,
+				8.0
+			],
+			"id": "track_narrow_straight_skew_right_side",
+			"low": -6.0,
+			"size": [
+				4.33,
+				4.33,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.17,
+				8.0
+			],
+			"id": "track_narrow_straight_skew_right",
+			"low": -5.41,
+			"size": [
+				4.33,
+				3.68,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_narrow_straight",
+			"low": -4.0,
+			"size": [
+				4.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_narrow",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.4
+			],
+			"id": "track_striped_narrow_cap_back",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.4
+			],
+			"id": "track_striped_narrow_cap_front",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				-7.4,
+				8.6
+			],
+			"id": "track_striped_narrow_corner_large_ramp",
+			"low": -4.0,
+			"size": [
+				18.8,
+				5.2,
+				18.8
+			]
+		},
+		{
+			"at": [
+				-7.4,
+				8.6
+			],
+			"id": "track_striped_narrow_corner_large",
+			"low": -4.0,
+			"size": [
+				18.8,
+				1.2,
+				18.8
+			]
+		},
+		{
+			"at": [
+				-3.4,
+				4.6
+			],
+			"id": "track_striped_narrow_corner_small_ramp",
+			"low": -4.0,
+			"size": [
+				10.8,
+				5.2,
+				10.8
+			]
+		},
+		{
+			"at": [
+				-3.4,
+				4.6
+			],
+			"id": "track_striped_narrow_corner_small",
+			"low": -4.0,
+			"size": [
+				10.8,
+				1.2,
+				10.8
+			]
+		},
+		{
+			"at": [
+				-4.0,
+				8.0
+			],
+			"id": "track_striped_narrow_curve",
+			"low": -4.0,
+			"size": [
+				12.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.6
+			],
+			"id": "track_striped_narrow_straight_bend_large",
+			"low": -4.0,
+			"size": [
+				4.0,
+				16.8,
+				16.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "track_striped_narrow_straight_bend",
+			"low": -4.0,
+			"size": [
+				4.0,
+				8.8,
+				8.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_bump_down",
+			"low": -5.99,
+			"size": [
+				4.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_bump_up",
+			"low": -4.0,
+			"size": [
+				4.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.88
+			],
+			"id": "track_striped_narrow_straight_hill_beginning",
+			"low": -4.0,
+			"size": [
+				4.0,
+				4.85,
+				17.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_hill_complete_half",
+			"low": -4.0,
+			"size": [
+				4.0,
+				3.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_hill_complete",
+			"low": -4.0,
+			"size": [
+				4.0,
+				5.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.98
+			],
+			"id": "track_striped_narrow_straight_hill_end",
+			"low": -4.57,
+			"size": [
+				4.0,
+				5.77,
+				17.65
+			]
+		},
+		{
+			"at": [
+				0.16,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_skew_left_side",
+			"low": -6.0,
+			"size": [
+				4.33,
+				4.33,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.17,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_skew_left",
+			"low": -5.41,
+			"size": [
+				4.33,
+				3.68,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.16,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_skew_right_side",
+			"low": -6.0,
+			"size": [
+				4.33,
+				4.33,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.17,
+				8.0
+			],
+			"id": "track_striped_narrow_straight_skew_right",
+			"low": -5.41,
+			"size": [
+				4.33,
+				3.68,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_narrow_straight",
+			"low": -4.0,
+			"size": [
+				4.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_striped_narrow",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.2,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.4
+			],
+			"id": "track_striped_wide_cap_back",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.4
+			],
+			"id": "track_striped_wide_cap_front",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				-6.4,
+				9.6
+			],
+			"id": "track_striped_wide_corner_large_ramp",
+			"low": -4.0,
+			"size": [
+				20.8,
+				5.21,
+				20.8
+			]
+		},
+		{
+			"at": [
+				-6.4,
+				9.6
+			],
+			"id": "track_striped_wide_corner_large",
+			"low": -4.0,
+			"size": [
+				20.8,
+				1.2,
+				20.8
+			]
+		},
+		{
+			"at": [
+				-2.4,
+				5.6
+			],
+			"id": "track_striped_wide_corner_small_ramp",
+			"low": -4.0,
+			"size": [
+				12.8,
+				5.2,
+				12.8
+			]
+		},
+		{
+			"at": [
+				-2.4,
+				5.6
+			],
+			"id": "track_striped_wide_corner_small",
+			"low": -4.0,
+			"size": [
+				12.8,
+				1.2,
+				12.8
+			]
+		},
+		{
+			"at": [
+				-4.0,
+				8.0
+			],
+			"id": "track_striped_wide_curve",
+			"low": -4.0,
+			"size": [
+				16.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.6
+			],
+			"id": "track_striped_wide_straight_bend_large",
+			"low": -4.0,
+			"size": [
+				8.0,
+				16.8,
+				16.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "track_striped_wide_straight_bend",
+			"low": -4.0,
+			"size": [
+				8.0,
+				8.8,
+				8.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_wide_straight_bump_down",
+			"low": -5.99,
+			"size": [
+				8.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_wide_straight_bump_up",
+			"low": -4.0,
+			"size": [
+				8.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.88
+			],
+			"id": "track_striped_wide_straight_hill_beginning",
+			"low": -4.0,
+			"size": [
+				8.0,
+				4.85,
+				17.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_wide_straight_hill_complete_half",
+			"low": -4.0,
+			"size": [
+				8.0,
+				3.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_wide_straight_hill_complete",
+			"low": -4.0,
+			"size": [
+				8.0,
+				5.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.98
+			],
+			"id": "track_striped_wide_straight_hill_end",
+			"low": -4.57,
+			"size": [
+				8.0,
+				5.77,
+				17.65
+			]
+		},
+		{
+			"at": [
+				0.08,
+				8.0
+			],
+			"id": "track_striped_wide_straight_skew_left_side",
+			"low": -8.0,
+			"size": [
+				8.17,
+				8.17,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.09,
+				8.0
+			],
+			"id": "track_striped_wide_straight_skew_left",
+			"low": -6.83,
+			"size": [
+				8.17,
+				6.51,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.08,
+				8.0
+			],
+			"id": "track_striped_wide_straight_skew_right_side",
+			"low": -8.0,
+			"size": [
+				8.17,
+				8.17,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				8.0
+			],
+			"id": "track_striped_wide_straight_skew_right",
+			"low": -6.83,
+			"size": [
+				8.17,
+				6.51,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_striped_wide_straight",
+			"low": -4.0,
+			"size": [
+				8.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_striped_wide",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.4
+			],
+			"id": "track_wide_cap_back",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.4
+			],
+			"id": "track_wide_cap_front",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				0.8
+			]
+		},
+		{
+			"at": [
+				-6.4,
+				9.6
+			],
+			"id": "track_wide_corner_large_ramp",
+			"low": -4.0,
+			"size": [
+				20.8,
+				5.21,
+				20.8
+			]
+		},
+		{
+			"at": [
+				-6.4,
+				9.6
+			],
+			"id": "track_wide_corner_large",
+			"low": -4.0,
+			"size": [
+				20.8,
+				1.2,
+				20.8
+			]
+		},
+		{
+			"at": [
+				-2.4,
+				5.6
+			],
+			"id": "track_wide_corner_small_ramp",
+			"low": -4.0,
+			"size": [
+				12.8,
+				5.2,
+				12.8
+			]
+		},
+		{
+			"at": [
+				-2.4,
+				5.6
+			],
+			"id": "track_wide_corner_small",
+			"low": -4.0,
+			"size": [
+				12.8,
+				1.2,
+				12.8
+			]
+		},
+		{
+			"at": [
+				-4.0,
+				8.0
+			],
+			"id": "track_wide_curve",
+			"low": -4.0,
+			"size": [
+				16.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.6
+			],
+			"id": "track_wide_straight_bend_large",
+			"low": -4.0,
+			"size": [
+				8.0,
+				16.8,
+				16.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "track_wide_straight_bend",
+			"low": -4.0,
+			"size": [
+				8.0,
+				8.8,
+				8.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_wide_straight_bump_down",
+			"low": -5.99,
+			"size": [
+				8.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_wide_straight_bump_up",
+			"low": -4.0,
+			"size": [
+				8.0,
+				3.19,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.88
+			],
+			"id": "track_wide_straight_hill_beginning",
+			"low": -4.0,
+			"size": [
+				8.0,
+				4.85,
+				17.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_wide_straight_hill_complete_half",
+			"low": -4.0,
+			"size": [
+				8.0,
+				3.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_wide_straight_hill_complete",
+			"low": -4.0,
+			"size": [
+				8.0,
+				5.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				7.98
+			],
+			"id": "track_wide_straight_hill_end",
+			"low": -4.57,
+			"size": [
+				8.0,
+				5.77,
+				17.65
+			]
+		},
+		{
+			"at": [
+				0.08,
+				8.0
+			],
+			"id": "track_wide_straight_skew_left_side",
+			"low": -8.0,
+			"size": [
+				8.17,
+				8.17,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.09,
+				8.0
+			],
+			"id": "track_wide_straight_skew_left",
+			"low": -6.83,
+			"size": [
+				8.17,
+				6.51,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.08,
+				8.0
+			],
+			"id": "track_wide_straight_skew_right_side",
+			"low": -8.0,
+			"size": [
+				8.17,
+				8.17,
+				17.6
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				8.0
+			],
+			"id": "track_wide_straight_skew_right",
+			"low": -6.83,
+			"size": [
+				8.17,
+				6.51,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				8.0
+			],
+			"id": "track_wide_straight",
+			"low": -4.0,
+			"size": [
+				8.0,
+				1.2,
+				17.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_wide",
+			"low": 0.0,
+			"size": [
+				8.0,
+				1.2,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "vehicle_drag_racer",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.35,
+				2.42,
+				5.35
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "vehicle_monster_truck",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.5,
+				3.0,
+				3.5
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "vehicle_racer_low",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.25,
+				1.55,
+				3.5
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "vehicle_racer",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.25,
+				1.8,
+				3.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "vehicle_speedster",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.2,
+				1.5,
+				3.5
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "vehicle_suv",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.25,
+				2.02,
+				3.5
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "vehicle_truck",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.25,
+				2.1,
+				3.45
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "vehicle_vintage_racer",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.2,
+				1.3,
+				3.5
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 4.0,
+	"surfaces_before": 138,
+	"surfaces_now": 138,
+	"tris": 28804
+}

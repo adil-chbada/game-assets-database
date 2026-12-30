@@ -1,0 +1,3 @@
+cd /home/user/tools
+z(){ DEAD="$4" /home/user/bv/bin/python rb_people.py $2 $1 $3 > /tmp/lg/$1.txt 2>&1; }; export -f z
+printf '%s\0' "z zombie_qamis Adults/Male_Adult_15 m '{\"seed\":11,\"back\":1,\"scalp\":0.8}'" "z zombie_seller Professions/Wood_Male_01 m '{\"seed\":12,\"back\":1}'" "z zombie_man Adults/Male_Adult_09 m '{\"seed\":7,\"back\":0.9}'" "z zombie_woman Adults/Female_Adult_08 f '{\"seed\":6,\"back\":0.9}'" "z zombie_office Professions/Business_Male_06 m '{\"seed\":5,\"back\":1,\"scalp\":0.7}'" "z zombie_doctor Professions/Medical_Male_03 m '{\"seed\":8,\"back\":1,\"scalp\":1}'" | xargs -0 -P 4 -I{} bash -c '{}'

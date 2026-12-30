@@ -1,0 +1,131 @@
+{
+ "id": "shark",
+ "name_ar": "قرش",
+ "name_en": "Shark",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Fish Pack",
+ "source_page": "https://opengameart.org/content/animated-fish",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Shark.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 1.053,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.8,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "shark.tscn",
+ "verdict": "كيعوم غير، ما عندوش عضة",
+ "group": "water",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/shark_v0.glb",
+   "bytes": 73212.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 644,
+   "verts": 324.0,
+   "bones": 12,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 45768,
+    "total": 45768,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "shark.glb",
+   "bytes": 107748.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "swim",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 664,
+   "verts": 346.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 152,
+    "meshes": 58820,
+    "total": 58972,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.6,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

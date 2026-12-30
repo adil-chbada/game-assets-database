@@ -1,0 +1,94 @@
+{
+ "id": "coffee_table_modern",
+ "name_ar": "طبلة عصرية",
+ "name_en": "Modern coffee table",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Amin (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modern_coffee_table_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "modern_coffee_table_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.39,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "coffee_table_modern.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/coffee_table_modern_v0.glb",
+   "bytes": 1641760.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4504,
+   "verts": 3995.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 91136,
+    "total": 2188328,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "coffee_table_modern.glb",
+   "bytes": 170496.0,
+   "changes": [
+    "نقصنا المثلثات من 4,504 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1270.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 67396,
+    "total": 460652,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.6,
+  0.39,
+  1.2
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

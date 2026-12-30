@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_sport/woman_sport_hairmask.png" id="1_gy3qv"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_sport/woman_sport.glb" id="2_37xot"]
+[ext_resource type="Material" path="res://model_library/people/woman_sport/woman_sport_hair.tres" id="3_1hcq2"]
+
+[node name="WomanSport" type="Node3D" unique_id=1503667914]
+metadata/model_id = "woman_sport"
+metadata/hair_mask = ExtResource("1_gy3qv")
+metadata/hair_level = 0.0134
+
+[node name="Model" parent="." unique_id=2091282985 instance=ExtResource("2_37xot")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(2091282985, 1222621462) index="0" unique_id=1443196349]
+surface_material_override/1 = ExtResource("3_1hcq2")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=842642275]
+autoplay = &"idle"
+
+[editable path="Model"]

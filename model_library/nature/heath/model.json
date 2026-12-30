@@ -1,0 +1,87 @@
+{
+ "id": "heath",
+ "name_ar": "شجيرة ديال الخلا",
+ "name_en": "Heath shrub",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/shrub_03",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "shrub_03/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.886,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "heath.tscn",
+ "verdict": "للأرض الناشفة",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/heath_v0.glb",
+   "bytes": 2429236.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2385,
+   "verts": 1697.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 42358,
+    "total": 2139550,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "heath.glb",
+   "bytes": 218208.0,
+   "changes": [
+    "بدلنا القد ديالو 2.2 مرة",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 2385,
+   "verts": 1697.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 61166,
+    "total": 454422,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

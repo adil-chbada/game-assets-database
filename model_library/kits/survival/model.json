@@ -1,0 +1,154 @@
+{
+ "id": "survival",
+ "name_ar": "البقاء والتخييم",
+ "name_en": "Survival and camping",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/survival-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "survival-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "survival.tscn",
+ "group": "survival",
+ "pieces": 80,
+ "show": [
+  {
+   "id": "box_large_open",
+   "size": [
+    0.68,
+    0.83,
+    1.35
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "grass_large",
+   "size": [
+    1.28,
+    0.38,
+    1.32
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rock_flat_grass",
+   "size": [
+    4.82,
+    0.61,
+    3.91
+   ],
+   "low": 0.0,
+   "at": [
+    -0.01,
+    -0.04
+   ]
+  },
+  {
+   "id": "tent_canvas_half",
+   "size": [
+    1.51,
+    1.33,
+    1.51
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.01
+   ]
+  },
+  {
+   "id": "tree_log_small",
+   "size": [
+    0.67,
+    0.75,
+    1.75
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "80 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/survival.zip",
+   "bytes": 297599,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 12665,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 91,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "survival.tscn",
+   "bytes": 467497,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 12665,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 91,
+   "vram": {
+    "textures": 174776,
+    "meshes": 729094,
+    "total": 903870,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "farming",
+  "kits",
+  "modular_kit",
+  "present",
+  "survival"
+ ]
+}

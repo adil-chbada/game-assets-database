@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_shirt/man_shirt_hairmask.png" id="1_4vpql"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_shirt/man_shirt.glb" id="2_5r3ml"]
+[ext_resource type="Material" path="res://model_library/people/man_shirt/man_shirt_hair.tres" id="3_hm8cm"]
+
+[node name="ManShirt" type="Node3D" unique_id=941761913]
+metadata/model_id = "man_shirt"
+metadata/hair_mask = ExtResource("1_4vpql")
+metadata/hair_level = 0.0424
+
+[node name="Model" parent="." unique_id=555160797 instance=ExtResource("2_5r3ml")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(555160797, 2096275556) index="0" unique_id=1837098320]
+surface_material_override/1 = ExtResource("3_hm8cm")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=154537031]
+autoplay = &"idle"
+
+[editable path="Model"]

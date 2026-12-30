@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/necromancer_lich/necromancer_lich.glb" id="1"]
+
+[node name="NecromancerLich" type="Node3D"]
+metadata/model_id = "necromancer_lich"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

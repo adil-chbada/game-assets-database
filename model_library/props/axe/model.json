@@ -1,0 +1,97 @@
+{
+ "id": "axe",
+ "name_ar": "شاقور",
+ "name_en": "Axe",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/wooden_axe",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-tools-and-equipment",
+ "source_file": "wooden_axe/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.63,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "axe.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/axe_v0.glb",
+   "bytes": 2029200.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 3348,
+   "verts": 2225.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 55688,
+    "total": 2152880,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "axe.glb",
+   "bytes": 216452.0,
+   "changes": [
+    "نقصنا المثلثات من 3,348 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1304.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 61408,
+    "total": 454664,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.05,
+  0.63,
+  0.21
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fighting",
+  "low_poly",
+  "melee",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "weapon"
+ ]
+}

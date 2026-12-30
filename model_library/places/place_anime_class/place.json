@@ -1,0 +1,39 @@
+{
+ "counts": {},
+ "draws": 102,
+ "id": "place_anime_class",
+ "kits": {
+  "anime_town": {
+   "chair": 20,
+   "desk": 20,
+   "lockers": 1
+  }
+ },
+ "low": -0.300000011920929,
+ "materials": [
+  "ink_blue",
+  "ink_board",
+  "ink_dark",
+  "ink_floor",
+  "ink_frame",
+  "ink_glass",
+  "ink_glass_warm",
+  "ink_green",
+  "ink_kerb",
+  "ink_lamp",
+  "ink_line",
+  "ink_red",
+  "ink_wall_blue",
+  "ink_wall_cream",
+  "ink_wall_rose",
+  "ink_wall_white",
+  "ink_wood",
+  "ink_wood_dark",
+  "ink_yellow"
+ ],
+ "spots": 6,
+ "things": 41,
+ "tris": 4608,
+ "uses": [],
+ "walk": 96
+}

@@ -1,0 +1,47 @@
+{
+ "counts": {},
+ "draws": 68,
+ "id": "place_pirates",
+ "kits": {
+  "pirate": {
+   "barrel": 2,
+   "boat_row_large": 1,
+   "bottle": 1,
+   "cannon": 2,
+   "cannon_ball": 1,
+   "castle_gate": 1,
+   "castle_wall": 2,
+   "chest": 1,
+   "crate": 1,
+   "crate_bottles": 1,
+   "flag_pirate": 1,
+   "grass": 1,
+   "grass_plant": 2,
+   "hole": 1,
+   "palm_bend": 2,
+   "palm_detailed_bend": 2,
+   "palm_detailed_straight": 2,
+   "palm_straight": 3,
+   "rocks_a": 1,
+   "rocks_sand_a": 1,
+   "rocks_sand_b": 1,
+   "ship_pirate_large": 1,
+   "ship_wreck": 1,
+   "structure_platform_dock": 4,
+   "structure_roof": 1,
+   "tool_shovel": 1,
+   "tower_complete_large": 1
+  }
+ },
+ "low": -3.25999999046326,
+ "materials": [
+  "toon_grass",
+  "toon_sand",
+  "toon_water"
+ ],
+ "spots": 7,
+ "things": 39,
+ "tris": 17384,
+ "uses": [],
+ "walk": 4946
+}

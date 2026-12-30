@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_red/plaster_red_color.jpg" id="1_5y6yo"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_red/plaster_red_normal.jpg" id="2_ihey3"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_red/plaster_red_orm.jpg" id="3_2swh4"]
+
+[resource]
+resource_name = "plaster_red"
+albedo_texture = ExtResource("1_5y6yo")
+roughness_texture = ExtResource("3_2swh4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_ihey3")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/tree_fir/tree_fir.glb" id="1_k75g3"]
+[ext_resource type="Material" path="res://model_library/nature/tree_fir/tree_fir_leaves1.tres" id="2_8exgp"]
+
+[node name="TreeFir" type="Node3D" unique_id=1906062423]
+metadata/model_id = "tree_fir"
+
+[node name="Model" parent="." unique_id=1952518188 instance=ExtResource("1_k75g3")]
+
+[node name="Tree" parent="Model" index="0" unique_id=129928652]
+surface_material_override/1 = ExtResource("2_8exgp")
+
+[editable path="Model"]

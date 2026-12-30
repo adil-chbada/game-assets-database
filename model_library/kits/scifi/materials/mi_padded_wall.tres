@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi/textures/t_paddedwall_basecolor.png" id="1_5rtb4"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi/textures/t_paddedwall_orm.png" id="2_h6r2o"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi/textures/t_paddedwall_normal.png" id="3_5urfb"]
+
+[resource]
+resource_name = "MI_PaddedWall"
+albedo_texture = ExtResource("1_5rtb4")
+metallic = 1.0
+metallic_texture = ExtResource("2_h6r2o")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_h6r2o")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_5urfb")

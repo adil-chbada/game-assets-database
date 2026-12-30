@@ -1,0 +1,145 @@
+{
+ "id": "place_farm",
+ "name_ar": "ضيعة",
+ "name_en": "Farm",
+ "kind": "places",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Kenney، Quaternius",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_farm.tscn",
+ "group": "places",
+ "games": "الفلاحة، المحاكاة",
+ "things": 404,
+ "uses": [],
+ "kits": {
+  "cars": {
+   "tractor": 1,
+   "tractor_shovel": 1,
+   "truck": 1
+  },
+  "city_industrial": {
+   "building_i": 1,
+   "water_tower": 1,
+   "windmill": 1
+  },
+  "city_suburban": {
+   "building_type_h": 1
+  },
+  "crops": {
+   "apple_4": 5,
+   "carrot_1": 6,
+   "carrot_2": 12,
+   "carrot_3": 12,
+   "carrot_4": 6,
+   "corn_1": 6,
+   "corn_2": 12,
+   "corn_3": 12,
+   "corn_4": 6,
+   "orange_4": 5,
+   "pumpkin_1": 6,
+   "pumpkin_2": 12,
+   "pumpkin_3": 12,
+   "pumpkin_4": 6,
+   "tomato_1": 6,
+   "tomato_2": 12,
+   "tomato_3": 12,
+   "tomato_4": 6,
+   "watermelon_1": 6,
+   "watermelon_2": 12,
+   "watermelon_3": 12,
+   "watermelon_4": 6,
+   "wheat_1": 6,
+   "wheat_2": 12,
+   "wheat_3": 12,
+   "wheat_4": 6
+  },
+  "graveyard": {
+   "hay_bale": 3,
+   "hay_bale_bundled": 1
+  },
+  "nature": {
+   "fence_simple": 78,
+   "flower_redb": 16,
+   "flower_yellowa": 12,
+   "grass": 16,
+   "grass_large": 16,
+   "tree_default": 11,
+   "tree_fat": 6,
+   "tree_oak": 7
+  },
+  "survival": {
+   "barrel": 1,
+   "bucket": 1,
+   "chest": 1,
+   "tool_shovel": 1,
+   "workbench": 1
+  }
+ },
+ "materials": [
+  "toon_earth",
+  "toon_grass"
+ ],
+ "spots": 6,
+ "walk": 4300,
+ "low": -0.369719505310059,
+ "light": "day",
+ "around": "#8fcf66",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ الفلاحة، المحاكاة",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_farm.tscn",
+   "bytes": 140044,
+   "changes": [
+    "ركبناه من 404 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 195724,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 424,
+   "vram": {
+    "textures": 873880,
+    "meshes": 1871352,
+    "total": 2745232,
+    "texture_count": 5,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "farming",
+  "management",
+  "places",
+  "playable_map",
+  "present"
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "wear",
+ "name_ar": "حوايج كيتلبسو: كاسكات، عمايم، نظارات، شنط",
+ "name_en": "Things to wear: helmets, hats, glasses, bags",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/own_kits.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "wear.tscn",
+ "group": "wear",
+ "pieces": 28,
+ "show": [
+  {
+   "id": "back_cape_black",
+   "size": [
+    0.72,
+    1.17,
+    0.34
+   ],
+   "low": -0.99,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "face_glasses",
+   "size": [
+    0.17,
+    0.05,
+    0.11
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.06
+   ]
+  },
+  {
+   "id": "head_crown",
+   "size": [
+    0.22,
+    0.1,
+    0.26
+   ],
+   "low": 0.04,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "head_hat_witch",
+   "size": [
+    0.44,
+    0.32,
+    0.48
+   ],
+   "low": 0.01,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "head_tarboosh",
+   "size": [
+    0.19,
+    0.14,
+    0.23
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "28 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "wear.tscn",
+   "bytes": 583449,
+   "changes": [
+    "صايبناه كامل من الصفر، بالقياسات الحقيقية",
+    "كل قطعة مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 6 ديال المواد"
+   ],
+   "clips": [],
+   "tris": 32312,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 42,
+   "vram": {
+    "textures": 0,
+    "meshes": 979176,
+    "total": 979176,
+    "texture_count": 0,
+    "lods": 7
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "any",
+  "cartoon",
+  "cc0",
+  "customizable",
+  "kits",
+  "modular_kit",
+  "rpg",
+  "story",
+  "wearable"
+ ]
+}

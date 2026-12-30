@@ -1,0 +1,88 @@
+{
+ "id": "weed",
+ "name_ar": "ربيع عريض",
+ "name_en": "Broad weed",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/weed_plant_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "weed_plant_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.072,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "weed.tscn",
+ "verdict": "حدا الحيوط",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/weed_v0.glb",
+   "bytes": 2669132.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2967,
+   "verts": 2059.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 52138,
+    "total": 2149330,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "weed.glb",
+   "bytes": 469524.0,
+   "changes": [
+    "نقصنا المثلثات من 2,967 لـ 1,499",
+    "الوراق كان عندهم إطار كحل: قطعناه",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 1499,
+   "verts": 991.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 524328,
+    "meshes": 34830,
+    "total": 559158,
+    "texture_count": 2,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "pet_parrot",
+ "name_ar": "ببغاء مكعب",
+ "name_en": "Cube parrot",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "Cube Pets",
+ "source_page": "https://opengameart.org/content/cube-pets",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "GLB format/animal-parrot.glb",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [
+  "المشية والجري من نفس الباقة، CC0",
+  "الوقفة، القفزة، الماكلة، الضربة والموت صايبناهم حنا (tools/moves.py)"
+ ],
+ "height": 0.45,
+ "flies": false,
+ "clips": {
+  "walk": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 0.72,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "run": {
+   "seconds": 0.292,
+   "loop": true,
+   "speed": 1.94,
+   "measured": -1.406,
+   "slip": 0.766
+  },
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.583,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "pet_parrot.tscn",
+ "verdict": "خفيف بزاف، مزيان لألعاب التلفون",
+ "group": "cube",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/pet_parrot_v0.glb",
+   "bytes": 70760.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "run",
+    "walk"
+   ],
+   "tris": 410,
+   "verts": 718.0,
+   "bones": 8,
+   "surfaces": 6,
+   "vram": {
+    "textures": 174776,
+    "meshes": 34052,
+    "total": 208828,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "pet_parrot.glb",
+   "bytes": 85424.0,
+   "changes": [
+    "ردينا القياس بالمتر",
+    "القطع اللي كانو مفرقين تجمعو فجسم واحد: طلب رسم واحد فبلاصة 6"
+   ],
+   "clips": [
+    "walk",
+    "run",
+    "idle",
+    "jump",
+    "eat",
+    "attack",
+    "death"
+   ],
+   "tris": 410,
+   "verts": 718.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 36296,
+    "total": 211072,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "pet",
+  "story",
+  "walkable"
+ ]
+}

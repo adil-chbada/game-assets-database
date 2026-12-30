@@ -1,0 +1,97 @@
+{
+ "id": "tool_chest",
+ "name_ar": "صندوق ديال الماتريال",
+ "name_en": "Tool chest",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "John Hutcheson, Yann Kervran (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/metal_tool_chest",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-tools-and-equipment",
+ "source_file": "metal_tool_chest/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.652,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tool_chest.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tool_chest_v0.glb",
+   "bytes": 2375352.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 13360,
+   "verts": 11073.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 273152,
+    "total": 2370344,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tool_chest.glb",
+   "bytes": 254572.0,
+   "changes": [
+    "نقصنا المثلثات من 13,360 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 827.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 71464,
+    "total": 464720,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.68,
+  0.65,
+  0.41
+ ],
+ "tags": [
+  "cc0",
+  "fantasy",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "pickup",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "survival",
+  "urban"
+ ]
+}

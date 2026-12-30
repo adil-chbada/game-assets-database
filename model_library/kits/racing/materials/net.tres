@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/racing/textures/net.png" id="1_epgn5"]
+
+[resource]
+resource_name = "net"
+transparency = 1
+albedo_texture = ExtResource("1_epgn5")
+roughness = 0.1

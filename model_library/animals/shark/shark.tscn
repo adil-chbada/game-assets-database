@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/shark/shark.glb" id="1_gqdmg"]
+
+[node name="Shark" type="Node3D" unique_id=606781419]
+metadata/model_id = "shark"
+
+[node name="Model" parent="." unique_id=758201740 instance=ExtResource("1_gqdmg")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=166660108]
+autoplay = &"idle"
+
+[editable path="Model"]

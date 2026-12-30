@@ -1,0 +1,47 @@
+{
+ "counts": {
+  "boulder": 6,
+  "branches": 2,
+  "cliff_long": 2,
+  "crate_long": 1,
+  "crate_military": 1,
+  "fire_pit": 1,
+  "lantern_wood": 1,
+  "log": 6,
+  "log_big": 2,
+  "moss_rock_tall": 6,
+  "rock_block": 3,
+  "rock_tall": 5,
+  "stump": 1,
+  "tree_fir": 33,
+  "tree_fir_tall": 37
+ },
+ "draws": 216,
+ "id": "place_snowpass",
+ "kits": {},
+ "low": -0.482296288013458,
+ "materials": [
+  "terrain_snow"
+ ],
+ "spots": 7,
+ "things": 107,
+ "tris": 486707,
+ "uses": [
+  "boulder",
+  "branches",
+  "cliff_long",
+  "crate_long",
+  "crate_military",
+  "fire_pit",
+  "lantern_wood",
+  "log",
+  "log_big",
+  "moss_rock_tall",
+  "rock_block",
+  "rock_tall",
+  "stump",
+  "tree_fir",
+  "tree_fir_tall"
+ ],
+ "walk": 2229
+}

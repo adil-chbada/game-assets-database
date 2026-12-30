@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_urban/textures/bars.png" id="1_1jlqb"]
+
+[resource]
+resource_name = "bars"
+transparency = 1
+albedo_texture = ExtResource("1_1jlqb")
+roughness = 0.1

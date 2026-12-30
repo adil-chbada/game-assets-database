@@ -1,0 +1,138 @@
+{
+ "id": "demon",
+ "name_ar": "عفريت",
+ "name_en": "Demon",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Adults/Male_Adult_09/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 2.23,
+ "flies": false,
+ "clips": {
+  "run": {
+   "seconds": 0.733,
+   "loop": true,
+   "speed": 3.427
+  },
+  "idle": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.684
+  },
+  "attack": {
+   "seconds": 1.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "demon.tscn",
+ "verdict": "مزيان لألعاب الخيال والرعب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "demon.glb",
+   "bytes": 1420212.0,
+   "changes": [
+    "خدينا زومبي كيجري بالتيشورت الحمر من المكتبة",
+    "القرون، الجلد حمر، اليدين كبار بالمخالب",
+    "العظام تبدلو فالطول والعرض، والحركات تحسبو من جديد باش الرجلين يبقاو على الأرض"
+   ],
+   "clips": [
+    "run",
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "death",
+    "eat"
+   ],
+   "tris": 5320,
+   "verts": 3420.0,
+   "bones": 55,
+   "surfaces": 3,
+   "vram": {
+    "textures": 2272008,
+    "meshes": 213404,
+    "total": 2485412,
+    "texture_count": 4,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "horror",
+  "mit",
+  "monster",
+  "present",
+  "realistic",
+  "rpg",
+  "walkable"
+ ]
+}

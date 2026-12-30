@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "toon_grass_dark"
+albedo_color = Color(0.35686275, 0.6039216, 0.29411766, 1)
+roughness = 0.95

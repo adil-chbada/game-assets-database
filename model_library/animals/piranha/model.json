@@ -1,0 +1,119 @@
+{
+ "id": "piranha",
+ "name_ar": "بيرانا",
+ "name_en": "Piranha",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Piranha.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 0.142,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.625,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.625,
+   "loop": true,
+   "speed": 0.0
+  },
+  "bite": {
+   "seconds": 1.625,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "piranha.tscn",
+ "verdict": "كتعوم وكتعض",
+ "group": "water",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/piranha_v0.glb",
+   "bytes": 143308.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "bite",
+    "idle"
+   ],
+   "tris": 1388,
+   "verts": 700.0,
+   "bones": 14,
+   "surfaces": 4,
+   "vram": {
+    "textures": 0,
+    "meshes": 96168,
+    "total": 96168,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "piranha.glb",
+   "bytes": 156044.0,
+   "changes": [
+    "لوناها: الأصل أبيض كامل",
+    "المواد كاملين ولاو وحدة",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "swim",
+    "bite"
+   ],
+   "tris": 1388,
+   "verts": 700.0,
+   "bones": 9,
+   "surfaces": 1,
+   "vram": {
+    "textures": 200,
+    "meshes": 120764,
+    "total": 120964,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.1,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

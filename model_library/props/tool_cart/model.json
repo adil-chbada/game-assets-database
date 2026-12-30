@@ -1,0 +1,94 @@
+{
+ "id": "tool_cart",
+ "name_ar": "كروسة ديال الماتريال",
+ "name_en": "Tool cart",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Savva Zakharov (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/tool_cart",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "tool_cart/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.967,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tool_cart.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tool_cart_v0.glb",
+   "bytes": 3199972.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 29394,
+   "verts": 22478.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 837808,
+    "total": 2935000,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tool_cart.glb",
+   "bytes": 332696.0,
+   "changes": [
+    "نقصنا المثلثات من 29,394 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1662.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 113316,
+    "total": 506572,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.28,
+  0.97,
+  0.75
+ ],
+ "tags": [
+  "cc0",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "glow_blades",
+ "name_ar": "ربيع كيضوي",
+ "name_en": "Glowing grass",
+ "kind": "nature",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/blades.py",
+ "downloaded": "2026-12-27",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 0.289,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "glow_blades.tscn",
+ "verdict": "هو اللي مغطي الأرض ديال الكوكب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "glow_blades.glb",
+   "bytes": 4128.0,
+   "changes": [
+    "صايبناه من الصفر: كل ورقة شكل بوحدها، بلا شفافية",
+    "الريح داخل فيه"
+   ],
+   "clips": [],
+   "tris": 21,
+   "verts": 35.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1384,
+    "meshes": 2196,
+    "total": 3580,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cartoon",
+  "cc0",
+  "forest",
+  "future",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "scifi",
+  "space",
+  "survival"
+ ]
+}

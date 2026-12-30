@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/girl_hijab/girl_hijab.glb" id="1_f0uv4"]
+
+[node name="GirlHijab" type="Node3D" unique_id=1921606898]
+metadata/model_id = "girl_hijab"
+
+[node name="Model" parent="." unique_id=1430454538 instance=ExtResource("1_f0uv4")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1729836814]
+autoplay = &"idle"
+
+[editable path="Model"]

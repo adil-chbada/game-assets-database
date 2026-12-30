@@ -1,0 +1,126 @@
+{
+ "air": [
+  [
+   "wind",
+   -17
+  ],
+  [
+   "birds",
+   -19
+  ]
+ ],
+ "id": "pieces",
+ "order": 9,
+ "name_ar": "كوكب القطع",
+ "name_en": "Pieces planet",
+ "about": "أثاث، زنقة، بنايات ومراكب، القطع اللي كتركب بيهم ماب",
+ "style": "realistic",
+ "eras": [
+  "present",
+  "past",
+  "future"
+ ],
+ "ball": {
+  "land_a": "#8a8f86",
+  "land_b": "#b7a98c",
+  "sea": "#2f4b57",
+  "air": "#cfe6ef",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 44.0
+ },
+ "accent": "#7fc4a8",
+ "sky": {
+  "type": "hdri",
+  "file": "res://planets/realistic/sky.hdr",
+  "energy": 1.0,
+  "turn": 200
+ },
+ "sun": {
+  "yaw": 128,
+  "pitch": -40,
+  "color": "#fff0d8",
+  "energy": 1.9
+ },
+ "ambient": {
+  "energy": 0.85
+ },
+ "fog": {
+  "color": "#b9c9d8",
+  "density": 0.0016,
+  "aerial": 0.15
+ },
+ "tonemap": {
+  "mode": "agx",
+  "exposure": 1.12,
+  "white": 6.0,
+  "saturation": 1.0,
+  "contrast": 1.04
+ },
+ "ground": {
+  "painted": false,
+  "folder": "res://planets/realistic/",
+  "grass_tint": "#93c288",
+  "dry_tint": "#fff0cc",
+  "path_tint": "#f6e8d2",
+  "hills": 5.5,
+  "seed": 9,
+  "flat": true
+ },
+ "simple": {
+  "sun": 0.85,
+  "ambient": "#c2cfe4",
+  "ambient_energy": 0.95,
+  "sky": 1.5,
+  "web": 0.72,
+  "web_sky": 0.75
+ },
+ "start_as": "man_hoodie",
+ "zones": [
+  {
+   "kind": "props",
+   "by": "group",
+   "wide": 40,
+   "from": -6,
+   "gap": 1.1,
+   "lane": 3.0
+  },
+  {
+   "kind": "vehicles",
+   "by": "group",
+   "wide": 60,
+   "from": -62,
+   "gap": 2.5,
+   "lane": 4
+  },
+  {
+   "kind": "buildings",
+   "by": "group",
+   "wide": 78,
+   "from": -74,
+   "gap": 3.0,
+   "lane": 6
+  }
+ ],
+ "scatter": [],
+ "grass": {
+  "id": "grass_blades",
+  "count": 0,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.25
+  ],
+  "tint_a": "#b4d49a",
+  "tint_b": "#e6dcae",
+  "fade": [
+   34,
+   52
+  ]
+ },
+ "kinds": [
+  "props",
+  "buildings",
+  "vehicles"
+ ]
+}

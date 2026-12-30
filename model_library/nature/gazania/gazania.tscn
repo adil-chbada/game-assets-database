@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/gazania/gazania.glb" id="1_c5rej"]
+[ext_resource type="Material" path="res://model_library/nature/gazania/gazania_leaves0.tres" id="2_6j6wa"]
+
+[node name="Gazania" type="Node3D" unique_id=518203070]
+metadata/model_id = "gazania"
+
+[node name="Model" parent="." unique_id=1132676402 instance=ExtResource("1_c5rej")]
+
+[node name="gazania" parent="Model" index="0" unique_id=1095286854]
+surface_material_override/0 = ExtResource("2_6j6wa")
+
+[editable path="Model"]

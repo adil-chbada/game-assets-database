@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_man_dark/anime_man_dark_hairmask.png" id="1_1djak"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_man_dark/anime_man_dark.glb" id="2_vcqwx"]
+[ext_resource type="Material" path="res://model_library/people/anime_man_dark/anime_man_dark_drawn0.tres" id="3_rrtun"]
+[ext_resource type="Material" path="res://model_library/people/anime_man_dark/anime_man_dark_drawn1.tres" id="4_rggd8"]
+
+[node name="AnimeManDark" type="Node3D" unique_id=430190538]
+metadata/model_id = "anime_man_dark"
+metadata/hair_mask = ExtResource("1_1djak")
+metadata/hair_level = 0.0056
+
+[node name="Model" parent="." unique_id=1928551010 instance=ExtResource("2_vcqwx")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1928551010, 1751819510) index="0" unique_id=577512249]
+surface_material_override/0 = ExtResource("3_rrtun")
+surface_material_override/1 = ExtResource("4_rggd8")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=936645503]
+autoplay = &"idle"
+
+[editable path="Model"]

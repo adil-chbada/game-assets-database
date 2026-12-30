@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_metalornaments_basecolor.png" id="1_e5o6w"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_metalornaments_roughness.png" id="2_emogu"]
+
+[resource]
+resource_name = "MI_MetalOrnaments"
+albedo_texture = ExtResource("1_e5o6w")
+metallic = 1.0
+metallic_texture = ExtResource("2_emogu")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_emogu")
+roughness_texture_channel = 1

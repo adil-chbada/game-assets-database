@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/brass_lantern/brass_lantern.glb" id="1"]
+
+[node name="BrassLantern" type="Node3D"]
+metadata/model_id = "brass_lantern"
+
+[node name="Model" parent="." instance=ExtResource("1")]

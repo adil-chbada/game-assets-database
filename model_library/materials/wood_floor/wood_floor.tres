@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/wood_floor/wood_floor_color.jpg" id="1_f7pdo"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wood_floor/wood_floor_normal.jpg" id="2_8ev8f"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wood_floor/wood_floor_orm.jpg" id="3_j1lhj"]
+
+[resource]
+resource_name = "wood_floor"
+albedo_texture = ExtResource("1_f7pdo")
+roughness_texture = ExtResource("3_j1lhj")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_8ev8f")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

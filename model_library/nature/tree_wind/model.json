@@ -1,0 +1,87 @@
+{
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "plants",
+ "hair": false,
+ "height": 3.654,
+ "id": "tree_wind",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-2",
+ "moves_from": [],
+ "name_ar": "شجرة عوجة بالريح",
+ "name_en": "Wind-bent tree",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "tree_wind.tscn",
+ "source": "Poly Haven",
+ "source_file": "island_tree_02/1k/",
+ "source_page": "https://polyhaven.com/a/island_tree_02",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "للشط والجبل",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 47044752.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/tree_wind_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 1072212.0,
+   "v": 0.0,
+   "verts": 874494.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 26694730.0,
+    "texture_count": 9.0,
+    "textures": 6291576.0,
+    "total": 32986306.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 2379016.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "من 1,072,212 مثلث لـ 4,852",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "tree_wind.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 4852.0,
+   "v": 1.0,
+   "verts": 6635.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 172974.0,
+    "texture_count": 8.0,
+    "textures": 4194424.0,
+    "total": 4367398.0
+   }
+  }
+ ]
+}

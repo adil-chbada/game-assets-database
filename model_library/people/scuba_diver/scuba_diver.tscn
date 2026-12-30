@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/scuba_diver/scuba_diver.glb" id="1"]
+
+[node name="ScubaDiver" type="Node3D"]
+metadata/model_id = "scuba_diver"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

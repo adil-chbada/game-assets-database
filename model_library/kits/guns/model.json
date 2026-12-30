@@ -1,0 +1,159 @@
+{
+ "id": "guns",
+ "name_ar": "أسلحة نارية",
+ "name_en": "Guns",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/low-poly-guns-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "low-poly-guns-pack",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "guns.tscn",
+ "group": "weapons",
+ "pieces": 55,
+ "show": [
+  {
+   "id": "scope_1",
+   "size": [
+    0.63,
+    0.12,
+    0.09
+   ],
+   "low": -0.01,
+   "at": [
+    -0.01,
+    0.0
+   ]
+  },
+  {
+   "id": "assaultrifle2_2",
+   "size": [
+    1.45,
+    0.54,
+    0.08
+   ],
+   "low": -0.21,
+   "at": [
+    0.26,
+    0.0
+   ]
+  },
+  {
+   "id": "pistol_1",
+   "size": [
+    0.55,
+    0.35,
+    0.1
+   ],
+   "low": -0.12,
+   "at": [
+    0.17,
+    0.0
+   ]
+  },
+  {
+   "id": "shotgun_1",
+   "size": [
+    1.56,
+    0.28,
+    0.07
+   ],
+   "low": -0.16,
+   "at": [
+    0.36,
+    0.0
+   ]
+  },
+  {
+   "id": "sniperrifle_6",
+   "size": [
+    2.16,
+    0.46,
+    0.15
+   ],
+   "low": -0.23,
+   "at": [
+    0.49,
+    0.02
+   ]
+  }
+ ],
+ "verdict": "55 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/guns.zip",
+   "bytes": 1171092,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 63168,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 191,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "guns.tscn",
+   "bytes": 1655601,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "جمعنا الألوان فالقطعة: من 191 سطح لـ 55، يعني طلبات رسم قل",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 1 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 63168,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 55,
+   "vram": {
+    "textures": 0,
+    "meshes": 3479592,
+    "total": 3479592,
+    "texture_count": 0,
+    "lods": 2
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "cartoon",
+  "cc0",
+  "combat",
+  "firearm",
+  "fps",
+  "kits",
+  "modular_kit",
+  "present",
+  "weapon",
+  "zombie"
+ ]
+}

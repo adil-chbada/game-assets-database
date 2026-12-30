@@ -1,0 +1,84 @@
+{
+ "author": "James Ray Cock (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "city",
+ "hair": false,
+ "height": 9.323,
+ "id": "factory_office",
+ "kind": "buildings",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "materials": [
+  "kit_factory_brick",
+  "kit_factory_garage",
+  "kit_factory_doors",
+  "kit_factory_windows",
+  "kit_factory_trim",
+  "glass_dark",
+  "concrete"
+ ],
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "moves_from": [],
+ "name_ar": "بيروات ديال المعمل",
+ "name_en": "Factory offices",
+ "origin": "assembled",
+ "redistribute": true,
+ "scene": "factory_office.tscn",
+ "size": [
+  12.42,
+  9.32,
+  9.42
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_factory_facade/1k/",
+ "source_page": "https://polyhaven.com/a/modular_factory_facade",
+ "style": "realistic",
+ "tags": [
+  "buildings",
+  "cc0",
+  "city",
+  "fps",
+  "industrial",
+  "open_world",
+  "present",
+  "realistic",
+  "survival",
+  "urban"
+ ],
+ "verdict": "3 د الطوابق",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 1435516.0,
+   "changes": [
+    "ركبناه حنا من القطع ديال المجموعة: الحيوط، البيبان، الشراجم والحواشي",
+    "القطع كانو 93,778 مثلث، ولاو 25,808",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "factory_office.glb",
+   "label": "ديالنا",
+   "surfaces": 7.0,
+   "tris": 25808.0,
+   "v": 1.0,
+   "verts": 38952.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 1123424.0,
+    "texture_count": 18.0,
+    "textures": 9437424.0,
+    "total": 10560848.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "grass_tuft",
+ "name_ar": "ربيع",
+ "name_en": "Grass tuft",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/grass_medium_01",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "grass_medium_01/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.42,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "grass_tuft.tscn",
+ "verdict": "خفيف بزاف، كتقدر تدير منو بالآلاف",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/grass_tuft_v0.glb",
+   "bytes": 2934832.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 6422,
+   "verts": 7044.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 151332,
+    "total": 2248524,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "grass_tuft.glb",
+   "bytes": 689776.0,
+   "changes": [
+    "صورنا الربيع على 3 بطاقات متقاطعين: 6 مثلثات",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 6,
+   "verts": 12.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 699088,
+    "meshes": 276,
+    "total": 699364,
+    "texture_count": 1,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

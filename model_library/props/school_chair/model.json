@@ -1,0 +1,96 @@
+{
+ "id": "school_chair",
+ "name_ar": "كرسي ديال المدرسة",
+ "name_en": "School chair",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ethan Place (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/SchoolChair_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "SchoolChair_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.006,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "school_chair.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/school_chair_v0.glb",
+   "bytes": 483748.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 5072,
+   "verts": 3265.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 82672,
+    "total": 2179864,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "school_chair.glb",
+   "bytes": 178836.0,
+   "changes": [
+    "نقصنا المثلثات من 5,072 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1302.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 65636,
+    "total": 458892,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.57,
+  1.01,
+  0.68
+ ],
+ "tags": [
+  "cc0",
+  "education",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "school",
+  "story"
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/mech_tall/mech_tall.glb" id="1_11vni"]
+
+[node name="MechTall" type="Node3D" unique_id=681931010]
+metadata/model_id = "mech_tall"
+
+[node name="Model" parent="." unique_id=788340301 instance=ExtResource("1_11vni")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1824017382]
+autoplay = &"idle"
+
+[editable path="Model"]

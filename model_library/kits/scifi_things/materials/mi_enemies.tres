@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_enemies_basecolor_png.png" id="1_qxyxi"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_enemies_orm.png" id="2_no6ip"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_enemies_normal.png" id="3_s2ogx"]
+
+[resource]
+resource_name = "MI_Enemies"
+albedo_texture = ExtResource("1_qxyxi")
+metallic = 1.0
+metallic_texture = ExtResource("2_no6ip")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_no6ip")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_s2ogx")

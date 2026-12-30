@@ -1,0 +1,323 @@
+{
+ "id": "t_kimono_woman",
+ "name_ar": "بنت بالكيمونو",
+ "name_en": "Woman in a kimono",
+ "kind": "people",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Ultimate Animated Character Pack",
+ "source_page": "https://opengameart.org/content/animated-characters-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Kimono_Female.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "Universal Animation Library 1 and 2, Quaternius, CC0",
+  "Ultimate Animated Character Pack"
+ ],
+ "height": 1.711,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.67
+  },
+  "run": {
+   "seconds": 0.917,
+   "loop": true,
+   "speed": 3.31
+  },
+  "sprint": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 3.67
+  },
+  "jump_start": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.875,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "talk": {
+   "seconds": 2.917,
+   "loop": true,
+   "speed": 0.0
+  },
+  "interact": {
+   "seconds": 2.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 1.75,
+   "loop": false,
+   "speed": 0.0
+  },
+  "yes": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.542,
+   "loop": false,
+   "speed": 0.0
+  },
+  "arms_crossed": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "roll": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "crouch": {
+   "seconds": 2.917,
+   "loop": true,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.263
+  },
+  "hit_head": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.875,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.542,
+   "loop": false,
+   "speed": 0.0
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.174
+  },
+  "kneel_work": {
+   "seconds": 5.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.875,
+   "loop": false,
+   "speed": 0.0
+  },
+  "carry": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.275
+  }
+ },
+ "face_shapes": [],
+ "scene": "t_kimono_woman.tscn",
+ "verdict": "مزيان لألعاب القتال",
+ "group": "martial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/t_kimono_woman_v0.glb",
+   "bytes": 1144228.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "death",
+    "idle",
+    "pick_up",
+    "punch",
+    "hit",
+    "Shoot_OneHanded",
+    "SitDown",
+    "StandUp",
+    "cheer",
+    "walk",
+    "carry"
+   ],
+   "tris": 9236,
+   "verts": 4714.0,
+   "bones": 32,
+   "surfaces": 5,
+   "vram": {
+    "textures": 0,
+    "meshes": 725160,
+    "total": 725160,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "t_kimono_woman.glb",
+   "bytes": 1470660.0,
+   "changes": [
+    "بدلنا اللون ديال الجلد والعينين: الأصل كحل كامل",
+    "زدنا ليه صباط، الأصل بلا رجلين",
+    "المواد كاملين ولاو وحدة",
+    "32 عظم ولاو 19 بسميات Godot",
+    "زدنا 20 حركة"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sprint",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "dance",
+    "sit",
+    "talk",
+    "interact",
+    "pick_up",
+    "attack",
+    "yes",
+    "throw",
+    "arms_crossed",
+    "roll",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "push",
+    "kneel_work",
+    "torch_idle",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload",
+    "cheer",
+    "carry"
+   ],
+   "tris": 9572,
+   "verts": 4886.0,
+   "bones": 19,
+   "surfaces": 1,
+   "vram": {
+    "textures": 392,
+    "meshes": 621828,
+    "total": 622220,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": true,
+ "hair_level": 0.0151,
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "cartoon",
+  "cc0",
+  "combat",
+  "customizable",
+  "fighting",
+  "hair_dye",
+  "hero",
+  "medieval",
+  "npc",
+  "past",
+  "people",
+  "walkable"
+ ]
+}

@@ -1,0 +1,2393 @@
+{
+	"folder": "coaster-kit",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				0.03
+			],
+			"id": "bench",
+			"low": 0.0,
+			"size": [
+				1.44,
+				0.88,
+				0.88
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_flume_cap_back",
+			"low": 0.0,
+			"size": [
+				1.49,
+				0.72,
+				0.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_flume_cap_front",
+			"low": 0.0,
+			"size": [
+				1.49,
+				0.72,
+				0.0
+			]
+		},
+		{
+			"at": [
+				-3.23,
+				3.97
+			],
+			"id": "coaster_flume_corner_large_ramp",
+			"low": -1.83,
+			"size": [
+				7.94,
+				2.55,
+				7.94
+			]
+		},
+		{
+			"at": [
+				-3.23,
+				3.97
+			],
+			"id": "coaster_flume_corner_large",
+			"low": -1.89,
+			"size": [
+				7.94,
+				0.81,
+				7.94
+			]
+		},
+		{
+			"at": [
+				-1.43,
+				2.17
+			],
+			"id": "coaster_flume_corner_small_ramp",
+			"low": -1.8,
+			"size": [
+				4.34,
+				2.52,
+				4.34
+			]
+		},
+		{
+			"at": [
+				-1.43,
+				2.17
+			],
+			"id": "coaster_flume_corner_small",
+			"low": -1.89,
+			"size": [
+				4.34,
+				0.81,
+				4.34
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_flume_curve",
+			"low": -1.89,
+			"size": [
+				5.09,
+				0.81,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_flume_looping",
+			"low": -1.8,
+			"size": [
+				3.29,
+				7.29,
+				7.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_flume_segment",
+			"low": -0.09,
+			"size": [
+				1.52,
+				0.51,
+				0.36
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_bend_large",
+			"low": -1.8,
+			"size": [
+				1.52,
+				7.2,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.8
+			],
+			"id": "coaster_flume_straight_bend",
+			"low": -1.8,
+			"size": [
+				1.52,
+				3.6,
+				3.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_bump_down",
+			"low": -2.7,
+			"size": [
+				1.52,
+				1.62,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_bump_up",
+			"low": -1.8,
+			"size": [
+				1.52,
+				1.62,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_hill_beginning",
+			"low": -1.84,
+			"size": [
+				1.52,
+				2.35,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_hill_complete_half",
+			"low": -1.81,
+			"size": [
+				1.52,
+				1.64,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight_hill_complete",
+			"low": -1.8,
+			"size": [
+				1.52,
+				2.52,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.34
+			],
+			"id": "coaster_flume_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				1.52,
+				2.52,
+				7.71
+			]
+		},
+		{
+			"at": [
+				0.13,
+				3.6
+			],
+			"id": "coaster_flume_straight_skew_left_side",
+			"low": -2.54,
+			"size": [
+				1.75,
+				1.75,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.13,
+				3.6
+			],
+			"id": "coaster_flume_straight_skew_left",
+			"low": -2.12,
+			"size": [
+				1.75,
+				1.33,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.13,
+				3.6
+			],
+			"id": "coaster_flume_straight_skew_right_side",
+			"low": -2.54,
+			"size": [
+				1.75,
+				1.75,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.13,
+				3.6
+			],
+			"id": "coaster_flume_straight_skew_right",
+			"low": -2.12,
+			"size": [
+				1.75,
+				1.33,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_flume_straight",
+			"low": -1.89,
+			"size": [
+				1.52,
+				0.81,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_flume_track",
+			"low": 0.0,
+			"size": [
+				1.49,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_hanging_cap_back",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.72,
+				0.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_hanging_cap_front",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.72,
+				0.0
+			]
+		},
+		{
+			"at": [
+				-3.28,
+				3.91
+			],
+			"id": "coaster_hanging_corner_large_ramp",
+			"low": -1.8,
+			"size": [
+				7.83,
+				2.52,
+				7.83
+			]
+		},
+		{
+			"at": [
+				-3.28,
+				3.91
+			],
+			"id": "coaster_hanging_corner_large",
+			"low": -1.8,
+			"size": [
+				7.83,
+				0.72,
+				7.83
+			]
+		},
+		{
+			"at": [
+				-1.49,
+				2.11
+			],
+			"id": "coaster_hanging_corner_small_ramp",
+			"low": -1.8,
+			"size": [
+				4.23,
+				2.52,
+				4.23
+			]
+		},
+		{
+			"at": [
+				-1.49,
+				2.11
+			],
+			"id": "coaster_hanging_corner_small",
+			"low": -1.8,
+			"size": [
+				4.23,
+				0.72,
+				4.23
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_hanging_curve",
+			"low": -1.8,
+			"size": [
+				4.86,
+				0.72,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_hanging_looping",
+			"low": -1.8,
+			"size": [
+				3.06,
+				7.19,
+				7.19
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_hanging_segment",
+			"low": 0.04,
+			"size": [
+				1.08,
+				0.55,
+				0.18
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_bend_large",
+			"low": -1.8,
+			"size": [
+				1.26,
+				7.2,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.8
+			],
+			"id": "coaster_hanging_straight_bend",
+			"low": -1.8,
+			"size": [
+				1.26,
+				3.6,
+				3.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_bump_down",
+			"low": -2.7,
+			"size": [
+				1.26,
+				1.62,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_bump_up",
+			"low": -1.8,
+			"size": [
+				1.26,
+				1.62,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_hill_beginning",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.31,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_hill_complete_half",
+			"low": -1.8,
+			"size": [
+				1.26,
+				1.62,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight_hill_complete",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.52,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.35
+			],
+			"id": "coaster_hanging_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.52,
+				7.71
+			]
+		},
+		{
+			"at": [
+				0.06,
+				3.6
+			],
+			"id": "coaster_hanging_straight_skew_left_side",
+			"low": -2.43,
+			"size": [
+				1.37,
+				1.37,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.01,
+				3.6
+			],
+			"id": "coaster_hanging_straight_skew_left",
+			"low": -2.21,
+			"size": [
+				1.27,
+				1.16,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.06,
+				3.6
+			],
+			"id": "coaster_hanging_straight_skew_right_side",
+			"low": -2.43,
+			"size": [
+				1.37,
+				1.37,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				3.6
+			],
+			"id": "coaster_hanging_straight_skew_right",
+			"low": -2.21,
+			"size": [
+				1.27,
+				1.16,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_hanging_straight",
+			"low": -1.8,
+			"size": [
+				1.26,
+				0.72,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_hanging_track",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_monorail_cap_back",
+			"low": 0.0,
+			"size": [
+				0.36,
+				0.36,
+				0.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_monorail_cap_front",
+			"low": 0.0,
+			"size": [
+				0.36,
+				0.36,
+				0.0
+			]
+		},
+		{
+			"at": [
+				-3.51,
+				3.69
+			],
+			"id": "coaster_monorail_corner_large_ramp",
+			"low": -1.8,
+			"size": [
+				7.38,
+				2.16,
+				7.38
+			]
+		},
+		{
+			"at": [
+				-3.51,
+				3.69
+			],
+			"id": "coaster_monorail_corner_large",
+			"low": -1.84,
+			"size": [
+				7.38,
+				0.41,
+				7.38
+			]
+		},
+		{
+			"at": [
+				-1.71,
+				1.89
+			],
+			"id": "coaster_monorail_corner_small_ramp",
+			"low": -1.8,
+			"size": [
+				3.78,
+				2.16,
+				3.78
+			]
+		},
+		{
+			"at": [
+				-1.71,
+				1.89
+			],
+			"id": "coaster_monorail_corner_small",
+			"low": -1.84,
+			"size": [
+				3.78,
+				0.41,
+				3.78
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_monorail_curve",
+			"low": -1.84,
+			"size": [
+				3.96,
+				0.41,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_monorail_looping",
+			"low": -1.8,
+			"size": [
+				2.19,
+				7.24,
+				7.25
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_monorail_segment",
+			"low": -0.04,
+			"size": [
+				0.45,
+				0.31,
+				0.18
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_bend_large",
+			"low": -1.8,
+			"size": [
+				0.45,
+				7.2,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.8
+			],
+			"id": "coaster_monorail_straight_bend",
+			"low": -1.8,
+			"size": [
+				0.45,
+				3.6,
+				3.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_bump_down",
+			"low": -2.7,
+			"size": [
+				0.45,
+				1.26,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_bump_up",
+			"low": -1.8,
+			"size": [
+				0.45,
+				1.26,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_hill_beginning",
+			"low": -1.8,
+			"size": [
+				0.45,
+				2.05,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_hill_complete_half",
+			"low": -1.8,
+			"size": [
+				0.45,
+				1.26,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight_hill_complete",
+			"low": -1.8,
+			"size": [
+				0.45,
+				2.16,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.47
+			],
+			"id": "coaster_monorail_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				0.45,
+				2.16,
+				7.45
+			]
+		},
+		{
+			"at": [
+				0.1,
+				3.6
+			],
+			"id": "coaster_monorail_straight_skew_left_side",
+			"low": -2.0,
+			"size": [
+				0.61,
+				0.61,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.08,
+				3.6
+			],
+			"id": "coaster_monorail_straight_skew_left",
+			"low": -1.94,
+			"size": [
+				0.6,
+				0.54,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.1,
+				3.6
+			],
+			"id": "coaster_monorail_straight_skew_right_side",
+			"low": -2.0,
+			"size": [
+				0.61,
+				0.61,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.08,
+				3.6
+			],
+			"id": "coaster_monorail_straight_skew_right",
+			"low": -1.94,
+			"size": [
+				0.6,
+				0.54,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_monorail_straight",
+			"low": -1.84,
+			"size": [
+				0.45,
+				0.41,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_monorail_track",
+			"low": 0.0,
+			"size": [
+				0.36,
+				0.36,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_mouse_cap_back",
+			"low": 0.0,
+			"size": [
+				0.9,
+				0.18,
+				0.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_mouse_cap_front",
+			"low": 0.0,
+			"size": [
+				0.9,
+				0.18,
+				0.0
+			]
+		},
+		{
+			"at": [
+				-3.37,
+				3.82
+			],
+			"id": "coaster_mouse_corner_large_ramp",
+			"low": -1.8,
+			"size": [
+				7.65,
+				1.98,
+				7.65
+			]
+		},
+		{
+			"at": [
+				-3.37,
+				3.82
+			],
+			"id": "coaster_mouse_corner_large",
+			"low": -1.8,
+			"size": [
+				7.65,
+				0.18,
+				7.65
+			]
+		},
+		{
+			"at": [
+				-1.58,
+				2.02
+			],
+			"id": "coaster_mouse_corner_small_ramp",
+			"low": -1.8,
+			"size": [
+				4.05,
+				1.98,
+				4.05
+			]
+		},
+		{
+			"at": [
+				-1.58,
+				2.02
+			],
+			"id": "coaster_mouse_corner_small",
+			"low": -1.8,
+			"size": [
+				4.05,
+				0.18,
+				4.05
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_mouse_curve",
+			"low": -1.8,
+			"size": [
+				4.5,
+				0.18,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_mouse_looping",
+			"low": -1.8,
+			"size": [
+				2.7,
+				7.19,
+				7.19
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_mouse_segment",
+			"low": 0.04,
+			"size": [
+				0.72,
+				0.09,
+				0.09
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_bend_large",
+			"low": -1.8,
+			"size": [
+				0.9,
+				7.2,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.8
+			],
+			"id": "coaster_mouse_straight_bend",
+			"low": -1.8,
+			"size": [
+				0.9,
+				3.6,
+				3.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_bump_down",
+			"low": -2.7,
+			"size": [
+				0.9,
+				1.08,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_bump_up",
+			"low": -1.8,
+			"size": [
+				0.9,
+				1.08,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_hill_beginning",
+			"low": -1.8,
+			"size": [
+				0.9,
+				1.93,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_hill_complete_half",
+			"low": -1.8,
+			"size": [
+				0.9,
+				1.08,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight_hill_complete",
+			"low": -1.8,
+			"size": [
+				0.9,
+				1.98,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.54
+			],
+			"id": "coaster_mouse_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				0.9,
+				1.98,
+				7.33
+			]
+		},
+		{
+			"at": [
+				0.01,
+				3.6
+			],
+			"id": "coaster_mouse_straight_skew_left_side",
+			"low": -2.25,
+			"size": [
+				0.92,
+				0.92,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.01,
+				3.6
+			],
+			"id": "coaster_mouse_straight_skew_left",
+			"low": -2.09,
+			"size": [
+				0.92,
+				0.7,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				3.6
+			],
+			"id": "coaster_mouse_straight_skew_right_side",
+			"low": -2.25,
+			"size": [
+				0.92,
+				0.92,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				3.6
+			],
+			"id": "coaster_mouse_straight_skew_right",
+			"low": -2.09,
+			"size": [
+				0.92,
+				0.7,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_mouse_straight",
+			"low": -1.8,
+			"size": [
+				0.9,
+				0.18,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_mouse_track",
+			"low": 0.0,
+			"size": [
+				0.9,
+				0.18,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_steel_cap_back",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.54,
+				0.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_steel_cap_front",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.54,
+				0.0
+			]
+		},
+		{
+			"at": [
+				-3.28,
+				3.91
+			],
+			"id": "coaster_steel_corner_large_ramp",
+			"low": -1.8,
+			"size": [
+				7.83,
+				2.34,
+				7.83
+			]
+		},
+		{
+			"at": [
+				-3.28,
+				3.91
+			],
+			"id": "coaster_steel_corner_large",
+			"low": -1.8,
+			"size": [
+				7.83,
+				0.54,
+				7.83
+			]
+		},
+		{
+			"at": [
+				-1.49,
+				2.11
+			],
+			"id": "coaster_steel_corner_small_ramp",
+			"low": -1.8,
+			"size": [
+				4.23,
+				2.34,
+				4.23
+			]
+		},
+		{
+			"at": [
+				-1.49,
+				2.11
+			],
+			"id": "coaster_steel_corner_small",
+			"low": -1.8,
+			"size": [
+				4.23,
+				0.54,
+				4.23
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_steel_curve",
+			"low": -1.8,
+			"size": [
+				4.86,
+				0.54,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_steel_looping",
+			"low": -1.8,
+			"size": [
+				3.06,
+				7.18,
+				7.19
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_steel_segment",
+			"low": 0.06,
+			"size": [
+				1.17,
+				0.45,
+				0.18
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_bend_large",
+			"low": -1.8,
+			"size": [
+				1.26,
+				7.2,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.8
+			],
+			"id": "coaster_steel_straight_bend",
+			"low": -1.8,
+			"size": [
+				1.26,
+				3.6,
+				3.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_bump_down",
+			"low": -2.7,
+			"size": [
+				1.26,
+				1.44,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_bump_up",
+			"low": -1.8,
+			"size": [
+				1.26,
+				1.44,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_hill_beginning",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.18,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_hill_complete_half",
+			"low": -1.8,
+			"size": [
+				1.26,
+				1.44,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight_hill_complete",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.34,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.41
+			],
+			"id": "coaster_steel_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				1.26,
+				2.34,
+				7.58
+			]
+		},
+		{
+			"at": [
+				0.08,
+				3.6
+			],
+			"id": "coaster_steel_straight_skew_left_side",
+			"low": -2.43,
+			"size": [
+				1.43,
+				1.43,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.09,
+				3.6
+			],
+			"id": "coaster_steel_straight_skew_left",
+			"low": -1.96,
+			"size": [
+				1.43,
+				0.95,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.08,
+				3.6
+			],
+			"id": "coaster_steel_straight_skew_right_side",
+			"low": -2.43,
+			"size": [
+				1.43,
+				1.43,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				3.6
+			],
+			"id": "coaster_steel_straight_skew_right",
+			"low": -1.96,
+			"size": [
+				1.43,
+				0.95,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_steel_straight",
+			"low": -1.8,
+			"size": [
+				1.26,
+				0.54,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_steel_track",
+			"low": 0.0,
+			"size": [
+				1.26,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.18
+			],
+			"id": "coaster_train_front",
+			"low": 0.0,
+			"size": [
+				1.26,
+				1.11,
+				2.7
+			]
+		},
+		{
+			"at": [
+				-0.58,
+				0.09
+			],
+			"id": "coaster_train_hanging",
+			"low": -1.35,
+			"size": [
+				1.71,
+				1.88,
+				1.02
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.09
+			],
+			"id": "coaster_train_safety",
+			"low": 0.0,
+			"size": [
+				1.26,
+				1.47,
+				2.52
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_train_wooden",
+			"low": 0.0,
+			"size": [
+				1.44,
+				1.11,
+				2.34
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_train",
+			"low": 0.0,
+			"size": [
+				1.26,
+				1.11,
+				2.34
+			]
+		},
+		{
+			"at": [
+				-3.15,
+				4.05
+			],
+			"id": "coaster_wood_corner_large_ramp",
+			"low": -1.89,
+			"size": [
+				8.1,
+				2.43,
+				8.1
+			]
+		},
+		{
+			"at": [
+				-3.15,
+				4.05
+			],
+			"id": "coaster_wood_corner_large",
+			"low": -1.89,
+			"size": [
+				8.1,
+				0.63,
+				8.1
+			]
+		},
+		{
+			"at": [
+				-1.35,
+				2.25
+			],
+			"id": "coaster_wood_corner_small_ramp",
+			"low": -1.91,
+			"size": [
+				4.5,
+				2.45,
+				4.5
+			]
+		},
+		{
+			"at": [
+				-1.35,
+				2.25
+			],
+			"id": "coaster_wood_corner_small",
+			"low": -1.89,
+			"size": [
+				4.5,
+				0.63,
+				4.5
+			]
+		},
+		{
+			"at": [
+				-1.8,
+				3.6
+			],
+			"id": "coaster_wood_curve",
+			"low": -1.89,
+			"size": [
+				5.4,
+				0.63,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.0
+			],
+			"id": "coaster_wood_looping",
+			"low": -1.88,
+			"size": [
+				3.6,
+				7.37,
+				7.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_wood_segment",
+			"low": -0.09,
+			"size": [
+				1.8,
+				0.54,
+				0.36
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.64
+			],
+			"id": "coaster_wood_straight_bend_large",
+			"low": -1.88,
+			"size": [
+				1.8,
+				7.28,
+				7.28
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.85
+			],
+			"id": "coaster_wood_straight_bend",
+			"low": -1.89,
+			"size": [
+				1.8,
+				3.69,
+				3.69
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight_bump_down",
+			"low": -2.79,
+			"size": [
+				1.8,
+				1.53,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight_bump_up",
+			"low": -1.89,
+			"size": [
+				1.8,
+				1.52,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight_hill_beginning",
+			"low": -1.89,
+			"size": [
+				1.8,
+				2.27,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight_hill_complete_half",
+			"low": -1.89,
+			"size": [
+				1.8,
+				1.53,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight_hill_complete",
+			"low": -1.89,
+			"size": [
+				1.8,
+				2.43,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.41
+			],
+			"id": "coaster_wood_straight_hill_end",
+			"low": -1.8,
+			"size": [
+				1.8,
+				2.34,
+				7.58
+			]
+		},
+		{
+			"at": [
+				0.07,
+				3.6
+			],
+			"id": "coaster_wood_straight_skew_left_side",
+			"low": -2.7,
+			"size": [
+				1.95,
+				1.95,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.07,
+				3.6
+			],
+			"id": "coaster_wood_straight_skew_left",
+			"low": -2.48,
+			"size": [
+				1.95,
+				1.7,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.07,
+				3.6
+			],
+			"id": "coaster_wood_straight_skew_right_side",
+			"low": -2.7,
+			"size": [
+				1.95,
+				1.95,
+				7.2
+			]
+		},
+		{
+			"at": [
+				-0.07,
+				3.6
+			],
+			"id": "coaster_wood_straight_skew_right",
+			"low": -2.48,
+			"size": [
+				1.95,
+				1.7,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.6
+			],
+			"id": "coaster_wood_straight",
+			"low": -1.89,
+			"size": [
+				1.8,
+				0.63,
+				7.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "coaster_wood_track",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.02,
+				-0.02
+			],
+			"id": "flowers",
+			"low": 0.0,
+			"size": [
+				1.4,
+				0.25,
+				1.41
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "grass",
+			"low": 0.0,
+			"size": [
+				0.93,
+				0.57,
+				0.98
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.14
+			],
+			"id": "park_entrance",
+			"low": 0.0,
+			"size": [
+				5.55,
+				4.38,
+				2.08
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "path_corner",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "path_crossing",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "path_exit",
+			"low": 0.0,
+			"size": [
+				1.8,
+				1.66,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "path_split",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.9
+			],
+			"id": "path_steps",
+			"low": 0.0,
+			"size": [
+				1.8,
+				1.44,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "path_straight",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "queue_corner",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "queue_crossing",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "queue_entrance",
+			"low": 0.0,
+			"size": [
+				1.8,
+				1.66,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "queue_split",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				-0.9,
+				0.9
+			],
+			"id": "queue_steps",
+			"low": 0.0,
+			"size": [
+				1.8,
+				1.62,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "queue_straight",
+			"low": 0.0,
+			"size": [
+				1.8,
+				0.72,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.04
+			],
+			"id": "ride_entrance",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.8,
+				2.7,
+				1.88
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.04
+			],
+			"id": "ride_exit",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.8,
+				2.25,
+				1.88
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.18
+			],
+			"id": "stall_drinks",
+			"low": 0.0,
+			"size": [
+				1.8,
+				3.38,
+				2.16
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.18
+			],
+			"id": "stall_food",
+			"low": 0.0,
+			"size": [
+				1.88,
+				2.78,
+				2.16
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.13
+			],
+			"id": "stall_information",
+			"low": 0.0,
+			"size": [
+				1.8,
+				2.7,
+				2.07
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.05
+			],
+			"id": "stall_toilets",
+			"low": 0.0,
+			"size": [
+				1.8,
+				2.52,
+				1.91
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "station_fence",
+			"low": 0.0,
+			"size": [
+				2.7,
+				1.13,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "station_gate",
+			"low": 0.0,
+			"parts": 9,
+			"size": [
+				2.7,
+				1.13,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "station",
+			"low": 0.0,
+			"size": [
+				2.7,
+				0.54,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_large_bottom",
+			"low": 0.0,
+			"size": [
+				1.26,
+				1.8,
+				1.26
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_large_horizontal_ring",
+			"low": -0.06,
+			"size": [
+				0.65,
+				0.65,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_large_horizontal",
+			"low": 0.0,
+			"size": [
+				0.52,
+				0.52,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "support_large_skew_bottom",
+			"low": 0.0,
+			"size": [
+				1.43,
+				1.8,
+				1.26
+			]
+		},
+		{
+			"at": [
+				0.22,
+				0.0
+			],
+			"id": "support_large_skew",
+			"low": 0.0,
+			"size": [
+				1.14,
+				1.8,
+				0.86
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_large",
+			"low": 0.0,
+			"size": [
+				0.86,
+				1.8,
+				0.86
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_small_bottom",
+			"low": 0.0,
+			"size": [
+				1.08,
+				1.8,
+				1.08
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_small_horizontal_ring",
+			"low": -0.05,
+			"size": [
+				0.49,
+				0.49,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_small_horizontal",
+			"low": 0.0,
+			"size": [
+				0.39,
+				0.39,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.08,
+				0.0
+			],
+			"id": "support_small_skew_bottom",
+			"low": 0.0,
+			"size": [
+				1.25,
+				1.8,
+				1.08
+			]
+		},
+		{
+			"at": [
+				0.22,
+				0.0
+			],
+			"id": "support_small_skew",
+			"low": 0.0,
+			"size": [
+				0.97,
+				1.8,
+				0.65
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "support_small",
+			"low": 0.0,
+			"size": [
+				0.65,
+				1.8,
+				0.65
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_log_flume",
+			"low": 0.0,
+			"size": [
+				1.01,
+				1.19,
+				2.7
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_monorail",
+			"low": 0.0,
+			"size": [
+				1.62,
+				2.34,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "trash",
+			"low": 0.0,
+			"size": [
+				0.76,
+				0.79,
+				0.76
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tree_large",
+			"low": 0.0,
+			"size": [
+				1.58,
+				3.53,
+				1.58
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tree",
+			"low": 0.0,
+			"size": [
+				1.54,
+				2.14,
+				1.54
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 1.8,
+	"surfaces_before": 193,
+	"surfaces_now": 193,
+	"tris": 75846
+}

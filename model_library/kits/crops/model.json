@@ -1,0 +1,156 @@
+{
+ "id": "crops",
+ "name_ar": "زراعة وغلة",
+ "name_en": "Crops and farming",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/lowpoly-crops-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "lowpoly-crops-pack",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "crops.tscn",
+ "group": "farm",
+ "pieces": 102,
+ "show": [
+  {
+   "id": "bamboo_crop",
+   "size": [
+    0.1,
+    0.33,
+    0.1
+   ],
+   "low": -0.16,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "carrot_3",
+   "size": [
+    0.33,
+    0.52,
+    0.26
+   ],
+   "low": -0.24,
+   "at": [
+    -0.02,
+    -0.04
+   ]
+  },
+  {
+   "id": "lettuce_2",
+   "size": [
+    0.37,
+    0.35,
+    0.37
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    -0.01
+   ]
+  },
+  {
+   "id": "palmtree_4",
+   "size": [
+    1.81,
+    3.25,
+    2.05
+   ],
+   "low": -0.02,
+   "at": [
+    0.24,
+    -0.05
+   ]
+  },
+  {
+   "id": "watermelon_1",
+   "size": [
+    0.22,
+    0.39,
+    0.09
+   ],
+   "low": 0.0,
+   "at": [
+    0.03,
+    0.02
+   ]
+  }
+ ],
+ "verdict": "102 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/crops.zip",
+   "bytes": 1703411,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 61612,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 177,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "crops.tscn",
+   "bytes": 2001036,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "جمعنا الألوان فالقطعة: من 177 سطح لـ 102، يعني طلبات رسم قل",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 1 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 61612,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 102,
+   "vram": {
+    "textures": 0,
+    "meshes": 3528516,
+    "total": 3528516,
+    "texture_count": 0,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "farming",
+  "kits",
+  "management",
+  "modular_kit",
+  "present",
+  "survival"
+ ]
+}

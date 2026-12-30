@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_girl_white/anime_girl_white_hairmask.png" id="1_slxfp"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_girl_white/anime_girl_white.glb" id="2_lxqwy"]
+[ext_resource type="Material" path="res://model_library/people/anime_girl_white/anime_girl_white_drawn0.tres" id="3_6dbfc"]
+[ext_resource type="Material" path="res://model_library/people/anime_girl_white/anime_girl_white_drawn1.tres" id="4_vfvrl"]
+
+[node name="AnimeGirlWhite" type="Node3D" unique_id=1229298385]
+metadata/model_id = "anime_girl_white"
+metadata/hair_mask = ExtResource("1_slxfp")
+metadata/hair_level = 0.3594
+
+[node name="Model" parent="." unique_id=1837336554 instance=ExtResource("2_lxqwy")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1837336554, 1428602461) index="0" unique_id=1873672377]
+surface_material_override/0 = ExtResource("3_6dbfc")
+surface_material_override/1 = ExtResource("4_vfvrl")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1235439984]
+autoplay = &"idle"
+
+[editable path="Model"]

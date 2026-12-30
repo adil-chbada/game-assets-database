@@ -1,0 +1,134 @@
+{
+ "id": "slime",
+ "name_ar": "وحش العجينة",
+ "name_en": "Slime",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Monster Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-monsters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Slime.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 0.745,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.833,
+   "loop": true,
+   "speed": 0.9,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "attack": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "slime.tscn",
+ "verdict": "أسهل عدو كيبدا بيه اللاعب",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/slime_v0.glb",
+   "bytes": 192664.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "idle",
+    "walk"
+   ],
+   "tris": 1440,
+   "verts": 726.0,
+   "bones": 16,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 113328,
+    "total": 113328,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "slime.glb",
+   "bytes": 204020.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "attack",
+    "death"
+   ],
+   "tris": 1440,
+   "verts": 726.0,
+   "bones": 12,
+   "surfaces": 1,
+   "vram": {
+    "textures": 104,
+    "meshes": 144320,
+    "total": 144424,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "any",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "rpg",
+  "survival",
+  "tower_defense",
+  "walkable",
+  "wildlife"
+ ]
+}

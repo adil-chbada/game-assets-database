@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mechanic/mechanic.glb" id="1_hujyv"]
+
+[node name="Mechanic" type="Node3D" unique_id=125339561]
+metadata/model_id = "mechanic"
+
+[node name="Model" parent="." unique_id=521909 instance=ExtResource("1_hujyv")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=870825990]
+autoplay = &"idle"
+
+[editable path="Model"]

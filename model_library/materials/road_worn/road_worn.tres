@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/road_worn/road_worn_color.jpg" id="1_dun2g"]
+[ext_resource type="Texture2D" path="res://model_library/materials/road_worn/road_worn_normal.jpg" id="2_786cy"]
+[ext_resource type="Texture2D" path="res://model_library/materials/road_worn/road_worn_orm.jpg" id="3_2jlg5"]
+
+[resource]
+resource_name = "road_worn"
+albedo_texture = ExtResource("1_dun2g")
+roughness_texture = ExtResource("3_2jlg5")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_786cy")
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+texture_filter = 5

@@ -1,0 +1,333 @@
+{
+ "id": "anime_girl_star",
+ "name_ar": "مغنية أنمي",
+ "name_en": "Anime singer",
+ "kind": "people",
+ "style": "anime",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "pixiv Inc., VRoid Studio sample models",
+ "source": "VRoid Studio beta sample models",
+ "source_page": "https://vroid.pixiv.help/hc/en-us/articles/4402614652569-Do-VRoid-Studio-s-sample-models-come-with-conditions-of-use-",
+ "mirror": "https://github.com/madjin/vrm-samples",
+ "source_file": "vroid/beta/Victoria_Rubin.vrm",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "VRoid Studio sample model (not required)",
+ "moves_from": [
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.739,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 1.054
+  },
+  "run": {
+   "seconds": 0.933,
+   "loop": true,
+   "speed": 5.885
+  },
+  "sprint": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 8.807
+  },
+  "jump_start": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 1.267,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.867,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "talk": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "interact": {
+   "seconds": 2.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 1.567,
+   "loop": false,
+   "speed": 0.0
+  },
+  "yes": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.367,
+   "loop": false,
+   "speed": 0.0
+  },
+  "arms_crossed": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "roll": {
+   "seconds": 1.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "crouch": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.744
+  },
+  "phone": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.272
+  },
+  "pistol_idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.633,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [
+  "blink",
+  "mouth_open",
+  "happy",
+  "smile",
+  "angry",
+  "sad"
+ ],
+ "scene": "anime_girl_star.tscn",
+ "verdict": "للشخصيات المميزة: الحوايج كلهم تفاصيل",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/anime_girl_star_v0.glb",
+   "bytes": 11149156.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sprint",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "dance",
+    "sit",
+    "talk",
+    "interact",
+    "pick_up",
+    "attack",
+    "yes",
+    "throw",
+    "arms_crossed",
+    "roll",
+    "crouch",
+    "crouch_walk",
+    "phone",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 28928,
+   "verts": 20721.0,
+   "bones": 162,
+   "surfaces": 16,
+   "vram": {
+    "textures": 15030072,
+    "meshes": 1087580,
+    "total": 16117652,
+    "texture_count": 16,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "anime_girl_star.glb",
+   "bytes": 4373932.0,
+   "changes": [
+    "بين 14 و17 مادة ولاو جوج، وكل التصاور فتصويرة وحدة",
+    "حيدنا الجلد اللي مخبي تحت الحوايج ونقصنا الشعر",
+    "بين 91 و149 عظم ولاو 64 بسميات Godot",
+    "خلينا 6 تعابير ديال الوجه من قرابة 40",
+    "زدنا 23 حركة، ومظهر مرسوم بخط وظل واضح"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sprint",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "dance",
+    "sit",
+    "talk",
+    "interact",
+    "pick_up",
+    "attack",
+    "yes",
+    "throw",
+    "arms_crossed",
+    "roll",
+    "crouch",
+    "crouch_walk",
+    "phone",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 12743,
+   "verts": 9563.0,
+   "bones": 64,
+   "surfaces": 2,
+   "vram": {
+    "textures": 5592432,
+    "meshes": 1706976,
+    "total": 7299408,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": true,
+ "hair_level": 0.5602,
+ "tags": [
+  "animated",
+  "anime",
+  "blinks",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "cc0",
+  "child",
+  "combat",
+  "customizable",
+  "education",
+  "hair_dye",
+  "hero",
+  "npc",
+  "people",
+  "present",
+  "rpg",
+  "school",
+  "story",
+  "walkable"
+ ]
+}

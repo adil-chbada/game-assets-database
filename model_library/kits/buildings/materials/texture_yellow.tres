@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/buildings/textures/texture_yellow.png" id="1_s5xtb"]
+
+[resource]
+resource_name = "Texture_Yellow"
+albedo_texture = ExtResource("1_s5xtb")
+roughness = 0.75

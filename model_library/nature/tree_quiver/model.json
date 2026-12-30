@@ -1,0 +1,87 @@
+{
+ "id": "tree_quiver",
+ "name_ar": "شجرة ديال الصحرا",
+ "name_en": "Desert quiver tree",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Dario Barresi, James Ray Cock, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/quiver_tree_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "quiver_tree_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 4.617,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tree_quiver.tscn",
+ "verdict": "عالية، كتعطي الصحرا روح",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tree_quiver_v0.glb",
+   "bytes": 10297964.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 150124,
+   "verts": 88548.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 3001460,
+    "total": 7195844,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tree_quiver.glb",
+   "bytes": 1599848.0,
+   "changes": [
+    "نقصنا المثلثات من 150,124 لـ 6,500",
+    "بدلنا القد ديالو 1.7 مرة",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 6500,
+   "verts": 3548.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 271898,
+    "total": 3417706,
+    "texture_count": 6,
+    "lods": 7
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "desert",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

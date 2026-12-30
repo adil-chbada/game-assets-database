@@ -1,0 +1,96 @@
+{
+ "id": "plant_small",
+ "name_ar": "نبتة صغيرة",
+ "name_en": "Small potted plant",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/potted_plant_04",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "potted_plant_04/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.267,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "plant_small.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/plant_small_v0.glb",
+   "bytes": 2336736.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 8929,
+   "verts": 5882.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 150022,
+    "total": 2247214,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "plant_small.glb",
+   "bytes": 304348.0,
+   "changes": [
+    "نقصنا المثلثات من 8,929 لـ 1,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1499,
+   "verts": 1079.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 67182,
+    "total": 460438,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.17,
+  0.27,
+  0.18
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story",
+  "survival"
+ ]
+}

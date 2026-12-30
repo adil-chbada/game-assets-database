@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/pet_dog/pet_dog.glb" id="1_wp7m5"]
+
+[node name="PetDog" type="Node3D" unique_id=2043451606]
+metadata/model_id = "pet_dog"
+
+[node name="Model" parent="." unique_id=505315877 instance=ExtResource("1_wp7m5")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1006814913]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_older/woman_older_hairmask.png" id="1_mcn4m"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_older/woman_older.glb" id="2_dkw12"]
+[ext_resource type="Material" path="res://model_library/people/woman_older/woman_older_hair.tres" id="3_6bp82"]
+
+[node name="WomanOlder" type="Node3D" unique_id=1186432530]
+metadata/model_id = "woman_older"
+metadata/hair_mask = ExtResource("1_mcn4m")
+metadata/hair_level = 0.0288
+
+[node name="Model" parent="." unique_id=2053615609 instance=ExtResource("2_dkw12")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(2053615609, 120242566) index="0" unique_id=525525644]
+surface_material_override/1 = ExtResource("3_6bp82")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=706562635]
+autoplay = &"idle"
+
+[editable path="Model"]

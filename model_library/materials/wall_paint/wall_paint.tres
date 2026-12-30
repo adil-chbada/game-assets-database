@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/wall_paint/wall_paint_color.jpg" id="1_ndseh"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wall_paint/wall_paint_normal.jpg" id="2_x4o17"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wall_paint/wall_paint_orm.jpg" id="3_rwptt"]
+
+[resource]
+resource_name = "wall_paint"
+albedo_texture = ExtResource("1_ndseh")
+roughness_texture = ExtResource("3_rwptt")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_x4o17")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

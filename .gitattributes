@@ -1,0 +1,2 @@
+# Keep every file byte for byte: models and scenes must not get line-ending changes.
+* -text

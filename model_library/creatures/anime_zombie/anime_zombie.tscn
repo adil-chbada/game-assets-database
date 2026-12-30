@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/anime_zombie/anime_zombie.glb" id="1"]
+
+[node name="AnimeZombie" type="Node3D"]
+metadata/model_id = "anime_zombie"
+
+[node name="Model" parent="." instance=ExtResource("1")]

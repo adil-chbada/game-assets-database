@@ -1,0 +1,93 @@
+{
+ "id": "cabinet_tall",
+ "name_ar": "بلاكار عالي",
+ "name_en": "Tall cabinet",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kirill Sannikov (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "painted_wooden_cabinet_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 2.569,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cabinet_tall.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cabinet_tall_v0.glb",
+   "bytes": 1592708.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 966,
+   "verts": 1048.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 23012,
+    "total": 2120204,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cabinet_tall.glb",
+   "bytes": 441628.0,
+   "changes": [
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 966,
+   "verts": 1048.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 27176,
+    "total": 1600080,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.0,
+  2.57,
+  0.72
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

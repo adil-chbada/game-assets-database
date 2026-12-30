@@ -1,0 +1,96 @@
+{
+ "id": "barrel_plastic",
+ "name_ar": "برميل ديال البلاستيك",
+ "name_en": "Plastic barrel",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Serhii Khromov (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/barrel_03",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "barrel_03/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.93,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "barrel_plastic.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/barrel_plastic_v0.glb",
+   "bytes": 573200.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 1473,
+   "verts": 1126.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 26854,
+    "total": 2124046,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "barrel_plastic.glb",
+   "bytes": 176532.0,
+   "changes": [
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1473,
+   "verts": 1126.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 34180,
+    "total": 427436,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.63,
+  0.93,
+  0.64
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "industrial",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

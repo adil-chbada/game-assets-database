@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/cook/cook.glb" id="1_ml608"]
+
+[node name="Cook" type="Node3D" unique_id=2108149259]
+metadata/model_id = "cook"
+
+[node name="Model" parent="." unique_id=1151572164 instance=ExtResource("1_ml608")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=22771222]
+autoplay = &"idle"
+
+[editable path="Model"]

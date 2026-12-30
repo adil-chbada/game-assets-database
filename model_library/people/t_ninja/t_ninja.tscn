@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_ninja/t_ninja.glb" id="1_vw5mf"]
+
+[node name="TNinja" type="Node3D" unique_id=1925123432]
+metadata/model_id = "t_ninja"
+
+[node name="Model" parent="." unique_id=126752363 instance=ExtResource("1_vw5mf")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=277000795]
+autoplay = &"idle"
+
+[editable path="Model"]

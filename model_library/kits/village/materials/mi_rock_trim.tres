@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_rocktrim_basecolor.png" id="1_kj5uj"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_rocktrim_orm.png" id="2_nmo1f"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_rocktrim_normal.png" id="3_q6ffw"]
+
+[resource]
+resource_name = "MI_RockTrim"
+albedo_texture = ExtResource("1_kj5uj")
+metallic = 1.0
+metallic_texture = ExtResource("2_nmo1f")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_nmo1f")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_q6ffw")

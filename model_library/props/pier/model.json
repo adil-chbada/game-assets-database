@@ -1,0 +1,93 @@
+{
+ "id": "pier",
+ "name_ar": "رصيف ديال اللوح",
+ "name_en": "Wooden pier",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modular_wooden_pier",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "modular_wooden_pier/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 3.838,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "pier.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/pier_v0.glb",
+   "bytes": 5742520.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 11758,
+   "verts": 7619.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 222928,
+    "total": 4417312,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "pier.glb",
+   "bytes": 1771952.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 11,758 لـ 4,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4500,
+   "verts": 2314.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 114992,
+    "total": 3260800,
+    "texture_count": 6,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  2.51,
+  3.84,
+  3.39
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

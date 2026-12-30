@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/toon_flowers/toon_flowers.glb" id="1_2md8o"]
+[ext_resource type="Material" path="res://model_library/nature/toon_flowers/toon_flowers_leaves0.tres" id="2_w7hjf"]
+[ext_resource type="Material" path="res://model_library/nature/toon_flowers/toon_flowers_leaves1.tres" id="3_5043h"]
+
+[node name="ToonFlowers" type="Node3D" unique_id=129134341]
+metadata/model_id = "toon_flowers"
+
+[node name="Model" parent="." unique_id=1824272137 instance=ExtResource("1_2md8o")]
+
+[node name="toon_flowers" parent="Model" index="0" unique_id=1946698653]
+surface_material_override/0 = ExtResource("2_w7hjf")
+surface_material_override/1 = ExtResource("3_5043h")
+
+[editable path="Model"]

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/fish_grey/fish_grey.glb" id="1_7damf"]
+
+[node name="FishGrey" type="Node3D" unique_id=1729340717]
+metadata/model_id = "fish_grey"
+
+[node name="Model" parent="." unique_id=904130942 instance=ExtResource("1_7damf")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2090975334]
+autoplay = &"idle"
+
+[editable path="Model"]

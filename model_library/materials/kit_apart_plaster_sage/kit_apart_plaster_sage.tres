@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_plaster_sage/kit_apart_plaster_sage_color.jpg" id="1_duudi"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_plaster/kit_apart_plaster_normal.jpg" id="2_o2wsh"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_plaster/kit_apart_plaster_orm.jpg" id="3_v7o2k"]
+
+[resource]
+resource_name = "kit_apart_plaster_sage"
+albedo_texture = ExtResource("1_duudi")
+roughness_texture = ExtResource("3_v7o2k")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_o2wsh")
+texture_filter = 5

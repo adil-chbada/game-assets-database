@@ -1,0 +1,156 @@
+{
+ "id": "racing",
+ "name_ar": "حلبة السباق",
+ "name_en": "Race track",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/racing-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "racing-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "racing.tscn",
+ "group": "racing",
+ "pieces": 71,
+ "show": [
+  {
+   "id": "fencestraight",
+   "size": [
+    8.0,
+    4.0,
+    0.28
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "overheadround",
+   "size": [
+    14.94,
+    7.47,
+    2.64
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "roadcornerlarger",
+   "size": [
+    24.0,
+    0.16,
+    24.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "roadramp",
+   "size": [
+    8.0,
+    2.16,
+    8.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "roadstraightlong",
+   "size": [
+    8.0,
+    0.16,
+    16.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "71 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/racing.zip",
+   "bytes": 222800,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 8885,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 203,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "racing.tscn",
+   "bytes": 342977,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "جمعنا الألوان فالقطعة: من 203 سطح لـ 84، يعني طلبات رسم قل",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 5 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 8885,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 84,
+   "vram": {
+    "textures": 54672,
+    "meshes": 406906,
+    "total": 461578,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "driving",
+  "kits",
+  "modular_kit",
+  "present",
+  "racing",
+  "vehicle"
+ ]
+}

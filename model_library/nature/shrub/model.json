@@ -1,0 +1,85 @@
+{
+ "id": "shrub",
+ "name_ar": "شجيرة",
+ "name_en": "Shrub",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/shrub_04",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "shrub_04/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.879,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "shrub.tscn",
+ "verdict": "ما تديرش منها بزاف، تقيلة شوية",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/shrub_v0.glb",
+   "bytes": 2757052.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 27327,
+   "verts": 18285.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 500362,
+    "total": 2597554,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "shrub.glb",
+   "bytes": 333648.0,
+   "changes": [
+    "كبرناها 4 مرات باش تولي شجيرة",
+    "نقصنا المثلثات من 27 ألف لـ 4500",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "tris": 4499,
+   "verts": 4821.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 161648,
+    "total": 554904,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

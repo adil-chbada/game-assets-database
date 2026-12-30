@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_dry/grass_dry_color.jpg" id="1_3lf4o"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_dry/grass_dry_normal.jpg" id="2_v3xd8"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_dry/grass_dry_orm.jpg" id="3_o2fm7"]
+
+[resource]
+resource_name = "grass_dry"
+albedo_texture = ExtResource("1_3lf4o")
+roughness_texture = ExtResource("3_o2fm7")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_v3xd8")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+texture_filter = 5

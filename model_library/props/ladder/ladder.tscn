@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/ladder/ladder.glb" id="1_omy12"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_mudyx"]
+points = PackedVector3Array(0.113457575, 1.3454945, 0.26872778, -0.44180065, 0.042382404, -0.24039999, -0.46385273, 0.011707225, 0.23959999, 0.47915277, 0.011707225, 0.23959999, -0.013530575, 1.3454945, -0.26099443, 0.4571007, 0.042382404, -0.24039999, 0.113457575, 1.3454945, -0.26099443, -0.013530575, 1.3454945, 0.26872778, -0.3101543, 0.540495, -0.23978688, -0.3101543, 0.540495, 0.22626081, 0.028735202, 1.0910536, 0.26872778, 0.45020905, 0.10958285, -0.23665455, -0.43734625, 0.08723985, -0.23797913, 0.0076500177, 1.0910536, 0.26872778, 0.113457575, 1.3028886, 0.26872778)
+
+[node name="Ladder" type="Node3D" unique_id=1199706295]
+metadata/model_id = "ladder"
+
+[node name="Model" parent="." unique_id=1082426017 instance=ExtResource("1_omy12")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1146685681]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1320050627]
+shape = SubResource("ConvexPolygonShape3D_mudyx")
+
+[editable path="Model"]

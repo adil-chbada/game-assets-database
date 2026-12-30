@@ -1,0 +1,183 @@
+{
+ "id": "drone_big",
+ "name_ar": "درون كبير",
+ "name_en": "Large walker drone",
+ "kind": "machines",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Sci-Fi Essentials Kit (standard)",
+ "source_page": "https://opengameart.org/content/sci-fi-essentials-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "glTF/Enemy_Trilobite.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 2.145,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 3.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 3.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.642,
+   "measured": 0.642,
+   "slip": 0.61
+  },
+  "run": {
+   "seconds": 0.833,
+   "loop": true,
+   "speed": 2.077,
+   "measured": 2.077,
+   "slip": 0.498
+  },
+  "attack": {
+   "seconds": 0.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "turn_off": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "drone_big.tscn",
+ "verdict": "كبير، حسن من بعيد",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/drone_big_v0.glb",
+   "bytes": 9095456.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack",
+    "AttackAuto",
+    "Hanging",
+    "hit",
+    "idle",
+    "look_around",
+    "run",
+    "turn_off",
+    "walk"
+   ],
+   "tris": 8338,
+   "verts": 9698.0,
+   "bones": 20,
+   "surfaces": 2,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 502964,
+    "total": 8891612,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/drone_big_v1.glb",
+   "bytes": 3193492.0,
+   "changes": [
+    "نقصنا التصاور من 2048 لـ 1024",
+    "جوج قطع ولاو وحدة",
+    "خلينا الضو ديال الماكينة"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "turn_off"
+   ],
+   "tris": 8338.0,
+   "verts": 9698.0,
+   "bones": 15.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 2796256.0,
+    "meshes": 516592.0,
+    "total": 3312848.0,
+    "texture_count": 4.0,
+    "lods": 2.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "drone_big.glb",
+   "bytes": 2000624.0,
+   "changes": [
+    "نقصنا تصاور الحفر والمعدن لـ 512: نفس الشكل والذاكرة أقل"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "turn_off"
+   ],
+   "tris": 8338,
+   "verts": 9698.0,
+   "bones": 15,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1223392,
+    "meshes": 516592,
+    "total": 1739984,
+    "texture_count": 4,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "drone",
+  "enemy",
+  "future",
+  "machines",
+  "robot",
+  "scifi",
+  "space",
+  "walkable"
+ ]
+}

@@ -1,0 +1,599 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_rf4p2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/stall_food.scn" id="2_flcxp"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/stall_drinks.scn" id="3_5wnhs"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/stall_information.scn" id="4_cbcfe"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/stall_toilets.scn" id="5_l6ai6"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/bench.scn" id="6_0vtxg"]
+[ext_resource type="PackedScene" path="res://model_library/kits/fantasy_town/pieces/fountain_round.scn" id="7_3sj1j"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/start.scn" id="8_yomuw"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/straight.scn" id="9_dlb2c"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/windmill.scn" id="10_s7m8d"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/bump.scn" id="11_vvsh8"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/hole_round.scn" id="12_cnqru"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/castle.scn" id="13_o84in"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/tunnel_wide.scn" id="14_mlx3w"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/hole_square.scn" id="15_0bkom"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/flag_red.scn" id="16_ief73"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/flag_blue.scn" id="17_4qw6k"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/club_red.scn" id="18_i2x04"]
+[ext_resource type="PackedScene" path="res://model_library/kits/minigolf/pieces/ball_red.scn" id="19_h2pt1"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/half_pipe.scn" id="20_nm3ey"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/rail_low.scn" id="21_lylkv"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/obstacle_box.scn" id="22_oxrqy"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/ramp.scn" id="23_0towg"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/rail_curve.scn" id="24_1fssp"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/character_skate_boy.scn" id="25_qwmgc"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/character_skate_girl.scn" id="26_vss8q"]
+[ext_resource type="PackedScene" path="res://model_library/kits/skate/pieces/benches.scn" id="27_aomw3"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/coaster_steel_straight.scn" id="28_2lsp6"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/coaster_steel_straight_hill_complete.scn" id="29_wrow2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/support_small_bottom.scn" id="30_bvdg2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/coaster_steel_corner_large.scn" id="31_ue7nh"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/support_small.scn" id="32_uxalh"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/coaster_train_front.scn" id="33_7dlkb"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/coaster_train.scn" id="34_fkxi2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/station_fence.scn" id="35_42wad"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/ride_entrance.scn" id="36_nta3b"]
+[ext_resource type="PackedScene" path="res://model_library/kits/trains/pieces/track_detailed.scn" id="37_0fnpv"]
+[ext_resource type="PackedScene" path="res://model_library/kits/trains/pieces/train_locomotive_a.scn" id="38_6b1sd"]
+[ext_resource type="PackedScene" path="res://model_library/kits/trains/pieces/train_carriage_coal.scn" id="39_l2sfu"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/tree_large.scn" id="40_7iegj"]
+[ext_resource type="PackedScene" path="res://model_library/kits/coaster/pieces/tree.scn" id="41_rv0ku"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/prize_wheel.scn" id="42_d1m8n"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/claw_machine.scn" id="43_rwjkr"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/basketball_game.scn" id="44_lbguv"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/vending_machine.scn" id="45_24rgj"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/ticket_machine.scn" id="46_lgrrh"]
+[ext_resource type="PackedScene" path="res://model_library/kits/arcade/pieces/air_hockey.scn" id="47_gkrq8"]
+[ext_resource type="PackedScene" path="res://model_library/kits/city_roads/pieces/light_curved.scn" id="48_opsi4"]
+[ext_resource type="PackedScene" path="res://model_library/kits/racing/pieces/overheadroundcolored.scn" id="49_1mdwa"]
+[ext_resource type="PackedScene" path="res://model_library/kits/nature/pieces/tree_blocks.scn" id="50_x47q7"]
+[ext_resource type="PackedScene" path="res://model_library/kits/nature/pieces/tree_fat.scn" id="51_matth"]
+[ext_resource type="PackedScene" path="res://model_library/kits/nature/pieces/tree_default.scn" id="52_pff42"]
+[ext_resource type="PackedScene" path="res://model_library/kits/nature/pieces/tree_oak.scn" id="53_xh1w8"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_park/place_park_walls.res" id="54_30hyc"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_park/place_park_walk.res" id="55_6iwo6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u15j2"]
+size = Vector3(80, 0.3, 64)
+
+[node name="PlacePark" type="Node3D" unique_id=1446706547]
+script = ExtResource("1_rf4p2")
+metadata/model_id = "place_park"
+metadata/low = -0.7687296
+
+[node name="Props" type="Node3D" parent="." unique_id=634307759]
+
+[node name="stall_food_1" parent="Props" unique_id=1735626090 instance=ExtResource("2_flcxp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.6, 0, 12)
+
+[node name="stall_drinks_1" parent="Props" unique_id=2101102874 instance=ExtResource("3_5wnhs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.6, 0, 8)
+
+[node name="stall_information_1" parent="Props" unique_id=84528496 instance=ExtResource("4_cbcfe")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 6.6, 0, 16)
+
+[node name="stall_toilets_1" parent="Props" unique_id=1252209885 instance=ExtResource("5_l6ai6")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 6.6, 0, 8)
+
+[node name="bench_1" parent="Props" unique_id=1581297204 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.4, 0, 16)
+
+[node name="bench_2" parent="Props" unique_id=119682739 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 5.4, 0, 12)
+
+[node name="bench_3" parent="Props" unique_id=391543981 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -14, 0, 2.4)
+
+[node name="bench_4" parent="Props" unique_id=1637386269 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 14, 0, 2.4)
+
+[node name="bench_5" parent="Props" unique_id=1140652973 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -6.4)
+
+[node name="bench_6" parent="Props" unique_id=526432695 instance=ExtResource("6_0vtxg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -6.4)
+
+[node name="fountain_round_1" parent="Props" unique_id=1459189554 instance=ExtResource("7_3sj1j")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0.02, -2)
+
+[node name="start_1" parent="Props" unique_id=1039839151 instance=ExtResource("8_yomuw")]
+transform = Transform3D(-2, 0, -1.7484555e-07, 0, 2, 0, 1.7484555e-07, 0, -2, -24, 0, 18)
+
+[node name="straight_1" parent="Props" unique_id=627433310 instance=ExtResource("9_dlb2c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 16)
+
+[node name="windmill_1" parent="Props" unique_id=1477781098 instance=ExtResource("10_s7m8d")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 14)
+
+[node name="straight_2" parent="Props" unique_id=1970354839 instance=ExtResource("9_dlb2c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 12)
+
+[node name="bump_1" parent="Props" unique_id=1053076248 instance=ExtResource("11_vvsh8")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 10)
+
+[node name="straight_3" parent="Props" unique_id=1789696379 instance=ExtResource("9_dlb2c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 8)
+
+[node name="hole_round_1" parent="Props" unique_id=901647228 instance=ExtResource("12_cnqru")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24, 0, 6)
+
+[node name="start_2" parent="Props" unique_id=312745109 instance=ExtResource("8_yomuw")]
+transform = Transform3D(-2, 0, -1.7484555e-07, 0, 2, 0, 1.7484555e-07, 0, -2, -17, 0, 18)
+
+[node name="straight_4" parent="Props" unique_id=1903376354 instance=ExtResource("9_dlb2c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -17, 0, 16)
+
+[node name="castle_1" parent="Props" unique_id=1260377857 instance=ExtResource("13_o84in")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -17, 0, 14)
+
+[node name="straight_5" parent="Props" unique_id=764716931 instance=ExtResource("9_dlb2c")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -17, 0, 12)
+
+[node name="tunnel_wide_1" parent="Props" unique_id=2070366672 instance=ExtResource("14_mlx3w")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -17, 0, 10)
+
+[node name="hole_square_1" parent="Props" unique_id=638846102 instance=ExtResource("15_0bkom")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -17, 0, 8)
+
+[node name="flag_red_1" parent="Props" unique_id=704340526 instance=ExtResource("16_ief73")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, -24, 0.3, 6)
+
+[node name="flag_blue_1" parent="Props" unique_id=1163404275 instance=ExtResource("17_4qw6k")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, -17, 0.3, 8)
+
+[node name="club_red_1" parent="Props" unique_id=208863718 instance=ExtResource("18_i2x04")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -21.2, 0, 18)
+
+[node name="ball_red_1" parent="Props" unique_id=152751039 instance=ExtResource("19_h2pt1")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, -24, 0.34, 17.6)
+
+[node name="half_pipe_1" parent="Props" unique_id=2143906780 instance=ExtResource("20_nm3ey")]
+transform = Transform3D(-6.9938224e-08, 0, 1.6, 0, 1.6, 0, -1.6, 0, -6.9938224e-08, 20, 0.02, 12)
+
+[node name="half_pipe_2" parent="Props" unique_id=431506684 instance=ExtResource("20_nm3ey")]
+transform = Transform3D(1.907981e-08, 0, -1.6, 0, 1.6, 0, 1.6, 0, 1.907981e-08, 26, 0.02, 12)
+
+[node name="rail_low_1" parent="Props" unique_id=586972660 instance=ExtResource("21_lylkv")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 23, 0.02, 9)
+
+[node name="obstacle_box_1" parent="Props" unique_id=871586906 instance=ExtResource("22_oxrqy")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 23, 0.02, 14.4)
+
+[node name="ramp_1" parent="Props" unique_id=1683440097 instance=ExtResource("23_0towg")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 18, 0.02, 16.6)
+
+[node name="rail_curve_1" parent="Props" unique_id=682293677 instance=ExtResource("24_1fssp")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 27, 0.02, 17)
+
+[node name="character_skate_boy_1" parent="Props" unique_id=1004105497 instance=ExtResource("25_qwmgc")]
+transform = Transform3D(1.2256712, 0, 1.0284601, 0, 1.6, 0, -1.0284601, 0, 1.2256712, 23, 0.02, 11.5)
+
+[node name="character_skate_girl_1" parent="Props" unique_id=1729714446 instance=ExtResource("26_vss8q")]
+transform = Transform3D(-1.5035082, 0, -0.5472323, 0, 1.6, 0, 0.5472323, 0, -1.5035082, 25, 0.02, 16)
+
+[node name="benches_1" parent="Props" unique_id=2036442248 instance=ExtResource("27_aomw3")]
+transform = Transform3D(1.907981e-08, 0, -1.6, 0, 1.6, 0, 1.6, 0, 1.907981e-08, 30, 0.02, 14)
+
+[node name="coaster_steel_straight_1" parent="Props" unique_id=866590564 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -30, 2, -31)
+
+[node name="coaster_steel_straight_2" parent="Props" unique_id=986347624 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -22.8, 2, -31)
+
+[node name="coaster_steel_straight_hill_complete_1" parent="Props" unique_id=680997788 instance=ExtResource("29_wrow2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.599999, 2, -31)
+
+[node name="coaster_steel_straight_hill_complete_2" parent="Props" unique_id=2026615960 instance=ExtResource("29_wrow2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.4, 3.8, -31)
+
+[node name="support_small_bottom_1" parent="Props" unique_id=1016736655 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4, 0.15, -31)
+
+[node name="coaster_steel_corner_large_1" parent="Props" unique_id=495489322 instance=ExtResource("31_ue7nh")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.1999998, 5.6, -31)
+
+[node name="support_small_bottom_2" parent="Props" unique_id=1665832627 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1999998, 0.15, -31)
+
+[node name="support_small_1" parent="Props" unique_id=2108178803 instance=ExtResource("32_uxalh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1999998, 1.95, -31)
+
+[node name="coaster_steel_straight_3" parent="Props" unique_id=1688728544 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 5.6, -23.800001)
+
+[node name="support_small_bottom_3" parent="Props" unique_id=1062377612 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.15, -23.800001)
+
+[node name="support_small_2" parent="Props" unique_id=1065929786 instance=ExtResource("32_uxalh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.95, -23.800001)
+
+[node name="coaster_steel_corner_large_2" parent="Props" unique_id=566661146 instance=ExtResource("31_ue7nh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 5.6, -16.600002)
+
+[node name="support_small_bottom_4" parent="Props" unique_id=583083521 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.15, -16.600002)
+
+[node name="support_small_3" parent="Props" unique_id=1605542031 instance=ExtResource("32_uxalh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.95, -16.600002)
+
+[node name="coaster_steel_straight_hill_complete_3" parent="Props" unique_id=429286981 instance=ExtResource("29_wrow2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.4, 3.8, -9.4000025)
+
+[node name="support_small_bottom_5" parent="Props" unique_id=1935965488 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1999998, 0.15, -9.4000025)
+
+[node name="support_small_4" parent="Props" unique_id=531689979 instance=ExtResource("32_uxalh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1999998, 1.95, -9.4000025)
+
+[node name="coaster_steel_straight_hill_complete_4" parent="Props" unique_id=957513325 instance=ExtResource("29_wrow2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.599999, 2, -9.4000025)
+
+[node name="support_small_bottom_6" parent="Props" unique_id=1265014855 instance=ExtResource("30_bvdg2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4, 0.15, -9.4000025)
+
+[node name="coaster_steel_straight_4" parent="Props" unique_id=676688160 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -15.599999, 2, -9.4000025)
+
+[node name="coaster_steel_straight_5" parent="Props" unique_id=1642697513 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -22.8, 2, -9.4000025)
+
+[node name="coaster_steel_corner_large_3" parent="Props" unique_id=790002872 instance=ExtResource("31_ue7nh")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -30, 2, -9.4000025)
+
+[node name="coaster_steel_straight_6" parent="Props" unique_id=700283940 instance=ExtResource("28_2lsp6")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -37.2, 2, -16.600002)
+
+[node name="coaster_steel_corner_large_4" parent="Props" unique_id=1342107574 instance=ExtResource("31_ue7nh")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -37.2, 2, -23.800003)
+
+[node name="coaster_train_front_1" parent="Props" unique_id=2013635214 instance=ExtResource("33_7dlkb")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.5, 0.45, -31)
+
+[node name="coaster_train_1" parent="Props" unique_id=163778322 instance=ExtResource("34_fkxi2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -23.1, 0.45, -31)
+
+[node name="coaster_train_2" parent="Props" unique_id=297089969 instance=ExtResource("34_fkxi2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -25.7, 0.45, -31)
+
+[node name="station_fence_1" parent="Props" unique_id=1773943104 instance=ExtResource("35_42wad")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -21, 0, -31)
+
+[node name="station_fence_2" parent="Props" unique_id=1086278306 instance=ExtResource("35_42wad")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -22.8, 0, -31)
+
+[node name="station_fence_3" parent="Props" unique_id=2016640201 instance=ExtResource("35_42wad")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -24.6, 0, -31)
+
+[node name="station_fence_4" parent="Props" unique_id=1969550045 instance=ExtResource("35_42wad")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -26.4, 0, -31)
+
+[node name="ride_entrance_1" parent="Props" unique_id=470302464 instance=ExtResource("36_nta3b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0, -33.4)
+
+[node name="track_detailed_1" parent="Props" unique_id=611930688 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11, 0, -20)
+
+[node name="track_detailed_2" parent="Props" unique_id=562041070 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13, 0, -20)
+
+[node name="track_detailed_3" parent="Props" unique_id=696679068 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15, 0, -20)
+
+[node name="track_detailed_4" parent="Props" unique_id=1609299247 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 17, 0, -20)
+
+[node name="track_detailed_5" parent="Props" unique_id=248920216 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19, 0, -20)
+
+[node name="track_detailed_6" parent="Props" unique_id=152932819 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 21, 0, -20)
+
+[node name="track_detailed_7" parent="Props" unique_id=690189829 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23, 0, -20)
+
+[node name="track_detailed_8" parent="Props" unique_id=1800076263 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 25, 0, -20)
+
+[node name="track_detailed_9" parent="Props" unique_id=264546062 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27, 0, -20)
+
+[node name="track_detailed_10" parent="Props" unique_id=1772568731 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 29, 0, -20)
+
+[node name="track_detailed_11" parent="Props" unique_id=1393567367 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31, 0, -20)
+
+[node name="track_detailed_12" parent="Props" unique_id=951446628 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 33, 0, -20)
+
+[node name="track_detailed_13" parent="Props" unique_id=1375914367 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 35, 0, -20)
+
+[node name="track_detailed_14" parent="Props" unique_id=439395869 instance=ExtResource("37_0fnpv")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 37, 0, -20)
+
+[node name="train_locomotive_a_1" parent="Props" unique_id=1850094377 instance=ExtResource("38_6b1sd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 26, 0.2, -20)
+
+[node name="train_carriage_coal_1" parent="Props" unique_id=1621544159 instance=ExtResource("39_l2sfu")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.4, 0.2, -20)
+
+[node name="tree_large_1" parent="Props" unique_id=568422321 instance=ExtResource("40_7iegj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, -7)
+
+[node name="tree_1" parent="Props" unique_id=892333674 instance=ExtResource("41_rv0ku")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, -7)
+
+[node name="tree_large_2" parent="Props" unique_id=1276375127 instance=ExtResource("40_7iegj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -7)
+
+[node name="tree_2" parent="Props" unique_id=113159180 instance=ExtResource("41_rv0ku")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -7)
+
+[node name="tree_large_3" parent="Props" unique_id=221251922 instance=ExtResource("40_7iegj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -7)
+
+[node name="tree_3" parent="Props" unique_id=1547491441 instance=ExtResource("41_rv0ku")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -7)
+
+[node name="prize_wheel_1" parent="Props" unique_id=29003637 instance=ExtResource("42_d1m8n")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 10, 0, 4.2)
+
+[node name="claw_machine_1" parent="Props" unique_id=725899536 instance=ExtResource("43_rwjkr")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 13.4, 0, 4.2)
+
+[node name="basketball_game_1" parent="Props" unique_id=743311890 instance=ExtResource("44_lbguv")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.8, 0, 4.2)
+
+[node name="vending_machine_1" parent="Props" unique_id=216419592 instance=ExtResource("45_24rgj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 20.2, 0, 4.2)
+
+[node name="ticket_machine_1" parent="Props" unique_id=941499256 instance=ExtResource("46_lgrrh")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23.6, 0, 4.2)
+
+[node name="air_hockey_1" parent="Props" unique_id=1254711624 instance=ExtResource("47_gkrq8")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 27, 0, 4.2)
+
+[node name="light_curved_1" parent="Props" unique_id=905692569 instance=ExtResource("48_opsi4")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -5.2, 0, 20)
+
+[node name="light_curved_2" parent="Props" unique_id=785294549 instance=ExtResource("48_opsi4")]
+transform = Transform3D(-0.8, 0, -6.9938224e-08, 0, 0.8, 0, 6.9938224e-08, 0, -0.8, 5.2, 0, 20)
+
+[node name="light_curved_3" parent="Props" unique_id=1495644070 instance=ExtResource("48_opsi4")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -5.2, 0, 4)
+
+[node name="light_curved_4" parent="Props" unique_id=592580869 instance=ExtResource("48_opsi4")]
+transform = Transform3D(-0.8, 0, -6.9938224e-08, 0, 0.8, 0, 6.9938224e-08, 0, -0.8, 5.2, 0, 4)
+
+[node name="light_curved_5" parent="Props" unique_id=950902749 instance=ExtResource("48_opsi4")]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, -5.2, 0, -8)
+
+[node name="light_curved_6" parent="Props" unique_id=1776455601 instance=ExtResource("48_opsi4")]
+transform = Transform3D(-0.8, 0, -6.9938224e-08, 0, 0.8, 0, 6.9938224e-08, 0, -0.8, 5.2, 0, -8)
+
+[node name="overheadroundcolored_1" parent="Props" unique_id=1246439141 instance=ExtResource("49_1mdwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 25)
+
+[node name="tree_blocks_1" parent="Props" unique_id=953698998 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.7910245, 0, 0.70200145, 0, 1.0576038, 0, -0.70200145, 0, 0.7910245, 34.71073, 0, 19.593044)
+
+[node name="tree_fat_1" parent="Props" unique_id=892228228 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.86300266, 0, -0.08683037, 0, 0.8673598, 0, 0.08683037, 0, -0.86300266, -17.07687, 0, 27.671646)
+
+[node name="tree_default_1" parent="Props" unique_id=1994962806 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.10829957, 0, 0.85820514, 0, 0.86501145, 0, -0.85820514, 0, -0.10829957, 11.740833, 0, -26.146542)
+
+[node name="tree_oak_1" parent="Props" unique_id=2080035865 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(0.83359146, 0, -0.7218197, 0, 1.1026778, 0, 0.7218197, 0, 0.83359146, 28.613235, 0, -32.743496)
+
+[node name="tree_default_2" parent="Props" unique_id=2043302563 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.8977007, 0, 0.32213628, 0, 0.95374966, 0, -0.32213628, 0, -0.8977007, -10.326534, 0, 23.670902)
+
+[node name="tree_blocks_2" parent="Props" unique_id=645443446 instance=ExtResource("50_x47q7")]
+transform = Transform3D(-0.8273179, 0, -0.4729074, 0, 0.9529409, 0, 0.4729074, 0, -0.8273179, 34.413033, 0, -12.228949)
+
+[node name="tree_fat_2" parent="Props" unique_id=955967746 instance=ExtResource("51_matth")]
+transform = Transform3D(-1.0228733, 0, -0.12864704, 0, 1.0309316, 0, 0.12864704, 0, -1.0228733, 18.599472, 0, 23.764038)
+
+[node name="tree_blocks_3" parent="Props" unique_id=1754904010 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.7770517, 0, -0.80327135, 0, 1.1176109, 0, 0.80327135, 0, 0.7770517, 34.84041, 0, -7.8497887)
+
+[node name="tree_default_3" parent="Props" unique_id=251209085 instance=ExtResource("52_pff42")]
+transform = Transform3D(-1.1163664, 0, -0.011276188, 0, 1.1164234, 0, 0.011276188, 0, -1.1163664, 19.755333, 0, -9.580162)
+
+[node name="tree_blocks_4" parent="Props" unique_id=1473873879 instance=ExtResource("50_x47q7")]
+transform = Transform3D(-0.88353556, 0, 0.54865235, 0, 1.0400262, 0, -0.54865235, 0, -0.88353556, -29.427338, 0, 25.299515)
+
+[node name="tree_default_4" parent="Props" unique_id=638730247 instance=ExtResource("52_pff42")]
+transform = Transform3D(-1.0869687, 0, 0.045104746, 0, 1.0879041, 0, -0.045104746, 0, -1.0869687, 18.131905, 0, -16.084068)
+
+[node name="tree_blocks_5" parent="Props" unique_id=1972421471 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.2528375, 0, -1.1296214, 0, 1.1575713, 0, 1.1296214, 0, 0.2528375, 37.91639, 0, -8.707621)
+
+[node name="tree_default_5" parent="Props" unique_id=307399528 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.48729718, 0, 0.9252335, 0, 1.045713, 0, -0.9252335, 0, -0.48729718, -23.697153, 0, 24.893497)
+
+[node name="tree_fat_3" parent="Props" unique_id=300977465 instance=ExtResource("51_matth")]
+transform = Transform3D(0.47657982, 0, 0.7593491, 0, 0.89651513, 0, -0.7593491, 0, 0.47657982, 14.16758, 0, -25.297924)
+
+[node name="tree_oak_2" parent="Props" unique_id=236791541 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(0.89892477, 0, 0.11777322, 0, 0.90660703, 0, -0.11777322, 0, 0.89892477, 22.707672, 0, -24.904547)
+
+[node name="tree_default_6" parent="Props" unique_id=723790149 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.8535976, 0, 0.60951054, 0, 1.0488718, 0, -0.60951054, 0, -0.8535976, 35.438416, 0, 2.8741417)
+
+[node name="tree_oak_3" parent="Props" unique_id=513383785 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(0.5404111, 0, -0.8407387, 0, 0.9994427, 0, 0.8407387, 0, 0.5404111, -34.2275, 0, 13.082298)
+
+[node name="tree_blocks_6" parent="Props" unique_id=4644045 instance=ExtResource("50_x47q7")]
+transform = Transform3D(-0.8994401, 0, 0.45447966, 0, 1.0077422, 0, -0.45447966, 0, -0.8994401, -26.109812, 0, 22.979218)
+
+[node name="tree_default_7" parent="Props" unique_id=2120853984 instance=ExtResource("52_pff42")]
+transform = Transform3D(0.13893859, 0, -0.9837035, 0, 0.9934669, 0, 0.9837035, 0, 0.13893859, 33.110115, 0, -14.199017)
+
+[node name="tree_fat_4" parent="Props" unique_id=780733482 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.0640059, 0, -0.85059214, 0, 0.85299695, 0, 0.85059214, 0, -0.0640059, 28.655136, 0, 26.587955)
+
+[node name="tree_oak_4" parent="Props" unique_id=1725880863 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(-0.9569218, 0, 0.59103084, 0, 1.1247296, 0, -0.59103084, 0, -0.9569218, 36.294106, 0, -8.131691)
+
+[node name="tree_blocks_7" parent="Props" unique_id=864899109 instance=ExtResource("50_x47q7")]
+transform = Transform3D(-0.04628074, 0, -1.1049846, 0, 1.1059535, 0, 1.1049846, 0, -0.04628074, 35.01271, 0, -14.361156)
+
+[node name="tree_blocks_8" parent="Props" unique_id=1075414177 instance=ExtResource("50_x47q7")]
+transform = Transform3D(1.0375899, 0, -0.59167284, 0, 1.1944327, 0, 0.59167284, 0, 1.0375899, -33.204975, 0, 17.843525)
+
+[node name="tree_fat_5" parent="Props" unique_id=8790698 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.7210884, 0, -0.8775611, 0, 1.1358178, 0, 0.8775611, 0, -0.7210884, 35.176964, 0, 21.204613)
+
+[node name="tree_default_8" parent="Props" unique_id=440152885 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.26052886, 0, -1.1081061, 0, 1.1383209, 0, 1.1081061, 0, -0.26052886, 36.90667, 0, -29.843843)
+
+[node name="tree_fat_6" parent="Props" unique_id=1191875898 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.55855846, 0, -0.740979, 0, 0.927921, 0, 0.740979, 0, -0.55855846, 38.333588, 0, -3.534975)
+
+[node name="tree_blocks_9" parent="Props" unique_id=989546721 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.52768517, 0, 0.72780323, 0, 0.89897114, 0, -0.72780323, 0, 0.52768517, 17.561989, 0, -14.124357)
+
+[node name="tree_fat_7" parent="Props" unique_id=1600751341 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.30196583, 0, 0.8716378, 0, 0.92246187, 0, -0.8716378, 0, -0.30196583, 10.507008, 0, -8.833866)
+
+[node name="tree_fat_8" parent="Props" unique_id=1307733317 instance=ExtResource("51_matth")]
+transform = Transform3D(-1.079714, 0, -0.48953775, 0, 1.185508, 0, 0.48953775, 0, -1.079714, 32.42598, 0, -15.393156)
+
+[node name="tree_default_9" parent="Props" unique_id=237136412 instance=ExtResource("52_pff42")]
+transform = Transform3D(0.028756736, 0, -0.99011815, 0, 0.9905357, 0, 0.99011815, 0, 0.028756736, 37.588562, 0, 19.724693)
+
+[node name="tree_default_10" parent="Props" unique_id=149519053 instance=ExtResource("52_pff42")]
+transform = Transform3D(-0.1743088, 0, 1.0169586, 0, 1.031789, 0, -1.0169586, 0, -0.1743088, 22.246868, 0, -29.535524)
+
+[node name="tree_blocks_10" parent="Props" unique_id=1912105749 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.8887418, 0, -0.12054998, 0, 0.89688027, 0, 0.12054998, 0, 0.8887418, -36.382576, 0, 2.1844292)
+
+[node name="tree_default_11" parent="Props" unique_id=370346012 instance=ExtResource("52_pff42")]
+transform = Transform3D(0.26030093, 0, 1.0718805, 0, 1.1030341, 0, -1.0718805, 0, 0.26030093, 23.18037, 0, 25.895851)
+
+[node name="tree_fat_9" parent="Props" unique_id=1610874861 instance=ExtResource("51_matth")]
+transform = Transform3D(0.7607299, 0, -0.628444, 0, 0.98673797, 0, 0.628444, 0, 0.7607299, 18.590046, 0, -28.354532)
+
+[node name="tree_oak_5" parent="Props" unique_id=2026779377 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(-0.9657067, 0, 0.6171294, 0, 1.1460533, 0, -0.6171294, 0, -0.9657067, 37.900085, 0, -24.34213)
+
+[node name="tree_oak_6" parent="Props" unique_id=2029239736 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(-0.36139292, 0, 0.8169661, 0, 0.89333, 0, -0.8169661, 0, -0.36139292, 21.395863, 0, -27.027687)
+
+[node name="tree_blocks_11" parent="Props" unique_id=1708682833 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.32305866, 0, -1.0651082, 0, 1.113024, 0, 1.0651082, 0, 0.32305866, 35.43876, 0, 18.571003)
+
+[node name="tree_oak_7" parent="Props" unique_id=1140247522 instance=ExtResource("53_xh1w8")]
+transform = Transform3D(-0.9214125, 0, 0.7002529, 0, 1.1573051, 0, -0.7002529, 0, -0.9214125, 13.740921, 0, -29.40788)
+
+[node name="tree_fat_10" parent="Props" unique_id=1719735175 instance=ExtResource("51_matth")]
+transform = Transform3D(-0.68890357, 0, -0.52569884, 0, 0.8665722, 0, 0.52569884, 0, -0.68890357, 10.190987, 0, -24.050747)
+
+[node name="tree_blocks_12" parent="Props" unique_id=1627691563 instance=ExtResource("50_x47q7")]
+transform = Transform3D(0.959632, 0, 0.5725331, 0, 1.1174469, 0, -0.5725331, 0, 0.959632, -38.595272, 0, 6.5525284)
+
+[node name="Spots" type="Node3D" parent="." unique_id=1045530083]
+
+[node name="start_3" type="Marker3D" parent="Spots" unique_id=1233056306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 21)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=1452603897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -2)
+
+[node name="enemy_2" type="Marker3D" parent="Spots" unique_id=441071683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -2)
+
+[node name="enemy_3" type="Marker3D" parent="Spots" unique_id=1423971051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 14)
+
+[node name="enemy_4" type="Marker3D" parent="Spots" unique_id=874716330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 0, 10)
+
+[node name="item_1" type="Marker3D" parent="Spots" unique_id=1572921970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -20)
+
+[node name="item_2" type="Marker3D" parent="Spots" unique_id=1132089663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 4)
+
+[node name="item_3" type="Marker3D" parent="Spots" unique_id=803982769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1060017349]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=2061064953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, -2)
+shape = SubResource("BoxShape3D_u15j2")
+
+[node name="Lights" type="Node3D" parent="." unique_id=1759411899]
+
+[node name="Light" type="OmniLight3D" parent="Lights" unique_id=1164020089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.16, 3.9, 20)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light2" type="OmniLight3D" parent="Lights" unique_id=1560654248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.16, 3.9, 20)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light3" type="OmniLight3D" parent="Lights" unique_id=1420254079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.16, 3.9, 4)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light4" type="OmniLight3D" parent="Lights" unique_id=503431454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.16, 3.9, 4)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light5" type="OmniLight3D" parent="Lights" unique_id=979603542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.16, 3.9, -8)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light6" type="OmniLight3D" parent="Lights" unique_id=1877616249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.16, 3.9, -8)
+light_color = Color(1, 0.8784314, 0.65882355, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Walls" type="MeshInstance3D" parent="." unique_id=53250211]
+mesh = ExtResource("54_30hyc")
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=870078666]
+navigation_mesh = ExtResource("55_6iwo6")

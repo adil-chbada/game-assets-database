@@ -1,0 +1,168 @@
+{
+ "id": "sea_turtle",
+ "name_ar": "سلحفاة بحرية",
+ "name_en": "Sea turtle",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 0.42,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.8
+  },
+  "attack": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.6,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "sea_turtle.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "water",
+ "size": [
+  1.8,
+  0.4,
+  1.34
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/sea_turtle_v1.glb",
+   "bytes": 17800,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 408,
+   "verts": 282,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 0,
+    "meshes": 28608,
+    "total": 28608,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/sea_turtle_v2.glb",
+   "bytes": 115192.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, swim",
+    "إضافة خرائط UV (4 أسطح) وتيكستور PNG إجرائي (2 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 408,
+   "verts": 282.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 262144,
+    "meshes": 28608,
+    "total": 290752,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:00",
+   "file": "sea_turtle.glb",
+   "bytes": 156228.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 2 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "swim"
+   ],
+   "tris": 408,
+   "verts": 282.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 393216,
+    "meshes": 28608,
+    "total": 421824,
+    "texture_count": 6,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.2,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

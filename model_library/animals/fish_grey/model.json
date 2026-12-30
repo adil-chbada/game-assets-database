@@ -1,0 +1,131 @@
+{
+ "id": "fish_grey",
+ "name_ar": "حوتة",
+ "name_en": "Fish",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Fish Pack",
+ "source_page": "https://opengameart.org/content/animated-fish",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Fish1.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.077,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.292,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.292,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.8,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "fish_grey.tscn",
+ "verdict": "خفيفة، دير منها بزاف",
+ "group": "water",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/fish_grey_v0.glb",
+   "bytes": 66348.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 544,
+   "verts": 274.0,
+   "bones": 11,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 40632,
+    "total": 40632,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "fish_grey.glb",
+   "bytes": 101128.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "swim",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 584,
+   "verts": 318.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 53432,
+    "total": 53728,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.0,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

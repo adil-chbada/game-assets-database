@@ -1,0 +1,124 @@
+{
+ "id": "anime_kei_car",
+ "name_ar": "طوموبيل أنمي صغيرة",
+ "name_en": "Anime Kei car",
+ "kind": "vehicles",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.62,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "anime_kei_car.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "vehicles",
+ "size": [
+  1.61,
+  1.61,
+  3.52
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/anime_kei_car_v1.glb",
+   "bytes": 24592,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [],
+   "tris": 284,
+   "verts": 680,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 0,
+    "meshes": 35392,
+    "total": 35392,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/anime_kei_car_v2.glb",
+   "bytes": 161892.0,
+   "changes": [
+    "إضافة خرائط UV (7 أسطح) وتيكستور PNG إجرائي (3 خامات) لتحسين الواقعية"
+   ],
+   "clips": [],
+   "tris": 284,
+   "verts": 680.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 35392,
+    "total": 297536,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:59",
+   "file": "anime_kei_car.glb",
+   "bytes": 205968.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [],
+   "tris": 284,
+   "verts": 680.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 589824,
+    "meshes": 35392,
+    "total": 625216,
+    "texture_count": 9,
+    "lods": 1
+   }
+  }
+ ],
+ "paint": "#f2c94c",
+ "tags": [
+  "anime",
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/toon_pig/toon_pig.glb" id="1_oa5xw"]
+
+[node name="ToonPig" type="Node3D" unique_id=1120270594]
+metadata/model_id = "toon_pig"
+
+[node name="Model" parent="." unique_id=939046343 instance=ExtResource("1_oa5xw")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1343376077]
+autoplay = &"idle"
+
+[editable path="Model"]

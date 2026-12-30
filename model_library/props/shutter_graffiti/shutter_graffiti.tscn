@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/shutter_graffiti/shutter_graffiti.glb" id="1_tvs77"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_gb0qu"]
+points = PackedVector3Array(0.54571426, 2.4190474, 0.2521095, -0.5590476, -0.019047737, -0.090747625, 0.54571426, -0.019047737, -0.090747625, -0.5590476, 2.4190474, -0.090747625, -0.5590476, 2.1519928, 0.2521095, 0.54571426, 2.4190474, -0.090747625, 0.54571426, -0.019047737, -0.014531046, -0.5590476, -0.019047737, -0.014531046, -0.5590476, 2.4190474, 0.2521095, 0.54571426, 2.1519928, 0.2521095)
+
+[node name="ShutterGraffiti" type="Node3D" unique_id=1745175864]
+metadata/model_id = "shutter_graffiti"
+
+[node name="Model" parent="." unique_id=1236262746 instance=ExtResource("1_tvs77")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=257595514]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=565587652]
+shape = SubResource("ConvexPolygonShape3D_gb0qu")
+
+[editable path="Model"]

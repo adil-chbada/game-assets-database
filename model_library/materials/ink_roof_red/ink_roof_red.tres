@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_hbqtm"]
+
+[resource]
+resource_name = "ink_roof_red"
+render_priority = 0
+shader = ExtResource("1_hbqtm")
+shader_parameter/color = Color(0.78039217, 0.4, 0.30588236, 1)
+shader_parameter/line = Color(0.5529412, 0.24705882, 0.21960784, 1)
+shader_parameter/pattern = 2
+shader_parameter/size = Vector2(0.32, 0.36)
+shader_parameter/glow = null
+shader_parameter/shade = null

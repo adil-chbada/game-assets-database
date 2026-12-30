@@ -1,0 +1,93 @@
+{
+ "id": "drawers",
+ "name_ar": "كوموضة بالجرورا",
+ "name_en": "Drawer cabinet",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/drawer_cabinet",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "drawer_cabinet/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.881,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "drawers.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/drawers_v0.glb",
+   "bytes": 1177544.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 26406,
+   "verts": 20013.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 767520,
+    "total": 2864712,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "drawers.glb",
+   "bytes": 529680.0,
+   "changes": [
+    "نقصنا المثلثات من 26,406 لـ 4,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4500,
+   "verts": 2606.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 149400,
+    "total": 1722304,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.14,
+  1.88,
+  0.49
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

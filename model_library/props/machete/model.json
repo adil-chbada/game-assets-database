@@ -1,0 +1,97 @@
+{
+ "id": "machete",
+ "name_ar": "شاقور طويل",
+ "name_en": "Machete",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/machete",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "machete/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.755,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "machete.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/machete_v0.glb",
+   "bytes": 2423576.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 3032,
+   "verts": 1757.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 46352,
+    "total": 2143544,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "machete.glb",
+   "bytes": 240548.0,
+   "changes": [
+    "نقصنا المثلثات من 3,032 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1304.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 58364,
+    "total": 451620,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.04,
+  0.75,
+  0.06
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fighting",
+  "low_poly",
+  "melee",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "weapon"
+ ]
+}

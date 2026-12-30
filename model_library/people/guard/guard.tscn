@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/guard/guard.glb" id="1_ar8hl"]
+
+[node name="Guard" type="Node3D" unique_id=712250820]
+metadata/model_id = "guard"
+
+[node name="Model" parent="." unique_id=700622208 instance=ExtResource("1_ar8hl")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=564655563]
+autoplay = &"idle"
+
+[editable path="Model"]

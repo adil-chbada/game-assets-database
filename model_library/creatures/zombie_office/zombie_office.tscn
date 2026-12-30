@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/zombie_office/zombie_office.glb" id="1_lo0a6"]
+
+[node name="ZombieOffice" type="Node3D" unique_id=1543814378]
+metadata/model_id = "zombie_office"
+
+[node name="Model" parent="." unique_id=845018678 instance=ExtResource("1_lo0a6")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1306541056]
+autoplay = &"idle"
+
+[editable path="Model"]

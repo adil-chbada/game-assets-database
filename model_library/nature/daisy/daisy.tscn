@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/daisy/daisy.glb" id="1_x84qw"]
+[ext_resource type="Material" path="res://model_library/nature/daisy/daisy_leaves0.tres" id="2_rvlyd"]
+
+[node name="Daisy" type="Node3D" unique_id=1593927140]
+metadata/model_id = "daisy"
+
+[node name="Model" parent="." unique_id=142534827 instance=ExtResource("1_x84qw")]
+
+[node name="daisy" parent="Model" index="0" unique_id=886196871]
+surface_material_override/0 = ExtResource("2_rvlyd")
+
+[editable path="Model"]

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mage/mage.glb" id="1_p2y0s"]
+
+[node name="Mage" type="Node3D" unique_id=66902355]
+metadata/model_id = "mage"
+
+[node name="Model" parent="." unique_id=1535246574 instance=ExtResource("1_p2y0s")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1882814602]
+autoplay = &"idle"
+
+[editable path="Model"]

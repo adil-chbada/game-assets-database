@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/shared/fx/flame.png" id="1_s52sb"]
+
+[resource]
+resource_name = "fx_flame_add"
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_s52sb")
+disable_receive_shadows = true
+billboard_mode = 3

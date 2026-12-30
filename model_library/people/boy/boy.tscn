@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/boy/boy_hairmask.png" id="1_wpo2c"]
+[ext_resource type="PackedScene" path="res://model_library/people/boy/boy.glb" id="2_phkjm"]
+
+[node name="Boy" type="Node3D" unique_id=182984520]
+metadata/model_id = "boy"
+metadata/hair_mask = ExtResource("1_wpo2c")
+metadata/hair_level = 0.0109
+
+[node name="Model" parent="." unique_id=1176752698 instance=ExtResource("2_phkjm")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1026330133]
+autoplay = &"idle"
+
+[editable path="Model"]

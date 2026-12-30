@@ -1,0 +1,95 @@
+{
+ "id": "plant_pot_big",
+ "name_ar": "نبتة ديال الدار كبيرة",
+ "name_en": "Large house plant",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/potted_plant_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "potted_plant_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.35,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "plant_pot_big.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/plant_pot_big_v0.glb",
+   "bytes": 8486420.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 176226,
+   "verts": 113951.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 3567892,
+    "total": 7762276,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "plant_pot_big.glb",
+   "bytes": 766336.0,
+   "changes": [
+    "نقصنا المثلثات من 176,226 لـ 5,999، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 5859,
+   "verts": 5138.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 275700,
+    "total": 1062212,
+    "texture_count": 6,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.59,
+  1.34,
+  0.63
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story",
+  "survival"
+ ]
+}

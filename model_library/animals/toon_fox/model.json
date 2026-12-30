@@ -1,0 +1,185 @@
+{
+ "id": "toon_fox",
+ "name_ar": "ثعلب كرتون",
+ "name_en": "Cartoon fox",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Wolf.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والقلسة وكلشي الباقي صايبناهم حنا (tools/moves.py)",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.499,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "run": {
+   "seconds": 0.417,
+   "loop": true,
+   "speed": 1.338,
+   "measured": 1.355,
+   "slip": 0.004
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.349,
+   "measured": 0.346,
+   "slip": 0.002
+  },
+  "sit": {
+   "seconds": 3.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit_down": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wash": {
+   "seconds": 2.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.958,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "stretch": {
+   "seconds": 2.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "lie": {
+   "seconds": 3.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.2,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_fox.tscn",
+ "verdict": "هو الديب بلون وقد آخرين",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_fox_v0.glb",
+   "bytes": 139012.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "Walking"
+   ],
+   "tris": 622,
+   "verts": 313.0,
+   "bones": 34,
+   "surfaces": 1,
+   "vram": {
+    "textures": 0,
+    "meshes": 49740,
+    "total": 49740,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_fox.glb",
+   "bytes": 351856.0,
+   "changes": [
+    "خدينا الديب، صغرناه ولوناه ثعلب",
+    "زدنا ليه العينين: الأصل بلا بيهم"
+   ],
+   "clips": [
+    "idle",
+    "run",
+    "walk",
+    "sit",
+    "sit_down",
+    "wash",
+    "jump",
+    "eat",
+    "stretch",
+    "lie",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 662,
+   "verts": 357.0,
+   "bones": 20,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 65196,
+    "total": 65492,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_jump",
+  "can_melee",
+  "can_sit",
+  "cartoon",
+  "cc0",
+  "combat",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

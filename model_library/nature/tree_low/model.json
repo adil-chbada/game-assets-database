@@ -1,0 +1,87 @@
+{
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "plants",
+ "hair": false,
+ "height": 2.639,
+ "id": "tree_low",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-2",
+ "moves_from": [],
+ "name_ar": "شجرة واطية فالصخر",
+ "name_en": "Low tree on rock",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "tree_low.tscn",
+ "source": "Poly Haven",
+ "source_file": "island_tree_03/1k/",
+ "source_page": "https://polyhaven.com/a/island_tree_03",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "للجبل",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 85778340.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/tree_low_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 2085320.0,
+   "v": 0.0,
+   "verts": 1708346.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 52229012.0,
+    "texture_count": 9.0,
+    "textures": 6291576.0,
+    "total": 58520588.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 2574500.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "من 2,085,320 مثلث لـ 4,269",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "tree_low.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 4269.0,
+   "v": 1.0,
+   "verts": 6035.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 155858.0,
+    "texture_count": 8.0,
+    "textures": 4194424.0,
+    "total": 4350282.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_kimono_woman/t_kimono_woman_hairmask.png" id="1_obt15"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_kimono_woman/t_kimono_woman.glb" id="2_oem6m"]
+
+[node name="TKimonoWoman" type="Node3D" unique_id=1847523559]
+metadata/model_id = "t_kimono_woman"
+metadata/hair_mask = ExtResource("1_obt15")
+metadata/hair_level = 0.0151
+
+[node name="Model" parent="." unique_id=1129734976 instance=ExtResource("2_oem6m")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=91727329]
+autoplay = &"idle"
+
+[editable path="Model"]

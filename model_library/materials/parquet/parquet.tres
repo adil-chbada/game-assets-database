@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/parquet/parquet_color.jpg" id="1_ofoyp"]
+[ext_resource type="Texture2D" path="res://model_library/materials/parquet/parquet_normal.jpg" id="2_ul87q"]
+[ext_resource type="Texture2D" path="res://model_library/materials/parquet/parquet_orm.jpg" id="3_byspy"]
+
+[resource]
+resource_name = "parquet"
+albedo_texture = ExtResource("1_ofoyp")
+roughness_texture = ExtResource("3_byspy")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_ul87q")
+uv1_scale = Vector3(0.625, 0.625, 0.625)
+texture_filter = 5

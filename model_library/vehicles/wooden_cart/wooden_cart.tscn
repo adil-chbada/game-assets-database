@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/wooden_cart/wooden_cart.glb" id="1"]
+
+[node name="WoodenCart" type="Node3D"]
+metadata/model_id = "wooden_cart"
+
+[node name="Model" parent="." instance=ExtResource("1")]

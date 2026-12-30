@@ -1,0 +1,96 @@
+{
+ "id": "bookshelf",
+ "name_ar": "خزانة ديال الكتب",
+ "name_en": "Bookshelf",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/wooden_bookshelf_worn",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "wooden_bookshelf_worn/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 2.063,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "bookshelf.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/bookshelf_v0.glb",
+   "bytes": 2776128.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 10106,
+   "verts": 6479.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 164316,
+    "total": 2261508,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "bookshelf.glb",
+   "bytes": 965012.0,
+   "changes": [
+    "نقصنا المثلثات من 10,106 لـ 4,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4499,
+   "verts": 3000.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 103232,
+    "total": 1676136,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.37,
+  2.06,
+  0.58
+ ],
+ "tags": [
+  "cc0",
+  "fantasy",
+  "furniture",
+  "indoor",
+  "mobile_friendly",
+  "pickup",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "story"
+ ]
+}

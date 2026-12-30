@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/boulder_long/boulder_long.glb" id="1_l7hwk"]
+
+[node name="BoulderLong" type="Node3D" unique_id=471714799]
+metadata/model_id = "boulder_long"
+
+[node name="Model" parent="." unique_id=111381360 instance=ExtResource("1_l7hwk")]
+
+[editable path="Model"]

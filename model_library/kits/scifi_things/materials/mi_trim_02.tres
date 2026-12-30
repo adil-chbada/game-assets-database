@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_02_basecolor.png" id="1_lgwng"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_02_orm.png" id="2_5dyhn"]
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi_things/textures/t_trim_02_normal.png" id="3_go62e"]
+
+[resource]
+resource_name = "MI_Trim_02"
+albedo_texture = ExtResource("1_lgwng")
+metallic = 1.0
+metallic_texture = ExtResource("2_5dyhn")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_5dyhn")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_go62e")

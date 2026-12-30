@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_knight_gold/t_knight_gold.glb" id="1_bx8up"]
+
+[node name="TKnightGold" type="Node3D" unique_id=1758559160]
+metadata/model_id = "t_knight_gold"
+
+[node name="Model" parent="." unique_id=842176879 instance=ExtResource("1_bx8up")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2138026118]
+autoplay = &"idle"
+
+[editable path="Model"]

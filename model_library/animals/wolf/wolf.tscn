@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/wolf/wolf.glb" id="1_we8ku"]
+
+[node name="Wolf" type="Node3D" unique_id=1725265795]
+metadata/model_id = "wolf"
+
+[node name="Model" parent="." unique_id=690494091 instance=ExtResource("1_we8ku")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=598626554]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,69 @@
+{
+ "counts": {
+  "dolphin": 1,
+  "fish_grey": 3,
+  "fish_striped": 2,
+  "fish_tall": 1,
+  "manta_ray": 1,
+  "shark": 1
+ },
+ "draws": 269,
+ "id": "place_seabed",
+ "kits": {
+  "pirate": {
+   "chest": 1
+  },
+  "sea_floor": {
+   "amphora": 3,
+   "anchor": 1,
+   "anemone_orange": 11,
+   "anemone_pink": 21,
+   "boat_wreck": 1,
+   "clam_pearl": 1,
+   "coral_brain_orange": 7,
+   "coral_brain_pink": 6,
+   "coral_brain_yellow": 6,
+   "coral_branch_orange": 7,
+   "coral_branch_pink": 7,
+   "coral_branch_red": 8,
+   "coral_branch_violet": 8,
+   "coral_fan_red": 6,
+   "coral_fan_violet": 6,
+   "coral_table_blue": 4,
+   "coral_table_pink": 5,
+   "kelp": 15,
+   "kelp_tall": 15,
+   "sea_arch": 1,
+   "sea_rock": 10,
+   "sea_rock_flat": 9,
+   "sea_rock_tall": 11,
+   "sea_urchin": 11,
+   "seaweed": 9,
+   "seaweed_red": 19,
+   "shell": 2,
+   "shell_spiral": 6,
+   "sponge_tube_blue": 10,
+   "sponge_tube_orange": 6,
+   "sponge_tube_violet": 4,
+   "starfish_orange": 7,
+   "starfish_red": 8,
+   "starfish_violet": 6
+  }
+ },
+ "low": -1.58750605583191,
+ "materials": [
+  "toon_sand"
+ ],
+ "spots": 6,
+ "things": 267,
+ "tris": 275484,
+ "uses": [
+  "dolphin",
+  "fish_grey",
+  "fish_striped",
+  "fish_tall",
+  "manta_ray",
+  "shark"
+ ],
+ "walk": 7068
+}

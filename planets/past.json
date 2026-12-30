@@ -1,0 +1,185 @@
+{
+ "air": [
+  [
+   "wind_dry",
+   -13
+  ]
+ ],
+ "id": "past",
+ "order": 4,
+ "name_ar": "كوكب الماضي",
+ "name_en": "Planet of the past",
+ "about": "فرسان وسحرة وهياكل عظمية فالعشية",
+ "style": "cartoon",
+ "eras": [
+  "past"
+ ],
+ "ball": {
+  "land_a": "#b5823f",
+  "land_b": "#7f8f3f",
+  "sea": "#2c6f86",
+  "air": "#ffcf96",
+  "cloud": "#fff0dc",
+  "hard": 1.0,
+  "seed": 71.0
+ },
+ "accent": "#e39a3c",
+ "sky": {
+  "type": "toon",
+  "top": "#4f74b8",
+  "middle": "#f3b27c",
+  "low": "#ffd9a0",
+  "cloud": "#ffe9cf",
+  "cloud_shade": "#e0a98f",
+  "cloudiness": 0.5
+ },
+ "sun": {
+  "yaw": 118,
+  "pitch": -20,
+  "color": "#ffcf94",
+  "energy": 1.75
+ },
+ "ambient": {
+  "energy": 0.75,
+  "color": "#b9b4d2"
+ },
+ "fog": {
+  "color": "#f0c394",
+  "density": 0.0034,
+  "aerial": 0.1
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.0,
+  "white": 4.0,
+  "saturation": 1.06,
+  "contrast": 1.02
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#a89a48",
+  "grass_b": "#c2ab58",
+  "path_a": "#e2c091",
+  "path_b": "#cba271",
+  "rock_a": "#a5866a",
+  "hills": 9.0,
+  "seed": 63
+ },
+ "simple": {
+  "sun": 0.78,
+  "ambient_energy": 0.9,
+  "web": 0.62
+ },
+ "start_as": "knight",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.0,
+   "wander": 2.4
+  },
+  {
+   "kind": "creatures",
+   "angle": 0,
+   "spread": 70,
+   "from": 22,
+   "rows": 1,
+   "gap": 7.0,
+   "wander": 2.5
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 88,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "autumn_tree",
+   "count": 44,
+   "from": 44,
+   "to": 122,
+   "scale": [
+    0.75,
+    1.2
+   ],
+   "solid": 0.4,
+   "shade": 2.6
+  },
+  {
+   "id": "autumn_big",
+   "count": 44,
+   "from": 46,
+   "to": 128,
+   "scale": [
+    0.75,
+    1.25
+   ],
+   "solid": 0.5,
+   "shade": 2.6
+  },
+  {
+   "id": "toon_twisted",
+   "count": 14,
+   "from": 50,
+   "to": 115,
+   "scale": [
+    0.7,
+    1.0
+   ],
+   "solid": 0.6,
+   "shade": 3.0
+  },
+  {
+   "id": "toon_bush",
+   "count": 60,
+   "from": 28,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.2
+   ],
+   "shade": 0.9
+  },
+  {
+   "id": "old_rock",
+   "count": 60,
+   "from": 30,
+   "to": 128,
+   "scale": [
+    0.5,
+    2.2
+   ],
+   "solid": 0.9,
+   "shade": 1.2
+  }
+ ],
+ "grass": {
+  "id": "old_blades",
+  "count": 18000,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.3
+  ],
+  "tint_a": "#ffffff",
+  "tint_b": "#fff0d0",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "pillars": 22,
+ "not_groups": [
+  "cube",
+  "mini",
+  "block"
+ ]
+}

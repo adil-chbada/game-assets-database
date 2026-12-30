@@ -1,0 +1,155 @@
+{
+ "id": "scifi",
+ "name_ar": "سفينة من الداخل، مفصلة",
+ "name_en": "Detailed ship interior",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/modular-sci-fi-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "modular-sci-fi-megakit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "scifi.tscn",
+ "group": "space",
+ "pieces": 190,
+ "show": [
+  {
+   "id": "decal_a",
+   "size": [
+    0.89,
+    0.0,
+    1.21
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "platform_rails_4widetall",
+   "size": [
+    4.25,
+    3.72,
+    5.73
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    2.96
+   ]
+  },
+  {
+   "id": "prop_rail_incline_long_l",
+   "size": [
+    0.25,
+    2.72,
+    3.8
+   ],
+   "low": 0.0,
+   "at": [
+    -0.1,
+    2.0
+   ]
+  },
+  {
+   "id": "shortwall_metalplates_corner_outer",
+   "size": [
+    4.0,
+    1.0,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    -2.0,
+    -2.0
+   ]
+  },
+  {
+   "id": "wallastra_straight",
+   "size": [
+    1.21,
+    3.03,
+    4.0
+   ],
+   "low": -0.01,
+   "at": [
+    -2.17,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "190 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/scifi.zip",
+   "bytes": 2136312,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 113317,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 380,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "scifi.tscn",
+   "bytes": 11587035,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 17 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 113317,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 379,
+   "vram": {
+    "textures": 10485960,
+    "meshes": 3858742,
+    "total": 14344702,
+    "texture_count": 15,
+    "lods": 8
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "future",
+  "kits",
+  "modular_kit",
+  "scifi",
+  "space",
+  "space_station"
+ ]
+}

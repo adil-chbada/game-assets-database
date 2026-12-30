@@ -1,0 +1,96 @@
+{
+ "id": "tea_set",
+ "name_ar": "صينية ديال أتاي",
+ "name_en": "Tea set",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Jurita Burger, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/tea_set_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-food-and-kitchen",
+ "source_file": "tea_set_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.164,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tea_set.tscn",
+ "verdict": "واجد للماب",
+ "group": "kitchen",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tea_set_v0.glb",
+   "bytes": 1612672.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 12144,
+   "verts": 6660.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 179424,
+    "total": 2276616,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tea_set.glb",
+   "bytes": 152272.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 12,144 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 750.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 43648,
+    "total": 436904,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.17,
+  0.16,
+  0.27
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

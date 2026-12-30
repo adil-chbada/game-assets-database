@@ -1,0 +1,94 @@
+{
+ "id": "hatchet",
+ "name_ar": "شاقور صغير",
+ "name_en": "Hatchet",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/hatchet",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-tools-and-equipment",
+ "source_file": "hatchet/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.289,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "hatchet.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/hatchet_v0.glb",
+   "bytes": 1967000.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 5250,
+   "verts": 4157.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 98028,
+    "total": 2195220,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "hatchet.glb",
+   "bytes": 229428.0,
+   "changes": [
+    "نقصنا المثلثات من 5,250 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1355.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 70156,
+    "total": 463412,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.03,
+  0.29,
+  0.1
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "weapon"
+ ]
+}

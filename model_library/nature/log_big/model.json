@@ -1,0 +1,87 @@
+{
+ "id": "log_big",
+ "name_ar": "جذع كبير طايح",
+ "name_en": "Large fallen trunk",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Jenelle van Heerden, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/dead_tree_trunk_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature",
+ "source_file": "dead_tree_trunk_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.053,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "log_big.tscn",
+ "verdict": "كيقطع الطريق",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/log_big_v0.glb",
+   "bytes": 5028684.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 83128,
+   "verts": 46112.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 1237280,
+    "total": 3334472,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "log_big.glb",
+   "bytes": 1089368.0,
+   "changes": [
+    "نقصنا المثلثات من 83,128 لـ 2,200، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2200,
+   "verts": 1074.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 94432,
+    "total": 1667336,
+    "texture_count": 3,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

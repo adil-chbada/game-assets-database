@@ -1,0 +1,71 @@
+{
+ "id": "place_anime_cafe",
+ "name_ar": "مقهى ومطعم أنمي",
+ "name_en": "Anime ramen café",
+ "kind": "places",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [],
+ "height": 3.6,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_anime_cafe.tscn",
+ "verdict": "مكان واجد للعب بـ start/enemy/item وسقف كيتحيد للـ Top-Down",
+ "group": "places",
+ "things": 11,
+ "around": "#2b2238",
+ "low": 0.0,
+ "under": "anime",
+ "games": "القصة، التعليم، الإدارة",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-30",
+   "file": "place_anime_cafe.tscn",
+   "bytes": 6292,
+   "changes": [
+    "مكان جديد واجد للعب والتجربة"
+   ],
+   "clips": [],
+   "tris": 132,
+   "verts": 264,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 6336,
+    "total": 6336,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "anime",
+  "cc0",
+  "education",
+  "food",
+  "indoor",
+  "management",
+  "places",
+  "playable_map",
+  "present",
+  "story",
+  "urban"
+ ]
+}

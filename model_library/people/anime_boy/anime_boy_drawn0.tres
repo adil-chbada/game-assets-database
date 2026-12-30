@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/anime_line.gdshader" id="1_i67dw"]
+[ext_resource type="Texture2D" path="res://model_library/people/anime_boy/anime_boy_color.png" id="2_fwgch"]
+[ext_resource type="Shader" path="res://model_library/shared/anime.gdshader" id="3_gmbqy"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h0vh4"]
+render_priority = 0
+shader = ExtResource("1_i67dw")
+shader_parameter/albedo_tex = ExtResource("2_fwgch")
+shader_parameter/cutoff = 0.0
+shader_parameter/width = null
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_h0vh4")
+shader = ExtResource("3_gmbqy")
+shader_parameter/albedo_tex = ExtResource("2_fwgch")
+shader_parameter/cutoff = 0.0
+shader_parameter/shade = null
+shader_parameter/edge = null
+shader_parameter/rim = null
+shader_parameter/tint = null
+shader_parameter/hair_level = null
+shader_parameter/dye = null

@@ -1,0 +1,86 @@
+{
+ "id": "boulder_long",
+ "name_ar": "صخور متراصين",
+ "name_en": "Row of rocks",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Greg Zaal, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/namaqualand_boulder_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-3",
+ "source_file": "namaqualand_boulder_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.868,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "boulder_long.tscn",
+ "verdict": "كيخبيو اللاعب",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/boulder_long_v0.glb",
+   "bytes": 5296648.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 97964,
+   "verts": 53437.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 1442776,
+    "total": 3539968,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "boulder_long.glb",
+   "bytes": 1019192.0,
+   "changes": [
+    "نقصنا المثلثات من 97,964 لـ 2,199، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2199,
+   "verts": 1135.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 88192,
+    "total": 1661096,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

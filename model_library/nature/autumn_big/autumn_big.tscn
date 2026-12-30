@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/autumn_big/autumn_big.glb" id="1_hgcta"]
+[ext_resource type="Material" path="res://model_library/nature/autumn_big/autumn_big_leaves1.tres" id="2_immv7"]
+
+[node name="AutumnBig" type="Node3D" unique_id=1286139596]
+metadata/model_id = "autumn_big"
+
+[node name="Model" parent="." unique_id=1611148403 instance=ExtResource("1_hgcta")]
+
+[node name="autumn_big" parent="Model" index="0" unique_id=299402578]
+surface_material_override/1 = ExtResource("2_immv7")
+
+[editable path="Model"]

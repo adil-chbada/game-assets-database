@@ -1,0 +1,148 @@
+{
+ "id": "toon_pug",
+ "name_ar": "كلب صغير بگ",
+ "name_en": "Pug",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Farm Animals Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Pug.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والموت مأخودين من البقرة ديال نفس الباقة وتقادو على القد ديالو",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.417,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.083,
+   "loop": true,
+   "speed": 0.16,
+   "measured": 0.189,
+   "slip": 0.036
+  },
+  "run": {
+   "seconds": 1.417,
+   "loop": true,
+   "speed": 0.761,
+   "measured": 0.761,
+   "slip": 0.227
+  },
+  "death": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_pug.tscn",
+ "verdict": "عندو المشي والجري دابا",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_pug_v0.glb",
+   "bytes": 163540.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump"
+   ],
+   "tris": 644,
+   "verts": 324.0,
+   "bones": 35,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 49656,
+    "total": 49656,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_pug.glb",
+   "bytes": 291636.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump",
+    "walk",
+    "run",
+    "death",
+    "attack",
+    "hit"
+   ],
+   "tris": 664,
+   "verts": 346.0,
+   "bones": 24,
+   "surfaces": 1,
+   "vram": {
+    "textures": 152,
+    "meshes": 61052,
+    "total": 61204,
+    "texture_count": 1,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

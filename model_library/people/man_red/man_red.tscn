@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_red/man_red_hairmask.png" id="1_bfem8"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_red/man_red.glb" id="2_2u6eq"]
+[ext_resource type="Material" path="res://model_library/people/man_red/man_red_hair.tres" id="3_qn7qw"]
+
+[node name="ManRed" type="Node3D" unique_id=1540749112]
+metadata/model_id = "man_red"
+metadata/hair_mask = ExtResource("1_bfem8")
+metadata/hair_level = 0.0322
+
+[node name="Model" parent="." unique_id=1676904162 instance=ExtResource("2_2u6eq")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1676904162, 808632928) index="0" unique_id=1863491630]
+surface_material_override/1 = ExtResource("3_qn7qw")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1077892995]
+autoplay = &"idle"
+
+[editable path="Model"]

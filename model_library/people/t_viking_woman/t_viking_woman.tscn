@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_viking_woman/t_viking_woman_hairmask.png" id="1_o6ftp"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_viking_woman/t_viking_woman.glb" id="2_r8kdo"]
+
+[node name="TVikingWoman" type="Node3D" unique_id=1615447213]
+metadata/model_id = "t_viking_woman"
+metadata/hair_mask = ExtResource("1_o6ftp")
+metadata/hair_level = 0.0581
+
+[node name="Model" parent="." unique_id=1465948694 instance=ExtResource("2_r8kdo")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1630088028]
+autoplay = &"idle"
+
+[editable path="Model"]

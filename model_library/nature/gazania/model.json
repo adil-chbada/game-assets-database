@@ -1,0 +1,88 @@
+{
+ "id": "gazania",
+ "name_ar": "نبتة ديال الرمل",
+ "name_en": "Sand plant",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Jenelle van Heerden (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/flower_gazania",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-2",
+ "source_file": "flower_gazania/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.024,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "gazania.tscn",
+ "verdict": "للصحرا والبحر",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/gazania_v0.glb",
+   "bytes": 2243620.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 752,
+   "verts": 619.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 18412,
+    "total": 2115604,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "gazania.glb",
+   "bytes": 1515860.0,
+   "changes": [
+    "الوراق كان عندهم إطار كحل: قطعناه",
+    "بدلنا القد ديالو 0.35 مرة",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 752,
+   "verts": 619.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 21592,
+    "total": 2118784,
+    "texture_count": 2,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "desert",
+  "forest",
+  "low_poly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

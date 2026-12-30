@@ -1,0 +1,36 @@
+{
+ "counts": {},
+ "draws": 98,
+ "id": "place_arcade",
+ "kits": {
+  "arcade": {
+   "air_hockey": 1,
+   "arcade_machine": 5,
+   "basketball_game": 1,
+   "cash_register": 1,
+   "character_employee": 1,
+   "character_gamer": 2,
+   "claw_machine": 2,
+   "column": 2,
+   "dance_machine": 1,
+   "floor": 30,
+   "pinball": 3,
+   "prize_wheel": 1,
+   "prizes": 1,
+   "ticket_machine": 1,
+   "vending_machine": 1,
+   "wall": 19,
+   "wall_door_rotate": 1,
+   "wall_window": 2
+  }
+ },
+ "low": -0.350000023841858,
+ "materials": [
+  "toon_pave"
+ ],
+ "spots": 5,
+ "things": 75,
+ "tris": 12261,
+ "uses": [],
+ "walk": 259
+}

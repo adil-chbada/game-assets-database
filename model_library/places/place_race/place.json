@@ -1,0 +1,55 @@
+{
+ "counts": {},
+ "draws": 201,
+ "id": "place_race",
+ "kits": {
+  "cars": {
+   "kart_oobi": 1,
+   "kart_oopi": 1,
+   "race": 1,
+   "race_future": 1
+  },
+  "nature": {
+   "plant_bush": 4,
+   "plant_bushlarge": 11,
+   "rock_largea": 7,
+   "rock_smalla": 8,
+   "tree_cone": 11,
+   "tree_default": 13,
+   "tree_detailed": 12,
+   "tree_fat": 15,
+   "tree_oak": 14,
+   "tree_pinerounda": 5
+  },
+  "racing": {
+   "barrierwall": 14,
+   "billboard": 3,
+   "flagcheckers": 3,
+   "flaggreen": 3,
+   "flagred": 4,
+   "grandstand": 3,
+   "grandstandcovered": 2,
+   "lightcolored": 6,
+   "overheadroundcolored": 1,
+   "pitsgarage": 3,
+   "radarequipment": 1,
+   "roadbump": 1,
+   "roadcornerlarge": 6,
+   "roadstart": 1,
+   "roadstartpositions": 1,
+   "roadstraight": 2,
+   "roadstraightlong": 11,
+   "tent": 1,
+   "tentclosed": 1
+  }
+ },
+ "low": -0.350000023841858,
+ "materials": [
+  "toon_grass"
+ ],
+ "spots": 13,
+ "things": 171,
+ "tris": 30558,
+ "uses": [],
+ "walk": 5179
+}

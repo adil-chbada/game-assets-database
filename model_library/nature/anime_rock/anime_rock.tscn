@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/anime_rock/anime_rock.glb" id="1_ag5hl"]
+
+[node name="AnimeRock" type="Node3D" unique_id=340850951]
+metadata/model_id = "anime_rock"
+
+[node name="Model" parent="." unique_id=136466771 instance=ExtResource("1_ag5hl")]
+
+[editable path="Model"]

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/real_drone/real_drone.glb" id="1"]
+
+[node name="RealDrone" type="Node3D"]
+metadata/model_id = "real_drone"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_doctor_man/t_doctor_man_hairmask.png" id="1_h8skv"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_doctor_man/t_doctor_man.glb" id="2_7d1ey"]
+
+[node name="TDoctorMan" type="Node3D" unique_id=763637877]
+metadata/model_id = "t_doctor_man"
+metadata/hair_mask = ExtResource("1_h8skv")
+metadata/hair_level = 0.0176
+
+[node name="Model" parent="." unique_id=1544294541 instance=ExtResource("2_7d1ey")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1062691230]
+autoplay = &"idle"
+
+[editable path="Model"]

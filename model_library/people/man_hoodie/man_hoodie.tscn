@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_hoodie/man_hoodie_hairmask.png" id="1_85yef"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_hoodie/man_hoodie.glb" id="2_362u7"]
+[ext_resource type="Material" path="res://model_library/people/man_hoodie/man_hoodie_hair.tres" id="3_xm7xk"]
+
+[node name="ManHoodie" type="Node3D" unique_id=1970789445]
+metadata/model_id = "man_hoodie"
+metadata/hair_mask = ExtResource("1_85yef")
+metadata/hair_level = 0.0097
+
+[node name="Model" parent="." unique_id=1403443182 instance=ExtResource("2_362u7")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1403443182, 519325999) index="0" unique_id=1669825045]
+surface_material_override/1 = ExtResource("3_xm7xk")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1457813527]
+autoplay = &"idle"
+
+[editable path="Model"]

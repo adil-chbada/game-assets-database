@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_worker_woman/t_worker_woman_hairmask.png" id="1_gbvvq"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_worker_woman/t_worker_woman.glb" id="2_d2401"]
+
+[node name="TWorkerWoman" type="Node3D" unique_id=1784882917]
+metadata/model_id = "t_worker_woman"
+metadata/hair_mask = ExtResource("1_gbvvq")
+metadata/hair_level = 0.1329
+
+[node name="Model" parent="." unique_id=2099454077 instance=ExtResource("2_d2401")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1281516565]
+autoplay = &"idle"
+
+[editable path="Model"]

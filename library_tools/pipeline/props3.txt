@@ -1,0 +1,168 @@
+# id|source|ar|en|group|era|meshes (regex, blank = all)
+street_lamp|street_lamp_01|ضو ديال الزنقة|Street lamp|street|present|
+wall_lamp|street_lamp_02|ضو معلق فالحيط|Wall street lamp|street|present|
+car_covered|covered_car|طوموبيل مغطية|Covered car|street|present|
+hydrant|fire_hydrant|عوامة ديال المطافئ|Fire hydrant|street|present|^(?!.*aged)
+manhole|water_manhole_cover|غطا ديال الواد الحار|Manhole cover|street|present|
+barrier_concrete|concrete_road_barrier|حاجز ديال البيطون|Concrete barrier|street|present|
+barrier_tall|concrete_road_barrier_02|حاجز عالي|Tall concrete barrier|street|present|
+trash_can|metal_trash_can|سطل ديال الزبل|Metal trash can|street|present|^(?!.*rust)
+trash_bag|trashbag|ميكة ديال الزبل|Trash bag|street|present|
+utility_box|utility_box_02|صندوق ديال الضو كبير|Utility box|street|present|
+power_box|power_box_01|كونطور|Power box|street|present|
+aircon|exterior_aircon_unit|كليماتيزور من برا|Air conditioner|street|present|_rusted$
+tyre|old_tyre|بنو قديم|Old tyre|street|present|
+payphone|korean_public_payphone_01|تيليفون عمومي|Public phone|street|present|
+camera_security|security_camera_01|كاميرا ديال المراقبة|Security camera|street|present|
+shutter_door|rollershutter_door|ريدو ديال الحانوت|Shutter door|street|present|^rollershutter_door$
+shutter_graffiti|rollershutter_door|ريدو بالكتابة|Shutter with graffiti|street|present|graffiti
+shutter_wide|rollershutter_window_01|ريدو عريض|Wide shutter|street|present|^rollershutter_window_01$
+fire_escape|modular_fire_escape|دروج ديال الإغاثة|Fire escape|street|present|(platform|railing|stairs)
+gate_iron|large_iron_gate|باب ديال الحديد كبيرة|Large iron gate|street|present|
+fence_link|modular_chainlink_fence|سياج|Chain link fence|street|present|_double$
+fence_post|modular_chainlink_fence|عمود ديال السياج|Fence post|street|present|fence_post$
+bench_street|modular_street_seating|بنك ديال المحطة|Metal bench|street|present|^(seat|seat_back|crossbar|legs_single|arm_rest_01|back_support_.)$
+bench_wood|painted_wooden_bench|بنك ديال اللوح|Wooden bench|street|present|
+crate_long|wooden_crate_01|صندوق ديال اللوح طويل|Long wooden crate|market|present|
+crate_open|wooden_crate_02|صندوق محلول|Open wooden crate|market|present|
+crate_plastic|plastic_crate_02|صندوق ديال البلاستيك|Plastic crate|market|present|
+crate_bread|plastic_crate_01|صندوق بلاستيك صغير|Small plastic crate|market|present|
+basket|wicker_basket_01|سلة|Wicker basket|market|present|
+basket_deep|wicker_basket_02|سلة غارقة|Deep basket|market|present|_base
+barrel_wood|wooden_barrels_01|برميل ديال اللوح|Wooden barrel|market|past|barrel01
+barrel_broken|wooden_barrels_01|برميل مهرس|Broken barrel|market|past|piece01
+apple|food_apple_01|تفاحة|Apple|food|present|
+lime|food_lime_01|حامضة خضرا|Lime|food|present|
+lemon|lemon|حامضة|Lemon|food|present|
+pear|food_pears_asian_01|لنكاص|Pear|food|present|_a$
+pomegranate|food_pomegranate_01|رمانة|Pomegranate|food|present|
+avocado|food_avocado_01|لافوكا|Avocado|food|present|
+bananas|bananas|بنان|Bananas|food|present|bunch
+onion|yellow_onion|بصلة|Onion|food|present|
+sweet_potato|sweet_potato|بطاطا حلوة|Sweet potato|food|present|
+cash_register|CashRegister_01|لاكيس|Cash register|market|present|
+coffee_cart|CoffeeCart_01|كروسة ديال القهوة|Coffee cart|market|present|
+brass_pot|brass_pot_01|طنجرة ديال النحاس|Brass pot|kitchen|present|
+brass_pan|brass_pan_01|مقلة ديال النحاس|Brass pan|kitchen|present|
+brass_vase|brass_vase_01|محبق ديال النحاس|Brass vase|decor|past|
+brass_vase_low|brass_vase_02|محبق نحاس صغير|Small brass vase|decor|past|
+ceramic_vase|ceramic_vase_01|محبق ديال الطين|Ceramic vase|decor|present|
+ceramic_vase_round|ceramic_vase_02|محبق مدور|Round ceramic vase|decor|present|
+jug|jug_01|غراف|Jug|kitchen|past|
+shelves_display|wooden_display_shelves_01|رفوف ديال الحانوت|Display shelves|market|present|
+hand_truck|hand_truck|دياب|Hand truck|market|present|
+cement_bag|cement_bag|خنشة ديال السيما|Cement bag|industrial|present|
+planter|planter_box_01|محبق طويل|Planter box|decor|present|
+planter_long|planter_box_02|محبق طويل بزاف|Long planter box|decor|present|
+stool_folding|folding_wooden_stool|كرسي كيتطوى|Folding stool|furniture|present|
+sofa|Sofa_01|كنبة|Sofa|furniture|present|
+sofa_leather|sofa_02|كنبة ديال الجلد|Leather sofa|furniture|present|
+armchair|ArmChair_01|فوتوي|Armchair|furniture|present|
+coffee_table|CoffeeTable_01|طبلة ديال الصالون|Coffee table|furniture|present|
+coffee_table_modern|modern_coffee_table_01|طبلة عصرية|Modern coffee table|furniture|present|
+tv_old|Television_01|تلفازة قديمة|Old television|furniture|present|
+bed_gothic|GothicBed_01|ناموسية ديال القصر|Grand bed|furniture|past|
+bed|old_bed_frame|ناموسية|Bed frame|furniture|present|
+day_bed|vintage_day_bed|سداري|Day bed|furniture|present|
+nightstand|ClassicNightstand_01|طبلة ديال الليل|Nightstand|furniture|present|
+bookshelf|wooden_bookshelf_worn|خزانة ديال الكتب|Bookshelf|furniture|present|
+dining_table|dining_table|طبلة ديال الماكلة|Dining table|furniture|present|
+dining_chair|dining_chair_02|كرسي ديال الماكلة|Dining chair|furniture|present|
+cabinet_low|painted_wooden_cabinet|بلاكار قصير|Low cabinet|furniture|present|
+cabinet_tall|painted_wooden_cabinet_02|بلاكار عالي|Tall cabinet|furniture|present|
+cabinet_tv|modern_wooden_cabinet|موبل ديال التلفازة|TV cabinet|furniture|present|
+drawers|drawer_cabinet|كوموضة بالجرورا|Drawer cabinet|furniture|present|
+stove|electric_stove|بوطة|Stove|kitchen|present|
+microwave|vintage_microwave|ميكرو أوند|Microwave|kitchen|present|
+kettle|vintage_electric_kettle|بوييوار|Kettle|kitchen|present|
+pot_enamel|pot_enamel_01|كاسرولة|Enamel pot|kitchen|present|
+tea_set|tea_set_01|صينية ديال أتاي|Tea set|kitchen|present|teapot
+ceiling_fan|ceiling_fan|فانتيلاتور ديال السقف|Ceiling fan|furniture|present|
+desk_lamp|desk_lamp_arm_01|ضو ديال البيرو|Desk lamp|furniture|present|
+ceiling_lamp|modern_ceiling_lamp_01|ثريا عصرية|Ceiling lamp|furniture|present|
+picture_tall|hanging_picture_frame_01|كادر طويل|Tall picture frame|decor|present|
+picture_wide|hanging_picture_frame_02|كادر عريض|Wide picture frame|decor|present|
+mirror|ornate_mirror_01|مراية|Mirror|decor|past|
+wall_clock|wall_clock|مكانة ديال الحيط|Wall clock|decor|present|
+grandfather_clock|vintage_grandfather_clock_01|مكانة كبيرة|Grandfather clock|decor|past|
+books|book_encyclopedia_set_01|كتوبة|Books|decor|present|
+pillows|throw_pillows_01|مخايد|Pillows|furniture|present|
+plant_pot_big|potted_plant_01|نبتة ديال الدار كبيرة|Large house plant|decor|present|
+plant_pot|potted_plant_02|نبتة ديال الدار|House plant|decor|present|
+plant_small|potted_plant_04|نبتة صغيرة|Small potted plant|decor|present|
+chair_plastic|plastic_monobloc_chair_01|كرسي ديال البلاستيك|Plastic chair|furniture|present|
+table_round|round_wooden_table_01|طبلة مدورة|Round table|furniture|present|
+cafe_table|outdoor_table_chair_set_01|طبلة ديال القهوة|Cafe table|furniture|present|_table$
+cafe_chair|outdoor_table_chair_set_01|كرسي ديال القهوة|Cafe chair|furniture|present|_chair_02
+rack_steel|steel_frame_shelves_02|رف ديال الحديد|Steel rack|industrial|present|
+rack_wide|steel_frame_shelves_03|رفوف ديال المخزن|Wide steel shelves|industrial|present|
+rack_worn|worn_metal_rack|رفوف مصدية|Rusty rack|industrial|present|
+box_cardboard|cardboard_box_01|كارطونة|Cardboard box|industrial|present|
+barrel_steel|Barrel_01|برميل ديال الحديد|Steel barrel|industrial|present|
+barrel_blue|Barrel_02|برميل|Oil drum|industrial|present|
+barrel_plastic|barrel_03|برميل ديال البلاستيك|Plastic barrel|industrial|present|
+propane|propane_tank|بوطة ديال الغاز|Gas bottle|industrial|present|
+jerrycan|metal_jerrycan|بيدو ديال المازوط|Jerrycan|industrial|present|
+sign_wet|WetFloorSign_01|بلاكة ديال الأرض فازكة|Wet floor sign|industrial|present|
+fire_alarm|fire_alarm|إنذار ديال الحريق|Fire alarm|industrial|present|
+extinguisher|korean_fire_extinguisher_01|طفاية|Fire extinguisher|industrial|present|
+light_caged|caged_hanging_light|ضو معلق ديال المعمل|Caged work light|lights|present|
+light_tube|mounted_fluorescent_lights|نيون|Fluorescent light|lights|present|_f$
+light_pendant|hanging_industrial_lamp|ضو معلق|Hanging lamp|lights|present|
+light_wall|industrial_wall_lamp|ضو ديال الحيط|Wall lamp|lights|present|
+oil_lamp|vintage_oil_lamp|قنديل|Oil lamp|lights|past|
+lantern_wood|wooden_lantern_01|فنار ديال اللوح|Wooden lantern|lights|past|
+tool_cart|tool_cart|كروسة ديال الماتريال|Tool cart|industrial|present|
+tool_chest|metal_tool_chest|صندوق ديال الماتريال|Tool chest|industrial|present|
+generator|portable_generator|كروب ديال الضو|Generator|industrial|present|
+storage_cart|industrial_storage_cart|كروسة ديال المخزن|Storage cart|industrial|present|
+crate_military|old_military_crate|صندوق ديال العسكر|Military crate|industrial|present|_a$
+crate_ammo|wooden_military_crate|صندوق ديال القرطاس|Ammunition crate|industrial|present|
+crane|overhead_crane|كرو ديال السقف|Overhead crane|industrial|present|
+air_duct|modular_airduct_rectangular_01|تيو ديال الهوا|Air duct|industrial|present|_tripple
+air_vent|modular_airduct_rectangular_01|فتحة ديال الهوا|Air vent|industrial|present|_vent_01
+pipe|modular_industrial_pipes_01|تيو|Pipe|industrial|present|_pipe02
+pipe_bend|modular_industrial_pipes_01|تيو ملوي|Pipe bend|industrial|present|_pipe05
+school_desk|SchoolDesk_01|طبلة ديال المدرسة|School desk|furniture|present|
+school_chair|SchoolChair_01|كرسي ديال المدرسة|School chair|furniture|present|
+office_desk|metal_office_desk|بيرو|Office desk|furniture|present|
+chalkboard|standing_chalkboard_01|سبورة|Chalkboard|furniture|present|
+laptop|classic_laptop|بيسي|Laptop|furniture|present|
+wheelchair|wheelchair_01|كرسي ديال العجلات|Wheelchair|furniture|present|
+suitcase|vintage_suitcase|باليزة|Suitcase|decor|present|_01_
+pistol|service_pistol|مسدس|Pistol|weapons|present|(pistol_a|slide_a|trigger_a|hammer_a)$
+rifle|bolt_action_rifle_7_62|بندقية|Rifle|weapons|present|
+machete|machete|شاقور طويل|Machete|weapons|present|
+bat|baseball_bat|عصا ديال البيزبول|Baseball bat|weapons|present|
+crowbar|crowbar_01|بينس ديال الحديد|Crowbar|weapons|present|
+axe|wooden_axe|شاقور|Axe|weapons|present|
+hatchet|hatchet|شاقور صغير|Hatchet|weapons|present|
+sledgehammer|sledgehammer_01|مطرقة كبيرة|Sledgehammer|weapons|present|
+flashlight|vintage_flashlight|بيل|Flashlight|weapons|present|
+medkit|medical_box|صندوق ديال الإسعاف|First aid box|weapons|present|
+ammo_box|ammo_box|صندوق ديال القرطاس صغير|Ammo box|weapons|present|
+grenade|stick_grenade|كرناد|Stick grenade|weapons|past|
+katana|antique_katana_01|كاتانا|Katana|weapons|past|
+sword|antique_estoc|سيف|Sword|weapons|past|
+shield|kite_shield|درع|Kite shield|weapons|past|
+mace|ornate_medieval_mace|دبوس|Mace|weapons|past|
+war_hammer|ornate_war_hammer|مطرقة ديال الحرب|War hammer|weapons|past|
+cannon|cannon_01|مدفع|Cannon|weapons|past|
+chest|treasure_chest|صندوق ديال الكنز|Treasure chest|decor|past|
+fire_pit|stone_fire_pit|بلاصة ديال العافية|Stone fire pit|street|past|
+castle_door|large_castle_door|باب ديال القلعة|Castle door|street|past|
+statue|gothic_statue|تمثال|Gothic statue|decor|past|
+bust|marble_bust_01|راس ديال الرخام|Marble bust|decor|past|
+lion_head|lion_head|راس ديال السبع|Lion head|decor|past|
+gnome|garden_gnome|قزم ديال الجردة|Garden gnome|decor|present|
+spinning_wheel|spinning_wheel_01|ناعورة ديال الغزل|Spinning wheel|furniture|past|
+ladder|wooden_ladder|سلوم|Wooden ladder|industrial|present|
+pier|modular_wooden_pier|رصيف ديال اللوح|Wooden pier|street|present|_section_02
+ship_large|dutch_ship_large_01|باخرة كبيرة قديمة|Large old ship|vehicles|past|
+ship_medium|dutch_ship_medium|باخرة قديمة|Old ship|vehicles|past|
+trash_can_rust|metal_trash_can|سطل ديال الزبل مصدي|Rusty trash can|street|present|_rust
+tea_cup|tea_set_01|كاس ديال أتاي|Tea cup|kitchen|present|cup_small_01
+plate|tea_set_01|طبسيل|Plate|kitchen|present|plate_large_circular
+ladder_iron|modular_fire_escape|سلوم ديال الحديد|Iron ladder|industrial|present|ladder_bottom
+magazine|service_pistol|شارجور ديال المسدس|Pistol magazine|weapons|present|magazine_loaded
+banana|bananas|بنانة|Banana|food|present|_a$

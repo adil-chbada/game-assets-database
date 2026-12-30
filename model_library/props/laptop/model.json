@@ -1,0 +1,94 @@
+{
+ "id": "laptop",
+ "name_ar": "بيسي",
+ "name_en": "Laptop",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Arrangemonk (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/classic_laptop",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "classic_laptop/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.542,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "laptop.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/laptop_v0.glb",
+   "bytes": 2193364.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 14450,
+   "verts": 13182.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 469760,
+    "total": 2566952,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "laptop.glb",
+   "bytes": 297504.0,
+   "changes": [
+    "نقصنا المثلثات من 14,450 لـ 1,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1498,
+   "verts": 1128.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 393312,
+    "meshes": 115352,
+    "total": 508664,
+    "texture_count": 4,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.65,
+  0.54,
+  0.48
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

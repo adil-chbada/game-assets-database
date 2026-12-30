@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/rocky_ground/rocky_ground_color.jpg" id="1_vn0gu"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rocky_ground/rocky_ground_normal.jpg" id="2_wgt5q"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rocky_ground/rocky_ground_orm.jpg" id="3_5pomi"]
+
+[resource]
+resource_name = "rocky_ground"
+albedo_texture = ExtResource("1_vn0gu")
+roughness_texture = ExtResource("3_5pomi")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_wgt5q")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+texture_filter = 5

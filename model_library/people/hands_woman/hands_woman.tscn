@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/hands_woman/hands_woman.glb" id="1_fafcr"]
+
+[node name="HandsWoman" type="Node3D" unique_id=1437932024]
+metadata/model_id = "hands_woman"
+
+[node name="Model" parent="." unique_id=1459645401 instance=ExtResource("1_fafcr")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=904005984]
+autoplay = &"idle"
+
+[editable path="Model"]

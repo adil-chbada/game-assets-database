@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_soldier_woman/t_soldier_woman_hairmask.png" id="1_mb5fv"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_soldier_woman/t_soldier_woman.glb" id="2_2mmt5"]
+
+[node name="TSoldierWoman" type="Node3D" unique_id=1479413264]
+metadata/model_id = "t_soldier_woman"
+metadata/hair_mask = ExtResource("1_mb5fv")
+metadata/hair_level = 0.0796
+
+[node name="Model" parent="." unique_id=1655507684 instance=ExtResource("2_2mmt5")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=290861650]
+autoplay = &"idle"
+
+[editable path="Model"]

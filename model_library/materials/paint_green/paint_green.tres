@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "paint_green"
+albedo_color = Color(0.23137255, 0.3529412, 0.27058825, 1)
+roughness = 0.6

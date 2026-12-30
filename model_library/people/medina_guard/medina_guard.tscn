@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/medina_guard/medina_guard.glb" id="1"]
+
+[node name="MedinaGuard" type="Node3D"]
+metadata/model_id = "medina_guard"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

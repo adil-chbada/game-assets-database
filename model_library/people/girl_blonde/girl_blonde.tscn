@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/girl_blonde/girl_blonde_hairmask.png" id="1_0gk62"]
+[ext_resource type="PackedScene" path="res://model_library/people/girl_blonde/girl_blonde.glb" id="2_7gdq6"]
+
+[node name="GirlBlonde" type="Node3D" unique_id=2005821523]
+metadata/model_id = "girl_blonde"
+metadata/hair_mask = ExtResource("1_0gk62")
+metadata/hair_level = 0.1629
+
+[node name="Model" parent="." unique_id=985842375 instance=ExtResource("2_7gdq6")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1437702304]
+autoplay = &"idle"
+
+[editable path="Model"]

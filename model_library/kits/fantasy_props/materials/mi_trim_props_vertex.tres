@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/fantasy_props/textures/t_trim_props_basecolor.png" id="1_cxf5l"]
+[ext_resource type="Texture2D" path="res://model_library/kits/fantasy_props/textures/t_trim_props_orm.png" id="2_2w1ev"]
+[ext_resource type="Texture2D" path="res://model_library/kits/fantasy_props/textures/t_trim_props_normal.png" id="3_vw21q"]
+
+[resource]
+resource_name = "MI_Trim_Props_Vertex"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_cxf5l")
+metallic = 1.0
+metallic_texture = ExtResource("2_2w1ev")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_2w1ev")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_vw21q")

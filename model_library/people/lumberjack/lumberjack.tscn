@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/lumberjack/lumberjack.glb" id="1_od5qy"]
+
+[node name="Lumberjack" type="Node3D" unique_id=840058220]
+metadata/model_id = "lumberjack"
+
+[node name="Model" parent="." unique_id=1056095190 instance=ExtResource("1_od5qy")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1866600405]
+autoplay = &"idle"
+
+[editable path="Model"]

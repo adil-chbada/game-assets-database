@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/toon_tree/toon_tree.glb" id="1_6utkq"]
+[ext_resource type="Material" path="res://model_library/nature/toon_tree/toon_tree_leaves1.tres" id="2_bgyqh"]
+
+[node name="ToonTree" type="Node3D" unique_id=1740968006]
+metadata/model_id = "toon_tree"
+
+[node name="Model" parent="." unique_id=886301076 instance=ExtResource("1_6utkq")]
+
+[node name="toon_tree" parent="Model" index="0" unique_id=429463658]
+surface_material_override/1 = ExtResource("2_bgyqh")
+
+[editable path="Model"]

@@ -1,0 +1,396 @@
+[
+ {
+  "id": "place_street",
+  "ar": "زنقة فالمدينة",
+  "en": "City street",
+  "style": "realistic",
+  "era": "present",
+  "games": "الأكشن، الزومبي، السياقة، القصة",
+  "cam": "day|-30 1.8 1.5 10 1.6 -2"
+ },
+ {
+  "id": "place_souk",
+  "ar": "سوق قديم",
+  "en": "Old market",
+  "style": "realistic",
+  "era": "past",
+  "games": "المغامرة، القصة، المطاردة",
+  "cam": "day|0 1.9 11 0 1.4 -6",
+  "around": "#a08a68"
+ },
+ {
+  "id": "place_house",
+  "ar": "دار بالفراش ديالها",
+  "en": "Furnished house",
+  "style": "realistic",
+  "era": "present",
+  "games": "الرعب، المحاكاة، الهروب من الغرفة",
+  "cam": "inside|-0.9 1.7 4.5 -4 1.0 1.0 75",
+  "around": "#5b6647"
+ },
+ {
+  "id": "place_workshop",
+  "ar": "معمل ومخزن",
+  "en": "Workshop",
+  "style": "realistic",
+  "era": "present",
+  "games": "الأكشن، التسلل، الزومبي",
+  "cam": "inside|0 1.8 7.2 -3 2 -4 75"
+ },
+ {
+  "id": "place_metro",
+  "ar": "محطة ميترو",
+  "en": "Metro station",
+  "style": "realistic",
+  "era": "present",
+  "games": "الرعب، الزومبي، التسلل",
+  "cam": "inside|-17 1.7 5.5 2 1.4 -2 72"
+ },
+ {
+  "id": "place_classroom",
+  "ar": "قسم ديال المدرسة",
+  "en": "Classroom",
+  "style": "realistic",
+  "era": "present",
+  "games": "الرعب، القصة، التعليم",
+  "cam": "inside|4.4 1.7 3.5 -1.5 1.0 -2 72",
+  "around": "#5b6647"
+ },
+ {
+  "id": "place_harbour",
+  "ar": "مرسى قديم",
+  "en": "Old harbour",
+  "style": "realistic",
+  "era": "past",
+  "games": "القراصنة، المغامرة، القصة",
+  "cam": "day|-26 2.2 12 0 1 -3",
+  "around": "#2a4a52"
+ },
+ {
+  "id": "place_fort",
+  "ar": "قلعة",
+  "en": "Fort",
+  "style": "realistic",
+  "era": "past",
+  "games": "الدفاع، الحرب، المغامرة",
+  "cam": "day|-14 9 24 2 1 -4 60",
+  "around": "#8a7a5e"
+ },
+ {
+  "id": "place_town",
+  "ar": "مدينة كرتونية",
+  "en": "Cartoon town",
+  "style": "cartoon",
+  "era": "present",
+  "games": "السياقة، المحاكاة، العالم المفتوح",
+  "cam": "toon|0 60 62 0 0 4 50",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_dungeon",
+  "ar": "سرداب بالغرف",
+  "en": "Dungeon with rooms",
+  "style": "cartoon",
+  "era": "past",
+  "games": "المغامرة، الأكشن من الفوق، الألغاز",
+  "cam": "toonnight|0 1.8 8 0 1.6 -8 70",
+  "around": "#1b2036",
+  "night": true
+ },
+ {
+  "id": "place_race",
+  "ar": "حلبة السباق",
+  "en": "Race track",
+  "style": "cartoon",
+  "era": "present",
+  "games": "السباق",
+  "cam": "toon|-10 90 60 -8 0 -10 60",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_platformer",
+  "ar": "مرحلة ديال القفز",
+  "en": "Jumping level",
+  "style": "cartoon",
+  "era": "present",
+  "games": "القفز، ألعاب الدراري",
+  "cam": "toon|0 22 30 2 0 0 60",
+  "around": "#a9d8f5"
+ },
+ {
+  "id": "place_village",
+  "ar": "قرية قديمة",
+  "en": "Old village",
+  "style": "cartoon",
+  "era": "past",
+  "games": "المغامرة، القصة، المهام",
+  "cam": "toon|0 2.0 20 0 3 -4 65",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_station",
+  "ar": "محطة فضائية",
+  "en": "Space station",
+  "style": "cartoon",
+  "era": "future",
+  "games": "الأكشن، الرعب، البقاء",
+  "cam": "tooninside|0 30 24 0 0 3 55",
+  "around": "#2a3040",
+  "inside": true
+ },
+ {
+  "id": "place_farm",
+  "ar": "ضيعة",
+  "en": "Farm",
+  "style": "cartoon",
+  "era": "present",
+  "games": "الفلاحة، المحاكاة",
+  "cam": "toon|0 2.4 20 -4 1 -8 65",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_pirates",
+  "ar": "جزر القراصنة",
+  "en": "Pirate islands",
+  "style": "cartoon",
+  "era": "past",
+  "games": "المغامرة، البحث على الكنز",
+  "cam": "toon|0 40 44 0 0 2 55",
+  "around": "#58b9e0"
+ },
+ {
+  "id": "place_siege",
+  "ar": "قلعة محاصرة",
+  "en": "Castle under siege",
+  "style": "cartoon",
+  "era": "past",
+  "games": "الحرب، الاستراتيجية، الدفاع",
+  "cam": "toon|-4 3 32 0 5 0 65",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_graveyard",
+  "ar": "مقبرة بالليل",
+  "en": "Graveyard at night",
+  "style": "cartoon",
+  "era": "past",
+  "games": "الرعب، الزومبي",
+  "cam": "toonnight|0 1.9 17 0 1.8 -8 65",
+  "around": "#3d6b38",
+  "night": true
+ },
+ {
+  "id": "place_park",
+  "ar": "مدينة الملاهي",
+  "en": "Theme park",
+  "style": "cartoon",
+  "era": "present",
+  "games": "المحاكاة، الإدارة، ألعاب صغيرة",
+  "cam": "toon|0 46 44 0 0 -2 55",
+  "around": "#8fcf66"
+ },
+ {
+  "id": "place_arcade",
+  "ar": "قاعة الألعاب",
+  "en": "Arcade hall",
+  "style": "cartoon",
+  "era": "present",
+  "games": "ألعاب صغيرة، الإدارة",
+  "cam": "tooninside|0 14 13 0 0 0 50",
+  "around": "#5a6170",
+  "inside": true
+ },
+ {
+  "id": "place_shop",
+  "ar": "سوبر ماركت",
+  "en": "Supermarket",
+  "style": "cartoon",
+  "era": "present",
+  "games": "الإدارة، المحاكاة",
+  "cam": "tooninside|0 16 14 0 0 0 50",
+  "around": "#5a6170",
+  "inside": true
+ },
+ {
+  "id": "place_defence",
+  "ar": "لوحة الدفاع بالأبراج",
+  "en": "Tower defence board",
+  "style": "cartoon",
+  "era": "past",
+  "games": "الدفاع بالأبراج، الاستراتيجية",
+  "cam": "toon|0 20 18 0 0 0 50",
+  "around": "#a9d8f5"
+ },
+ {
+  "id": "place_snow",
+  "ar": "كابينة فالثلج",
+  "en": "Cabin in the snow",
+  "style": "cartoon",
+  "era": "present",
+  "games": "القصة، البقاء، الأعياد",
+  "cam": "toon|-10 9 12 0 1.5 -2 55",
+  "around": "#dde7f0"
+ },
+ {
+  "id": "place_forest",
+  "ar": "غابة",
+  "en": "Forest",
+  "style": "realistic",
+  "era": "any",
+  "games": "البقاء، الرعب، المغامرة، الصيد",
+  "cam": "day|1 2.6 30 1 1.5 10 62",
+  "around": "#31405c"
+ },
+ {
+  "id": "place_canyon",
+  "ar": "وادي فالصحرا",
+  "en": "Desert canyon",
+  "style": "realistic",
+  "era": "any",
+  "games": "المغامرة، الإطلاق، السباق",
+  "cam": "day|-44 3 5 -20 3 -1 62",
+  "around": "#c79a62"
+ },
+ {
+  "id": "place_beach",
+  "ar": "شاطئ البحر",
+  "en": "Beach",
+  "style": "realistic",
+  "era": "any",
+  "games": "البقاء، المغامرة، القراصنة",
+  "cam": "day|18 5 22 -2 1 -8 62",
+  "around": "#6f8fae"
+ },
+ {
+  "id": "place_country",
+  "ar": "طريق فالبادية",
+  "en": "Country road",
+  "style": "realistic",
+  "era": "present",
+  "games": "السياقة، البقاء، الزومبي، العالم المفتوح",
+  "cam": "day|38 2.4 3.6 2 1.8 -4 62",
+  "around": "#8fa07c"
+ },
+ {
+  "id": "place_snowpass",
+  "ar": "طريق فالجبل بالثلج",
+  "en": "Snowy mountain pass",
+  "style": "realistic",
+  "era": "any",
+  "games": "المغامرة، البقاء، القتال",
+  "cam": "day|-2 3.4 34 0 2.4 14 62",
+  "around": "#c4d0de"
+ },
+ {
+  "id": "place_pitch",
+  "ar": "ملعب ديال الكورة",
+  "en": "Football pitch",
+  "style": "cartoon",
+  "era": "present",
+  "games": "الرياضة، ألعاب صغيرة",
+  "cam": "toon|26 16 30 0 0 -2 50",
+  "around": "#bfe6f5"
+ },
+ {
+  "id": "place_ring",
+  "ar": "قاعة ديال البوكس",
+  "en": "Boxing hall",
+  "style": "realistic",
+  "era": "present",
+  "games": "القتال، الرياضة",
+  "cam": "inside|6.5 2.6 6.4 -0.6 1.3 -2 65",
+  "around": "#4a4f58",
+  "inside": true
+ },
+ {
+  "id": "place_seabed",
+  "ar": "قاع البحر",
+  "en": "Bottom of the sea",
+  "style": "cartoon",
+  "era": "any",
+  "games": "المغامرة، البحث، ألعاب البحر",
+  "cam": "sea|0 3.0 10 1 1.7 -6 65",
+  "around": "#1c6f96",
+  "under": "sea"
+ },
+ {
+  "id": "place_hospital",
+  "ar": "سبيطار",
+  "en": "Hospital",
+  "style": "realistic",
+  "era": "present",
+  "games": "الرعب، الزومبي، القصة، المحاكاة",
+  "cam": "inside|14 1.7 0.7 -4 1.2 -0.1 74",
+  "around": "#6a6f6a"
+ },
+ {
+  "id": "place_market",
+  "ar": "سوبيرمارشي",
+  "en": "Supermarket",
+  "style": "realistic",
+  "era": "present",
+  "games": "الزومبي، المحاكاة، التسلل",
+  "cam": "inside|3 2.2 8.3 -8 1 -3 75",
+  "around": "#6f6f6b"
+ },
+ {
+  "id": "place_prison",
+  "ar": "حبس",
+  "en": "Prison",
+  "style": "realistic",
+  "era": "present",
+  "games": "الهروب، التسلل، الأكشن",
+  "cam": "inside|-13 1.8 0.5 6 2.4 0 78",
+  "around": "#5c5a54"
+ },
+ {
+  "id": "place_petrol",
+  "ar": "محطة ديال ليسانس",
+  "en": "Petrol station",
+  "style": "realistic",
+  "era": "present",
+  "games": "الزومبي، السيارات، القصة",
+  "cam": "day|15 2.2 6 -4 1.8 -5 70",
+  "around": "#6f6a5c"
+ },
+ {
+  "id": "place_office",
+  "ar": "بيروات",
+  "en": "Offices",
+  "style": "realistic",
+  "era": "present",
+  "games": "الأكشن، التسلل، القصة",
+  "cam": "inside|-10.3 1.9 6.2 3 1 -3 75",
+  "around": "#777a7c"
+ },
+ {
+  "id": "place_anime_street",
+  "ar": "زنقة أنمي فالربيع",
+  "en": "Anime street in spring",
+  "style": "anime",
+  "era": "present",
+  "games": "القصة، المغامرة، المدرسة",
+  "cam": "toon|-16 2.2 0.6 0 1.8 -1.5 72",
+  "around": "#8fd062"
+ },
+ {
+  "id": "place_anime_school",
+  "ar": "مدرسة أنمي",
+  "en": "Anime school",
+  "style": "anime",
+  "era": "present",
+  "games": "القصة، الحياة اليومية، القتال",
+  "cam": "toon|-13 4 10 6 1 0 70",
+  "around": "#8fd062"
+ },
+ {
+  "id": "place_anime_class",
+  "ar": "قسم ديال الأنمي",
+  "en": "Anime classroom",
+  "style": "anime",
+  "era": "present",
+  "games": "القصة، الحياة اليومية، الرعب",
+  "cam": "tooninside|4.0 1.9 3.3 -2.6 1.0 -1.2 78",
+  "around": "#d9cfc6"
+ }
+]

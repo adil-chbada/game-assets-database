@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/shutter_wide/shutter_wide.glb" id="1_1rush"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_it75i"]
+points = PackedVector3Array(-1.0659666, -0.01666665, -0.021773897, 1.0673666, 1.8833332, 0.24486665, 0.9607, 1.7883333, -0.0718, 1.0673666, -0.01666665, -0.021773897, -1.0659666, 1.8833332, 0.24486665, -0.9593, 1.7883333, -0.0718, 1.0673666, -0.01666665, -0.08846666, -1.0659666, 1.6164479, 0.24486665, -1.0659666, -0.01666665, -0.08846666, 1.0673666, 1.6164479, 0.24486665)
+
+[node name="ShutterWide" type="Node3D" unique_id=1280866909]
+metadata/model_id = "shutter_wide"
+
+[node name="Model" parent="." unique_id=613485071 instance=ExtResource("1_1rush")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1454531768]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=64272497]
+shape = SubResource("ConvexPolygonShape3D_it75i")
+
+[editable path="Model"]

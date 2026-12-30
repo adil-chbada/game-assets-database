@@ -1,0 +1,81 @@
+{
+ "id": "car_hatch_wreck",
+ "name_ar": "طاكسي صغير خردة",
+ "name_en": "Wrecked small taxi",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 1.524,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_hatch_wreck.tscn",
+ "verdict": "لألعاب الزومبي ونهاية العالم",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_hatch_wreck.glb",
+   "bytes": 801136.0,
+   "changes": [
+    "خدينا طاكسي صغير من المكتبة",
+    "الصدا فين كيكون بصح: التحت، فوق الرويضات والسقف",
+    "رويضات مفشوشين وضو مهرس"
+   ],
+   "clips": [],
+   "tris": 15444,
+   "verts": 8584.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 700056,
+    "meshes": 512108,
+    "total": 1212164,
+    "texture_count": 3,
+    "lods": 5
+   }
+  }
+ ],
+ "paint": [
+  0.809,
+  0.248,
+  0.206
+ ],
+ "hair": false,
+ "size": [
+  1.96,
+  1.52,
+  4.0
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "horror",
+  "paintable",
+  "present",
+  "realistic",
+  "survival",
+  "urban",
+  "vehicle",
+  "vehicles",
+  "wreck",
+  "zombie"
+ ]
+}

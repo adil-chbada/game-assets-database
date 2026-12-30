@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_color.jpg" id="1_ugkt3"]
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_normal.jpg" id="2_rxuyq"]
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_orm.jpg" id="3_mj2f3"]
+
+[resource]
+resource_name = "carpet"
+albedo_texture = ExtResource("1_ugkt3")
+roughness_texture = ExtResource("3_mj2f3")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_rxuyq")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

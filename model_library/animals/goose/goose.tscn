@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/goose/goose.glb" id="1_6y6wy"]
+
+[node name="Goose" type="Node3D" unique_id=464444088]
+metadata/model_id = "goose"
+
+[node name="Model" parent="." unique_id=180929057 instance=ExtResource("1_6y6wy")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=820806851]
+autoplay = &"idle"
+
+[editable path="Model"]

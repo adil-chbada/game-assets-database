@@ -1,0 +1,97 @@
+{
+ "id": "car_covered",
+ "name_ar": "طوموبيل مغطية",
+ "name_en": "Covered car",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "MP (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/covered_car",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-vehicles-and-transport",
+ "source_file": "covered_car/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.411,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_covered.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/car_covered_v0.glb",
+   "bytes": 2367896.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 12592,
+   "verts": 10722.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 377700,
+    "total": 2474892,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_covered.glb",
+   "bytes": 1323776.0,
+   "changes": [
+    "نقصنا المثلثات من 12,592 لـ 9,000، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 9000,
+   "verts": 5110.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 374856,
+    "total": 3520664,
+    "texture_count": 6,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.79,
+  1.41,
+  4.38
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "horror",
+  "open_world",
+  "present",
+  "realistic",
+  "survival",
+  "urban",
+  "vehicle",
+  "vehicles",
+  "wreck",
+  "zombie"
+ ]
+}

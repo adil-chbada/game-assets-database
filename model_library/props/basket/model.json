@@ -1,0 +1,93 @@
+{
+ "id": "basket",
+ "name_ar": "سلة",
+ "name_en": "Wicker basket",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kuutti Siitonen (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/wicker_basket_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "wicker_basket_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.118,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "basket.tscn",
+ "verdict": "واجد للماب",
+ "group": "market",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/basket_v0.glb",
+   "bytes": 2729100.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 22276,
+   "verts": 15352.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 379288,
+    "total": 2476480,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "basket.glb",
+   "bytes": 508028.0,
+   "changes": [
+    "نقصنا المثلثات من 22,276 لـ 3,998، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 3942,
+   "verts": 2113.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 209508,
+    "total": 602764,
+    "texture_count": 3,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.39,
+  0.12,
+  0.29
+ ],
+ "tags": [
+  "cc0",
+  "management",
+  "market",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

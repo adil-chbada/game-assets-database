@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_ghost/monster_ghost.glb" id="1_8puc7"]
+
+[node name="MonsterGhost" type="Node3D" unique_id=2143518160]
+metadata/model_id = "monster_ghost"
+
+[node name="Model" parent="." unique_id=1157991036 instance=ExtResource("1_8puc7")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1350119080]
+autoplay = &"idle"
+
+[editable path="Model"]

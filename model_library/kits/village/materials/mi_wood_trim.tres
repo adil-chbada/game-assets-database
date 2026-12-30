@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_woodtrim_basecolor.png" id="1_pasf6"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_woodtrim_normal.png" id="2_p6osv"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_woodtrim_roughness.png" id="3_36r5y"]
+
+[resource]
+resource_name = "MI_WoodTrim"
+albedo_texture = ExtResource("1_pasf6")
+roughness_texture = ExtResource("3_36r5y")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_p6osv")

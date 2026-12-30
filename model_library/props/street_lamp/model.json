@@ -1,0 +1,98 @@
+{
+ "author": "Josh Dean (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "street",
+ "hair": false,
+ "height": 3.871,
+ "id": "street_lamp",
+ "kind": "props",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-lighting",
+ "moves_from": [],
+ "name_ar": "ضو ديال الزنقة",
+ "name_en": "Street lamp",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "street_lamp.tscn",
+ "size": [
+  0.7,
+  3.87,
+  0.39
+ ],
+ "source": "Poly Haven",
+ "source_file": "street_lamp_01/1k/",
+ "source_page": "https://polyhaven.com/a/street_lamp_01",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "horror",
+  "indoor",
+  "lighting",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 2967972.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/street_lamp_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 30610.0,
+   "v": 0.0,
+   "verts": 17664.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 472124.0,
+    "texture_count": 4.0,
+    "textures": 2796256.0,
+    "total": 3268380.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1144964.0,
+   "changes": [
+    "نقصنا المثلثات من 30,610 لـ 6,300، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب",
+    "نقصنا حجم 6 تصاور لـ 512px باش نخففو VRAM",
+    "نقصنا حجم 3 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "street_lamp.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 6300.0,
+   "v": 1.0,
+   "verts": 3334.0,
+   "vram": {
+    "lods": 6.0,
+    "meshes": 152436.0,
+    "texture_count": 9.0,
+    "textures": 294919.0,
+    "total": 447355.0
+   }
+  }
+ ]
+}

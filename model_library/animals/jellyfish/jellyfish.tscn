@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/jellyfish/jellyfish.glb" id="1"]
+
+[node name="Jellyfish" type="Node3D"]
+metadata/model_id = "jellyfish"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

@@ -1,0 +1,92 @@
+{
+ "id": "rack_wide",
+ "name_ar": "رفوف ديال المخزن",
+ "name_en": "Wide steel shelves",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/steel_frame_shelves_03",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "steel_frame_shelves_03/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 2.312,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "rack_wide.tscn",
+ "verdict": "واجد للماب",
+ "group": "industrial",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/rack_wide_v0.glb",
+   "bytes": 3738464.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 8396,
+   "verts": 6531.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 157256,
+    "total": 4351640,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "rack_wide.glb",
+   "bytes": 969076.0,
+   "changes": [
+    "نقصنا المثلثات من 8,396 لـ 4,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4500,
+   "verts": 2529.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 124340,
+    "total": 3270148,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  2.35,
+  2.31,
+  0.72
+ ],
+ "tags": [
+  "cc0",
+  "industrial",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban"
+ ]
+}

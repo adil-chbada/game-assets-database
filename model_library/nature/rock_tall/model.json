@@ -1,0 +1,86 @@
+{
+ "id": "rock_tall",
+ "name_ar": "حيط ديال الصخر",
+ "name_en": "Rock face",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Dario Barresi (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/rock_face_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "rock_face_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 3.568,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "rock_tall.tscn",
+ "verdict": "مزيان لجنب الجبل",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/rock_tall_v0.glb",
+   "bytes": 3208844.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 20174,
+   "verts": 11106.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 432068,
+    "total": 2529260,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "rock_tall.glb",
+   "bytes": 950096.0,
+   "changes": [
+    "نقصنا المثلثات من 20,174 لـ 2,600، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1438.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 96552,
+    "total": 1669456,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

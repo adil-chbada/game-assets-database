@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/zombie_doctor/zombie_doctor.glb" id="1_6w7b5"]
+
+[node name="ZombieDoctor" type="Node3D" unique_id=1256142083]
+metadata/model_id = "zombie_doctor"
+
+[node name="Model" parent="." unique_id=1083419136 instance=ExtResource("1_6w7b5")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=320445097]
+autoplay = &"idle"
+
+[editable path="Model"]

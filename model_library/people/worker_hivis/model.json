@@ -1,0 +1,409 @@
+{
+ "id": "worker_hivis",
+ "name_ar": "خدام ديال البناء",
+ "name_en": "Construction worker",
+ "kind": "people",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Professions/Construction_Male_08/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.832,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "look_around": {
+   "seconds": 4.633,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.2,
+   "loop": true,
+   "speed": 1.012
+  },
+  "walk_fast": {
+   "seconds": 1.067,
+   "loop": true,
+   "speed": 1.495
+  },
+  "run": {
+   "seconds": 0.733,
+   "loop": true,
+   "speed": 2.88
+  },
+  "sprint": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 5.839
+  },
+  "talk": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "wave": {
+   "seconds": 2.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 5.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "clap": {
+   "seconds": 5.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_start": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "seconds": 1.267,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.867,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "roll": {
+   "seconds": 1.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.433,
+   "loop": false,
+   "speed": 0.0
+  },
+  "crouch": {
+   "seconds": 2.933,
+   "loop": true,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.69
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kneel_work": {
+   "seconds": 5.2,
+   "loop": false,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "seconds": 1.267,
+   "loop": true,
+   "speed": 0.0
+  },
+  "carry": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.959
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.575
+  },
+  "pistol_idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.633,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "worker_hivis.tscn",
+ "verdict": "مادة وحدة، مناسب لبزاف ديال النسخ",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/worker_hivis_v0.glb",
+   "bytes": 10453884.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 8474,
+   "verts": 4283.0,
+   "bones": 81,
+   "surfaces": 3,
+   "vram": {
+    "textures": 20971656,
+    "meshes": 309660,
+    "total": 21281316,
+    "texture_count": 9,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/worker_hivis_v1.glb",
+   "bytes": 3691628.0,
+   "changes": [
+    "جمعنا جوج مواد فوحدة: الجسم والراس فتصويرة وحدة",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "نقصنا العظام من 80 لـ 55 بسميات Godot",
+    "زدنا 24 حركة، والسرعة ديال كل مشية مكتوبة باش الرجل ما تزلقش"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk"
+   ],
+   "tris": 8474.0,
+   "verts": 4283.0,
+   "bones": 56.0,
+   "surfaces": 1.0,
+   "vram": {
+    "textures": 4718664.0,
+    "meshes": 359856.0,
+    "total": 5078520.0,
+    "texture_count": 3.0,
+    "lods": 6.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "worker_hivis.glb",
+   "bytes": 4318328.0,
+   "changes": [
+    "زدنا 12 حركة: المسدس، الهزة، الدفعة، الخدمة على الركبة، الشعلة والطيحة من الضربة",
+    "الضربة والرمية ولاو كيدوزو بشوية، اليد ما بقاتش كتنقز",
+    "الحوايج الصغار كياخدو بلاصة أقل فالتصويرة"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 8474,
+   "verts": 4283.0,
+   "bones": 56,
+   "surfaces": 1,
+   "vram": {
+    "textures": 3932248,
+    "meshes": 359856,
+    "total": 4292104,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "hero",
+  "management",
+  "mit",
+  "npc",
+  "open_world",
+  "people",
+  "present",
+  "realistic",
+  "story",
+  "survival",
+  "walkable",
+  "worker"
+ ]
+}

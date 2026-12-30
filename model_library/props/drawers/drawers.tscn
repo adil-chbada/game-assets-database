@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/drawers/drawers.glb" id="1_etgo6"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kjm5r"]
+points = PackedVector3Array(0.56894535, 1.8727019, -0.24555162, -0.5813309, -0.0149309635, -0.28093097, 0.5832833, -0.0149309635, -0.28093097, 0.5588586, 0.025150623, 0.21607476, -0.5511559, 1.8467131, 0.21356824, -0.5813309, 1.7766898, -0.28093097, -0.55380446, 0.030240655, 0.21472272, 0.5535676, 1.8474666, 0.21376842, 0.5832833, 1.7766898, -0.28093097, -0.5635565, 1.8670627, -0.24422993)
+
+[node name="Drawers" type="Node3D" unique_id=134030120]
+metadata/model_id = "drawers"
+
+[node name="Model" parent="." unique_id=73071755 instance=ExtResource("1_etgo6")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=109072541]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1849592906]
+shape = SubResource("ConvexPolygonShape3D_kjm5r")
+
+[editable path="Model"]

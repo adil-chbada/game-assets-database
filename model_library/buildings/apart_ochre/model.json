@@ -1,0 +1,80 @@
+{
+ "author": "James Ray Cock (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "city",
+ "hair": false,
+ "height": 9.835,
+ "id": "apart_ochre",
+ "kind": "buildings",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "materials": [
+  "kit_apart_plaster_ochre",
+  "kit_apart_objects",
+  "glass_dark",
+  "kit_apart_trim1",
+  "kit_apart_trim2",
+  "concrete"
+ ],
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "moves_from": [],
+ "name_ar": "عمارة صفرا",
+ "name_en": "Ochre apartment building",
+ "origin": "assembled",
+ "redistribute": true,
+ "scene": "apart_ochre.tscn",
+ "size": [
+  9.85,
+  9.84,
+  12.85
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_urban_apartments_facade/1k/",
+ "source_page": "https://polyhaven.com/a/modular_urban_apartments_facade",
+ "style": "realistic",
+ "tags": [
+  "buildings",
+  "cc0",
+  "city",
+  "open_world",
+  "present",
+  "realistic",
+  "urban"
+ ],
+ "verdict": "3 د الطوابق",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 981668.0,
+   "changes": [
+    "ركبناه حنا من القطع ديال المجموعة: الحيوط، البيبان، الشراجم والحواشي",
+    "القطع كانو 218,952 مثلث، ولاو 15,527",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "apart_ochre.glb",
+   "label": "ديالنا",
+   "surfaces": 6.0,
+   "tris": 15527.0,
+   "v": 1.0,
+   "verts": 31443.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 658632.0,
+    "texture_count": 15.0,
+    "textures": 7864520.0,
+    "total": 8523152.0
+   }
+  }
+ ]
+}

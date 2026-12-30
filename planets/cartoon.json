@@ -1,0 +1,248 @@
+{
+ "air": [
+  [
+   "wind",
+   -20
+  ],
+  [
+   "birds",
+   -17
+  ]
+ ],
+ "id": "cartoon",
+ "order": 2,
+ "name_ar": "كوكب الكرتون",
+ "name_en": "Cartoon planet",
+ "about": "ألوان قوية، ناس، وحوش صغار وحيوانات خفاف",
+ "style": "cartoon",
+ "eras": [
+  "present"
+ ],
+ "ball": {
+  "land_a": "#62b13c",
+  "land_b": "#f2cf72",
+  "sea": "#2f9fe0",
+  "air": "#bfeaff",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 21.0
+ },
+ "accent": "#ff8a4c",
+ "sky": {
+  "type": "toon",
+  "top": "#2a74d8",
+  "middle": "#79c6f4",
+  "low": "#fdeecb",
+  "cloudiness": 0.52
+ },
+ "sun": {
+  "yaw": 140,
+  "pitch": -48,
+  "color": "#fff3d6",
+  "energy": 1.35
+ },
+ "ambient": {
+  "energy": 0.75,
+  "color": "#c4d8f2"
+ },
+ "fog": {
+  "color": "#bfe0f5",
+  "density": 0.0022,
+  "aerial": 0.2
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.0,
+  "white": 4.0,
+  "saturation": 1.12,
+  "contrast": 1.0
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#5fae38",
+  "grass_b": "#7cc447",
+  "path_a": "#ecd09a",
+  "path_b": "#dcb87c",
+  "rock_a": "#9b94a6",
+  "hills": 7.0,
+  "seed": 5
+ },
+ "simple": {
+  "sun": 0.78,
+  "ambient_energy": 0.9,
+  "web": 0.47
+ },
+ "start_as": "toon_man",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.0,
+   "wander": 2.4
+  },
+  {
+   "kind": "animals",
+   "angle": 90,
+   "spread": 66,
+   "from": 20,
+   "rows": 1,
+   "gap": 9.0,
+   "wander": 5.5
+  },
+  {
+   "kind": "creatures",
+   "angle": 0,
+   "spread": 84,
+   "from": 22,
+   "rows": 2,
+   "gap": 6.0,
+   "wander": 3.0
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 88,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "toon_tree",
+   "count": 44,
+   "from": 46,
+   "to": 120,
+   "scale": [
+    0.7,
+    1.15
+   ],
+   "solid": 0.4,
+   "shade": 2.6
+  },
+  {
+   "id": "toon_tree_big",
+   "count": 34,
+   "from": 50,
+   "to": 125,
+   "scale": [
+    0.7,
+    1.2
+   ],
+   "solid": 0.5,
+   "shade": 2.8
+  },
+  {
+   "id": "toon_pine",
+   "count": 56,
+   "from": 60,
+   "to": 138,
+   "scale": [
+    0.7,
+    1.4
+   ],
+   "solid": 0.35,
+   "shade": 2.0
+  },
+  {
+   "id": "toon_twisted",
+   "count": 10,
+   "from": 55,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.0
+   ],
+   "solid": 0.6,
+   "shade": 3.0
+  },
+  {
+   "id": "toon_bush",
+   "count": 110,
+   "from": 26,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.4
+   ],
+   "shade": 0.9
+  },
+  {
+   "id": "toon_flowers",
+   "count": 160,
+   "from": 14,
+   "to": 85,
+   "scale": [
+    0.7,
+    1.3
+   ]
+  },
+  {
+   "id": "toon_grass",
+   "count": 380,
+   "from": 12,
+   "to": 85,
+   "scale": [
+    0.6,
+    1.1
+   ]
+  },
+  {
+   "id": "toon_fern",
+   "count": 120,
+   "from": 22,
+   "to": 90,
+   "scale": [
+    0.8,
+    1.5
+   ]
+  },
+  {
+   "id": "toon_mushroom",
+   "count": 60,
+   "from": 26,
+   "to": 90,
+   "scale": [
+    0.7,
+    1.8
+   ]
+  },
+  {
+   "id": "toon_rock",
+   "count": 44,
+   "from": 32,
+   "to": 125,
+   "scale": [
+    0.5,
+    1.9
+   ],
+   "solid": 0.9,
+   "shade": 1.2
+  }
+ ],
+ "grass": {
+  "id": "toon_blades",
+  "count": 16000,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.25
+  ],
+  "tint_a": "#ffffff",
+  "tint_b": "#eaffd0",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "not_groups": [
+  "water",
+  "cube",
+  "mini",
+  "block"
+ ]
+}

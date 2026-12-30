@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/tiles_bath/tiles_bath_color.jpg" id="1_vksnd"]
+[ext_resource type="Texture2D" path="res://model_library/materials/tiles_bath/tiles_bath_normal.jpg" id="2_7tiq2"]
+[ext_resource type="Texture2D" path="res://model_library/materials/tiles_bath/tiles_bath_orm.jpg" id="3_an3x8"]
+
+[resource]
+resource_name = "tiles_bath"
+albedo_texture = ExtResource("1_vksnd")
+roughness_texture = ExtResource("3_an3x8")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_7tiq2")
+uv1_scale = Vector3(0.625, 0.625, 0.625)
+texture_filter = 5

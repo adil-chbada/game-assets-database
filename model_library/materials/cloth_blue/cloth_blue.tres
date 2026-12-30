@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_normal.jpg" id="1_2n2f7"]
+
+[resource]
+resource_name = "cloth_blue"
+cull_mode = 2
+albedo_color = Color(0.23921569, 0.3529412, 0.4862745, 1)
+roughness = 0.95
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("1_2n2f7")
+backlight_enabled = true
+backlight = Color(0.13156863, 0.19411765, 0.267451, 0.55)

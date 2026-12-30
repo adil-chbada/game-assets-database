@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/zebra/zebra.glb" id="1_u3ns7"]
+
+[node name="Zebra" type="Node3D" unique_id=1919600839]
+metadata/model_id = "zebra"
+
+[node name="Model" parent="." unique_id=1845970639 instance=ExtResource("1_u3ns7")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1565177844]
+autoplay = &"idle"
+
+[editable path="Model"]

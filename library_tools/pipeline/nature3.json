@@ -1,0 +1,237 @@
+{
+"rock_tall": {
+"file": "/home/user/dl/ph/rock_face_01/1k/rock_face_01_1k.gltf",
+"tris": 2600,
+"keepn": 1
+},
+"rock_block": {
+"file": "/home/user/dl/ph/rock_face_02/1k/rock_face_02_1k.gltf",
+"tris": 2200,
+"keepn": 1
+},
+"boulder_long": {
+"file": "/home/user/dl/ph/namaqualand_boulder_02/1k/namaqualand_boulder_02_1k.gltf",
+"tris": 2200,
+"keepn": 1
+},
+"boulder_big": {
+"file": "/home/user/dl/ph/namaqualand_boulder_03/1k/namaqualand_boulder_03_1k.gltf",
+"tris": 2600,
+"keepn": 1
+},
+"boulder_flat": {
+"file": "/home/user/dl/ph/namaqualand_boulder_05/1k/namaqualand_boulder_05_1k.gltf",
+"tris": 1400,
+"keepn": 1
+},
+"cliff": {
+"file": "/home/user/dl/ph/namaqualand_cliff_01/1k/namaqualand_cliff_01_1k.gltf",
+"tris": 5200,
+"keepn": 1,
+"texsize": 1024
+},
+"cliff_long": {
+"file": "/home/user/dl/ph/namaqualand_cliff_02/1k/namaqualand_cliff_02_1k.gltf",
+"tris": 9000,
+"keepn": 1,
+"texsize": 1024
+},
+"cliff_coast": {
+"file": "/home/user/dl/ph/coastal_cliff_01/1k/coastal_cliff_01_1k.gltf",
+"tris": 16000,
+"keepn": 1,
+"texsize": 1024
+},
+"rocks_coast": {
+"file": "/home/user/dl/ph/coast_rocks_01/1k/coast_rocks_01_1k.gltf",
+"tris": 15000,
+"keepn": 1,
+"texsize": 1024
+},
+"rocks_shore": {
+"file": "/home/user/dl/ph/coast_land_rocks_02/1k/coast_land_rocks_02_1k.gltf",
+"tris": 5000,
+"keepn": 1,
+"texsize": 1024
+},
+"moss_rock_flat": {
+"file": "/home/user/dl/ph/rock_moss_set_01/1k/rock_moss_set_01_1k.gltf",
+"mesh": [
+"rock_moss_set_01_rock02"
+],
+"tris": 1500,
+"keepn": 1
+},
+"moss_rock_tall": {
+"file": "/home/user/dl/ph/rock_moss_set_01/1k/rock_moss_set_01_1k.gltf",
+"mesh": [
+"rock_moss_set_01_rock04"
+],
+"tris": 1500,
+"keepn": 1
+},
+"moss_rock_small": {
+"file": "/home/user/dl/ph/rock_moss_set_01/1k/rock_moss_set_01_1k.gltf",
+"mesh": [
+"rock_moss_set_01_rock03"
+],
+"tris": 900,
+"keepn": 1
+},
+"fern_wide": {
+"file": "/home/user/dl/ph/fern_02/1k/fern_02_1k.gltf",
+"mesh": [
+"fern_02_c"
+],
+"wind": 0.35
+},
+"fern_small": {
+"file": "/home/user/dl/ph/fern_02/1k/fern_02_1k.gltf",
+"mesh": [
+"fern_02_a"
+],
+"wind": 0.35,
+"texsize": 1024
+},
+"heath": {
+"file": "/home/user/dl/ph/shrub_03/1k/shrub_03_1k.gltf",
+"mesh": [
+"shrub_03_a"
+],
+"wind": 0.4,
+"scale": 2.2,
+"texsize": 512
+},
+"daisy": {
+"file": "/home/user/dl/ph/flower_empodium/1k/flower_empodium_1k.gltf",
+"mesh": [
+"flower_empodium_a_LOD0"
+],
+"wind": 0.4,
+"texsize": 512,
+"black": 1
+},
+"gazania": {
+"file": "/home/user/dl/ph/flower_gazania/1k/flower_gazania_1k.gltf",
+"mesh": [
+"flower_gazania_c_LOD0"
+],
+"wind": 0.2,
+"texsize": 1024,
+"scale": 0.35,
+"black": 1
+},
+"dandelion": {
+"file": "/home/user/dl/ph/dandelion_01/1k/dandelion_01_1k.gltf",
+"mesh": [
+"dandelion_01_d_LOD0"
+],
+"wind": 0.3,
+"texsize": 512,
+"black": 1
+},
+"nettle": {
+"file": "/home/user/dl/ph/nettle_plant/1k/nettle_plant_1k.gltf",
+"mesh": [
+"nettle_plant_tall_a_LOD0"
+],
+"wind": 0.4,
+"scale": 4,
+"tris": 2600,
+"texsize": 512,
+"black": 1
+},
+"periwinkle": {
+"file": "/home/user/dl/ph/periwinkle_plant/1k/periwinkle_plant_1k.gltf",
+"mesh": [
+"periwinkle_plant_03_LOD0"
+],
+"wind": 0.35,
+"tris": 2600,
+"texsize": 512,
+"scale": 1.4,
+"black": 1
+},
+"weed": {
+"file": "/home/user/dl/ph/weed_plant_02/1k/weed_plant_02_1k.gltf",
+"mesh": [
+"weed_plant_02_a_LOD0"
+],
+"wind": 0.3,
+"tris": 1500,
+"texsize": 512,
+"black": 1
+},
+"stump": {
+"file": "/home/user/dl/ph/tree_stump_01/1k/tree_stump_01_1k.gltf",
+"tris": 1800,
+"keepn": 1
+},
+"stump_old": {
+"file": "/home/user/dl/ph/tree_stump_02/1k/tree_stump_02_1k.gltf",
+"tris": 1800,
+"keepn": 1
+},
+"log": {
+"file": "/home/user/dl/ph/dead_tree_trunk/1k/dead_tree_trunk_1k.gltf",
+"tris": 1600,
+"keepn": 1
+},
+"log_big": {
+"file": "/home/user/dl/ph/dead_tree_trunk_02/1k/dead_tree_trunk_02_1k.gltf",
+"tris": 2200,
+"keepn": 1
+},
+"trunk_dead": {
+"file": "/home/user/dl/ph/dead_quiver_trunk/1k/dead_quiver_trunk_1k.gltf",
+"tris": 1200,
+"keepn": 1
+},
+"branches": {
+"file": "/home/user/dl/ph/dry_branches_medium_01/1k/dry_branches_medium_01_1k.gltf",
+"mesh": [
+"dry_branches_medium_01_a"
+],
+"tris": 900
+},
+"tree_quiver": {
+"file": "/home/user/dl/ph/quiver_tree_01/1k/quiver_tree_01_1k.gltf",
+"tris": 6500,
+"wind": 0.15,
+"scale": 1.7
+},
+"tree_quiver_small": {
+"file": "/home/user/dl/ph/quiver_tree_02/1k/quiver_tree_02_1k.gltf",
+"tris": 4200,
+"scale": 1.4,
+"keepn": 1
+},
+"plant_tropical": {
+"file": "/home/user/dl/ph/pachira_aquatica_01/1k/pachira_aquatica_01_1k.gltf",
+"mesh": [
+"pachira_aquatica_01_bark_d",
+"pachira_aquatica_01_leaves_d"
+],
+"tris": 7000,
+"wind": 0.4
+},
+"plant_broad": {
+"file": "/home/user/dl/ph/calathea_orbifolia_01/1k/calathea_orbifolia_01_1k.gltf",
+"wind": 0.3,
+"tris": 5000,
+"mesh": [
+"calathea_orbifolia_01_a"
+],
+"black": 1,
+"scale": 1.6
+},
+"anthurium": {
+"file": "/home/user/dl/ph/anthurium_botany_01/1k/anthurium_botany_01_1k.gltf",
+"wind": 0.3,
+"mesh": [
+"anthurium_botany_01_c"
+],
+"black": 1,
+"scale": 1.6
+}
+}

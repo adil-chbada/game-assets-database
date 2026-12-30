@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/hoverbike/hoverbike.glb" id="1"]
+
+[node name="Hoverbike" type="Node3D"]
+metadata/model_id = "hoverbike"
+
+[node name="Model" parent="." instance=ExtResource("1")]

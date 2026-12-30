@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/mech_antenna/mech_antenna.glb" id="1_eu2h4"]
+
+[node name="MechAntenna" type="Node3D" unique_id=1699627613]
+metadata/model_id = "mech_antenna"
+
+[node name="Model" parent="." unique_id=1278617115 instance=ExtResource("1_eu2h4")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1568523976]
+autoplay = &"idle"
+
+[editable path="Model"]

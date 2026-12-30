@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/toon_llama/toon_llama.glb" id="1_gf5mu"]
+
+[node name="ToonLlama" type="Node3D" unique_id=926315210]
+metadata/model_id = "toon_llama"
+
+[node name="Model" parent="." unique_id=411813470 instance=ExtResource("1_gf5mu")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=740768555]
+autoplay = &"idle"
+
+[editable path="Model"]

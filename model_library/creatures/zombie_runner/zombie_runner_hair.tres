@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/hair.gdshader" id="1_uy1k4"]
+[ext_resource type="Texture2D" path="res://model_library/creatures/zombie_runner/zombie_runner_hair.png" id="2_f3hvk"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_uy1k4")
+shader_parameter/albedo_tex = ExtResource("2_f3hvk")
+shader_parameter/tint = null
+shader_parameter/dye = null
+shader_parameter/cutoff = null
+shader_parameter/roughness = null

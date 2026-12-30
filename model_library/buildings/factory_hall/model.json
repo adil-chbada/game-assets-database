@@ -1,0 +1,84 @@
+{
+ "author": "James Ray Cock (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "city",
+ "hair": false,
+ "height": 6.323,
+ "id": "factory_hall",
+ "kind": "buildings",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "materials": [
+  "kit_factory_brick",
+  "kit_factory_windows",
+  "kit_factory_garage",
+  "kit_factory_trim",
+  "glass_dark",
+  "kit_factory_doors",
+  "concrete"
+ ],
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "moves_from": [],
+ "name_ar": "معمل كبير",
+ "name_en": "Factory hall",
+ "origin": "assembled",
+ "redistribute": true,
+ "scene": "factory_hall.tscn",
+ "size": [
+  24.42,
+  6.32,
+  15.42
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_factory_facade/1k/",
+ "source_page": "https://polyhaven.com/a/modular_factory_facade",
+ "style": "realistic",
+ "tags": [
+  "buildings",
+  "cc0",
+  "city",
+  "fps",
+  "industrial",
+  "open_world",
+  "present",
+  "realistic",
+  "survival",
+  "urban"
+ ],
+ "verdict": "شراجم عالين، جوج بيبان كبار",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 3059972.0,
+   "changes": [
+    "ركبناه حنا من القطع ديال المجموعة: الحيوط، البيبان، الشراجم والحواشي",
+    "القطع كانو 241,540 مثلث، ولاو 42,938",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "factory_hall.glb",
+   "label": "ديالنا",
+   "surfaces": 7.0,
+   "tris": 42938.0,
+   "v": 1.0,
+   "verts": 84514.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 2788460.0,
+    "texture_count": 18.0,
+    "textures": 9437424.0,
+    "total": 12225884.0
+   }
+  }
+ ]
+}

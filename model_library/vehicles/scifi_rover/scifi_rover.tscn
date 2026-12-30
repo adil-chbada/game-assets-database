@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/scifi_rover/scifi_rover.glb" id="1"]
+
+[node name="ScifiRover" type="Node3D"]
+metadata/model_id = "scifi_rover"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,97 @@
+{
+ "id": "barrier_tall",
+ "name_ar": "حاجز عالي",
+ "name_en": "Tall concrete barrier",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Amal Kumar (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/concrete_road_barrier_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-industrial-and-infrastructure",
+ "source_file": "concrete_road_barrier_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.111,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "barrier_tall.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/barrier_tall_v0.glb",
+   "bytes": 3123852.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 23822,
+   "verts": 12499.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 342916,
+    "total": 2440108,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "barrier_tall.glb",
+   "bytes": 252492.0,
+   "changes": [
+    "نقصنا المثلثات من 23,822 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1298.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 57568,
+    "total": 450824,
+    "texture_count": 3,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.56,
+  1.11,
+  0.44
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

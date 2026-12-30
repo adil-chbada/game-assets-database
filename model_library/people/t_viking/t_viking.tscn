@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_viking/t_viking_hairmask.png" id="1_u4q1t"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_viking/t_viking.glb" id="2_exc8y"]
+
+[node name="TViking" type="Node3D" unique_id=1611873457]
+metadata/model_id = "t_viking"
+metadata/hair_mask = ExtResource("1_u4q1t")
+metadata/hair_level = 0.0581
+
+[node name="Model" parent="." unique_id=971700367 instance=ExtResource("2_exc8y")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1219930829]
+autoplay = &"idle"
+
+[editable path="Model"]

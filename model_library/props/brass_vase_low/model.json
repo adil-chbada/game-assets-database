@@ -1,0 +1,97 @@
+{
+ "id": "brass_vase_low",
+ "name_ar": "محبق نحاس صغير",
+ "name_en": "Small brass vase",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/brass_vase_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-decor-and-art",
+ "source_file": "brass_vase_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.529,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "brass_vase_low.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/brass_vase_low_v0.glb",
+   "bytes": 1829784.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 6890,
+   "verts": 3849.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 102924,
+    "total": 2200116,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "brass_vase_low.glb",
+   "bytes": 184244.0,
+   "changes": [
+    "نقصنا المثلثات من 6,890 لـ 1,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1499,
+   "verts": 761.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 37698,
+    "total": 430954,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.21,
+  0.53,
+  0.21
+ ],
+ "tags": [
+  "cc0",
+  "fantasy",
+  "indoor",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "pickup",
+  "props",
+  "realistic",
+  "rpg",
+  "story"
+ ]
+}

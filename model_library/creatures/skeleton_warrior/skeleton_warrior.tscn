@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/skeleton_warrior/skeleton_warrior.glb" id="1_vldbg"]
+
+[node name="SkeletonWarrior" type="Node3D" unique_id=1154172640]
+metadata/model_id = "skeleton_warrior"
+
+[node name="Model" parent="." unique_id=1669934792 instance=ExtResource("1_vldbg")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1137818023]
+autoplay = &"idle"
+
+[editable path="Model"]

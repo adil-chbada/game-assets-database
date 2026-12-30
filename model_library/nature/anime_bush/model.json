@@ -1,0 +1,87 @@
+{
+ "id": "anime_bush",
+ "name_ar": "شجيرة أنمي",
+ "name_en": "Anime bush",
+ "kind": "nature",
+ "style": "anime",
+ "era": "present",
+ "origin": "changed_from_ours",
+ "author": "Quaternius",
+ "source": "Stylized Nature MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/stylized-nature-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "glTF/Bush_Common_Flowers.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [],
+ "height": 1.347,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "anime_bush.tscn",
+ "verdict": "خفيفة",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "../toon_bush/original/toon_bush_v0.glb",
+   "bytes": 719160.0,
+   "changes": [
+    "هي نفس الأصلية ديال شجيرة بالورد"
+   ],
+   "clips": [],
+   "tris": 1368,
+   "verts": 2515.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2721808,
+    "meshes": 64368,
+    "total": 2786176,
+    "texture_count": 2,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "anime_bush.glb",
+   "bytes": 377336.0,
+   "changes": [
+    "خدينا شجيرة بالورد وبدلنا ليها الألوان لهاد الكوكب"
+   ],
+   "clips": [],
+   "tris": 1368,
+   "verts": 2515.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 691936,
+    "meshes": 66672,
+    "total": 758608,
+    "texture_count": 2,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "anime",
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "rpg",
+  "story",
+  "survival"
+ ]
+}

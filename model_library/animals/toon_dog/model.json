@@ -1,0 +1,188 @@
+{
+ "id": "toon_dog",
+ "name_ar": "كلب كرتون",
+ "name_en": "Cartoon dog",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Dog.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والقلسة وكلشي الباقي صايبناهم حنا (tools/moves.py)",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.611,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "run": {
+   "seconds": 0.417,
+   "loop": true,
+   "speed": 1.66,
+   "measured": 1.673,
+   "slip": 0.002
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.433,
+   "measured": 0.429,
+   "slip": 0.0
+  },
+  "sit": {
+   "seconds": 3.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit_down": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wash": {
+   "seconds": 2.417,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.958,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "stretch": {
+   "seconds": 2.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "lie": {
+   "seconds": 3.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.2,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_dog.tscn",
+ "verdict": "كيمشي وكيجري وكيقلس",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_dog_v0.glb",
+   "bytes": 136032.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "Walking"
+   ],
+   "tris": 602,
+   "verts": 303.0,
+   "bones": 34,
+   "surfaces": 1,
+   "vram": {
+    "textures": 0,
+    "meshes": 46812,
+    "total": 46812,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_dog.glb",
+   "bytes": 344904.0,
+   "changes": [
+    "لوناه من جديد، الأصل بلون واحد",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "run",
+    "walk",
+    "sit",
+    "sit_down",
+    "wash",
+    "jump",
+    "eat",
+    "stretch",
+    "lie",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 622,
+   "verts": 325.0,
+   "bones": 20,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 57940,
+    "total": 58236,
+    "texture_count": 1,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_sit",
+  "cartoon",
+  "cc0",
+  "city",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "pet",
+  "present",
+  "story",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

@@ -1,0 +1,2100 @@
+{
+	"folder": "tower-defense-kit",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				0.02,
+				0.02
+			],
+			"id": "detail_crystal_large",
+			"low": 0.0,
+			"size": [
+				1.78,
+				1.1,
+				1.72
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "detail_crystal",
+			"low": 0.0,
+			"size": [
+				0.5,
+				0.85,
+				0.58
+			]
+		},
+		{
+			"at": [
+				0.04,
+				0.01
+			],
+			"id": "detail_dirt_large",
+			"low": 0.0,
+			"size": [
+				1.71,
+				0.83,
+				1.56
+			]
+		},
+		{
+			"at": [
+				-0.02,
+				0.03
+			],
+			"id": "detail_dirt",
+			"low": 0.0,
+			"size": [
+				1.41,
+				0.53,
+				1.42
+			]
+		},
+		{
+			"at": [
+				0.02,
+				0.02
+			],
+			"id": "detail_rocks_large",
+			"low": 0.0,
+			"size": [
+				1.78,
+				0.83,
+				1.72
+			]
+		},
+		{
+			"at": [
+				0.01,
+				-0.04
+			],
+			"id": "detail_rocks",
+			"low": 0.0,
+			"size": [
+				1.2,
+				0.37,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "detail_tree_large",
+			"low": 0.0,
+			"size": [
+				1.0,
+				1.52,
+				1.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "detail_tree",
+			"low": 0.0,
+			"size": [
+				0.7,
+				1.06,
+				0.7
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_a_weapon",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				2.0,
+				1.49,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_a",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.36,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_b_weapon",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				2.0,
+				1.25,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.15,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_beam_burst",
+			"low": 0.0,
+			"size": [
+				2.1,
+				2.0,
+				2.1
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_beam",
+			"low": 0.0,
+			"size": [
+				1.6,
+				2.0,
+				1.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_c_weapon",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				2.01,
+				1.36,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_c",
+			"low": 0.0,
+			"size": [
+				2.01,
+				1.05,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_d_weapon",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.9,
+				1.27,
+				1.9
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "enemy_ufo_d",
+			"low": 0.0,
+			"size": [
+				1.9,
+				1.09,
+				1.9
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "selection_a",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.1,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "selection_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.02,
+				0.02
+			],
+			"id": "snow_detail_crystal_large",
+			"low": 0.0,
+			"size": [
+				1.78,
+				1.1,
+				1.72
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_detail_crystal",
+			"low": 0.0,
+			"size": [
+				0.5,
+				0.85,
+				0.58
+			]
+		},
+		{
+			"at": [
+				0.04,
+				0.01
+			],
+			"id": "snow_detail_dirt_large",
+			"low": 0.0,
+			"size": [
+				1.71,
+				0.83,
+				1.56
+			]
+		},
+		{
+			"at": [
+				-0.02,
+				0.03
+			],
+			"id": "snow_detail_dirt",
+			"low": 0.0,
+			"size": [
+				1.41,
+				0.53,
+				1.42
+			]
+		},
+		{
+			"at": [
+				0.02,
+				0.02
+			],
+			"id": "snow_detail_rocks_large",
+			"low": 0.0,
+			"size": [
+				1.78,
+				0.83,
+				1.72
+			]
+		},
+		{
+			"at": [
+				0.01,
+				-0.04
+			],
+			"id": "snow_detail_rocks",
+			"low": 0.0,
+			"size": [
+				1.2,
+				0.37,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_detail_tree_large",
+			"low": 0.0,
+			"size": [
+				1.0,
+				1.52,
+				1.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_detail_tree",
+			"low": 0.0,
+			"size": [
+				0.7,
+				1.06,
+				0.7
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_bump",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.6,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_corner_inner",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_corner_large",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.92,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_corner_outer",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_corner_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.59,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_corner_square",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_crossing",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_crystal",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_dirt",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_end_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_end",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_hill",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.23,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_bridge",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.6,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_corner",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.54,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_slope_large",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_straight",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_transition",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_river_waterfall",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_rock",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.23,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_spawn_end_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_spawn_end",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_spawn_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_spawn",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_split",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_straight_slope_large",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_straight_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_straight",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_transition",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_tree_double",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_tree_quad",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_tree",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_wide_corner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.92,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_wide_split",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_wide_straight",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile_wide_transition",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_tile",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.87
+			],
+			"id": "snow_wood_structure_high_part",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				0.26
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_wood_structure_high",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.87
+			],
+			"id": "snow_wood_structure_part",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				0.26
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "snow_wood_structure",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "spawn_round",
+			"low": 0.0,
+			"size": [
+				1.38,
+				0.2,
+				1.38
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "spawn_square",
+			"low": 0.0,
+			"size": [
+				1.38,
+				0.2,
+				1.37
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_bump",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.6,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_corner_inner",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_corner_large",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.92,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_corner_outer",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_corner_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.59,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_corner_square",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_crossing",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_crystal",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_dirt",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_end_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_end",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_hill",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.23,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_bridge",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.6,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_corner",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.54,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_slope_large",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_straight",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_transition",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.5,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_river_waterfall",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.9,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_rock",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.23,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_spawn_end_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_spawn_end",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_spawn_round",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_spawn",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_split",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_straight_slope_large",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_straight_slope",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.8,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_straight",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_transition",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_tree_double",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_tree_quad",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_tree",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.92,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_wide_corner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.92,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_wide_split",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_wide_straight",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_wide_transition",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.4,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_base",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.42,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_bottom_a",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_bottom_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_bottom_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_a",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_d",
+			"low": 0.0,
+			"size": [
+				2.0,
+				3.58,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_e",
+			"low": 0.0,
+			"size": [
+				2.0,
+				3.12,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_build_f",
+			"low": 0.0,
+			"size": [
+				2.0,
+				3.58,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_crystals",
+			"low": 0.0,
+			"parts": 6,
+			"size": [
+				2.0,
+				1.63,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_middle_a",
+			"low": 0.0,
+			"size": [
+				2.22,
+				1.2,
+				2.22
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.11
+			],
+			"id": "tower_round_middle_b",
+			"low": 0.0,
+			"size": [
+				2.26,
+				1.2,
+				2.49
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_middle_c",
+			"low": 0.0,
+			"size": [
+				2.3,
+				1.2,
+				2.3
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_roof_a",
+			"low": 0.0,
+			"size": [
+				1.84,
+				2.3,
+				1.84
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_roof_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.58,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_roof_c",
+			"low": 0.0,
+			"size": [
+				1.95,
+				2.09,
+				1.95
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_top_a",
+			"low": 0.0,
+			"size": [
+				1.84,
+				1.0,
+				1.84
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_top_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_round_top_c",
+			"low": 0.0,
+			"size": [
+				1.95,
+				1.07,
+				1.95
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_bottom_a",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_bottom_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_bottom_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_a",
+			"low": 0.0,
+			"size": [
+				2.2,
+				2.0,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_b",
+			"low": 0.0,
+			"size": [
+				2.2,
+				2.0,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_d",
+			"low": 0.0,
+			"size": [
+				2.2,
+				3.55,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_e",
+			"low": 0.0,
+			"size": [
+				2.2,
+				3.48,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_build_f",
+			"low": 0.0,
+			"size": [
+				2.0,
+				3.43,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_middle_a",
+			"low": 0.0,
+			"size": [
+				2.2,
+				1.0,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_middle_b",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_middle_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_roof_a",
+			"low": 0.0,
+			"size": [
+				2.2,
+				2.55,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_roof_b",
+			"low": 0.0,
+			"size": [
+				2.2,
+				2.48,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_roof_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.43,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_top_a",
+			"low": 0.0,
+			"size": [
+				2.2,
+				1.0,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_top_b",
+			"low": 0.0,
+			"size": [
+				2.2,
+				1.0,
+				2.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tower_square_top_c",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_ammo_arrow",
+			"low": -0.16,
+			"size": [
+				0.32,
+				0.32,
+				1.56
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_ammo_boulder",
+			"low": -0.24,
+			"size": [
+				0.64,
+				0.48,
+				0.55
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_ammo_bullet",
+			"low": -0.2,
+			"size": [
+				0.4,
+				0.4,
+				0.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_ammo_cannonball",
+			"low": -0.28,
+			"size": [
+				0.56,
+				0.56,
+				0.56
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.18
+			],
+			"id": "weapon_ballista",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.33,
+				1.0,
+				1.56
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_cannon",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.2,
+				1.07,
+				1.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.14
+			],
+			"id": "weapon_catapult",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.2,
+				0.93,
+				1.67
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "weapon_turret",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.02,
+				1.06,
+				1.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.87
+			],
+			"id": "wood_structure_high_part",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				0.26
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "wood_structure_high",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.87
+			],
+			"id": "wood_structure_part",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				0.26
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "wood_structure",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 2.0,
+	"surfaces_before": 173,
+	"surfaces_now": 173,
+	"tris": 59780
+}

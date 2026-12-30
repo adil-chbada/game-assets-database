@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/tree_olive/tree_olive.glb" id="1_onc6r"]
+[ext_resource type="Material" path="res://model_library/nature/tree_olive/tree_olive_leaves2.tres" id="2_pl4j7"]
+
+[node name="TreeOlive" type="Node3D" unique_id=739070538]
+metadata/model_id = "tree_olive"
+
+[node name="Model" parent="." unique_id=1092857587 instance=ExtResource("1_onc6r")]
+
+[node name="Tree" parent="Model" index="0" unique_id=1366132850]
+surface_material_override/2 = ExtResource("2_pl4j7")
+
+[editable path="Model"]

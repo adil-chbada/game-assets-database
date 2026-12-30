@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/power_box/power_box.glb" id="1_opk0t"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_q828k"]
+points = PackedVector3Array(-0.04629571, 0.5068897, 0.026208438, -0.26463786, 0.017898962, 0.29544482, -0.15569541, 0.0012850134, -0.07350678, 0.18507487, -0.0037896633, 0.026168607, -0.2616763, 0.4988916, 0.3293181, 0.18054907, 0.501807, -0.07350037, -0.15574826, 0.50193167, -0.073599726, 0.18507487, 0.5068897, 0.026168607, 0.18066005, 0.0011684198, -0.073599674, -0.2616763, 0.0042084605, 0.3293181, -0.2647483, 0.48531714, 0.29552904, -0.15799502, -0.0037896633, 0.026208438, -0.2700659, 0.012195076, 0.32274926, -0.15799502, 0.5068897, 0.026208438, -0.26994327, 0.4907761, 0.32264325, 0.1829229, 0.45764244, -0.04585634)
+
+[node name="PowerBox" type="Node3D" unique_id=2075429112]
+metadata/model_id = "power_box"
+
+[node name="Model" parent="." unique_id=1273094275 instance=ExtResource("1_opk0t")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1230946188]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=491216096]
+shape = SubResource("ConvexPolygonShape3D_q828k")
+
+[editable path="Model"]

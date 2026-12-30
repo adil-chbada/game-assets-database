@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_witch/t_witch_hairmask.png" id="1_34sgv"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_witch/t_witch.glb" id="2_pxqed"]
+
+[node name="TWitch" type="Node3D" unique_id=1430740608]
+metadata/model_id = "t_witch"
+metadata/hair_mask = ExtResource("1_34sgv")
+metadata/hair_level = 0.6383
+
+[node name="Model" parent="." unique_id=2122458127 instance=ExtResource("2_pxqed")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=588487009]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/anime_line.gdshader" id="1_u5v40"]
+[ext_resource type="Texture2D" path="res://model_library/people/anime_girl_green/anime_girl_green_color.png" id="2_xrpof"]
+[ext_resource type="Shader" path="res://model_library/shared/anime.gdshader" id="3_bga3i"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4pcws"]
+render_priority = 0
+shader = ExtResource("1_u5v40")
+shader_parameter/albedo_tex = ExtResource("2_xrpof")
+shader_parameter/cutoff = 0.5
+shader_parameter/width = null
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_4pcws")
+shader = ExtResource("3_bga3i")
+shader_parameter/albedo_tex = ExtResource("2_xrpof")
+shader_parameter/cutoff = 0.5
+shader_parameter/shade = null
+shader_parameter/edge = null
+shader_parameter/rim = null
+shader_parameter/tint = null
+shader_parameter/hair_level = null
+shader_parameter/dye = null

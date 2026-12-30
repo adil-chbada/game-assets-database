@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_s520c"]
+
+[resource]
+resource_name = "ink_awning"
+render_priority = 0
+shader = ExtResource("1_s520c")
+shader_parameter/color = Color(0.89411765, 0.34117648, 0.2901961, 1)
+shader_parameter/line = Color(1, 0.9647059, 0.91764706, 1)
+shader_parameter/pattern = 4
+shader_parameter/size = Vector2(0.6, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

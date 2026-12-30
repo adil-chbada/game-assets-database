@@ -1,0 +1,154 @@
+{
+ "id": "holiday",
+ "name_ar": "الثلج والأعياد",
+ "name_en": "Snow and holidays",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/holiday-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "holiday-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "holiday.tscn",
+ "group": "winter",
+ "pieces": 99,
+ "show": [
+  {
+   "id": "cabin_fence",
+   "size": [
+    2.2,
+    0.8,
+    0.4
+   ],
+   "low": 0.0,
+   "at": [
+    -1.1,
+    1.9
+   ]
+  },
+  {
+   "id": "cabin_window_c",
+   "size": [
+    2.0,
+    2.0,
+    1.09
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    1.14
+   ]
+  },
+  {
+   "id": "lights_green",
+   "size": [
+    2.02,
+    0.63,
+    0.13
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "snowflake_a",
+   "size": [
+    0.69,
+    0.8,
+    0.18
+   ],
+   "low": 0.0,
+   "at": [
+    -0.35,
+    0.01
+   ]
+  },
+  {
+   "id": "trainset_rail_detailed_straight",
+   "size": [
+    1.0,
+    0.07,
+    0.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "99 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/holiday.zip",
+   "bytes": 625099,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 28459,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 108,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "holiday.tscn",
+   "bytes": 1087183,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 28459,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 108,
+   "vram": {
+    "textures": 174776,
+    "meshes": 1667536,
+    "total": 1842312,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "present",
+  "snow",
+  "winter"
+ ]
+}

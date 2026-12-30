@@ -1,0 +1,153 @@
+{
+ "id": "marble",
+ "name_ar": "مسار الكرة",
+ "name_en": "Marble run",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/marble-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "marble-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "marble.tscn",
+ "group": "puzzle",
+ "pieces": 162,
+ "show": [
+  {
+   "id": "bump_d",
+   "size": [
+    1.0,
+    2.0,
+    4.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "helix_large_half_right",
+   "size": [
+    3.0,
+    1.5,
+    6.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "ramp_start_c",
+   "size": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "split_double",
+   "size": [
+    3.0,
+    0.5,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "support_single_top_double",
+   "size": [
+    1.2,
+    0.7,
+    0.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "162 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/marble.zip",
+   "bytes": 1022000,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 31866,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 172,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "marble.tscn",
+   "bytes": 1441652,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 3 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 31866,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 172,
+   "vram": {
+    "textures": 174776,
+    "meshes": 2092168,
+    "total": 2266944,
+    "texture_count": 1,
+    "lods": 6
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "present"
+ ]
+}

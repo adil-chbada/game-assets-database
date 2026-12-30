@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_blue/plaster_blue_color.jpg" id="1_gmdfj"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_blue/plaster_blue_normal.jpg" id="2_0qneu"]
+[ext_resource type="Texture2D" path="res://model_library/materials/plaster_blue/plaster_blue_orm.jpg" id="3_fn7ns"]
+
+[resource]
+resource_name = "plaster_blue"
+albedo_texture = ExtResource("1_gmdfj")
+roughness_texture = ExtResource("3_fn7ns")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_0qneu")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

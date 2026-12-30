@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/zombie_runner/zombie_runner.glb" id="1_l346x"]
+[ext_resource type="Material" path="res://model_library/creatures/zombie_runner/zombie_runner_hair.tres" id="2_ectce"]
+
+[node name="ZombieRunner" type="Node3D" unique_id=1915118527]
+metadata/model_id = "zombie_runner"
+
+[node name="Model" parent="." unique_id=1754143844 instance=ExtResource("1_l346x")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1754143844, 1952112969) index="0" unique_id=1532745817]
+surface_material_override/1 = ExtResource("2_ectce")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2119101036]
+autoplay = &"idle"
+
+[editable path="Model"]

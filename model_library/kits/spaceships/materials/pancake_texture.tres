@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/spaceships/textures/pancake_orange.png" id="1_pom4w"]
+
+[resource]
+resource_name = "pancake/Texture"
+albedo_texture = ExtResource("1_pom4w")
+roughness = 0.75

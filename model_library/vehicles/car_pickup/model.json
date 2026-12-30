@@ -1,0 +1,80 @@
+{
+ "id": "car_pickup",
+ "name_ar": "بيكوب",
+ "name_en": "Pickup truck",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 1.721,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_pickup.tscn",
+ "verdict": "الكاشة الخاوية كيتحطو فيها الحوايج",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_pickup.glb",
+   "bytes": 661416.0,
+   "changes": [
+    "صاوبناها من الصفر بالأرقام، بلا ماركة",
+    "الرويضات بوحدهم: كيدورو وكيتلواو",
+    "الصباغة كتاخد أي لون، والغبرة كتقدر تنقص ولا تزاد"
+   ],
+   "clips": [],
+   "tris": 15436,
+   "verts": 8568.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 700056,
+    "meshes": 496492,
+    "total": 1196548,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "paint": [
+  0.767,
+  0.761,
+  0.735
+ ],
+ "hair": false,
+ "size": [
+  2.21,
+  1.72,
+  5.43
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

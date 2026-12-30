@@ -1,0 +1,155 @@
+{
+ "id": "arcade",
+ "name_ar": "قاعة الألعاب",
+ "name_en": "Arcade hall",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/mini-arcade",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "mini-arcade",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "arcade.tscn",
+ "group": "building",
+ "pieces": 20,
+ "show": [
+  {
+   "id": "arcade_machine",
+   "size": [
+    0.96,
+    1.74,
+    1.29
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.06
+   ]
+  },
+  {
+   "id": "column",
+   "size": [
+    1.74,
+    2.4,
+    1.74
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "gambling_machine",
+   "size": [
+    1.26,
+    1.86,
+    1.17
+   ],
+   "low": 0.0,
+   "at": [
+    0.09,
+    0.0
+   ]
+  },
+  {
+   "id": "prizes",
+   "size": [
+    1.92,
+    1.92,
+    0.96
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "wall_window",
+   "size": [
+    2.4,
+    2.4,
+    1.44
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "20 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/arcade.zip",
+   "bytes": 189073,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 7136,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 36,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "arcade.tscn",
+   "bytes": 302722,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 3 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 7136,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 36,
+   "vram": {
+    "textures": 174776,
+    "meshes": 420452,
+    "total": 595228,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "kits",
+  "modular_kit",
+  "present",
+  "urban"
+ ]
+}

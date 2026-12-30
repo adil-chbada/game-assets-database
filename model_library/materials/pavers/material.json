@@ -1,0 +1,20 @@
+{
+ "id": "pavers",
+ "name_ar": "زليج ديال الزنقة",
+ "name_en": "Concrete Pavers 02",
+ "use": "ground",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Amal Kumar (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/concrete_pavers_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-brick-and-block-2",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

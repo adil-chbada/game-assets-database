@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_boy/anime_boy_hairmask.png" id="1_vehv2"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_boy/anime_boy.glb" id="2_s8ac1"]
+[ext_resource type="Material" path="res://model_library/people/anime_boy/anime_boy_drawn0.tres" id="3_yh1xf"]
+[ext_resource type="Material" path="res://model_library/people/anime_boy/anime_boy_drawn1.tres" id="4_r8s6r"]
+
+[node name="AnimeBoy" type="Node3D" unique_id=2011454164]
+metadata/model_id = "anime_boy"
+metadata/hair_mask = ExtResource("1_vehv2")
+metadata/hair_level = 0.0112
+
+[node name="Model" parent="." unique_id=1779677831 instance=ExtResource("2_s8ac1")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1779677831, 792514731) index="0" unique_id=674923461]
+surface_material_override/0 = ExtResource("3_yh1xf")
+surface_material_override/1 = ExtResource("4_r8s6r")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=391286700]
+autoplay = &"idle"
+
+[editable path="Model"]

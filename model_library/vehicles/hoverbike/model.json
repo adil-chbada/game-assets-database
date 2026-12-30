@@ -1,0 +1,107 @@
+{
+ "id": "hoverbike",
+ "name_ar": "دراجة طائرة مستقبلية",
+ "name_en": "Sci-Fi hoverbike",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib PBR Studio (v1.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave3_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.06,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.6,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "hoverbike.tscn",
+ "verdict": "موديل PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، PBR v1.5",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:24:10",
+   "file": "history/hoverbike_v1.glb",
+   "bytes": 216276.0,
+   "changes": [
+    "موديل جديد لسد ثغرات مصفوفة العوالم والحقب",
+    "خامات PBR كاملة (Albedo + Normal + MetallicRoughness) وحركات -loop"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 132,
+   "verts": 220.0,
+   "bones": 0,
+   "surfaces": 5,
+   "vram": {
+    "textures": 589824,
+    "meshes": 10560,
+    "total": 600384,
+    "texture_count": 9,
+    "lods": 0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "hoverbike.glb",
+   "bytes": 239360.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 528 مثلث)"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 528,
+   "verts": 526.0,
+   "bones": 0,
+   "surfaces": 5,
+   "vram": {
+    "textures": 589824,
+    "meshes": 25248,
+    "total": 615072,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "paint": 0,
+ "tags": [
+  "animated",
+  "cc0",
+  "drivable",
+  "driving",
+  "future",
+  "low_poly",
+  "mobile_friendly",
+  "paintable",
+  "racing",
+  "realistic",
+  "scifi",
+  "space",
+  "vehicle",
+  "vehicles"
+ ]
+}

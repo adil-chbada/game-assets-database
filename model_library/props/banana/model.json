@@ -1,0 +1,95 @@
+{
+ "id": "banana",
+ "name_ar": "بنانة",
+ "name_en": "Banana",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Alexander Shulha (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/bananas",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-food-and-kitchen",
+ "source_file": "bananas/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.039,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "banana.tscn",
+ "verdict": "واجد للماب",
+ "group": "food",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/banana_v0.glb",
+   "bytes": 1730820.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4884,
+   "verts": 2610.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 71064,
+    "total": 2168256,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "banana.glb",
+   "bytes": 55448.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 4,884 لـ 700، والضو باقي ديال الأصل",
+    "التصاور ولاو 256 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 700,
+   "verts": 352.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 98344,
+    "meshes": 15704,
+    "total": 114048,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.14,
+  0.04,
+  0.18
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

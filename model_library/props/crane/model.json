@@ -1,0 +1,93 @@
+{
+ "author": "Timothy3D (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "industrial",
+ "hair": false,
+ "height": 5.131,
+ "id": "crane",
+ "kind": "props",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-industrial-and-infrastructure",
+ "moves_from": [],
+ "name_ar": "كرو ديال السقف",
+ "name_en": "Overhead crane",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "crane.tscn",
+ "size": [
+  12.49,
+  5.13,
+  4.0
+ ],
+ "source": "Poly Haven",
+ "source_file": "overhead_crane/1k/",
+ "source_page": "https://polyhaven.com/a/overhead_crane",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "industrial",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 7464864.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/crane_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 2.0,
+   "tris": 89964.0,
+   "v": 0.0,
+   "verts": 77576.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 2860564.0,
+    "texture_count": 6.0,
+    "textures": 4194384.0,
+    "total": 7054948.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1786828.0,
+   "changes": [
+    "نقصنا المثلثات من 89,964 لـ 9,000، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "crane.glb",
+   "label": "ديالنا",
+   "surfaces": 2.0,
+   "tris": 8998.0,
+   "v": 1.0,
+   "verts": 6272.0,
+   "vram": {
+    "lods": 2.0,
+    "meshes": 497396.0,
+    "texture_count": 6.0,
+    "textures": 3145808.0,
+    "total": 3643204.0
+   }
+  }
+ ]
+}

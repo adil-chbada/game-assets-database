@@ -1,0 +1,274 @@
+{
+ "id": "mini_male_c",
+ "name_ar": "بوليسي صغير",
+ "name_en": "Mini policeman",
+ "kind": "people",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "Mini Characters",
+ "source_page": "https://opengameart.org/content/mini-characters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "GLB format/character-male-c.glb",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.1,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 1.0,
+   "measured": 2.124,
+   "slip": 0.346
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 2.6,
+   "measured": -0.387,
+   "slip": 3.525
+  },
+  "crouch": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "sit": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "drive": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "yes": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "no": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "rifle_idle": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "rifle_shoot": {
+   "seconds": 0.208,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kick": {
+   "seconds": 0.542,
+   "loop": false,
+   "speed": 0.0
+  },
+  "interact": {
+   "seconds": 0.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wheelchair_sit": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "wheelchair_move": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "seconds": 0.333,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "mini_male_c.tscn",
+ "verdict": "خفيف، 22 حركة، مزيان للألعاب من الفوق وللتلفون",
+ "group": "mini",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/mini_male_c_v0.glb",
+   "bytes": 211564.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack-kick-left",
+    "kick",
+    "punch",
+    "attack",
+    "crouch",
+    "death",
+    "drive",
+    "no",
+    "yes",
+    "jump_air",
+    "rifle_idle",
+    "rifle_shoot",
+    "holding-left",
+    "holding-left-shoot",
+    "pistol_idle",
+    "pistol_shoot",
+    "idle",
+    "interact-left",
+    "interact",
+    "jump",
+    "pick_up",
+    "sit",
+    "run",
+    "static",
+    "walk",
+    "wheelchair-look-left",
+    "wheelchair-look-right",
+    "wheelchair-move-back",
+    "wheelchair_move",
+    "wheelchair-move-left",
+    "wheelchair-move-right",
+    "wheelchair_sit"
+   ],
+   "tris": 837,
+   "verts": 1551.0,
+   "bones": 7,
+   "surfaces": 2,
+   "vram": {
+    "textures": 174776,
+    "meshes": 73530,
+    "total": 248306,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "mini_male_c.glb",
+   "bytes": 177200.0,
+   "changes": [
+    "ردينا القياس بالمتر",
+    "القطع اللي كانو مفرقين تجمعو فجسم واحد: طلب رسم واحد فبلاصة 2"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "crouch",
+    "sit",
+    "drive",
+    "death",
+    "pick_up",
+    "yes",
+    "no",
+    "pistol_idle",
+    "pistol_shoot",
+    "rifle_idle",
+    "rifle_shoot",
+    "attack",
+    "punch",
+    "kick",
+    "interact",
+    "wheelchair_sit",
+    "wheelchair_move",
+    "jump",
+    "jump_air"
+   ],
+   "tris": 837,
+   "verts": 1551.0,
+   "bones": 7,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 77286,
+    "total": 252062,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "combat",
+  "customizable",
+  "fps",
+  "hero",
+  "low_poly",
+  "mobile_friendly",
+  "npc",
+  "people",
+  "platformer",
+  "police",
+  "present",
+  "walkable"
+ ]
+}

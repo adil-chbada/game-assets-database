@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_jsarq"]
+
+[resource]
+resource_name = "ink_block"
+render_priority = 0
+shader = ExtResource("1_jsarq")
+shader_parameter/color = Color(0.8117647, 0.8, 0.8235294, 1)
+shader_parameter/line = Color(0.627451, 0.62352943, 0.6901961, 1)
+shader_parameter/pattern = 1
+shader_parameter/size = Vector2(0.4, 0.2)
+shader_parameter/glow = null
+shader_parameter/shade = null

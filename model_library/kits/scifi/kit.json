@@ -1,0 +1,2502 @@
+{
+	"folder": "modular-sci-fi-megakit",
+	"materials": 17,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				0.03
+			],
+			"clips": [
+				"Alien_Idle"
+			],
+			"id": "alien_cyclop",
+			"low": -1.09,
+			"size": [
+				1.07,
+				2.01,
+				1.22
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.01
+			],
+			"clips": [
+				"Alien_Idle"
+			],
+			"id": "alien_oculichrysalis",
+			"low": -0.87,
+			"parts": 2,
+			"size": [
+				0.81,
+				1.53,
+				0.82
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.85
+			],
+			"clips": [
+				"Alien_Idle"
+			],
+			"id": "alien_scolitex",
+			"low": -1.08,
+			"size": [
+				3.43,
+				3.36,
+				3.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.24
+			],
+			"id": "column_astra",
+			"low": -0.01,
+			"size": [
+				0.33,
+				3.03,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "column_hollow",
+			"low": 0.0,
+			"size": [
+				1.21,
+				5.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.14
+			],
+			"id": "column_large_straight",
+			"low": 0.0,
+			"size": [
+				1.4,
+				10.0,
+				1.96
+			]
+		},
+		{
+			"at": [
+				0.01,
+				0.0
+			],
+			"id": "column_metalsupport",
+			"low": -0.02,
+			"size": [
+				0.96,
+				0.04,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.24,
+				-2.24
+			],
+			"id": "column_metalsupport_curve",
+			"low": -0.02,
+			"size": [
+				4.47,
+				0.04,
+				4.47
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "column_pipes",
+			"low": 0.0,
+			"size": [
+				0.87,
+				5.0,
+				0.87
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "column_round",
+			"low": 0.0,
+			"size": [
+				1.0,
+				5.0,
+				1.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.02
+			],
+			"id": "column_simple",
+			"low": 0.0,
+			"size": [
+				0.51,
+				5.0,
+				0.97
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_0",
+			"low": 0.0,
+			"size": [
+				0.77,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_1",
+			"low": 0.0,
+			"size": [
+				0.58,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_2",
+			"low": 0.0,
+			"size": [
+				0.8,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_3",
+			"low": 0.0,
+			"size": [
+				0.78,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_4",
+			"low": 0.0,
+			"size": [
+				0.81,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_5",
+			"low": 0.0,
+			"size": [
+				0.77,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_6",
+			"low": 0.0,
+			"size": [
+				0.78,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_7",
+			"low": 0.0,
+			"size": [
+				0.79,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_8",
+			"low": 0.0,
+			"size": [
+				0.83,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_9",
+			"low": 0.0,
+			"size": [
+				0.77,
+				0.0,
+				1.27
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_a",
+			"low": 0.0,
+			"size": [
+				0.89,
+				0.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_dashes",
+			"low": 0.0,
+			"size": [
+				1.07,
+				0.0,
+				0.33
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_k",
+			"low": 0.0,
+			"size": [
+				0.9,
+				0.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.96,
+				0.96
+			],
+			"id": "decal_line_90_round",
+			"low": 0.0,
+			"size": [
+				2.07,
+				0.0,
+				2.07
+			]
+		},
+		{
+			"at": [
+				1.46,
+				1.46
+			],
+			"id": "decal_line_90_round_large",
+			"low": 0.0,
+			"size": [
+				3.07,
+				0.0,
+				3.07
+			]
+		},
+		{
+			"at": [
+				-1.0,
+				0.0
+			],
+			"id": "decal_line_bend1_l",
+			"low": 0.0,
+			"size": [
+				2.14,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				1.0,
+				0.0
+			],
+			"id": "decal_line_bend1_r",
+			"low": 0.0,
+			"size": [
+				2.14,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-0.5,
+				0.0
+			],
+			"id": "decal_line_bend2_l",
+			"low": 0.0,
+			"size": [
+				1.14,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.5,
+				0.0
+			],
+			"id": "decal_line_bend2_r",
+			"low": 0.0,
+			"size": [
+				1.14,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_line_straight",
+			"low": 0.0,
+			"size": [
+				0.14,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-0.02,
+				-0.08
+			],
+			"id": "decal_logo",
+			"low": 0.0,
+			"size": [
+				2.29,
+				0.0,
+				1.42
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_logo_letters",
+			"low": 0.0,
+			"size": [
+				2.9,
+				0.0,
+				0.59
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_logo_small",
+			"low": 0.0,
+			"size": [
+				0.76,
+				0.0,
+				0.48
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_sign",
+			"low": 0.0,
+			"size": [
+				0.69,
+				0.0,
+				0.62
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_v",
+			"low": 0.0,
+			"size": [
+				0.87,
+				0.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_x",
+			"low": 0.0,
+			"size": [
+				0.86,
+				0.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_xsign",
+			"low": 0.0,
+			"size": [
+				0.36,
+				0.0,
+				0.34
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "decal_z",
+			"low": 0.0,
+			"size": [
+				0.72,
+				0.0,
+				1.21
+			]
+		},
+		{
+			"at": [
+				-1.05,
+				0.0
+			],
+			"id": "door_darkmetal",
+			"low": 0.0,
+			"size": [
+				2.11,
+				4.05,
+				0.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "door_frame_a",
+			"low": -0.12,
+			"size": [
+				4.87,
+				5.16,
+				0.93
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "door_frame_square",
+			"low": -0.01,
+			"size": [
+				4.85,
+				5.01,
+				0.51
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "door_frame_squaretall",
+			"low": -0.01,
+			"size": [
+				4.84,
+				5.01,
+				0.51
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "door_frame_square_blocked",
+			"low": 0.0,
+			"size": [
+				4.85,
+				5.0,
+				0.51
+			]
+		},
+		{
+			"at": [
+				-1.05,
+				0.05
+			],
+			"id": "door_metal",
+			"low": 0.0,
+			"size": [
+				2.11,
+				4.05,
+				0.1
+			]
+		},
+		{
+			"at": [
+				-1.05,
+				0.07
+			],
+			"id": "door_simple",
+			"low": 0.0,
+			"size": [
+				2.11,
+				4.05,
+				0.14
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_3plates",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_centerplate",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_centerplate_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_darkplates",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_darkplates_curves",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_metal",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_metal2",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_metal2_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_metal_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.99
+			],
+			"id": "platform_rails_2",
+			"low": 0.0,
+			"size": [
+				2.36,
+				1.7,
+				1.89
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "platform_rails_4",
+			"low": 0.0,
+			"size": [
+				2.36,
+				2.72,
+				3.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "platform_rails_4wide",
+			"low": 0.0,
+			"size": [
+				4.25,
+				2.72,
+				3.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.96
+			],
+			"id": "platform_rails_4widetall",
+			"low": 0.0,
+			"size": [
+				4.25,
+				3.72,
+				5.73
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.0
+			],
+			"id": "platform_ramp_2",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.75
+			],
+			"id": "platform_ramp_2short",
+			"low": 0.0,
+			"size": [
+				2.0,
+				1.0,
+				1.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "platform_ramp_4",
+			"low": 0.0,
+			"size": [
+				2.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "platform_ramp_4wide",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_round1",
+			"low": -0.03,
+			"size": [
+				5.99,
+				0.17,
+				5.99
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_simple",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_simple2",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_simple2_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_simple_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_squares",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_squares_curve",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				1.04
+			],
+			"id": "platform_stairs_2",
+			"low": -0.01,
+			"size": [
+				2.0,
+				1.01,
+				2.07
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.04
+			],
+			"id": "platform_stairs_4",
+			"low": -0.01,
+			"size": [
+				2.0,
+				2.01,
+				4.08
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.04
+			],
+			"id": "platform_stairs_4wide",
+			"low": -0.01,
+			"size": [
+				4.0,
+				2.01,
+				4.08
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.04
+			],
+			"id": "platform_stairs_4widetall",
+			"low": -0.01,
+			"size": [
+				4.0,
+				3.01,
+				6.08
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_window_thin",
+			"low": -0.41,
+			"size": [
+				2.88,
+				0.41,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_window_wide",
+			"low": -0.41,
+			"size": [
+				4.0,
+				0.41,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "platform_x",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.01
+			],
+			"id": "prop_accesspoint",
+			"low": 1.11,
+			"size": [
+				0.44,
+				0.47,
+				1.3
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_barrel_large",
+			"low": 0.01,
+			"size": [
+				0.51,
+				1.1,
+				0.53
+			]
+		},
+		{
+			"at": [
+				0.02,
+				0.25
+			],
+			"id": "prop_cable_1",
+			"low": -0.02,
+			"size": [
+				1.02,
+				0.15,
+				1.65
+			]
+		},
+		{
+			"at": [
+				0.63,
+				0.04
+			],
+			"id": "prop_cable_3",
+			"low": -0.01,
+			"size": [
+				1.56,
+				0.12,
+				5.73
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.01
+			],
+			"clips": [
+				"Chest_Close",
+				"Chest_Idle_Closed",
+				"Chest_Idle_Open",
+				"Chest_Open"
+			],
+			"id": "prop_chest",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				1.5,
+				0.73,
+				0.75
+			]
+		},
+		{
+			"at": [
+				0.08,
+				-0.01
+			],
+			"id": "prop_clamp",
+			"low": 0.0,
+			"size": [
+				0.56,
+				0.16,
+				0.46
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.06
+			],
+			"id": "prop_computer",
+			"low": 0.0,
+			"size": [
+				0.74,
+				1.59,
+				0.56
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate3",
+			"low": -0.5,
+			"size": [
+				1.0,
+				1.0,
+				1.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate4",
+			"low": -0.56,
+			"size": [
+				1.12,
+				1.12,
+				1.12
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"clips": [
+				"Fan_Idle"
+			],
+			"id": "prop_fan_small",
+			"low": -0.05,
+			"parts": 2,
+			"size": [
+				1.68,
+				0.44,
+				1.68
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_fan_small_propeller",
+			"low": -0.05,
+			"size": [
+				1.06,
+				0.32,
+				1.15
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.05
+			],
+			"id": "prop_itemholder",
+			"low": 0.0,
+			"size": [
+				0.82,
+				0.44,
+				0.73
+			]
+		},
+		{
+			"at": [
+				-2.16,
+				-2.11
+			],
+			"id": "prop_light_corner",
+			"low": -0.15,
+			"size": [
+				4.12,
+				0.18,
+				4.21
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_light_floor",
+			"low": 0.0,
+			"size": [
+				1.33,
+				0.21,
+				0.52
+			]
+		},
+		{
+			"at": [
+				-0.43,
+				0.0
+			],
+			"id": "prop_light_small",
+			"low": -0.15,
+			"size": [
+				0.86,
+				0.18,
+				0.45
+			]
+		},
+		{
+			"at": [
+				-0.66,
+				0.0
+			],
+			"id": "prop_light_wide",
+			"low": -0.15,
+			"size": [
+				1.32,
+				0.18,
+				0.45
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				0.0
+			],
+			"id": "prop_pipeholder",
+			"low": 0.01,
+			"size": [
+				4.12,
+				0.93,
+				1.16
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.0
+			],
+			"id": "prop_rail_2",
+			"low": 0.0,
+			"size": [
+				0.07,
+				0.86,
+				1.95
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.49
+			],
+			"id": "prop_rail_3",
+			"low": 0.0,
+			"size": [
+				0.07,
+				0.86,
+				2.97
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-2.0
+			],
+			"id": "prop_rail_4",
+			"low": 0.0,
+			"size": [
+				0.07,
+				0.86,
+				3.93
+			]
+		},
+		{
+			"at": [
+				-0.1,
+				2.0
+			],
+			"id": "prop_rail_incline_long_l",
+			"low": 0.0,
+			"size": [
+				0.25,
+				2.72,
+				3.8
+			]
+		},
+		{
+			"at": [
+				0.1,
+				2.0
+			],
+			"id": "prop_rail_incline_long_r",
+			"low": 0.0,
+			"size": [
+				0.25,
+				2.72,
+				3.8
+			]
+		},
+		{
+			"at": [
+				-0.1,
+				0.99
+			],
+			"id": "prop_rail_incline_short_l",
+			"low": 0.0,
+			"size": [
+				0.25,
+				1.7,
+				1.89
+			]
+		},
+		{
+			"at": [
+				0.1,
+				0.99
+			],
+			"id": "prop_rail_incline_short_r",
+			"low": 0.0,
+			"size": [
+				0.25,
+				1.7,
+				1.89
+			]
+		},
+		{
+			"at": [
+				2.04,
+				-2.01
+			],
+			"id": "prop_rail_round_big",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.86,
+				4.05
+			]
+		},
+		{
+			"at": [
+				1.03,
+				-1.05
+			],
+			"id": "prop_rail_round_small",
+			"low": 0.0,
+			"size": [
+				1.99,
+				0.86,
+				1.97
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.01
+			],
+			"id": "prop_vent_big",
+			"low": -0.07,
+			"size": [
+				2.0,
+				0.07,
+				0.98
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_vent_small",
+			"low": 0.0,
+			"size": [
+				1.0,
+				0.04,
+				0.62
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.01
+			],
+			"id": "prop_vent_wide",
+			"low": 0.0,
+			"size": [
+				1.94,
+				0.06,
+				0.29
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "bottommetal_corner_round_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.3,
+				-2.3
+			],
+			"id": "bottommetal_corner_round_outer",
+			"low": 0.0,
+			"size": [
+				4.6,
+				0.02,
+				4.6
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "bottommetal_corner_square_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-4.3,
+				-4.3
+			],
+			"id": "bottommetal_corner_square_outer_1",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				0.6
+			]
+		},
+		{
+			"at": [
+				-4.3,
+				-4.3
+			],
+			"id": "bottommetal_corner_square_outer_2",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				0.6
+			]
+		},
+		{
+			"at": [
+				-1.7,
+				0.0
+			],
+			"id": "bottommetal_straight",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "bottomsimple_corner_round_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.3,
+				-2.3
+			],
+			"id": "bottomsimple_corner_round_outer",
+			"low": 0.0,
+			"size": [
+				4.6,
+				0.02,
+				4.6
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "bottomsimple_corner_square_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-4.3,
+				-4.3
+			],
+			"id": "bottomsimple_corner_square_outer_1",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				0.6
+			]
+		},
+		{
+			"at": [
+				-4.3,
+				-4.3
+			],
+			"id": "bottomsimple_corner_square_outer_2",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				0.6
+			]
+		},
+		{
+			"at": [
+				-1.7,
+				0.0
+			],
+			"id": "bottomsimple_straight",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_accentstrip_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_accentstrip_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_accentstrip_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_band2_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_band2_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_band2_straight",
+			"low": 0.0,
+			"size": [
+				0.01,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_darkmetal2_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_darkmetal2_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_darkmetal2_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_darkplastic_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_darkplastic_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_darkplastic_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_metal2_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_metal2_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_metal2_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_metalplates_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_metalplates_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_metalplates_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_simple1_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_simple1_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_simple1_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_simple2_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_simple2_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_simple2_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_triangles_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_triangles_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_triangles_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				1.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_whiteplate2_corner_inner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "shortwall_whiteplate2_corner_outer",
+			"low": 0.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "shortwall_whiteplate2_straight",
+			"low": 0.0,
+			"size": [
+				0.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "topastra_corner_round_inner",
+			"low": 3.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "topastra_curve_round_outer",
+			"low": 3.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-1.96,
+				0.0
+			],
+			"id": "topastra_straight",
+			"low": 3.0,
+			"size": [
+				0.09,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.08,
+				-2.08
+			],
+			"id": "topcables_corner_round_inner",
+			"low": 3.0,
+			"size": [
+				4.16,
+				2.0,
+				4.16
+			]
+		},
+		{
+			"at": [
+				-2.11,
+				-2.11
+			],
+			"id": "topcables_corner_round_outer",
+			"low": 3.0,
+			"size": [
+				4.22,
+				2.0,
+				4.22
+			]
+		},
+		{
+			"at": [
+				-2.08,
+				-2.08
+			],
+			"id": "topcables_corner_square_inner",
+			"low": 3.0,
+			"size": [
+				4.17,
+				2.0,
+				4.17
+			]
+		},
+		{
+			"at": [
+				-2.11,
+				-2.11
+			],
+			"id": "topcables_corner_square_outer",
+			"low": 3.0,
+			"size": [
+				4.22,
+				2.0,
+				4.22
+			]
+		},
+		{
+			"at": [
+				-1.98,
+				0.0
+			],
+			"id": "topcables_straight",
+			"low": 3.0,
+			"size": [
+				0.38,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-1.95,
+				0.0
+			],
+			"id": "topcables_straight_hanging",
+			"low": 0.06,
+			"size": [
+				0.44,
+				4.94,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-4.29,
+				-4.29
+			],
+			"id": "topplastic_corner_outer",
+			"low": 3.5,
+			"size": [
+				0.57,
+				1.5,
+				0.57
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "topplastic_corner_round_inner",
+			"low": 3.0,
+			"size": [
+				4.0,
+				2.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.28,
+				-2.28
+			],
+			"id": "topplastic_corner_round_outer",
+			"low": 3.0,
+			"size": [
+				4.57,
+				2.02,
+				4.57
+			]
+		},
+		{
+			"at": [
+				-1.72,
+				0.0
+			],
+			"id": "topplastic_straight",
+			"low": 3.0,
+			"size": [
+				0.57,
+				2.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "topsimple_corner_round_inner",
+			"low": 3.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "topsimple_corner_round_outer",
+			"low": 3.0,
+			"size": [
+				4.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "topsimple_straight",
+			"low": 3.0,
+			"size": [
+				0.0,
+				2.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.05,
+				-2.05
+			],
+			"id": "topwindow_corner_curve_inner",
+			"low": 3.0,
+			"size": [
+				4.1,
+				2.02,
+				4.1
+			]
+		},
+		{
+			"at": [
+				-2.29,
+				-2.29
+			],
+			"id": "topwindow_corner_curve_outer",
+			"low": 3.0,
+			"size": [
+				4.57,
+				2.02,
+				4.57
+			]
+		},
+		{
+			"at": [
+				-1.76,
+				0.0
+			],
+			"id": "topwindow_straight",
+			"low": 3.0,
+			"size": [
+				0.67,
+				2.02,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.23,
+				-2.23
+			],
+			"id": "wallastra_corner_round_inner",
+			"low": -0.01,
+			"size": [
+				4.47,
+				3.04,
+				4.47
+			]
+		},
+		{
+			"at": [
+				-2.05,
+				-2.05
+			],
+			"id": "wallastra_corner_round_outer",
+			"low": -0.01,
+			"size": [
+				4.1,
+				3.04,
+				4.1
+			]
+		},
+		{
+			"at": [
+				-2.39,
+				-2.39
+			],
+			"id": "wallastra_corner_square_inner",
+			"low": -0.01,
+			"size": [
+				4.77,
+				3.03,
+				4.77
+			]
+		},
+		{
+			"at": [
+				-2.22,
+				-2.22
+			],
+			"id": "wallastra_corner_square_outer",
+			"low": -0.01,
+			"size": [
+				4.44,
+				3.03,
+				4.44
+			]
+		},
+		{
+			"at": [
+				-2.17,
+				0.0
+			],
+			"id": "wallastra_straight",
+			"low": -0.01,
+			"size": [
+				1.21,
+				3.03,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.05,
+				0.0
+			],
+			"id": "wallastra_straight_broken",
+			"low": -0.01,
+			"size": [
+				1.45,
+				3.03,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.17,
+				0.0
+			],
+			"id": "wallastra_straight_divided",
+			"low": -0.01,
+			"size": [
+				1.21,
+				3.03,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.05,
+				0.0
+			],
+			"id": "wallastra_straight_flat",
+			"low": 0.0,
+			"size": [
+				0.1,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.25,
+				0.0
+			],
+			"id": "wallastra_straight_flat_window",
+			"low": 0.0,
+			"size": [
+				0.5,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.25,
+				0.0
+			],
+			"id": "wallastra_straight_window",
+			"low": 0.0,
+			"size": [
+				0.5,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.1,
+				-2.1
+			],
+			"id": "wallband_corner_round_inner",
+			"low": 0.0,
+			"size": [
+				4.2,
+				3.0,
+				4.2
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "wallband_corner_round_outer",
+			"low": 0.0,
+			"size": [
+				4.01,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.1,
+				-2.1
+			],
+			"id": "wallband_corner_square_inner",
+			"low": 0.0,
+			"size": [
+				4.2,
+				3.0,
+				4.2
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "wallband_corner_square_outer",
+			"low": 0.0,
+			"size": [
+				4.01,
+				3.0,
+				4.01
+			]
+		},
+		{
+			"at": [
+				-2.1,
+				0.0
+			],
+			"id": "wallband_straight",
+			"low": 0.0,
+			"size": [
+				0.21,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-1.86,
+				-0.41
+			],
+			"id": "wallband_straight_broken",
+			"low": -0.01,
+			"size": [
+				0.68,
+				3.01,
+				4.82
+			]
+		},
+		{
+			"at": [
+				-2.03,
+				-2.0
+			],
+			"id": "wallwindow_cap_a",
+			"low": 0.87,
+			"size": [
+				0.2,
+				0.4,
+				0.4
+			]
+		},
+		{
+			"at": [
+				-2.03,
+				2.0
+			],
+			"id": "wallwindow_cap_b",
+			"low": 0.87,
+			"size": [
+				0.2,
+				0.4,
+				0.4
+			]
+		},
+		{
+			"at": [
+				-2.1,
+				-2.1
+			],
+			"id": "wallwindow_corner_round_inner",
+			"low": 0.0,
+			"size": [
+				4.2,
+				3.17,
+				4.2
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				-2.0
+			],
+			"id": "wallwindow_corner_round_outer",
+			"low": 0.0,
+			"size": [
+				4.01,
+				3.16,
+				4.01
+			]
+		},
+		{
+			"at": [
+				-2.1,
+				-2.1
+			],
+			"id": "wallwindow_corner_square_inner",
+			"low": 0.0,
+			"size": [
+				4.2,
+				3.19,
+				4.2
+			]
+		},
+		{
+			"at": [
+				-2.06,
+				-2.06
+			],
+			"id": "wallwindow_corner_square_outer",
+			"low": 0.0,
+			"size": [
+				4.12,
+				3.19,
+				4.12
+			]
+		},
+		{
+			"at": [
+				-2.04,
+				0.0
+			],
+			"id": "wallwindow_straight",
+			"low": 0.0,
+			"size": [
+				0.32,
+				3.19,
+				4.0
+			]
+		}
+	],
+	"repo": "q",
+	"scale": 1.0,
+	"surfaces_before": 380,
+	"surfaces_now": 379,
+	"tris": 113317
+}

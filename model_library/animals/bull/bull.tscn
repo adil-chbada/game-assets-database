@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/bull/bull.glb" id="1_hi8io"]
+
+[node name="Bull" type="Node3D" unique_id=472590811]
+metadata/model_id = "bull"
+
+[node name="Model" parent="." unique_id=55132443 instance=ExtResource("1_hi8io")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2059511006]
+autoplay = &"idle"
+
+[editable path="Model"]

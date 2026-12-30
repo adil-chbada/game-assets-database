@@ -1,0 +1,43 @@
+{
+ "counts": {
+  "sakura": 9
+ },
+ "draws": 46,
+ "id": "place_anime_school",
+ "kits": {},
+ "low": -0.319999992847443,
+ "materials": [
+  "ink_block",
+  "ink_blue",
+  "ink_board",
+  "ink_dark",
+  "ink_floor",
+  "ink_frame",
+  "ink_glass",
+  "ink_glass_warm",
+  "ink_grass",
+  "ink_hedge",
+  "ink_kerb",
+  "ink_lamp",
+  "ink_line",
+  "ink_metal",
+  "ink_pave",
+  "ink_petals",
+  "ink_road",
+  "ink_roof_blue",
+  "ink_track",
+  "ink_wall_blue",
+  "ink_wall_cream",
+  "ink_wall_white",
+  "ink_wood",
+  "ink_yard",
+  "ink_yellow"
+ ],
+ "spots": 10,
+ "things": 9,
+ "tris": 37551,
+ "uses": [
+  "sakura"
+ ],
+ "walk": 311
+}

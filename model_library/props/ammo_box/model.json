@@ -1,0 +1,97 @@
+{
+ "id": "ammo_box",
+ "name_ar": "صندوق ديال القرطاس صغير",
+ "name_en": "Ammo box",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "DanKit (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/ammo_box",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "ammo_box/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.177,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "ammo_box.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/ammo_box_v0.glb",
+   "bytes": 1468424.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4382,
+   "verts": 3978.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 91860,
+    "total": 2189052,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "ammo_box.glb",
+   "bytes": 206168.0,
+   "changes": [
+    "نقصنا المثلثات من 4,382 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1334.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 87520,
+    "total": 480776,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.09,
+  0.18,
+  0.26
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "pickup",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "zombie"
+ ]
+}

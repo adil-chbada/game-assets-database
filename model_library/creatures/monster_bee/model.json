@@ -1,0 +1,125 @@
+{
+ "id": "monster_bee",
+ "name_ar": "وحش النحلة",
+ "name_en": "Bee monster",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Cute Animated Monsters Pack",
+ "source_page": "https://opengameart.org/content/textured-cute-monster-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "FBX/Bee.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.088,
+ "flies": true,
+ "clips": {
+  "idle": {
+   "seconds": 1.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "fly": {
+   "seconds": 1.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "bite": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "monster_bee.tscn",
+ "verdict": "خفيف وفيه شخصية",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/monster_bee_v0.glb",
+   "bytes": 271192.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "bite",
+    "death",
+    "idle"
+   ],
+   "tris": 1492,
+   "verts": 791.0,
+   "bones": 13,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 70948,
+    "total": 245724,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "monster_bee.glb",
+   "bytes": 265912.0,
+   "changes": [
+    "حيدنا العظام اللي ما كيديرو والو",
+    "سميات الحركات توحدو"
+   ],
+   "clips": [
+    "idle",
+    "fly",
+    "bite",
+    "death"
+   ],
+   "tris": 1492,
+   "verts": 791.0,
+   "bones": 9,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 78280,
+    "total": 253056,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "tower_defense"
+ ]
+}

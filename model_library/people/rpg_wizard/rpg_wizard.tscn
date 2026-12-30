@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/rpg_wizard/rpg_wizard.glb" id="1_tkqx6"]
+
+[node name="RpgWizard" type="Node3D" unique_id=1456798347]
+metadata/model_id = "rpg_wizard"
+
+[node name="Model" parent="." unique_id=1678968461 instance=ExtResource("1_tkqx6")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=281942103]
+autoplay = &"idle"
+
+[editable path="Model"]

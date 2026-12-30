@@ -1,0 +1,532 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_5ptrq"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_tree.scn" id="2_6w0yr"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile.scn" id="3_v5rj2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_hill.scn" id="4_5kjg4"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_rock.scn" id="5_npq7m"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_spawn.scn" id="6_hmmjp"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_straight.scn" id="7_2gguk"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_corner_square.scn" id="8_ig87k"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_crystal.scn" id="9_ds1ua"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tile_spawn_end.scn" id="10_i2qil"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tower_round_build_a.scn" id="11_stirh"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tower_round_build_c.scn" id="12_ekp0v"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tower_square_build_a.scn" id="13_vb8d2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tower_round_build_b.scn" id="14_ccl0v"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/tower_square_build_b.scn" id="15_yl0vr"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/enemy_ufo_a.scn" id="16_2rei8"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/enemy_ufo_b.scn" id="17_fxtyj"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/enemy_ufo_c.scn" id="18_cnbug"]
+[ext_resource type="PackedScene" path="res://model_library/kits/tower_defense/pieces/enemy_ufo_d.scn" id="19_coluh"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_defence/place_defence_walls.res" id="20_ke8xl"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_defence/place_defence_walk.res" id="21_rxhx7"]
+
+[node name="PlaceDefence" type="Node3D" unique_id=1953639622]
+script = ExtResource("1_5ptrq")
+metadata/model_id = "place_defence"
+metadata/low = -1.3
+
+[node name="Props" type="Node3D" parent="." unique_id=1053521046]
+
+[node name="tile_tree_1" parent="Props" unique_id=201220133 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, -9)
+
+[node name="tile_tree_2" parent="Props" unique_id=2055242697 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, -9)
+
+[node name="tile_1" parent="Props" unique_id=953522572 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, -9)
+
+[node name="tile_hill_1" parent="Props" unique_id=1280502792 instance=ExtResource("4_5kjg4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, -9)
+
+[node name="tile_2" parent="Props" unique_id=592486402 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, -9)
+
+[node name="tile_tree_3" parent="Props" unique_id=196613188 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, -9)
+
+[node name="tile_tree_4" parent="Props" unique_id=2053252720 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, -9)
+
+[node name="tile_3" parent="Props" unique_id=986872685 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, -9)
+
+[node name="tile_4" parent="Props" unique_id=318714335 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, -9)
+
+[node name="tile_5" parent="Props" unique_id=1916698844 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, -9)
+
+[node name="tile_6" parent="Props" unique_id=1121919197 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, -9)
+
+[node name="tile_rock_1" parent="Props" unique_id=750781778 instance=ExtResource("5_npq7m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, -9)
+
+[node name="tile_tree_5" parent="Props" unique_id=644256426 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, -9)
+
+[node name="tile_7" parent="Props" unique_id=1218174876 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, -9)
+
+[node name="tile_spawn_1" parent="Props" unique_id=612414939 instance=ExtResource("6_hmmjp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, -0.4, -7)
+
+[node name="tile_straight_1" parent="Props" unique_id=1954511437 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11, -0.4, -7)
+
+[node name="tile_straight_2" parent="Props" unique_id=1050139706 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9, -0.4, -7)
+
+[node name="tile_corner_square_1" parent="Props" unique_id=738977270 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -7, -0.4, -7)
+
+[node name="tile_8" parent="Props" unique_id=1332668467 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, -7)
+
+[node name="tile_9" parent="Props" unique_id=1270251318 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, -7)
+
+[node name="tile_10" parent="Props" unique_id=522973909 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, -7)
+
+[node name="tile_11" parent="Props" unique_id=508866540 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, -7)
+
+[node name="tile_corner_square_2" parent="Props" unique_id=1826352413 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, -7)
+
+[node name="tile_straight_3" parent="Props" unique_id=583665124 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, -0.4, -7)
+
+[node name="tile_straight_4" parent="Props" unique_id=909823798 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7, -0.4, -7)
+
+[node name="tile_straight_5" parent="Props" unique_id=147652292 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9, -0.4, -7)
+
+[node name="tile_corner_square_3" parent="Props" unique_id=642704087 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 11, -0.4, -7)
+
+[node name="tile_tree_6" parent="Props" unique_id=1831680691 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, -7)
+
+[node name="tile_tree_7" parent="Props" unique_id=1150712531 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, -5)
+
+[node name="tile_12" parent="Props" unique_id=1773122887 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, -5)
+
+[node name="tile_13" parent="Props" unique_id=1231584427 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, -5)
+
+[node name="tile_straight_6" parent="Props" unique_id=1866382364 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, -5)
+
+[node name="tile_14" parent="Props" unique_id=2008625487 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, -5)
+
+[node name="tile_15" parent="Props" unique_id=631835888 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, -5)
+
+[node name="tile_tree_8" parent="Props" unique_id=1971928315 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, -5)
+
+[node name="tile_16" parent="Props" unique_id=351258930 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, -5)
+
+[node name="tile_straight_7" parent="Props" unique_id=826591751 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, -5)
+
+[node name="tile_17" parent="Props" unique_id=165737608 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, -5)
+
+[node name="tile_crystal_1" parent="Props" unique_id=1108939855 instance=ExtResource("9_ds1ua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, -5)
+
+[node name="tile_18" parent="Props" unique_id=27645717 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, -5)
+
+[node name="tile_straight_8" parent="Props" unique_id=1981145354 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, -5)
+
+[node name="tile_19" parent="Props" unique_id=192500999 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, -5)
+
+[node name="tile_rock_2" parent="Props" unique_id=1687057915 instance=ExtResource("5_npq7m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, -3)
+
+[node name="tile_20" parent="Props" unique_id=1201343815 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, -3)
+
+[node name="tile_21" parent="Props" unique_id=209265406 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, -3)
+
+[node name="tile_straight_9" parent="Props" unique_id=1398768240 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, -3)
+
+[node name="tile_22" parent="Props" unique_id=688627218 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, -3)
+
+[node name="tile_corner_square_4" parent="Props" unique_id=1288271440 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, -3)
+
+[node name="tile_straight_10" parent="Props" unique_id=1988551571 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1, -0.4, -3)
+
+[node name="tile_straight_11" parent="Props" unique_id=395221141 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1, -0.4, -3)
+
+[node name="tile_corner_square_5" parent="Props" unique_id=558712288 instance=ExtResource("8_ig87k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3, -0.4, -3)
+
+[node name="tile_23" parent="Props" unique_id=42056928 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, -3)
+
+[node name="tile_24" parent="Props" unique_id=1710167961 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, -3)
+
+[node name="tile_25" parent="Props" unique_id=1609636262 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, -3)
+
+[node name="tile_straight_12" parent="Props" unique_id=1765004107 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, -3)
+
+[node name="tile_26" parent="Props" unique_id=1112594717 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, -3)
+
+[node name="tile_27" parent="Props" unique_id=1973946060 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, -1)
+
+[node name="tile_28" parent="Props" unique_id=2046366619 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, -1)
+
+[node name="tile_29" parent="Props" unique_id=490102618 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, -1)
+
+[node name="tile_straight_13" parent="Props" unique_id=717202837 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, -1)
+
+[node name="tile_30" parent="Props" unique_id=949517742 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, -1)
+
+[node name="tile_straight_14" parent="Props" unique_id=951884609 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, -1)
+
+[node name="tile_31" parent="Props" unique_id=706218558 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, -1)
+
+[node name="tile_32" parent="Props" unique_id=228052482 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, -1)
+
+[node name="tile_33" parent="Props" unique_id=429177523 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, -1)
+
+[node name="tile_tree_9" parent="Props" unique_id=613073227 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, -1)
+
+[node name="tile_34" parent="Props" unique_id=1439045075 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, -1)
+
+[node name="tile_35" parent="Props" unique_id=1859510076 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, -1)
+
+[node name="tile_straight_15" parent="Props" unique_id=936403436 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, -1)
+
+[node name="tile_hill_2" parent="Props" unique_id=1065774235 instance=ExtResource("4_5kjg4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, -1)
+
+[node name="tile_tree_10" parent="Props" unique_id=598708455 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, 1)
+
+[node name="tile_36" parent="Props" unique_id=885002970 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, 1)
+
+[node name="tile_37" parent="Props" unique_id=2077459020 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, 1)
+
+[node name="tile_corner_square_6" parent="Props" unique_id=1579537166 instance=ExtResource("8_ig87k")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7, -0.4, 1)
+
+[node name="tile_straight_16" parent="Props" unique_id=1721912106 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5, -0.4, 1)
+
+[node name="tile_corner_square_7" parent="Props" unique_id=1401426124 instance=ExtResource("8_ig87k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3, -0.4, 1)
+
+[node name="tile_38" parent="Props" unique_id=383943139 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 1)
+
+[node name="tile_39" parent="Props" unique_id=1389058960 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 1)
+
+[node name="tile_corner_square_8" parent="Props" unique_id=104989968 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, 1)
+
+[node name="tile_straight_17" parent="Props" unique_id=1175324548 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, -0.4, 1)
+
+[node name="tile_straight_18" parent="Props" unique_id=484607763 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7, -0.4, 1)
+
+[node name="tile_straight_19" parent="Props" unique_id=1238809246 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9, -0.4, 1)
+
+[node name="tile_corner_square_9" parent="Props" unique_id=475545275 instance=ExtResource("8_ig87k")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11, -0.4, 1)
+
+[node name="tile_40" parent="Props" unique_id=1191321534 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, 1)
+
+[node name="tile_41" parent="Props" unique_id=1708453729 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, 3)
+
+[node name="tile_crystal_2" parent="Props" unique_id=529377609 instance=ExtResource("9_ds1ua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, 3)
+
+[node name="tile_42" parent="Props" unique_id=284144443 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, 3)
+
+[node name="tile_43" parent="Props" unique_id=1246851963 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, 3)
+
+[node name="tile_44" parent="Props" unique_id=1347020932 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, 3)
+
+[node name="tile_45" parent="Props" unique_id=1994056069 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, 3)
+
+[node name="tile_46" parent="Props" unique_id=941188126 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 3)
+
+[node name="tile_47" parent="Props" unique_id=1006934854 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 3)
+
+[node name="tile_straight_20" parent="Props" unique_id=1504065425 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, 3)
+
+[node name="tile_48" parent="Props" unique_id=2113064785 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, 3)
+
+[node name="tile_49" parent="Props" unique_id=1985395020 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, 3)
+
+[node name="tile_tree_11" parent="Props" unique_id=573996180 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, 3)
+
+[node name="tile_50" parent="Props" unique_id=2062469237 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, 3)
+
+[node name="tile_51" parent="Props" unique_id=914131517 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, 3)
+
+[node name="tile_52" parent="Props" unique_id=1968383879 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, 5)
+
+[node name="tile_53" parent="Props" unique_id=2000212504 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, 5)
+
+[node name="tile_hill_3" parent="Props" unique_id=541203940 instance=ExtResource("4_5kjg4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, 5)
+
+[node name="tile_54" parent="Props" unique_id=1033077675 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, 5)
+
+[node name="tile_tree_12" parent="Props" unique_id=1188056306 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, 5)
+
+[node name="tile_55" parent="Props" unique_id=1835737104 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, 5)
+
+[node name="tile_56" parent="Props" unique_id=1330238526 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 5)
+
+[node name="tile_57" parent="Props" unique_id=945679240 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 5)
+
+[node name="tile_corner_square_10" parent="Props" unique_id=1477730116 instance=ExtResource("8_ig87k")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3, -0.4, 5)
+
+[node name="tile_straight_21" parent="Props" unique_id=1395005382 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, -0.4, 5)
+
+[node name="tile_straight_22" parent="Props" unique_id=2080528715 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7, -0.4, 5)
+
+[node name="tile_straight_23" parent="Props" unique_id=1662476115 instance=ExtResource("7_2gguk")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9, -0.4, 5)
+
+[node name="tile_corner_square_11" parent="Props" unique_id=170102454 instance=ExtResource("8_ig87k")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 11, -0.4, 5)
+
+[node name="tile_58" parent="Props" unique_id=426655957 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, 5)
+
+[node name="tile_tree_13" parent="Props" unique_id=990149660 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, 7)
+
+[node name="tile_59" parent="Props" unique_id=497493251 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, 7)
+
+[node name="tile_60" parent="Props" unique_id=962812734 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, 7)
+
+[node name="tile_61" parent="Props" unique_id=1782440167 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, 7)
+
+[node name="tile_62" parent="Props" unique_id=234525566 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, 7)
+
+[node name="tile_63" parent="Props" unique_id=1052491274 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, 7)
+
+[node name="tile_rock_3" parent="Props" unique_id=583147293 instance=ExtResource("5_npq7m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 7)
+
+[node name="tile_64" parent="Props" unique_id=940087266 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 7)
+
+[node name="tile_65" parent="Props" unique_id=579685730 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, 7)
+
+[node name="tile_66" parent="Props" unique_id=1207930632 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, 7)
+
+[node name="tile_67" parent="Props" unique_id=593605421 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, 7)
+
+[node name="tile_68" parent="Props" unique_id=2022595456 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, 7)
+
+[node name="tile_straight_24" parent="Props" unique_id=964863101 instance=ExtResource("7_2gguk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, 7)
+
+[node name="tile_tree_14" parent="Props" unique_id=257875892 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, 7)
+
+[node name="tile_tree_15" parent="Props" unique_id=733101487 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, -0.4, 9)
+
+[node name="tile_tree_16" parent="Props" unique_id=652822770 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, -0.4, 9)
+
+[node name="tile_69" parent="Props" unique_id=1366285390 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -0.4, 9)
+
+[node name="tile_rock_4" parent="Props" unique_id=110199207 instance=ExtResource("5_npq7m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, -0.4, 9)
+
+[node name="tile_70" parent="Props" unique_id=1863808403 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, -0.4, 9)
+
+[node name="tile_71" parent="Props" unique_id=295876950 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, -0.4, 9)
+
+[node name="tile_crystal_3" parent="Props" unique_id=261905913 instance=ExtResource("9_ds1ua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.4, 9)
+
+[node name="tile_72" parent="Props" unique_id=307992560 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.4, 9)
+
+[node name="tile_tree_17" parent="Props" unique_id=1914611192 instance=ExtResource("2_6w0yr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.4, 9)
+
+[node name="tile_73" parent="Props" unique_id=2124279884 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.4, 9)
+
+[node name="tile_74" parent="Props" unique_id=1346126596 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.4, 9)
+
+[node name="tile_75" parent="Props" unique_id=1149388111 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, -0.4, 9)
+
+[node name="tile_spawn_end_1" parent="Props" unique_id=689634460 instance=ExtResource("10_i2qil")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, -0.4, 9)
+
+[node name="tile_76" parent="Props" unique_id=1306310692 instance=ExtResource("3_v5rj2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, -0.4, 9)
+
+[node name="tower_round_build_a_1" parent="Props" unique_id=407982240 instance=ExtResource("11_stirh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -3)
+
+[node name="tower_round_build_c_1" parent="Props" unique_id=1662036784 instance=ExtResource("12_ekp0v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -5)
+
+[node name="tower_square_build_a_1" parent="Props" unique_id=1030847357 instance=ExtResource("13_vb8d2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 1)
+
+[node name="tower_round_build_b_1" parent="Props" unique_id=969942013 instance=ExtResource("14_ccl0v")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 3)
+
+[node name="tower_square_build_b_1" parent="Props" unique_id=47016730 instance=ExtResource("15_yl0vr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, 5)
+
+[node name="enemy_ufo_a_1" parent="Props" unique_id=1419159378 instance=ExtResource("16_2rei8")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -9, 0.5, -7)
+
+[node name="enemy_ufo_b_1" parent="Props" unique_id=1489589893 instance=ExtResource("17_fxtyj")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -7, 0.5, -3)
+
+[node name="enemy_ufo_c_1" parent="Props" unique_id=1866333428 instance=ExtResource("18_cnbug")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -1, 0.5, -3)
+
+[node name="enemy_ufo_d_1" parent="Props" unique_id=788174673 instance=ExtResource("19_coluh")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 5, 0.5, -7)
+
+[node name="Spots" type="Node3D" parent="." unique_id=663155024]
+
+[node name="start_1" type="Marker3D" parent="Spots" unique_id=657421821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 9)
+
+[node name="way_1" type="Marker3D" parent="Spots" unique_id=1567548653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -7)
+
+[node name="way_2" type="Marker3D" parent="Spots" unique_id=832241211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -7)
+
+[node name="way_3" type="Marker3D" parent="Spots" unique_id=584135110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 1)
+
+[node name="way_4" type="Marker3D" parent="Spots" unique_id=916754900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 1)
+
+[node name="way_5" type="Marker3D" parent="Spots" unique_id=156717057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -3)
+
+[node name="way_6" type="Marker3D" parent="Spots" unique_id=734272184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -3)
+
+[node name="way_7" type="Marker3D" parent="Spots" unique_id=1306880568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+
+[node name="way_8" type="Marker3D" parent="Spots" unique_id=433744279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -7)
+
+[node name="way_9" type="Marker3D" parent="Spots" unique_id=1987565800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 1)
+
+[node name="way_10" type="Marker3D" parent="Spots" unique_id=1589355489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 1)
+
+[node name="way_11" type="Marker3D" parent="Spots" unique_id=385912085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+
+[node name="way_12" type="Marker3D" parent="Spots" unique_id=1145694388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 5)
+
+[node name="way_13" type="Marker3D" parent="Spots" unique_id=803265322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, 9)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=1266391356]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13, 0, -7)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1888891787]
+
+[node name="Walls" type="MeshInstance3D" parent="." unique_id=1676617716]
+mesh = ExtResource("20_ke8xl")
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=743769531]
+navigation_mesh = ExtResource("21_rxhx7")

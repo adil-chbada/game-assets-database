@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/block_i/block_i.glb" id="1_dw63f"]
+
+[node name="BlockI" type="Node3D" unique_id=954577978]
+metadata/model_id = "block_i"
+
+[node name="Model" parent="." unique_id=1945656163 instance=ExtResource("1_dw63f")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1649763285]
+autoplay = &"idle"
+
+[editable path="Model"]

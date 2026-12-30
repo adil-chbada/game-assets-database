@@ -1,0 +1,81 @@
+{
+ "id": "car_pickup_wreck",
+ "name_ar": "بيكوب خردة",
+ "name_en": "Wrecked pickup",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 1.693,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_pickup_wreck.tscn",
+ "verdict": "لألعاب الزومبي ونهاية العالم",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_pickup_wreck.glb",
+   "bytes": 900244.0,
+   "changes": [
+    "خدينا بيكوب من المكتبة",
+    "الصدا فين كيكون بصح: التحت، فوق الرويضات والسقف",
+    "رويضات مفشوشين وضو مهرس"
+   ],
+   "clips": [],
+   "tris": 15436,
+   "verts": 8568.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 700056,
+    "meshes": 530744,
+    "total": 1230800,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "paint": [
+  0.767,
+  0.761,
+  0.735
+ ],
+ "hair": false,
+ "size": [
+  2.21,
+  1.69,
+  5.43
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "horror",
+  "paintable",
+  "present",
+  "realistic",
+  "survival",
+  "urban",
+  "vehicle",
+  "vehicles",
+  "wreck",
+  "zombie"
+ ]
+}

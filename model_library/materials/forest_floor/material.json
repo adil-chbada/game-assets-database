@@ -1,0 +1,20 @@
+{
+ "id": "forest_floor",
+ "name_ar": "أرض الغابة",
+ "name_en": "Forest Floor",
+ "use": "ground",
+ "metres": 3.0,
+ "origin": "downloaded_changed",
+ "author": "eye-candy.xyz (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/forest_floor",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-ground-and-terrain-2",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

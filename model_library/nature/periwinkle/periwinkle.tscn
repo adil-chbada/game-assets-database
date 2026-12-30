@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/periwinkle/periwinkle.glb" id="1_omlpn"]
+[ext_resource type="Material" path="res://model_library/nature/periwinkle/periwinkle_leaves0.tres" id="2_xef0a"]
+
+[node name="Periwinkle" type="Node3D" unique_id=325028358]
+metadata/model_id = "periwinkle"
+
+[node name="Model" parent="." unique_id=1782598106 instance=ExtResource("1_omlpn")]
+
+[node name="periwinkle" parent="Model" index="0" unique_id=1872415356]
+surface_material_override/0 = ExtResource("2_xef0a")
+
+[editable path="Model"]

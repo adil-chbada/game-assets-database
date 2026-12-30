@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/drone_crab/drone_crab.glb" id="1_2rk2u"]
+
+[node name="DroneCrab" type="Node3D" unique_id=912550413]
+metadata/model_id = "drone_crab"
+
+[node name="Model" parent="." unique_id=2128897647 instance=ExtResource("1_2rk2u")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1804239745]
+autoplay = &"idle"
+
+[editable path="Model"]

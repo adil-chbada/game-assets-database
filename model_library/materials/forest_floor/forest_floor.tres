@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/forest_floor/forest_floor_color.jpg" id="1_fuhpp"]
+[ext_resource type="Texture2D" path="res://model_library/materials/forest_floor/forest_floor_normal.jpg" id="2_yttvi"]
+[ext_resource type="Texture2D" path="res://model_library/materials/forest_floor/forest_floor_orm.jpg" id="3_mr7gr"]
+
+[resource]
+resource_name = "forest_floor"
+albedo_texture = ExtResource("1_fuhpp")
+roughness_texture = ExtResource("3_mr7gr")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_yttvi")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+texture_filter = 5

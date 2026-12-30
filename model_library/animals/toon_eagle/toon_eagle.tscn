@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/toon_eagle/toon_eagle.glb" id="1_slh8i"]
+
+[node name="ToonEagle" type="Node3D" unique_id=1608418479]
+metadata/model_id = "toon_eagle"
+
+[node name="Model" parent="." unique_id=280997282 instance=ExtResource("1_slh8i")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1950412217]
+autoplay = &"idle"
+
+[editable path="Model"]

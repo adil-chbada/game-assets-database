@@ -1,0 +1,94 @@
+{
+ "id": "cash_register",
+ "name_ar": "لاكيس",
+ "name_en": "Cash register",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Joe Seabuhr (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/CashRegister_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "CashRegister_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.62,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cash_register.tscn",
+ "verdict": "واجد للماب",
+ "group": "market",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cash_register_v0.glb",
+   "bytes": 1401400.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 9927,
+   "verts": 9276.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 333006,
+    "total": 4527390,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cash_register.glb",
+   "bytes": 331324.0,
+   "changes": [
+    "نقصنا المثلثات من 9,927 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1493,
+   "verts": 1362.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 71604,
+    "total": 858116,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.6,
+  0.62,
+  0.62
+ ],
+ "tags": [
+  "cc0",
+  "low_poly",
+  "management",
+  "market",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

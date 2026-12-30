@@ -1,0 +1,140 @@
+{
+ "id": "burnt",
+ "name_ar": "زومبي محروق",
+ "name_en": "Burnt zombie",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Professions/Medical_Male_03/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.795,
+ "flies": false,
+ "clips": {
+  "run": {
+   "seconds": 0.733,
+   "loop": true,
+   "speed": 2.88
+  },
+  "idle": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.575
+  },
+  "attack": {
+   "seconds": 1.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "burnt.tscn",
+ "verdict": "كيبان من بعيد فالليل، بلا ضو زايد",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "burnt.glb",
+   "bytes": 1436232.0,
+   "changes": [
+    "خدينا زومبي طبيب من المكتبة",
+    "الجلد والحوايج تحرقو، والشقوق كيضويو",
+    "العظام تبدلو فالطول والعرض، والحركات تحسبو من جديد باش الرجلين يبقاو على الأرض",
+    "نقصنا حجم 4 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [
+    "run",
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "death",
+    "eat"
+   ],
+   "tris": 5000,
+   "verts": 3399.0,
+   "bones": 55,
+   "surfaces": 1,
+   "vram": {
+    "textures": 695920,
+    "meshes": 223128,
+    "total": 919048,
+    "texture_count": 4,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "horror",
+  "mit",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "realistic",
+  "survival",
+  "undead",
+  "walkable",
+  "zombie"
+ ]
+}

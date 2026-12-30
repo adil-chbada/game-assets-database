@@ -1,0 +1,132 @@
+{
+ "id": "toon_eagle",
+ "name_ar": "نسر",
+ "name_en": "Eagle",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Animals Vol.2",
+ "source_page": "https://opengameart.org/content/animated-animales-low-poly",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Eagle.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.132,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "fly": {
+   "seconds": 1.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.2,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_eagle.tscn",
+ "verdict": "كيطير غير، ما كيمشيش",
+ "group": "air",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_eagle_v0.glb",
+   "bytes": 2088256.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "fly",
+    "idle"
+   ],
+   "tris": 24800,
+   "verts": 12402.0,
+   "bones": 30,
+   "surfaces": 4,
+   "vram": {
+    "textures": 0,
+    "meshes": 1682148,
+    "total": 1682148,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_eagle.glb",
+   "bytes": 305644.0,
+   "changes": [
+    "من 24,800 مثلث لـ 3,600",
+    "لوناه: الأصل أبيض كامل",
+    "كان كيشوف لور: ولا كيطير لقدام"
+   ],
+   "clips": [
+    "idle",
+    "fly",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 3620,
+   "verts": 1824.0,
+   "bones": 24,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 187288,
+    "total": 187584,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "floats": 2.0,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "bird",
+  "can_fly",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "forest",
+  "mobile_friendly",
+  "survival",
+  "wildlife"
+ ]
+}

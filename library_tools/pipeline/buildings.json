@@ -1,0 +1,512 @@
+{
+"apart_white": {
+"kit": "apart",
+"paint": "kit_apart_plaster_white",
+"wide": 5,
+"deep": 4,
+"floors": 4,
+"seed": 1,
+"front": [
+[
+"door_centered_small_01",
+"window_centered_large_01",
+"door_centered_large_01",
+"window_centered_large_01",
+"window_centered_small_01"
+],
+[
+"window_centered_large_02",
+"window_centered_double_02",
+"window_centered_large_02"
+],
+[
+"window_centered_double_02",
+"window_centered_large_02",
+"window_centered_double_02"
+],
+[
+"window_centered_small_03",
+"window_centered_double_03",
+"window_centered_small_03"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_01"
+],
+[
+"plain",
+"window_centered_small_02"
+],
+[
+"window_centered_small_03",
+"plain"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"lines": [
+1
+],
+"tris": 14000
+},
+"apart_ochre": {
+"kit": "apart",
+"paint": "kit_apart_plaster_ochre",
+"wide": 3,
+"deep": 4,
+"floors": 3,
+"seed": 2,
+"front": [
+[
+"window_centered_large_01",
+"door_centered_small_01",
+"window_centered_large_01"
+],
+[
+"window_centered_double_02",
+"window_centered_small_02",
+"window_centered_double_02"
+],
+[
+"window_centered_double_03",
+"window_centered_small_03",
+"window_centered_double_03"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_01"
+],
+[
+"plain",
+"window_centered_small_02"
+],
+[
+"window_centered_small_03",
+"plain"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"lines": [
+1
+],
+"tris": 9000
+},
+"apart_rose": {
+"kit": "apart",
+"paint": "kit_apart_plaster_rose",
+"wide": 6,
+"deep": 4,
+"floors": 5,
+"seed": 3,
+"front": [
+[
+"door_centered_large_01",
+"window_centered_large_01",
+"window_centered_double_01"
+],
+[
+"window_centered_large_02",
+"window_centered_small_02"
+],
+[
+"window_centered_double_02",
+"window_centered_large_02",
+"window_centered_small_02"
+],
+[
+"window_centered_large_02",
+"window_centered_small_02"
+],
+[
+"window_centered_double_03",
+"window_centered_large_03"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_01"
+],
+[
+"plain",
+"window_centered_small_02"
+],
+[
+"window_centered_small_03",
+"plain"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"lines": [
+1
+],
+"tris": 20000
+},
+"apart_blue": {
+"kit": "apart",
+"paint": "kit_apart_plaster_blue",
+"wide": 2,
+"deep": 4,
+"floors": 3,
+"seed": 4,
+"front": [
+[
+"door_centered_small_01",
+"window_centered_large_01"
+],
+[
+"window_centered_large_02"
+],
+[
+"window_centered_large_03"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_01"
+],
+[
+"plain",
+"window_centered_small_02"
+],
+[
+"window_centered_small_03",
+"plain"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"lines": [
+1
+],
+"tris": 6500
+},
+"apart_brick": {
+"kit": "apart",
+"paint": "kit_apart_plaster",
+"wide": 4,
+"deep": 4,
+"floors": 4,
+"seed": 5,
+"front": [
+[
+"window_centered_double_01",
+"door_centered_large_01",
+"window_centered_double_01",
+"window_centered_small_01"
+],
+[
+"window_centered_double_02"
+],
+[
+"window_centered_large_02",
+"window_centered_small_02"
+],
+[
+"window_centered_double_03"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_01"
+],
+[
+"plain",
+"window_centered_small_02"
+],
+[
+"window_centered_small_03",
+"plain"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"plain",
+"window_centered_small_02",
+"plain"
+]
+],
+"lines": [
+1
+],
+"tris": 13000
+},
+"factory_hall": {
+"kit": "factory",
+"wide": 8,
+"deep": 5,
+"floors": 2,
+"front": [
+[
+"door_garage_centered_01",
+"x",
+"window_tall_large_01",
+"door_centered_small_01",
+"window_tall_large_01",
+"door_garage_centered_01",
+"x",
+"plain"
+],
+[
+"window_tall_large_03"
+]
+],
+"back": [
+[
+"window_tall_large_01",
+"plain"
+],
+[
+"window_tall_large_03",
+"plain"
+]
+],
+"left": [
+[
+"window_tall_large_01"
+],
+[
+"window_tall_large_03"
+]
+],
+"right": [
+[
+"window_tall_large_01"
+],
+[
+"window_tall_large_03"
+]
+],
+"lines": [],
+"tris": 16000
+},
+"factory_office": {
+"kit": "factory",
+"wide": 4,
+"deep": 3,
+"floors": 3,
+"front": [
+[
+"door_recessed_large_01",
+"window_centered_large_01",
+"window_centered_medium_01",
+"window_centered_large_01"
+],
+[
+"window_centered_large_01",
+"window_centered_medium_01"
+],
+[
+"window_centered_large_03",
+"window_centered_medium_03"
+]
+],
+"back": [
+[
+"window_centered_small_01",
+"plain"
+],
+[
+"window_centered_small_02"
+],
+[
+"window_centered_small_03"
+]
+],
+"left": [
+[
+"plain"
+],
+[
+"window_centered_double_02"
+],
+[
+"window_centered_double_03"
+]
+],
+"right": [
+[
+"plain"
+],
+[
+"window_centered_double_02"
+],
+[
+"window_centered_double_03"
+]
+],
+"lines": [
+1
+],
+"tris": 12000
+},
+"warehouse": {
+"kit": "factory",
+"wide": 6,
+"deep": 5,
+"floors": 1,
+"front": [
+[
+"door_garage_double_01",
+"x",
+"x",
+"door_centered_small_01",
+"window_centered_medium_01",
+"plain"
+]
+],
+"back": [
+[
+"plain",
+"window_centered_small_02"
+]
+],
+"left": [
+[
+"plain",
+"window_centered_small_02"
+]
+],
+"right": [
+[
+"plain",
+"window_centered_small_02"
+]
+],
+"lines": [],
+"tris": 7000
+},
+"fort_tower": {
+"kit": "fort",
+"piece": "tower_round",
+"tris": 4800
+},
+"fort_wall": {
+"kit": "fort",
+"piece": "wall_thick_straight_01",
+"tris": 4800
+},
+"fort_wall_broken": {
+"kit": "fort",
+"piece": "wall_thick_straight_02",
+"tris": 4800
+},
+"fort_wall_thin": {
+"kit": "fort",
+"piece": "wall_thin_straight_01",
+"tris": 4800
+},
+"fort_gate": {
+"kit": "fort",
+"piece": "wall_thin_gate_01",
+"tris": 4800
+},
+"fort_stairs": {
+"kit": "fort",
+"piece": "wall_stairs_straight_01",
+"tris": 4800
+},
+"fort_corner": {
+"kit": "fort",
+"piece": "wall_thick_corner_01",
+"tris": 4800
+},
+"fort_walkway": {
+"kit": "fort",
+"piece": "wall_walkway_straight_01",
+"tris": 4800
+}
+}

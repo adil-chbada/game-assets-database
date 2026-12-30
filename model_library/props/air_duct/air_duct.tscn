@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/air_duct/air_duct.glb" id="1_rhi0a"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_s5c15"]
+points = PackedVector3Array(-0.3459857, -0.014232576, -0.9142857, 0.33972853, 0.5285714, 0.9142857, 0.33972853, -0.014232576, 0.9142857, 0.33972853, 0.5285714, -0.9142857, -0.3459857, 0.5285714, 0.9142857, -0.3459857, -0.014232576, 0.9142857, 0.33972853, -0.014232576, -0.9142857, -0.3459857, 0.5285714, -0.9142857)
+
+[node name="AirDuct" type="Node3D" unique_id=1140482009]
+metadata/model_id = "air_duct"
+
+[node name="Model" parent="." unique_id=1184896695 instance=ExtResource("1_rhi0a")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1946903614]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=2138710212]
+shape = SubResource("ConvexPolygonShape3D_s5c15")
+
+[editable path="Model"]

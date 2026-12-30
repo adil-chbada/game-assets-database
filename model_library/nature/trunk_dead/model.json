@@ -1,0 +1,86 @@
+{
+ "id": "trunk_dead",
+ "name_ar": "جذع ناشف",
+ "name_en": "Dry trunk",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Dario Barresi, James Ray Cock, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/dead_quiver_trunk",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature",
+ "source_file": "dead_quiver_trunk/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.995,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "trunk_dead.tscn",
+ "verdict": "للصحرا",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/trunk_dead_v0.glb",
+   "bytes": 2508068.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 17978,
+   "verts": 9485.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 259676,
+    "total": 2356868,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "trunk_dead.glb",
+   "bytes": 608668.0,
+   "changes": [
+    "نقصنا المثلثات من 17,978 لـ 1,200، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1200,
+   "verts": 602.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 36084,
+    "total": 1608988,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

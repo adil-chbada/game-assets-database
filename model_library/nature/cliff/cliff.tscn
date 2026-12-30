@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/cliff/cliff.glb" id="1_rm8pb"]
+
+[node name="Cliff" type="Node3D" unique_id=539505363]
+metadata/model_id = "cliff"
+
+[node name="Model" parent="." unique_id=1335162551 instance=ExtResource("1_rm8pb")]
+
+[editable path="Model"]

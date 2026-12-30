@@ -1,0 +1,180 @@
+{
+ "id": "monster_yeti",
+ "name_ar": "وحش الثلج (ييتي)",
+ "name_en": "Snow Yeti boss",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 2.72,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 2.01
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 4.78
+  },
+  "attack": {
+   "seconds": 0.65,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "monster_yeti.tscn",
+ "verdict": "وحش كبير ديال الثلج، مزيان كـ Boss فـ كوكب الثلج",
+ "group": "boss",
+ "size": [
+  2.12,
+  2.72,
+  1.02
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/monster_yeti_v1.glb",
+   "bytes": 77376,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1848,
+   "verts": 1704,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 0,
+    "meshes": 143232,
+    "total": 143232,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/monster_yeti_v2.glb",
+   "bytes": 313704.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run",
+    "إضافة خرائط UV (9 أسطح) وتيكستور PNG إجرائي (4 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1848,
+   "verts": 1704.0,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 262144,
+    "meshes": 143232,
+    "total": 405376,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:56",
+   "file": "monster_yeti.glb",
+   "bytes": 395152.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 4 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1848,
+   "verts": 1704.0,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 786432,
+    "meshes": 143232,
+    "total": 929664,
+    "texture_count": 12,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "animated",
+  "any",
+  "boss",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "fantasy",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "rpg",
+  "tower_defense",
+  "walkable"
+ ]
+}

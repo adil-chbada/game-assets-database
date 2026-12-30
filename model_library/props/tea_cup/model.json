@@ -1,0 +1,96 @@
+{
+ "id": "tea_cup",
+ "name_ar": "كاس ديال أتاي",
+ "name_en": "Tea cup",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Jurita Burger, Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/tea_set_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-food-and-kitchen",
+ "source_file": "tea_set_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.067,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tea_cup.tscn",
+ "verdict": "واجد للماب",
+ "group": "kitchen",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tea_cup_v0.glb",
+   "bytes": 1426120.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4156,
+   "verts": 2328.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 62184,
+    "total": 2159376,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tea_cup.glb",
+   "bytes": 62940.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 4,156 لـ 700، والضو باقي ديال الأصل",
+    "التصاور ولاو 256 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 700,
+   "verts": 350.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 98344,
+    "meshes": 22012,
+    "total": 120356,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.11,
+  0.07,
+  0.13
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

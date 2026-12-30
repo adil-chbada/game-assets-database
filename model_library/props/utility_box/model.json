@@ -1,0 +1,97 @@
+{
+ "id": "utility_box",
+ "name_ar": "صندوق ديال الضو كبير",
+ "name_en": "Utility box",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/utility_box_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-industrial-and-infrastructure",
+ "source_file": "utility_box_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.12,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "utility_box.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/utility_box_v0.glb",
+   "bytes": 2028840.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 6268,
+   "verts": 5068.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 119016,
+    "total": 2216208,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "utility_box.glb",
+   "bytes": 258704.0,
+   "changes": [
+    "نقصنا المثلثات من 6,268 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1676.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 87190,
+    "total": 480446,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.92,
+  1.12,
+  0.43
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

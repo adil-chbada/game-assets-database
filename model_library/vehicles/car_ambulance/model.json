@@ -1,0 +1,124 @@
+{
+ "id": "car_ambulance",
+ "name_ar": "إسعاف",
+ "name_en": "Ambulance van",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 2.49,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_ambulance.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "vehicles",
+ "size": [
+  2.12,
+  2.48,
+  5.47
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/car_ambulance_v1.glb",
+   "bytes": 28960,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 0,
+    "meshes": 39424,
+    "total": 39424,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/car_ambulance_v2.glb",
+   "bytes": 427596.0,
+   "changes": [
+    "إضافة خرائط UV (10 أسطح) وتيكستور PNG إجرائي (6 خامات) لتحسين الواقعية"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 262144,
+    "meshes": 39424,
+    "total": 301568,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:04",
+   "file": "car_ambulance.glb",
+   "bytes": 588124.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 6 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [],
+   "tris": 320,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 1179648,
+    "meshes": 39424,
+    "total": 1219072,
+    "texture_count": 18,
+    "lods": 1
+   }
+  }
+ ],
+ "paint": "#f0f2f5",
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "low_poly",
+  "mobile_friendly",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

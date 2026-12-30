@@ -1,0 +1,94 @@
+{
+ "id": "onion",
+ "name_ar": "بصلة",
+ "name_en": "Onion",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kuutti Siitonen (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/yellow_onion",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-food-and-kitchen",
+ "source_file": "yellow_onion/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.086,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "onion.tscn",
+ "verdict": "واجد للماب",
+ "group": "food",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/onion_v0.glb",
+   "bytes": 2077000.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 5444,
+   "verts": 3349.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 86248,
+    "total": 2183440,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "onion.glb",
+   "bytes": 70388.0,
+   "changes": [
+    "نقصنا المثلثات من 5,444 لـ 700، والضو باقي ديال الأصل",
+    "التصاور ولاو 256 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 700,
+   "verts": 348.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 98344,
+    "meshes": 21948,
+    "total": 120292,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.07,
+  0.09,
+  0.07
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "low_poly",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival"
+ ]
+}

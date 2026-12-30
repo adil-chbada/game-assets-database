@@ -1,0 +1,92 @@
+{
+ "id": "bed",
+ "name_ar": "ناموسية",
+ "name_en": "Bed frame",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Luca B (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/old_bed_frame",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "old_bed_frame/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.197,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "bed.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/bed_v0.glb",
+   "bytes": 4363040.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 49990,
+   "verts": 35560.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 1463204,
+    "total": 3560396,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "bed.glb",
+   "bytes": 959532.0,
+   "changes": [
+    "نقصنا المثلثات من 49,990 لـ 4,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4309,
+   "verts": 2797.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 384232,
+    "total": 1957136,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.9,
+  1.19,
+  2.0
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

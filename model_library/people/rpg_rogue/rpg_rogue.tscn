@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/rpg_rogue/rpg_rogue.glb" id="1_hmwrm"]
+
+[node name="RpgRogue" type="Node3D" unique_id=380939026]
+metadata/model_id = "rpg_rogue"
+
+[node name="Model" parent="." unique_id=355792705 instance=ExtResource("1_hmwrm")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=640270374]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,163 @@
+{
+ "id": "medieval_knight",
+ "name_ar": "فارس مدرّع واقعي",
+ "name_en": "Medieval knight",
+ "kind": "people",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib PBR Studio (v1.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave3_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.76,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.8,
+   "loop": true,
+   "speed": 1.65
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 4.4
+  },
+  "attack": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.45,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cheer": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "medieval_knight.tscn",
+ "verdict": "موديل PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، PBR v1.5",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:24:10",
+   "file": "history/medieval_knight_v1.glb",
+   "bytes": 381052.0,
+   "changes": [
+    "موديل جديد لسد ثغرات مصفوفة العوالم والحقب",
+    "خامات PBR كاملة (Albedo + Normal + MetallicRoughness) وحركات -loop"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 476,
+   "verts": 786.0,
+   "bones": 0,
+   "surfaces": 18,
+   "vram": {
+    "textures": 983040,
+    "meshes": 37728,
+    "total": 1020768,
+    "texture_count": 15,
+    "lods": 0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "medieval_knight.glb",
+   "bytes": 465356.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 1904 مثلث)",
+    "إضافة حركات جديدة من بنك الحركات: jump, cheer"
+   ],
+   "clips": [
+    "attack",
+    "cheer",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 1904,
+   "verts": 1884.0,
+   "bones": 0,
+   "surfaces": 18,
+   "vram": {
+    "textures": 983040,
+    "meshes": 90432,
+    "total": 1073472,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_talk",
+  "cc0",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "fantasy",
+  "hero",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "npc",
+  "open_world",
+  "past",
+  "people",
+  "realistic",
+  "rpg",
+  "story",
+  "survival",
+  "walkable"
+ ]
+}

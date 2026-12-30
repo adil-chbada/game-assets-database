@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/carpet/carpet_normal.jpg" id="1_jwbdm"]
+
+[resource]
+resource_name = "cloth_cream"
+cull_mode = 2
+albedo_color = Color(0.8039216, 0.73333335, 0.58431375, 1)
+roughness = 0.95
+normal_enabled = true
+normal_scale = 0.35
+normal_texture = ExtResource("1_jwbdm")
+backlight_enabled = true
+backlight = Color(0.44215688, 0.40333334, 0.32137257, 0.55)

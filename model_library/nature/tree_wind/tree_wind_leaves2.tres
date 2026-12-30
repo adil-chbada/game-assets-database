@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/foliage.gdshader" id="1_7hbdk"]
+[ext_resource type="Texture2D" path="res://model_library/nature/tree_wind/tree_wind_leaves_c.png" id="2_w88dk"]
+[ext_resource type="Texture2D" path="res://model_library/nature/tree_wind/tree_wind_leaves_n.jpg" id="3_rehgh"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7hbdk")
+shader_parameter/albedo_tex = ExtResource("2_w88dk")
+shader_parameter/normal_tex = ExtResource("3_rehgh")
+shader_parameter/use_normal = true
+shader_parameter/tint = null
+shader_parameter/cutoff = null
+shader_parameter/roughness = null
+shader_parameter/wind = 0.4092
+shader_parameter/wind_speed = null
+shader_parameter/backlight = null
+shader_parameter/glow = null
+shader_parameter/snow = null
+shader_parameter/fade_from = null
+shader_parameter/fade_to = null

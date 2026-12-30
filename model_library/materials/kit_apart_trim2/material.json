@@ -1,0 +1,20 @@
+{
+ "id": "kit_apart_trim2",
+ "name_ar": "زواق ديال العمارة 2",
+ "name_en": "Apartment trim 2",
+ "use": "kit",
+ "metres": 0,
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modular_urban_apartments_facade",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

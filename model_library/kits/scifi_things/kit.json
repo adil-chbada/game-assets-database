@@ -1,0 +1,531 @@
+{
+	"folder": "sci-fi-essentials-kit",
+	"materials": 12,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				-0.05
+			],
+			"clips": [
+				"Attack",
+				"BackFlip",
+				"Charging",
+				"Hit",
+				"Idle",
+				"Look"
+			],
+			"id": "enemy_eyedrone",
+			"low": -0.5,
+			"size": [
+				1.0,
+				1.0,
+				0.89
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"clips": [
+				"Attack",
+				"Charge",
+				"Hit",
+				"Idle",
+				"Look",
+				"Run",
+				"TurnOff",
+				"Walk"
+			],
+			"id": "enemy_quadshell",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				2.02,
+				1.49,
+				1.97
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.32
+			],
+			"clips": [
+				"Attack",
+				"AttackAuto",
+				"Hanging",
+				"Hit",
+				"Idle",
+				"Look",
+				"Run",
+				"TurnOff",
+				"Walk"
+			],
+			"id": "enemy_trilobite",
+			"low": -0.01,
+			"parts": 2,
+			"size": [
+				2.54,
+				2.49,
+				2.72
+			]
+		},
+		{
+			"at": [
+				-0.15,
+				0.0
+			],
+			"id": "gun_pistol",
+			"low": -0.08,
+			"size": [
+				0.44,
+				0.25,
+				0.07
+			]
+		},
+		{
+			"at": [
+				-0.19,
+				0.0
+			],
+			"id": "gun_revolver",
+			"low": -0.11,
+			"parts": 2,
+			"size": [
+				0.53,
+				0.26,
+				0.08
+			]
+		},
+		{
+			"at": [
+				-0.22,
+				0.0
+			],
+			"id": "gun_rifle",
+			"low": -0.09,
+			"size": [
+				1.06,
+				0.37,
+				0.09
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gun_smg_ammo",
+			"low": -0.16,
+			"size": [
+				0.06,
+				0.28,
+				0.04
+			]
+		},
+		{
+			"at": [
+				-0.42,
+				0.0
+			],
+			"id": "gun_sniper",
+			"low": -0.12,
+			"size": [
+				1.72,
+				0.33,
+				0.06
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				0.0
+			],
+			"id": "gun_sniper_ammo",
+			"low": -0.08,
+			"size": [
+				0.14,
+				0.15,
+				0.03
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_ammo",
+			"low": 0.01,
+			"size": [
+				0.57,
+				0.28,
+				0.72
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_ammo_closed",
+			"low": 0.01,
+			"size": [
+				0.57,
+				0.41,
+				0.72
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_ammo_small",
+			"low": 0.01,
+			"size": [
+				0.4,
+				0.28,
+				0.43
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_barrel1",
+			"low": 0.0,
+			"size": [
+				0.72,
+				1.11,
+				0.65
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_barrel2_closed",
+			"low": 0.0,
+			"size": [
+				0.54,
+				0.77,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_barrel2_open",
+			"low": 0.0,
+			"size": [
+				0.54,
+				1.1,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.07
+			],
+			"id": "prop_chair",
+			"low": -0.01,
+			"size": [
+				0.88,
+				1.64,
+				1.12
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.05
+			],
+			"clips": [
+				"Close",
+				"Idle_Closed",
+				"Idle_Open",
+				"Open"
+			],
+			"id": "prop_chest",
+			"low": 0.01,
+			"parts": 2,
+			"size": [
+				1.84,
+				0.94,
+				0.98
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate",
+			"low": 0.0,
+			"size": [
+				1.57,
+				1.5,
+				1.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate_large",
+			"low": 0.0,
+			"size": [
+				3.47,
+				1.5,
+				1.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate_tarp",
+			"low": -0.01,
+			"size": [
+				1.72,
+				1.57,
+				1.71
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_crate_tarp_large",
+			"low": 0.0,
+			"size": [
+				3.22,
+				1.57,
+				1.72
+			]
+		},
+		{
+			"at": [
+				0.31,
+				-0.31
+			],
+			"id": "prop_desk_l",
+			"low": 0.0,
+			"size": [
+				2.22,
+				0.94,
+				2.22
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.01
+			],
+			"id": "prop_desk_medium",
+			"low": 0.0,
+			"size": [
+				2.84,
+				0.94,
+				1.03
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.01
+			],
+			"id": "prop_desk_small",
+			"low": 0.0,
+			"size": [
+				2.06,
+				0.94,
+				1.03
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				0.0
+			],
+			"id": "prop_grenade",
+			"low": -0.13,
+			"size": [
+				0.13,
+				0.24,
+				0.09
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_healthpack",
+			"low": -0.26,
+			"size": [
+				0.43,
+				0.6,
+				0.17
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_healthpack_tube",
+			"low": -0.14,
+			"size": [
+				0.15,
+				0.31,
+				0.15
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_keycard",
+			"low": -0.15,
+			"size": [
+				0.18,
+				0.48,
+				0.05
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.02
+			],
+			"id": "prop_locker",
+			"low": 0.0,
+			"size": [
+				0.98,
+				2.67,
+				0.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.11
+			],
+			"id": "prop_mine",
+			"low": 0.0,
+			"size": [
+				0.81,
+				0.82,
+				0.7
+			]
+		},
+		{
+			"at": [
+				0.03,
+				0.0
+			],
+			"id": "prop_mug",
+			"low": 0.0,
+			"size": [
+				0.18,
+				0.17,
+				0.13
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.1
+			],
+			"id": "prop_satellitedish",
+			"low": -0.03,
+			"size": [
+				1.84,
+				5.79,
+				2.78
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_shelves_thinshort",
+			"low": 0.0,
+			"size": [
+				1.37,
+				1.21,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_shelves_thintall",
+			"low": 0.0,
+			"size": [
+				1.37,
+				2.67,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_shelves_wideshort",
+			"low": 0.0,
+			"size": [
+				1.98,
+				1.21,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_shelves_widetall",
+			"low": 0.0,
+			"size": [
+				1.98,
+				2.67,
+				0.54
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "prop_syringe",
+			"low": -0.16,
+			"size": [
+				0.11,
+				0.65,
+				0.11
+			]
+		}
+	],
+	"repo": "q",
+	"scale": 1.0,
+	"surfaces_before": 50,
+	"surfaces_now": 50,
+	"tris": 114431
+}

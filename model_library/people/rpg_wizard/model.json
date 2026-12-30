@@ -1,0 +1,228 @@
+{
+ "id": "rpg_wizard",
+ "name_ar": "ساحر شايب",
+ "name_en": "Old wizard",
+ "kind": "people",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "RPG Characters",
+ "source_page": "https://opengameart.org/content/lowpoly-rpg-characters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Wizard.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.628,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 3.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.932,
+   "measured": 0.932,
+   "slip": 0.47
+  },
+  "run": {
+   "seconds": 0.875,
+   "loop": true,
+   "speed": 2.886,
+   "measured": 2.886,
+   "slip": 1.384
+  },
+  "roll": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.75,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.167,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cast": {
+   "seconds": 1.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cast_big": {
+   "seconds": 1.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.75,
+   "loop": false,
+   "speed": 0.0
+  },
+  "idle_alert": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "rpg_wizard.tscn",
+ "verdict": "دابا عندو عينين، زوين من قريب ومن بعيد",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/rpg_wizard_v0.glb",
+   "bytes": 1699536.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "death",
+    "idle",
+    "idle_alert",
+    "Idle_Weapon",
+    "pick_up",
+    "punch",
+    "hit",
+    "RecieveHit_Attacking",
+    "roll",
+    "run",
+    "Run_Weapon",
+    "cast",
+    "cast_big",
+    "attack",
+    "walk"
+   ],
+   "tris": 5376,
+   "verts": 3007.0,
+   "bones": 44,
+   "surfaces": 6,
+   "vram": {
+    "textures": 873840,
+    "meshes": 273992,
+    "total": 1147832,
+    "texture_count": 2,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/rpg_wizard_v1.glb",
+   "bytes": 972892.0,
+   "changes": [
+    "4 حتى 8 د القطع ولاو وحدة، والسلاح بوحدو تقدر تحيدو",
+    "44 عظم ولاو 30",
+    "نقصنا التصويرة لـ 512"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "roll",
+    "punch",
+    "pick_up",
+    "hit",
+    "death",
+    "cast",
+    "cast_big",
+    "attack",
+    "idle_alert"
+   ],
+   "tris": 5376.0,
+   "verts": 3007.0,
+   "bones": 30.0,
+   "surfaces": 2.0,
+   "vram": {
+    "textures": 218480.0,
+    "meshes": 305980.0,
+    "total": 524460.0,
+    "texture_count": 2.0,
+    "lods": 5.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "rpg_wizard.glb",
+   "bytes": 975420.0,
+   "changes": [
+    "الوجه كان بلا عينين: زدناهم"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "roll",
+    "punch",
+    "pick_up",
+    "hit",
+    "death",
+    "cast",
+    "cast_big",
+    "attack",
+    "idle_alert"
+   ],
+   "tris": 5416,
+   "verts": 3051.0,
+   "bones": 30,
+   "surfaces": 2,
+   "vram": {
+    "textures": 218480,
+    "meshes": 308372,
+    "total": 526852,
+    "texture_count": 2,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "civilian",
+  "combat",
+  "customizable",
+  "elder",
+  "fantasy",
+  "hero",
+  "medieval",
+  "mobile_friendly",
+  "npc",
+  "past",
+  "people",
+  "rpg",
+  "story",
+  "walkable"
+ ]
+}

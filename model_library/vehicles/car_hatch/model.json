@@ -1,0 +1,80 @@
+{
+ "id": "car_hatch",
+ "name_ar": "طاكسي صغير",
+ "name_en": "Small taxi",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/cars.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 1.555,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "car_hatch.tscn",
+ "verdict": "بحال الطاكسيات الصغار ديال المدن",
+ "group": "vehicles",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "car_hatch.glb",
+   "bytes": 648076.0,
+   "changes": [
+    "صاوبناها من الصفر بالأرقام، بلا ماركة",
+    "الرويضات بوحدهم: كيدورو وكيتلواو",
+    "الصباغة كتاخد أي لون، والغبرة كتقدر تنقص ولا تزاد"
+   ],
+   "clips": [],
+   "tris": 15444,
+   "verts": 8584.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 700056,
+    "meshes": 511700,
+    "total": 1211756,
+    "texture_count": 3,
+    "lods": 5
+   }
+  }
+ ],
+ "paint": [
+  0.809,
+  0.248,
+  0.206
+ ],
+ "hair": false,
+ "size": [
+  1.96,
+  1.55,
+  4.0
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ]
+}

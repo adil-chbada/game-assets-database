@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_jeans/woman_jeans_hairmask.png" id="1_q5x1j"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_jeans/woman_jeans.glb" id="2_vot22"]
+[ext_resource type="Material" path="res://model_library/people/woman_jeans/woman_jeans_hair.tres" id="3_pmx1b"]
+
+[node name="WomanJeans" type="Node3D" unique_id=16733207]
+metadata/model_id = "woman_jeans"
+metadata/hair_mask = ExtResource("1_q5x1j")
+metadata/hair_level = 0.0066
+
+[node name="Model" parent="." unique_id=236761708 instance=ExtResource("2_vot22")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(236761708, 456405499) index="0" unique_id=1022477881]
+surface_material_override/1 = ExtResource("3_pmx1b")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1910280278]
+autoplay = &"idle"
+
+[editable path="Model"]

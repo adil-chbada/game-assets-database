@@ -1,0 +1,155 @@
+{
+ "id": "prototype",
+ "name_ar": "قطع التجريب",
+ "name_en": "Prototype pieces",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/prototype-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "prototype-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "prototype.tscn",
+ "group": "prototype",
+ "pieces": 145,
+ "show": [
+  {
+   "id": "floor_small_square",
+   "size": [
+    2.6,
+    0.0,
+    2.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "number_2",
+   "size": [
+    0.52,
+    1.3,
+    0.78
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "shape_cube_half",
+   "size": [
+    2.6,
+    1.3,
+    2.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "stairs_small",
+   "size": [
+    2.6,
+    2.6,
+    2.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "wall_window_barred_medium",
+   "size": [
+    0.78,
+    2.6,
+    2.6
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "145 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/prototype.zip",
+   "bytes": 376653,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 12568,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 205,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "prototype.tscn",
+   "bytes": 604168,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 12568,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 205,
+   "vram": {
+    "textures": 174776,
+    "meshes": 620668,
+    "total": 795444,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "casual",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "pickup",
+  "platformer",
+  "present"
+ ]
+}

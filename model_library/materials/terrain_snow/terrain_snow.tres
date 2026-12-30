@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/terrain.gdshader" id="1_7pxv0"]
+[ext_resource type="Texture2D" path="res://model_library/materials/snow/snow_color.jpg" id="2_caiid"]
+[ext_resource type="Texture2D" path="res://model_library/materials/snow/snow_normal.jpg" id="3_nlbkc"]
+[ext_resource type="Texture2D" path="res://model_library/materials/gravel/gravel_color.jpg" id="4_ufii8"]
+[ext_resource type="Texture2D" path="res://model_library/materials/gravel/gravel_normal.jpg" id="5_oixxp"]
+[ext_resource type="Texture2D" path="res://model_library/materials/rock_wall/rock_wall_color.jpg" id="6_g7qvl"]
+
+[resource]
+resource_name = "terrain_snow"
+render_priority = 0
+shader = ExtResource("1_7pxv0")
+shader_parameter/ground_c = ExtResource("2_caiid")
+shader_parameter/ground_n = ExtResource("3_nlbkc")
+shader_parameter/path_c = ExtResource("4_ufii8")
+shader_parameter/path_n = ExtResource("5_oixxp")
+shader_parameter/rock_c = ExtResource("6_g7qvl")
+shader_parameter/ground_tint = Color(1, 1, 1, 1)
+shader_parameter/other_tint = Color(0.9098039, 0.9411765, 0.98039216, 1)
+shader_parameter/path_tint = Color(0.78431374, 0.8, 0.83137256, 1)
+shader_parameter/rock_tint = Color(1.6, 2.3, 3.6, 1)
+shader_parameter/ground_size = null
+shader_parameter/path_size = null
+shader_parameter/rock_size = null
+shader_parameter/wet = 0.0

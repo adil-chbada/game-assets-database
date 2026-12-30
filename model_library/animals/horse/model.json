@@ -1,0 +1,156 @@
+{
+ "id": "horse",
+ "name_ar": "عود",
+ "name_en": "Horse",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Horse_Brown_01/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 2.042,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "graze": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.033,
+   "loop": true,
+   "speed": 1.268,
+   "stretch": 1.005,
+   "drop": 0.06
+  },
+  "trot": {
+   "seconds": 0.533,
+   "loop": true,
+   "speed": 3.242,
+   "stretch": 0.997,
+   "drop": 0.036
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 7.032,
+   "stretch": 1.32,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 1.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "horse.tscn",
+ "verdict": "المشية زوينة، والجري مقبول",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/horse_v0.glb",
+   "bytes": 1688764.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 3272,
+   "verts": 1644.0,
+   "bones": 39,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 104684,
+    "total": 8493332,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "horse.glb",
+   "bytes": 662908.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 3272,
+   "verts": 1644.0,
+   "bones": 39,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 124100,
+    "total": 1697004,
+    "texture_count": 3,
+    "lods": 7
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "combat",
+  "farm_animal",
+  "farming",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

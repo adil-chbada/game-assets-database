@@ -1,0 +1,37 @@
+rock_tall|حيط ديال الصخر|Rock face|مزيان لجنب الجبل
+rock_block|صخرة واقفة بالخز|Standing mossy rock|عالية كتر من راجل
+boulder_long|صخور متراصين|Row of rocks|كيخبيو اللاعب
+boulder_big|صخرة كبيرة صفرا|Large yellow boulder|3 أمتار، مزيانة للصحرا
+boulder_flat|صخرة مبسطة|Flat boulder|صغيرة وخفيفة
+cliff|جرف صغير|Small cliff|8 أمتار، كيتعاود باش يصايب جبل
+cliff_long|جرف طويل|Long cliff|20 متر، القطعة الأساسية ديال وادي
+cliff_coast|جرف ديال البحر|Sea cliff|92 متر، كيسد الأفق ديال البحر
+rocks_coast|صخور على البحر|Coast rocks|كبيرة بزاف، 60 متر
+rocks_shore|حجر ديال الشط|Shore rocks|كيتحط حدا الما
+moss_rock_flat|حجرة مبسطة بالخز|Flat mossy rock|مزيانة للغابة
+moss_rock_tall|حجرة عالية بالخز|Tall mossy rock|مزيانة للغابة
+moss_rock_small|حجرة صغيرة بالخز|Small mossy rock|كتقدر تدير منها بزاف
+fern_wide|نبتة عريضة ديال الأرض|Wide ground plant|حدا الشجر
+fern_small|نبتة صغيرة|Small ground plant|خفيفة بزاف
+heath|شجيرة ديال الخلا|Heath shrub|للأرض الناشفة
+daisy|وردة بيضا|White flower|خفيفة
+gazania|نبتة ديال الرمل|Sand plant|للصحرا والبحر
+dandelion|هندباء|Dandelion|حدا الطريق
+nettle|حريكة|Nettle|عالية، مزيانة للخراب
+periwinkle|ورد وردي|Pink periwinkle|لون زوين فالجردة
+weed|ربيع عريض|Broad weed|حدا الحيوط
+stump|جدرة ديال شجرة مقطوعة|Tree stump|للغابة
+stump_old|جدرة قديمة بالخز|Old mossy stump|للغابة
+log|جذع طايح|Fallen trunk|3 أمتار
+log_big|جذع كبير طايح|Large fallen trunk|كيقطع الطريق
+trunk_dead|جذع ناشف|Dry trunk|للصحرا
+branches|غصن ناشف|Dry branch|على الأرض
+tree_quiver|شجرة ديال الصحرا|Desert quiver tree|عالية، كتعطي الصحرا روح
+tree_quiver_small|نبتة ديال الصحرا|Young quiver tree|بحال نخلة صغيرة
+plant_tropical|نبتة استوائية|Tropical plant|للغابة الحارة والدار
+plant_broad|نبتة بالوراق المخططين|Striped-leaf plant|للدار والجردة
+anthurium|نبتة بالوراق الطوال|Long-leaf plant|للغابة الحارة
+tree_jacaranda|شجرة كبيرة ديال الظل|Large shade tree|20 متر، أكبر شجرة عندنا
+tree_wind|شجرة عوجة بالريح|Wind-bent tree|للشط والجبل
+tree_low|شجرة واطية فالصخر|Low tree on rock|للجبل
+tree_fir_tall|صنوبر عالي|Tall fir|14 متر، للغابة الكبيرة

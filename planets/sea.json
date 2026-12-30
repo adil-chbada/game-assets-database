@@ -1,0 +1,203 @@
+{
+ "air": [
+  [
+   "underwater",
+   -10
+  ]
+ ],
+ "id": "sea",
+ "order": 7,
+ "name_ar": "كوكب البحر",
+ "name_en": "Sea planet",
+ "about": "قاع البحر: حوت كبير وصغير، قرش ودلفين كيعومو من فوقك",
+ "style": "cartoon",
+ "eras": [
+  "present",
+  "past",
+  "future"
+ ],
+ "ball": {
+  "land_a": "#1d8a8f",
+  "land_b": "#e3cf8d",
+  "sea": "#0d4a86",
+  "air": "#6fd6ee",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 48.0
+ },
+ "accent": "#35c6d8",
+ "sky": {
+  "type": "toon",
+  "top": "#0b3f72",
+  "middle": "#1673a4",
+  "low": "#2f9dbb",
+  "cloudiness": 0.0
+ },
+ "sun": {
+  "yaw": 140,
+  "pitch": -66,
+  "color": "#bfeefa",
+  "energy": 1.15
+ },
+ "ambient": {
+  "energy": 0.95,
+  "color": "#5fb6d6"
+ },
+ "fog": {
+  "color": "#1f83a8",
+  "density": 0.016,
+  "aerial": 0.6
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.0,
+  "white": 4.0,
+  "saturation": 1.12,
+  "contrast": 1.0
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#d9c98f",
+  "grass_b": "#c9b67a",
+  "path_a": "#efe2b4",
+  "path_b": "#dccb95",
+  "rock_a": "#5b7d8c",
+  "hills": 9.0,
+  "seed": 48
+ },
+ "simple": {
+  "sun": 0.78,
+  "ambient_energy": 0.9,
+  "web": 0.47
+ },
+ "start_as": "t_pirate",
+ "zones": [
+  {
+   "kind": "animals",
+   "angle": 180,
+   "spread": 300,
+   "from": 12,
+   "rows": 2,
+   "gap": 6.0,
+   "wander": 5.0
+  },
+  {
+   "kind": "people",
+   "angle": 0,
+   "spread": 60,
+   "from": 11,
+   "rows": 1,
+   "gap": 5.0,
+   "wander": 2.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "sea_floor/sea_rock",
+   "count": 80,
+   "from": 22,
+   "to": 115,
+   "scale": [
+    0.7,
+    2.2
+   ],
+   "solid": 0.9,
+   "shade": 1.2
+  },
+  {
+   "id": "sea_floor/coral_branch_red",
+   "count": 70,
+   "from": 14,
+   "to": 90,
+   "scale": [
+    0.8,
+    1.8
+   ]
+  },
+  {
+   "id": "sea_floor/coral_branch_orange",
+   "count": 65,
+   "from": 14,
+   "to": 90,
+   "scale": [
+    0.8,
+    1.7
+   ]
+  },
+  {
+   "id": "sea_floor/coral_brain_pink",
+   "count": 55,
+   "from": 15,
+   "to": 85,
+   "scale": [
+    0.7,
+    1.6
+   ]
+  },
+  {
+   "id": "sea_floor/coral_table_blue",
+   "count": 45,
+   "from": 18,
+   "to": 95,
+   "scale": [
+    0.8,
+    1.8
+   ],
+   "solid": 0.4,
+   "shade": 1.4
+  },
+  {
+   "id": "sea_floor/kelp_tall",
+   "count": 110,
+   "from": 14,
+   "to": 95,
+   "scale": [
+    0.9,
+    2.0
+   ]
+  },
+  {
+   "id": "sea_floor/seaweed",
+   "count": 120,
+   "from": 12,
+   "to": 85,
+   "scale": [
+    0.8,
+    1.8
+   ]
+  },
+  {
+   "id": "sea_floor/anemone_orange",
+   "count": 50,
+   "from": 12,
+   "to": 75,
+   "scale": [
+    0.8,
+    1.5
+   ]
+  }
+ ],
+ "grass": {
+  "id": "toon_blades",
+  "count": 2600,
+  "radius": 70,
+  "scale": [
+   1.4,
+   3.4
+  ],
+  "tint_a": "#1f8f6a",
+  "tint_b": "#7fbf4a",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "groups": [
+  "water"
+ ],
+ "petals": {
+  "color": "#e6fbff",
+  "count": 300,
+  "up": true
+ }
+}

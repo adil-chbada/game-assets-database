@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_wizard/t_wizard_hairmask.png" id="1_xd3kb"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_wizard/t_wizard.glb" id="2_4nq1a"]
+
+[node name="TWizard" type="Node3D" unique_id=1989559055]
+metadata/model_id = "t_wizard"
+metadata/hair_mask = ExtResource("1_xd3kb")
+metadata/hair_level = 0.6383
+
+[node name="Model" parent="." unique_id=226449897 instance=ExtResource("2_4nq1a")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1990452579]
+autoplay = &"idle"
+
+[editable path="Model"]

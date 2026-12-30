@@ -1,0 +1,49 @@
+{
+ "counts": {
+  "barrel_broken": 1,
+  "boulder": 10,
+  "boulder_big": 6,
+  "boulder_flat": 8,
+  "boulder_long": 10,
+  "cannon": 1,
+  "ceramic_vase": 1,
+  "chest": 1,
+  "cliff_long": 10,
+  "crate_long": 1,
+  "fort_wall_broken": 1,
+  "gazania": 420,
+  "heath": 160,
+  "jug": 1,
+  "tree_quiver": 21,
+  "tree_quiver_small": 5
+ },
+ "draws": 100,
+ "id": "place_canyon",
+ "kits": {},
+ "low": -1.00312554836273,
+ "materials": [
+  "terrain_desert"
+ ],
+ "spots": 9,
+ "things": 114,
+ "tris": 356527,
+ "uses": [
+  "barrel_broken",
+  "boulder",
+  "boulder_big",
+  "boulder_flat",
+  "boulder_long",
+  "cannon",
+  "ceramic_vase",
+  "chest",
+  "cliff_long",
+  "crate_long",
+  "fort_wall_broken",
+  "gazania",
+  "heath",
+  "jug",
+  "tree_quiver",
+  "tree_quiver_small"
+ ],
+ "walk": 3591
+}

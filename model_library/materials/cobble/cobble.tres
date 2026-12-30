@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/cobble/cobble_color.jpg" id="1_g51fy"]
+[ext_resource type="Texture2D" path="res://model_library/materials/cobble/cobble_normal.jpg" id="2_tik6s"]
+[ext_resource type="Texture2D" path="res://model_library/materials/cobble/cobble_orm.jpg" id="3_43etk"]
+
+[resource]
+resource_name = "cobble"
+albedo_texture = ExtResource("1_g51fy")
+roughness_texture = ExtResource("3_43etk")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_tik6s")
+uv1_scale = Vector3(0.41666666, 0.41666666, 0.41666666)
+texture_filter = 5

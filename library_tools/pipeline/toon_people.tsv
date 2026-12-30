@@ -1,0 +1,38 @@
+t_kimono_woman	Kimono_Female	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012], "Clothes": [0.62, 0.16, 0.22], "Band": [0.8, 0.62, 0.25], "Hair": [0.02, 0.014, 0.012]}
+t_kimono_man	Kimono_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012], "Clothes": [0.1, 0.14, 0.27]}
+t_ninja	Ninja_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012], "Main": [0.022, 0.024, 0.034]}
+t_ninja_woman	Ninja_Female	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012], "Main": [0.022, 0.024, 0.034]}
+t_ninja_sand	Ninja_Sand	{"Skin": [0.33, 0.165, 0.085], "Face": [0.03, 0.018, 0.012]}
+t_pirate	Pirate_Male	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_pirate_woman	Pirate_Female	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_cowboy	Cowboy_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_cowgirl	Cowboy_Female	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012]}
+t_viking	Viking_Male	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012]}
+t_viking_woman	Viking_Female	{"Top": [0.20, 0.10, 0.05], "Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_witch	Witch	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012]}
+t_wizard	Wizard	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_elf	Elf	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_goblin	Goblin_Male	{}
+t_goblin_woman	Goblin_Female	{}
+t_knight_gold	Knight_Golden_Male	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_knight_silver	Knight_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_old_gentleman	OldClassy_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_old_lady	OldClassy_Female	{"Skin": [0.72, 0.47, 0.34], "Face": [0.03, 0.018, 0.012]}
+t_chef	Chef_Male	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_chef_woman	Chef_Female	{"Skin": [0.155, 0.075, 0.04], "Face": [0.03, 0.018, 0.012], "Hair": [0.02, 0.014, 0.012]}
+t_doctor_old	Doctor_Male_Old	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_doctor_woman	Doctor_Female_Young	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_doctor_man	Doctor_Male_Young	{"Skin": [0.33, 0.165, 0.085], "Face": [0.03, 0.018, 0.012], "Hair": [0.025, 0.016, 0.012]}
+t_soldier	Soldier_Male	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_soldier_woman	Soldier_Female	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_soldier_blue	BlueSoldier_Male	{"Skin": [0.155, 0.075, 0.04], "Face": [0.03, 0.018, 0.012]}
+t_suit_man	Suit_Male	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012]}
+t_suit_woman	Suit_Female	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_worker_woman	Worker_Female	{"Skin": [0.33, 0.165, 0.085], "Face": [0.03, 0.018, 0.012]}
+t_casual_two	Casual2_Male	{"Skin": [0.46, 0.25, 0.14], "Face": [0.03, 0.018, 0.012]}
+t_casual_two_woman	Casual2_Female	{"Skin": [0.62, 0.36, 0.23], "Face": [0.03, 0.018, 0.012], "Shirt": [0.6, 0.2, 0.12]}
+t_casual_three	Casual3_Male	{"Skin": [0.155, 0.075, 0.04], "Face": [0.03, 0.018, 0.012], "Shirt": [0.1, 0.3, 0.33], "Hair": [0.012, 0.009, 0.008]}
+t_casual_three_woman	Casual3_Female	{"Skin": [0.33, 0.165, 0.085], "Face": [0.03, 0.018, 0.012], "Shirt": [0.62, 0.45, 0.12], "Hair": [0.03, 0.018, 0.012]}
+t_bald	Casual_Bald	{"Skin": [0.33, 0.165, 0.085], "Face": [0.03, 0.018, 0.012]}
+t_zombie_man	Zombie_Male	{}
+t_zombie_woman	Zombie_Female	{}

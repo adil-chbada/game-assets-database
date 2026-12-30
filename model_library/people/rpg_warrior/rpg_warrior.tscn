@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/rpg_warrior/rpg_warrior.glb" id="1_oduay"]
+
+[node name="RpgWarrior" type="Node3D" unique_id=812056361]
+metadata/model_id = "rpg_warrior"
+
+[node name="Model" parent="." unique_id=792813243 instance=ExtResource("1_oduay")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=543298484]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/anime_kei_car/anime_kei_car.glb" id="1"]
+[ext_resource type="Material" path="res://model_library/vehicles/anime_kei_car/anime_kei_car_paint.tres" id="2"]
+
+[node name="AnimeKeiCar" type="Node3D"]
+metadata/model_id = "anime_kei_car"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[node name="Body" parent="Model" index="0"]
+surface_material_override/0 = ExtResource("2")
+
+[editable path="Model"]

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/picture_tall/picture_tall.glb" id="1_ni4qw"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_anpu1"]
+points = PackedVector3Array(0.29703966, 0.84767455, 0.01572381, -0.3036746, -0.0066745877, -0.010974601, -0.3036746, -0.0066745877, 0.01572381, -0.3036746, 0.84767455, -0.010974601, 0.29703966, -0.0066745877, -0.010974601, 0.29703966, -0.0066745877, 0.01572381, -0.3036746, 0.84767455, 0.01572381, 0.29703966, 0.84767455, -0.010974601)
+
+[node name="PictureTall" type="Node3D" unique_id=875529828]
+metadata/model_id = "picture_tall"
+
+[node name="Model" parent="." unique_id=178910427 instance=ExtResource("1_ni4qw")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2006984880]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1595703467]
+shape = SubResource("ConvexPolygonShape3D_anpu1")
+
+[editable path="Model"]

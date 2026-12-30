@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_cyber/anime_cyber_hairmask.png" id="1_hj36w"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_cyber/anime_cyber.glb" id="2_wk53t"]
+[ext_resource type="Material" path="res://model_library/people/anime_cyber/anime_cyber_drawn0.tres" id="3_4m2ud"]
+[ext_resource type="Material" path="res://model_library/people/anime_cyber/anime_cyber_drawn1.tres" id="4_ngsfu"]
+
+[node name="AnimeCyber" type="Node3D" unique_id=2010109467]
+metadata/model_id = "anime_cyber"
+metadata/hair_mask = ExtResource("1_hj36w")
+metadata/hair_level = 0.5135
+
+[node name="Model" parent="." unique_id=2061181374 instance=ExtResource("2_wk53t")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(2061181374, 2059334806) index="0" unique_id=1509540860]
+surface_material_override/0 = ExtResource("3_4m2ud")
+surface_material_override/1 = ExtResource("4_ngsfu")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=71266342]
+autoplay = &"idle"
+
+[editable path="Model"]

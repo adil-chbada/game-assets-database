@@ -1,0 +1,88 @@
+{
+ "id": "tree_savanna",
+ "name_ar": "شجرة ديال السافانا",
+ "name_en": "Savanna tree",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/tree_small_02",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "tree_small_02/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 4.717,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tree_savanna.tscn",
+ "verdict": "من 2 مليون مثلث لأقل من 7 آلاف",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/tree_savanna_v0.glb",
+   "bytes": 105657036.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2062487,
+   "verts": 1777278.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 6291576,
+    "meshes": 62488594,
+    "total": 68780170,
+    "texture_count": 9,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "tree_savanna.glb",
+   "bytes": 2380484.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "الجذع والغصان تنقصو",
+    "زدنا ليها الريح",
+    "نقصنا حجم 4 تصاور لـ 512px باش نخففو VRAM",
+    "نقصنا حجم 3 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "tris": 6637,
+   "verts": 7775.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262151,
+    "meshes": 316870,
+    "total": 579021,
+    "texture_count": 8,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "desert",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

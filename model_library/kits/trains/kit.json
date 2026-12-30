@@ -1,0 +1,1391 @@
+{
+	"folder": "train-kit",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				-3.51,
+				4.49
+			],
+			"id": "railroad_corner_large_ramp",
+			"low": -2.0,
+			"size": [
+				8.98,
+				2.2,
+				8.97
+			]
+		},
+		{
+			"at": [
+				-3.51,
+				4.49
+			],
+			"id": "railroad_corner_large",
+			"low": -2.0,
+			"size": [
+				8.97,
+				0.2,
+				8.97
+			]
+		},
+		{
+			"at": [
+				-1.51,
+				2.49
+			],
+			"id": "railroad_corner_small_ramp",
+			"low": -2.02,
+			"size": [
+				4.98,
+				2.22,
+				4.98
+			]
+		},
+		{
+			"at": [
+				-1.51,
+				2.49
+			],
+			"id": "railroad_corner_small",
+			"low": -2.0,
+			"size": [
+				4.98,
+				0.2,
+				4.98
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				4.0
+			],
+			"id": "railroad_curve",
+			"low": -2.0,
+			"size": [
+				5.97,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-3.52,
+				4.49
+			],
+			"id": "railroad_damaged_corner_large_ramp",
+			"low": -2.01,
+			"size": [
+				8.96,
+				2.21,
+				8.98
+			]
+		},
+		{
+			"at": [
+				-3.51,
+				4.48
+			],
+			"id": "railroad_damaged_corner_large",
+			"low": -2.0,
+			"size": [
+				8.98,
+				0.2,
+				8.96
+			]
+		},
+		{
+			"at": [
+				-1.51,
+				2.49
+			],
+			"id": "railroad_damaged_corner_small_ramp",
+			"low": -2.02,
+			"size": [
+				4.99,
+				2.22,
+				4.98
+			]
+		},
+		{
+			"at": [
+				-1.51,
+				2.48
+			],
+			"id": "railroad_damaged_corner_small",
+			"low": -2.0,
+			"size": [
+				4.99,
+				0.2,
+				5.01
+			]
+		},
+		{
+			"at": [
+				-2.01,
+				4.0
+			],
+			"id": "railroad_damaged_curve",
+			"low": -2.0,
+			"size": [
+				5.94,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_bend_large",
+			"low": -2.0,
+			"size": [
+				2.05,
+				8.0,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.01
+			],
+			"id": "railroad_damaged_straight_bend",
+			"low": -2.02,
+			"size": [
+				2.05,
+				4.02,
+				4.02
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_bump_down",
+			"low": -3.01,
+			"size": [
+				2.06,
+				1.21,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_bump_up",
+			"low": -2.0,
+			"size": [
+				2.05,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_hill_beginning",
+			"low": -2.0,
+			"size": [
+				2.05,
+				2.14,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_hill_complete_half",
+			"low": -2.0,
+			"size": [
+				2.05,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_hill_complete",
+			"low": -2.0,
+			"size": [
+				2.05,
+				2.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.93
+			],
+			"id": "railroad_damaged_straight_hill_end",
+			"low": -2.0,
+			"size": [
+				2.06,
+				2.2,
+				8.14
+			]
+		},
+		{
+			"at": [
+				0.01,
+				4.0
+			],
+			"id": "railroad_damaged_straight_skew_left_side",
+			"low": -2.99,
+			"size": [
+				2.05,
+				2.0,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_skew_left",
+			"low": -2.69,
+			"size": [
+				2.05,
+				1.45,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				4.0
+			],
+			"id": "railroad_damaged_straight_skew_right_side",
+			"low": -3.01,
+			"size": [
+				2.03,
+				2.03,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight_skew_right",
+			"low": -2.69,
+			"size": [
+				2.05,
+				1.45,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_damaged_straight",
+			"low": -2.0,
+			"size": [
+				2.06,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-3.65,
+				4.35
+			],
+			"id": "railroad_rail_corner_large_ramp",
+			"low": -2.0,
+			"size": [
+				8.7,
+				2.2,
+				8.7
+			]
+		},
+		{
+			"at": [
+				-3.65,
+				4.35
+			],
+			"id": "railroad_rail_corner_large",
+			"low": -2.0,
+			"size": [
+				8.7,
+				0.2,
+				8.7
+			]
+		},
+		{
+			"at": [
+				-1.65,
+				2.35
+			],
+			"id": "railroad_rail_corner_small_ramp",
+			"low": -2.0,
+			"size": [
+				4.7,
+				2.2,
+				4.7
+			]
+		},
+		{
+			"at": [
+				-1.65,
+				2.35
+			],
+			"id": "railroad_rail_corner_small",
+			"low": -2.0,
+			"size": [
+				4.7,
+				0.2,
+				4.7
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				4.0
+			],
+			"id": "railroad_rail_curve",
+			"low": -2.0,
+			"size": [
+				5.4,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_bend_large",
+			"low": -2.0,
+			"size": [
+				1.4,
+				8.0,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "railroad_rail_straight_bend",
+			"low": -2.0,
+			"size": [
+				1.4,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_bump_down",
+			"low": -3.0,
+			"size": [
+				1.4,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_bump_up",
+			"low": -2.0,
+			"size": [
+				1.4,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_hill_beginning",
+			"low": -2.0,
+			"size": [
+				1.4,
+				2.14,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_hill_complete_half",
+			"low": -2.0,
+			"size": [
+				1.4,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight_hill_complete",
+			"low": -2.0,
+			"size": [
+				1.4,
+				2.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.93
+			],
+			"id": "railroad_rail_straight_hill_end",
+			"low": -2.0,
+			"size": [
+				1.4,
+				2.2,
+				8.14
+			]
+		},
+		{
+			"at": [
+				0.01,
+				4.0
+			],
+			"id": "railroad_rail_straight_skew_left_side",
+			"low": -2.7,
+			"size": [
+				1.43,
+				1.43,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.01,
+				4.0
+			],
+			"id": "railroad_rail_straight_skew_left",
+			"low": -2.49,
+			"size": [
+				1.43,
+				1.13,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				4.0
+			],
+			"id": "railroad_rail_straight_skew_right_side",
+			"low": -2.7,
+			"size": [
+				1.43,
+				1.43,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				4.0
+			],
+			"id": "railroad_rail_straight_skew_right",
+			"low": -2.49,
+			"size": [
+				1.43,
+				1.13,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_rail_straight",
+			"low": -2.0,
+			"size": [
+				1.4,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_bend_large",
+			"low": -2.0,
+			"size": [
+				2.0,
+				8.0,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				2.0
+			],
+			"id": "railroad_straight_bend",
+			"low": -2.0,
+			"size": [
+				2.0,
+				4.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_bump_down",
+			"low": -3.0,
+			"size": [
+				2.0,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_bump_up",
+			"low": -2.0,
+			"size": [
+				2.0,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_hill_beginning",
+			"low": -2.0,
+			"size": [
+				2.0,
+				2.14,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_hill_complete_half",
+			"low": -2.0,
+			"size": [
+				2.0,
+				1.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_hill_complete",
+			"low": -2.0,
+			"size": [
+				2.0,
+				2.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				3.93
+			],
+			"id": "railroad_straight_hill_end",
+			"low": -2.0,
+			"size": [
+				2.0,
+				2.2,
+				8.14
+			]
+		},
+		{
+			"at": [
+				0.01,
+				4.0
+			],
+			"id": "railroad_straight_skew_left_side",
+			"low": -2.99,
+			"size": [
+				1.99,
+				1.99,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_skew_left",
+			"low": -2.67,
+			"size": [
+				2.0,
+				1.42,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				4.0
+			],
+			"id": "railroad_straight_skew_right_side",
+			"low": -2.99,
+			"size": [
+				1.99,
+				1.99,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight_skew_right",
+			"low": -2.67,
+			"size": [
+				2.0,
+				1.42,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				4.0
+			],
+			"id": "railroad_straight",
+			"low": -2.0,
+			"size": [
+				2.0,
+				0.2,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "spline_segment",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.15,
+				0.5
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "spline_track_damaged",
+			"low": 0.0,
+			"size": [
+				1.4,
+				0.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "spline_track",
+			"low": 0.0,
+			"size": [
+				1.4,
+				0.2,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_detailed",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.3,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_single_detailed",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.3,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track_single",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.3,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "track",
+			"low": 0.0,
+			"size": [
+				2.0,
+				0.3,
+				2.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_box",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.4,
+				2.6,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_coal",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.4,
+				3.29,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_container_blue",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.0,
+				2.72,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_container_green",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.0,
+				2.72,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_container_red",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.0,
+				2.72,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_dirt",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.4,
+				3.29,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_flatbed_wood",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				2.32,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_flatbed",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				2.32,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_lumber",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.2,
+				2.32,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_tank_large",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.77,
+				3.5,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_tank",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.77,
+				3.5,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_carriage_wood",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.4,
+				3.15,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_connector",
+			"low": 0.0,
+			"size": [
+				1.8,
+				1.8,
+				0.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_diesel_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.4,
+				3.19,
+				4.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_diesel_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.0,
+				2.97,
+				4.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.32
+			],
+			"id": "train_diesel_box_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.7,
+				3.35,
+				5.25
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.3
+			],
+			"id": "train_diesel_box_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.6,
+				3.3,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.3
+			],
+			"id": "train_diesel_box_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.7,
+				3.3,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_diesel_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.0,
+				2.92,
+				4.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_bullet_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.64,
+				3.27,
+				5.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_bullet_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.6,
+				3.27,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_bullet_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.6,
+				3.27,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_city_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				3.37,
+				4.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_city_b",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.6,
+				4.44,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_city_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				3.37,
+				5.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_double_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.57,
+				3.85,
+				5.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_double_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.57,
+				3.85,
+				5.28
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_double_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.57,
+				3.85,
+				5.28
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.1
+			],
+			"id": "train_electric_square_a",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.26,
+				4.64,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_square_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.6,
+				3.57,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_square_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				3.57,
+				5.2
+			]
+		},
+		{
+			"at": [
+				-0.18,
+				0.0
+			],
+			"id": "train_electric_subway_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.7,
+				3.14,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_subway_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				3.14,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_electric_subway_c",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.7,
+				3.14,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_locomotive_a",
+			"low": 0.0,
+			"parts": 6,
+			"size": [
+				2.86,
+				3.32,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_locomotive_b",
+			"low": 0.0,
+			"parts": 6,
+			"size": [
+				2.63,
+				3.32,
+				5.2
+			]
+		},
+		{
+			"at": [
+				-0.07,
+				0.0
+			],
+			"id": "train_locomotive_c",
+			"low": 0.0,
+			"parts": 6,
+			"size": [
+				2.86,
+				3.32,
+				5.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.3
+			],
+			"id": "train_locomotive_passenger_a",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.39,
+				3.3,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.05,
+				0.3
+			],
+			"id": "train_locomotive_passenger_b",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.49,
+				3.3,
+				5.2
+			]
+		},
+		{
+			"at": [
+				0.05,
+				0.11
+			],
+			"id": "train_tram_classic",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.5,
+				5.04,
+				5.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "train_tram_modern",
+			"low": 0.0,
+			"parts": 4,
+			"size": [
+				2.26,
+				4.6,
+				5.37
+			]
+		},
+		{
+			"at": [
+				0.05,
+				0.1
+			],
+			"id": "train_tram_round",
+			"low": 0.0,
+			"parts": 5,
+			"size": [
+				2.51,
+				4.99,
+				5.2
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 2.0,
+	"surfaces_before": 207,
+	"surfaces_now": 207,
+	"tris": 75409
+}

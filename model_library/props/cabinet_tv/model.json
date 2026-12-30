@@ -1,0 +1,93 @@
+{
+ "id": "cabinet_tv",
+ "name_ar": "موبل ديال التلفازة",
+ "name_en": "TV cabinet",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Patrik Pangerl (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modern_wooden_cabinet",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "source_file": "modern_wooden_cabinet/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.679,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cabinet_tv.tscn",
+ "verdict": "واجد للماب",
+ "group": "furniture",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cabinet_tv_v0.glb",
+   "bytes": 3071204.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 24976,
+   "verts": 31535.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 1064196,
+    "total": 3161388,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cabinet_tv.glb",
+   "bytes": 730792.0,
+   "changes": [
+    "نقصنا المثلثات من 24,976 لـ 4,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4500,
+   "verts": 2678.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 300712,
+    "total": 1873616,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  2.44,
+  0.68,
+  0.52
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

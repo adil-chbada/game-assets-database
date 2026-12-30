@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/pavers/pavers_color.jpg" id="1_rfuxb"]
+[ext_resource type="Texture2D" path="res://model_library/materials/pavers/pavers_normal.jpg" id="2_22sfd"]
+[ext_resource type="Texture2D" path="res://model_library/materials/pavers/pavers_orm.jpg" id="3_m6657"]
+
+[resource]
+resource_name = "pavers"
+albedo_texture = ExtResource("1_rfuxb")
+roughness_texture = ExtResource("3_m6657")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_22sfd")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

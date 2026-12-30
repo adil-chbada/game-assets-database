@@ -1,0 +1,157 @@
+{
+ "id": "turrets",
+ "name_ar": "مدافع الدفاع",
+ "name_en": "Turrets",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/lowpoly-steampunk-turrets",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "lowpoly-steampunk-turrets",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "turrets.tscn",
+ "group": "strategy",
+ "pieces": 37,
+ "show": [
+  {
+   "id": "cannon_1",
+   "size": [
+    1.38,
+    1.88,
+    1.4
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.01
+   ]
+  },
+  {
+   "id": "gearcannon_2",
+   "size": [
+    1.88,
+    1.87,
+    1.5
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.06
+   ]
+  },
+  {
+   "id": "gun_6",
+   "size": [
+    2.02,
+    2.23,
+    2.78
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.7
+   ]
+  },
+  {
+   "id": "laser_machinegun",
+   "size": [
+    1.38,
+    2.29,
+    2.57
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.54
+   ]
+  },
+  {
+   "id": "teleporter5",
+   "size": [
+    1.76,
+    4.82,
+    1.76
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "37 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/turrets.zip",
+   "bytes": 1282654,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 81458,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 207,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "turrets.tscn",
+   "bytes": 2069885,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "جمعنا الألوان فالقطعة: من 207 سطح لـ 105، يعني طلبات رسم قل",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 1 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)",
+    "الملف ما كانش كيهز الألوان كاملين، رجعناهم"
+   ],
+   "clips": [],
+   "tris": 81458,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 105,
+   "vram": {
+    "textures": 0,
+    "meshes": 4342044,
+    "total": 4342044,
+    "texture_count": 0,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "kits",
+  "medieval",
+  "modular_kit",
+  "past",
+  "strategy",
+  "tower_defense"
+ ]
+}

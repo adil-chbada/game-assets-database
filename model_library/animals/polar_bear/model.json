@@ -1,0 +1,175 @@
+{
+ "id": "polar_bear",
+ "name_ar": "دب قطبي",
+ "name_en": "Polar bear",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.575,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.56
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 4.25
+  },
+  "attack": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "polar_bear.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "land",
+ "size": [
+  0.95,
+  1.57,
+  2.52
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/polar_bear_v1.glb",
+   "bytes": 62312,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1440,
+   "verts": 1422,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 0,
+    "meshes": 114624,
+    "total": 114624,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/polar_bear_v2.glb",
+   "bytes": 181712.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run",
+    "إضافة خرائط UV (7 أسطح) وتيكستور PNG إجرائي (2 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1440,
+   "verts": 1422.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 262144,
+    "meshes": 114624,
+    "total": 376768,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:56",
+   "file": "polar_bear.glb",
+   "bytes": 222672.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 2 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1440,
+   "verts": 1422.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 393216,
+    "meshes": 114624,
+    "total": 507840,
+    "texture_count": 6,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

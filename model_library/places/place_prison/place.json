@@ -1,0 +1,43 @@
+{
+ "counts": {
+  "camera_security": 2,
+  "crate_open": 1,
+  "gate_iron": 1,
+  "light_caged": 5,
+  "payphone": 1,
+  "stool_folding": 8,
+  "table_round": 2,
+  "trash_can_rust": 1,
+  "tyre": 1
+ },
+ "draws": 35,
+ "id": "place_prison",
+ "kits": {},
+ "low": -0.300000011920929,
+ "materials": [
+  "cloth_cream",
+  "cloth_ochre",
+  "concrete",
+  "concrete_worn",
+  "lamp_warm",
+  "lamp_white",
+  "metal_plate",
+  "paint_green",
+  "steel"
+ ],
+ "spots": 10,
+ "things": 22,
+ "tris": 59119,
+ "uses": [
+  "camera_security",
+  "crate_open",
+  "gate_iron",
+  "light_caged",
+  "payphone",
+  "stool_folding",
+  "table_round",
+  "trash_can_rust",
+  "tyre"
+ ],
+ "walk": 453
+}

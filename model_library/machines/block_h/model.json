@@ -1,0 +1,246 @@
+{
+ "id": "block_h",
+ "name_ar": "روبو موف، مربع",
+ "name_en": "Blocky purple robot",
+ "kind": "machines",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "Blocky Characters",
+ "source_page": "https://opengameart.org/content/blocky-characters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "GLB format/character-h.glb",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.7,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.375,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.708,
+   "loop": true,
+   "speed": 0.0,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "run": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 0.0,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "sit": {
+   "seconds": 0.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "drive": {
+   "seconds": 0.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.375,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.375,
+   "loop": false,
+   "speed": 0.0
+  },
+  "yes": {
+   "seconds": 0.708,
+   "loop": true,
+   "speed": 0.0
+  },
+  "no": {
+   "seconds": 0.708,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "seconds": 0.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "rifle_idle": {
+   "seconds": 0.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "rifle_shoot": {
+   "seconds": 0.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "kick": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "interact": {
+   "seconds": 0.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "wheelchair_sit": {
+   "seconds": 0.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "wheelchair_move": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "block_h.tscn",
+ "verdict": "خفيف بزاف، 20 حركة، دير منهم بزاف",
+ "group": "block",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/block_h_v0.glb",
+   "bytes": 123260.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "wheelchair-move-right",
+    "wheelchair-move-left",
+    "wheelchair-move-back",
+    "wheelchair_move",
+    "wheelchair_sit",
+    "interact-left",
+    "interact",
+    "attack-kick-left",
+    "kick",
+    "punch",
+    "attack",
+    "rifle_shoot",
+    "holding-left-shoot",
+    "rifle_idle",
+    "holding-left",
+    "no",
+    "yes",
+    "pick_up",
+    "death",
+    "drive",
+    "run",
+    "walk",
+    "idle",
+    "pistol_shoot",
+    "pistol_idle",
+    "sit"
+   ],
+   "tris": 72,
+   "verts": 143.0,
+   "bones": 8,
+   "surfaces": 6,
+   "vram": {
+    "textures": 699064,
+    "meshes": 6768,
+    "total": 705832,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "block_h.glb",
+   "bytes": 108200.0,
+   "changes": [
+    "ردينا القياس بالمتر",
+    "القطع اللي كانو مفرقين تجمعو فجسم واحد: طلب رسم واحد فبلاصة 6"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "sit",
+    "drive",
+    "death",
+    "pick_up",
+    "yes",
+    "no",
+    "pistol_idle",
+    "pistol_shoot",
+    "rifle_idle",
+    "rifle_shoot",
+    "attack",
+    "punch",
+    "kick",
+    "interact",
+    "wheelchair_sit",
+    "wheelchair_move"
+   ],
+   "tris": 72,
+   "verts": 143.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 7208,
+    "total": 181984,
+    "texture_count": 1,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "cartoon",
+  "casual",
+  "cc0",
+  "combat",
+  "enemy",
+  "future",
+  "low_poly",
+  "machines",
+  "mobile_friendly",
+  "robot",
+  "scifi",
+  "space",
+  "walkable"
+ ]
+}

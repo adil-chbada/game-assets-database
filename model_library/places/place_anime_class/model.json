@@ -1,0 +1,108 @@
+{
+ "id": "place_anime_class",
+ "name_ar": "قسم ديال الأنمي",
+ "name_en": "Anime classroom",
+ "kind": "places",
+ "style": "anime",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Quaternius",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_anime_class.tscn",
+ "group": "places",
+ "games": "القصة، الحياة اليومية، الرعب",
+ "things": 41,
+ "uses": [],
+ "kits": {
+  "anime_town": {
+   "chair": 20,
+   "desk": 20,
+   "lockers": 1
+  }
+ },
+ "materials": [
+  "ink_blue",
+  "ink_board",
+  "ink_dark",
+  "ink_floor",
+  "ink_frame",
+  "ink_glass",
+  "ink_glass_warm",
+  "ink_green",
+  "ink_kerb",
+  "ink_lamp",
+  "ink_line",
+  "ink_red",
+  "ink_wall_blue",
+  "ink_wall_cream",
+  "ink_wall_rose",
+  "ink_wall_white",
+  "ink_wood",
+  "ink_wood_dark",
+  "ink_yellow"
+ ],
+ "spots": 6,
+ "walk": 96,
+ "low": -0.300000011920929,
+ "light": "day",
+ "around": "#d9cfc6",
+ "under": "cartoon",
+ "verdict": "كيصلح لـ القصة، الحياة اليومية، الرعب",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_anime_class.tscn",
+   "bytes": 47392,
+   "changes": [
+    "ركبناه من 41 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 4608,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 102,
+   "vram": {
+    "textures": 0,
+    "meshes": 114496,
+    "total": 114496,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "anime",
+  "cc0",
+  "education",
+  "horror",
+  "indoor",
+  "places",
+  "playable_map",
+  "present",
+  "school",
+  "story"
+ ]
+}

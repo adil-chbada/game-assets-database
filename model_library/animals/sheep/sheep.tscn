@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/sheep/sheep.glb" id="1_wd48d"]
+
+[node name="Sheep" type="Node3D" unique_id=1148324202]
+metadata/model_id = "sheep"
+
+[node name="Model" parent="." unique_id=1669330335 instance=ExtResource("1_wd48d")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=858819032]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,151 @@
+{
+ "id": "pet_giraffe",
+ "name_ar": "زرافة مكعب",
+ "name_en": "Cube giraffe",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "Cube Pets",
+ "source_page": "https://opengameart.org/content/cube-pets",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "GLB format/animal-giraffe.glb",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [
+  "المشية والجري من نفس الباقة، CC0",
+  "الوقفة، القفزة، الماكلة، الضربة والموت صايبناهم حنا (tools/moves.py)"
+ ],
+ "height": 2.0,
+ "flies": false,
+ "clips": {
+  "walk": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 1.5,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "run": {
+   "seconds": 0.292,
+   "loop": true,
+   "speed": 3.8,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.583,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "pet_giraffe.tscn",
+ "verdict": "خفيف بزاف، مزيان لألعاب التلفون",
+ "group": "cube",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/pet_giraffe_v0.glb",
+   "bytes": 83872.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "run",
+    "walk"
+   ],
+   "tris": 572,
+   "verts": 1022.0,
+   "bones": 7,
+   "surfaces": 5,
+   "vram": {
+    "textures": 174776,
+    "meshes": 48400,
+    "total": 223176,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "pet_giraffe.glb",
+   "bytes": 94072.0,
+   "changes": [
+    "ردينا القياس بالمتر",
+    "القطع اللي كانو مفرقين تجمعو فجسم واحد: طلب رسم واحد فبلاصة 6"
+   ],
+   "clips": [
+    "walk",
+    "run",
+    "idle",
+    "jump",
+    "eat",
+    "attack",
+    "death"
+   ],
+   "tris": 572,
+   "verts": 1022.0,
+   "bones": 7,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 51292,
+    "total": 226068,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "combat",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "pet",
+  "story",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

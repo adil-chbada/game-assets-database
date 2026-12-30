@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/monster_dragon/monster_dragon.glb" id="1_ahsds"]
+
+[node name="MonsterDragon" type="Node3D" unique_id=860784937]
+metadata/model_id = "monster_dragon"
+
+[node name="Model" parent="." unique_id=1253596430 instance=ExtResource("1_ahsds")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1961189868]
+autoplay = &"idle"
+
+[editable path="Model"]

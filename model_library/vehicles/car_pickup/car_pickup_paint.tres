@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/car_paint.gdshader" id="1_vs83o"]
+[ext_resource type="Texture2D" path="res://model_library/vehicles/car_pickup/car_pickup_paintmask.jpg" id="2_36xpk"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vs83o")
+shader_parameter/paint = Color(0.767, 0.761, 0.735, 1)
+shader_parameter/mask_tex = ExtResource("2_36xpk")
+shader_parameter/dust = null
+shader_parameter/rust = null
+shader_parameter/rust_deep = null
+shader_parameter/dirt = null

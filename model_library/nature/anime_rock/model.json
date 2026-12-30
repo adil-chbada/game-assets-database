@@ -1,0 +1,86 @@
+{
+ "id": "anime_rock",
+ "name_ar": "حجرة أنمي",
+ "name_en": "Anime rock",
+ "kind": "nature",
+ "style": "anime",
+ "era": "present",
+ "origin": "changed_from_ours",
+ "author": "Quaternius",
+ "source": "Stylized Nature MegaKit (standard)",
+ "source_page": "https://opengameart.org/content/stylized-nature-megakit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "glTF/Rock_Medium_1.gltf",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [],
+ "height": 1.591,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "anime_rock.tscn",
+ "verdict": "بنفسجية شوية",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "../toon_rock/original/toon_rock_v0.glb",
+   "bytes": 2532052.0,
+   "changes": [
+    "هي نفس الأصلية ديال حجرة كرتون"
+   ],
+   "clips": [],
+   "tris": 342,
+   "verts": 351.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2796216,
+    "meshes": 7668,
+    "total": 2803884,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "anime_rock.glb",
+   "bytes": 74604.0,
+   "changes": [
+    "خدينا حجرة كرتون وبدلنا ليها الألوان لهاد الكوكب"
+   ],
+   "clips": [],
+   "tris": 342,
+   "verts": 351.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 9204,
+    "total": 183980,
+    "texture_count": 1,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "anime",
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "rpg",
+  "story",
+  "survival"
+ ]
+}

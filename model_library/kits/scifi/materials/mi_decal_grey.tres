@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/scifi/textures/t_decals.png" id="1_j8ru2"]
+
+[resource]
+resource_name = "MI_Decal_Grey"
+albedo_texture = ExtResource("1_j8ru2")
+roughness = 0.75

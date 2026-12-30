@@ -1,0 +1,95 @@
+{
+ "id": "plant_pot",
+ "name_ar": "نبتة ديال الدار",
+ "name_en": "House plant",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/potted_plant_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "potted_plant_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.841,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "plant_pot.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/plant_pot_v0.glb",
+   "bytes": 4860192.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 69806,
+   "verts": 44794.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 1140100,
+    "total": 5334484,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "plant_pot.glb",
+   "bytes": 618504.0,
+   "changes": [
+    "نقصنا المثلثات من 69,806 لـ 4,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4485,
+   "verts": 3516.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 215378,
+    "total": 1001890,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.7,
+  0.84,
+  0.66
+ ],
+ "tags": [
+  "cc0",
+  "food",
+  "indoor",
+  "management",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "story",
+  "survival"
+ ]
+}

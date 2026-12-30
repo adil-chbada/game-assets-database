@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/stucco/stucco_color.jpg" id="1_in1eg"]
+[ext_resource type="Texture2D" path="res://model_library/materials/stucco/stucco_normal.jpg" id="2_03dwv"]
+[ext_resource type="Texture2D" path="res://model_library/materials/stucco/stucco_orm.jpg" id="3_yihy7"]
+
+[resource]
+resource_name = "stucco"
+albedo_texture = ExtResource("1_in1eg")
+roughness_texture = ExtResource("3_yihy7")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_03dwv")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

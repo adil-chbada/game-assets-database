@@ -1,0 +1,20 @@
+{
+ "id": "tiles_patio",
+ "name_ar": "زليج ديال الرياض",
+ "name_en": "Patio Tiles",
+ "use": "floor",
+ "metres": 1.6,
+ "origin": "downloaded_changed",
+ "author": "Dario Barresi (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/patio_tiles",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-ceramic",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

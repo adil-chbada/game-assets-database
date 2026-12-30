@@ -1,0 +1,89 @@
+{
+ "id": "periwinkle",
+ "name_ar": "ورد وردي",
+ "name_en": "Pink periwinkle",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Amal Kumar (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/periwinkle_plant",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-3",
+ "source_file": "periwinkle_plant/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.42,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "periwinkle.tscn",
+ "verdict": "لون زوين فالجردة",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/periwinkle_v0.glb",
+   "bytes": 2105544.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 5338,
+   "verts": 5139.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 168204,
+    "total": 2265396,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "periwinkle.glb",
+   "bytes": 430816.0,
+   "changes": [
+    "نقصنا المثلثات من 5,338 لـ 2,599",
+    "الوراق كان عندهم إطار كحل: قطعناه",
+    "بدلنا القد ديالو 1.4 مرة",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1905.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 524328,
+    "meshes": 77884,
+    "total": 602212,
+    "texture_count": 2,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_casual_three/t_casual_three_hairmask.png" id="1_1yw3a"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_casual_three/t_casual_three.glb" id="2_pruvk"]
+
+[node name="TCasualThree" type="Node3D" unique_id=855081497]
+metadata/model_id = "t_casual_three"
+metadata/hair_mask = ExtResource("1_1yw3a")
+metadata/hair_level = 0.0096
+
+[node name="Model" parent="." unique_id=1572845382 instance=ExtResource("2_pruvk")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1190640954]
+autoplay = &"idle"
+
+[editable path="Model"]

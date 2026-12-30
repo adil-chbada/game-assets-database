@@ -1,0 +1,58 @@
+{
+ "counts": {},
+ "draws": 155,
+ "id": "place_siege",
+ "kits": {
+  "castle": {
+   "bridge_draw": 1,
+   "flag_banner_long": 2,
+   "gate": 1,
+   "rocks_large": 11,
+   "rocks_small": 10,
+   "siege_ballista": 1,
+   "siege_catapult": 1,
+   "siege_catapult_demolished": 1,
+   "siege_ram": 1,
+   "siege_tower": 1,
+   "siege_tower_demolished": 1,
+   "siege_trebuchet": 1,
+   "tower_hexagon_base": 1,
+   "tower_hexagon_mid": 1,
+   "tower_hexagon_roof": 1,
+   "tower_square_base": 4,
+   "tower_square_mid_windows": 4,
+   "tower_square_top_roof": 4,
+   "tree_large": 15,
+   "tree_small": 8,
+   "wall": 25,
+   "wall_doorway": 1
+  },
+  "fantasy_props": {
+   "anvil_log": 1,
+   "barrel": 2,
+   "crate_wooden": 1,
+   "dummy": 2,
+   "stall_empty": 1,
+   "weaponstand": 1,
+   "workbench": 1
+  },
+  "graveyard": {
+   "hay_bale": 1
+  },
+  "survival": {
+   "campfire_pit": 1,
+   "tent_canvas": 3
+  }
+ },
+ "low": -0.595943987369537,
+ "materials": [
+  "toon_grass",
+  "toon_pave",
+  "toon_road"
+ ],
+ "spots": 8,
+ "things": 110,
+ "tris": 42356,
+ "uses": [],
+ "walk": 3476
+}

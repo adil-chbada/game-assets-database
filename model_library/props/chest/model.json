@@ -1,0 +1,97 @@
+{
+ "id": "chest",
+ "name_ar": "صندوق ديال الكنز",
+ "name_en": "Treasure chest",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/treasure_chest",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "treasure_chest/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.619,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "chest.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/chest_v0.glb",
+   "bytes": 6101844.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 103330,
+   "verts": 68481.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 2339080,
+    "total": 4436272,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "chest.glb",
+   "bytes": 347360.0,
+   "changes": [
+    "نقصنا المثلثات من 103,330 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2596,
+   "verts": 2165.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 102570,
+    "total": 495826,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.96,
+  0.62,
+  0.52
+ ],
+ "tags": [
+  "cc0",
+  "fantasy",
+  "indoor",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "pickup",
+  "props",
+  "realistic",
+  "rpg",
+  "story"
+ ]
+}

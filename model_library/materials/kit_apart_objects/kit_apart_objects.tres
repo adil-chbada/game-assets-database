@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_objects/kit_apart_objects_color.jpg" id="1_g3dxi"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_objects/kit_apart_objects_normal.jpg" id="2_v2ofr"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_objects/kit_apart_objects_orm.jpg" id="3_d25e4"]
+
+[resource]
+resource_name = "kit_apart_objects"
+albedo_texture = ExtResource("1_g3dxi")
+roughness_texture = ExtResource("3_d25e4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_v2ofr")
+texture_filter = 5

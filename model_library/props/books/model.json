@@ -1,0 +1,96 @@
+{
+ "id": "books",
+ "name_ar": "كتوبة",
+ "name_en": "Books",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "John Malcolm (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/book_encyclopedia_set_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-office-and-stationery",
+ "source_file": "book_encyclopedia_set_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.237,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "books.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/books_v0.glb",
+   "bytes": 3300572.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 67306,
+   "verts": 67003.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 2037204,
+    "total": 6231588,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "books.glb",
+   "bytes": 281400.0,
+   "changes": [
+    "نقصنا المثلثات من 67,306 لـ 1,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1499,
+   "verts": 1000.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 51218,
+    "total": 837730,
+    "texture_count": 6,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.55,
+  0.24,
+  0.16
+ ],
+ "tags": [
+  "cc0",
+  "fantasy",
+  "indoor",
+  "low_poly",
+  "mobile_friendly",
+  "pickup",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "story"
+ ]
+}

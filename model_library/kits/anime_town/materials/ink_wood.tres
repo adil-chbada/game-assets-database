@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_ciorv"]
+
+[resource]
+resource_name = "ink_wood"
+render_priority = 0
+shader = ExtResource("1_ciorv")
+shader_parameter/color = Color(0.7764706, 0.5411765, 0.33333334, 1)
+shader_parameter/line = Color(0.5803922, 0.3764706, 0.22745098, 1)
+shader_parameter/pattern = 3
+shader_parameter/size = Vector2(0.16, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

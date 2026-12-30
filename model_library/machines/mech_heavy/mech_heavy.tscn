@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/mech_heavy/mech_heavy.glb" id="1_encxj"]
+
+[node name="MechHeavy" type="Node3D" unique_id=801715795]
+metadata/model_id = "mech_heavy"
+
+[node name="Model" parent="." unique_id=62833089 instance=ExtResource("1_encxj")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2029623894]
+autoplay = &"idle"
+
+[editable path="Model"]

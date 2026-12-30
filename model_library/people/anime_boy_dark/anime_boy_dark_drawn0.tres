@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/anime_line.gdshader" id="1_gqvah"]
+[ext_resource type="Texture2D" path="res://model_library/people/anime_boy_dark/anime_boy_dark_color.png" id="2_8vwt4"]
+[ext_resource type="Shader" path="res://model_library/shared/anime.gdshader" id="3_qmm5y"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bhdtv"]
+render_priority = 0
+shader = ExtResource("1_gqvah")
+shader_parameter/albedo_tex = ExtResource("2_8vwt4")
+shader_parameter/cutoff = 0.0
+shader_parameter/width = null
+
+[resource]
+render_priority = 0
+next_pass = SubResource("ShaderMaterial_bhdtv")
+shader = ExtResource("3_qmm5y")
+shader_parameter/albedo_tex = ExtResource("2_8vwt4")
+shader_parameter/cutoff = 0.0
+shader_parameter/shade = null
+shader_parameter/edge = null
+shader_parameter/rim = null
+shader_parameter/tint = null
+shader_parameter/hair_level = null
+shader_parameter/dye = null

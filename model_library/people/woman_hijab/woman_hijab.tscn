@@ -1,0 +1,17 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/woman_hijab/woman_hijab.glb" id="1_j3cam"]
+[ext_resource type="Material" path="res://model_library/people/woman_hijab/woman_hijab_hair.tres" id="2_lgpwg"]
+
+[node name="WomanHijab" type="Node3D" unique_id=2099684521]
+metadata/model_id = "woman_hijab"
+
+[node name="Model" parent="." unique_id=1559628088 instance=ExtResource("1_j3cam")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1559628088, 1243235471) index="0" unique_id=109479090]
+surface_material_override/1 = ExtResource("2_lgpwg")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1904388083]
+autoplay = &"idle"
+
+[editable path="Model"]

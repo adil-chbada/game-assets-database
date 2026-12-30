@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/sakura_small/sakura_small.glb" id="1_imc7w"]
+[ext_resource type="Material" path="res://model_library/nature/sakura_small/sakura_small_leaves1.tres" id="2_4ehbo"]
+
+[node name="SakuraSmall" type="Node3D" unique_id=7959489]
+metadata/model_id = "sakura_small"
+
+[node name="Model" parent="." unique_id=351080474 instance=ExtResource("1_imc7w")]
+
+[node name="sakura_small" parent="Model" index="0" unique_id=2104034156]
+surface_material_override/1 = ExtResource("2_4ehbo")
+
+[editable path="Model"]

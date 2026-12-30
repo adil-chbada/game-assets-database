@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/heath/heath.glb" id="1_jj4ag"]
+
+[node name="Heath" type="Node3D" unique_id=17659835]
+metadata/model_id = "heath"
+
+[node name="Model" parent="." unique_id=1258082262 instance=ExtResource("1_jj4ag")]
+
+[editable path="Model"]

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_bald/t_bald_hairmask.png" id="1_pxd1t"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_bald/t_bald.glb" id="2_p0lbt"]
+
+[node name="TBald" type="Node3D" unique_id=334089838]
+metadata/model_id = "t_bald"
+metadata/hair_mask = ExtResource("1_pxd1t")
+metadata/hair_level = 0.0589
+
+[node name="Model" parent="." unique_id=1452635790 instance=ExtResource("2_p0lbt")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=844537698]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/alien_cyclops/alien_cyclops.glb" id="1_no7dd"]
+
+[node name="AlienCyclops" type="Node3D" unique_id=1485089373]
+metadata/model_id = "alien_cyclops"
+
+[node name="Model" parent="." unique_id=1564790503 instance=ExtResource("1_no7dd")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1907994180]
+autoplay = &"idle"
+
+[editable path="Model"]

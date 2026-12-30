@@ -1,0 +1,20 @@
+{
+ "id": "carpet",
+ "name_ar": "موكيط",
+ "name_en": "Dirty Carpet",
+ "use": "floor",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Rohit Seervi (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/dirty_carpet",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-textiles-and-leather",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

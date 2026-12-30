@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/cabinet_low/cabinet_low.glb" id="1_jdwhe"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_40dpe"]
+points = PackedVector3Array(-0.5554874, 0.02273142, -0.46055993, 0.57323354, 1.1514366, 0.07701871, -0.6060817, 1.1281551, 0.09095991, 0.58901346, 1.1669687, -0.4680328, 0.53715414, 0.02464175, -0.45952895, -0.58752006, 1.166948, -0.46802157, -0.56967014, 0.008319887, 0.046857644, 0.5259766, 0.036379125, 0.0546, -0.26465762, 1.0333228, 0.16681387, 0.00073608756, 0.14241362, 0.1288869, 0.60755396, 1.1281551, 0.09095991, -0.5490589, 0.90060437, 0.1288869, -0.5731147, 1.1527687, 0.077568464, 0.57029647, 0.3399083, 0.028213369, -0.018152721, 1.1470982, 0.1288869, -0.30255404, 1.0522659, 0.16681387, -0.5070484, 1.1227455, 0.1165, -0.30255404, 1.0333228, 0.16681387, -0.26465762, 1.0522659, 0.16681387, -0.52511466, 1.1046275, 0.1165, -0.5422069, 0.053831305, 0.0546)
+
+[node name="CabinetLow" type="Node3D" unique_id=1893822315]
+metadata/model_id = "cabinet_low"
+
+[node name="Model" parent="." unique_id=1982888218 instance=ExtResource("1_jdwhe")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=704235008]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=444269153]
+shape = SubResource("ConvexPolygonShape3D_40dpe")
+
+[editable path="Model"]

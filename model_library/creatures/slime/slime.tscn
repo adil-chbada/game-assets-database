@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/slime/slime.glb" id="1_tfn4i"]
+
+[node name="Slime" type="Node3D" unique_id=1246307471]
+metadata/model_id = "slime"
+
+[node name="Model" parent="." unique_id=30801015 instance=ExtResource("1_tfn4i")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2066397348]
+autoplay = &"idle"
+
+[editable path="Model"]

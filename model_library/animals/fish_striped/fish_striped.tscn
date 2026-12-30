@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/fish_striped/fish_striped.glb" id="1_vblui"]
+
+[node name="FishStriped" type="Node3D" unique_id=2114581152]
+metadata/model_id = "fish_striped"
+
+[node name="Model" parent="." unique_id=261417052 instance=ExtResource("1_vblui")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1313834337]
+autoplay = &"idle"
+
+[editable path="Model"]

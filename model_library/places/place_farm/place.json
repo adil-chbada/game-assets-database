@@ -1,0 +1,79 @@
+{
+ "counts": {},
+ "draws": 424,
+ "id": "place_farm",
+ "kits": {
+  "cars": {
+   "tractor": 1,
+   "tractor_shovel": 1,
+   "truck": 1
+  },
+  "city_industrial": {
+   "building_i": 1,
+   "water_tower": 1,
+   "windmill": 1
+  },
+  "city_suburban": {
+   "building_type_h": 1
+  },
+  "crops": {
+   "apple_4": 5,
+   "carrot_1": 6,
+   "carrot_2": 12,
+   "carrot_3": 12,
+   "carrot_4": 6,
+   "corn_1": 6,
+   "corn_2": 12,
+   "corn_3": 12,
+   "corn_4": 6,
+   "orange_4": 5,
+   "pumpkin_1": 6,
+   "pumpkin_2": 12,
+   "pumpkin_3": 12,
+   "pumpkin_4": 6,
+   "tomato_1": 6,
+   "tomato_2": 12,
+   "tomato_3": 12,
+   "tomato_4": 6,
+   "watermelon_1": 6,
+   "watermelon_2": 12,
+   "watermelon_3": 12,
+   "watermelon_4": 6,
+   "wheat_1": 6,
+   "wheat_2": 12,
+   "wheat_3": 12,
+   "wheat_4": 6
+  },
+  "graveyard": {
+   "hay_bale": 3,
+   "hay_bale_bundled": 1
+  },
+  "nature": {
+   "fence_simple": 78,
+   "flower_redb": 16,
+   "flower_yellowa": 12,
+   "grass": 16,
+   "grass_large": 16,
+   "tree_default": 11,
+   "tree_fat": 6,
+   "tree_oak": 7
+  },
+  "survival": {
+   "barrel": 1,
+   "bucket": 1,
+   "chest": 1,
+   "tool_shovel": 1,
+   "workbench": 1
+  }
+ },
+ "low": -0.369719505310059,
+ "materials": [
+  "toon_earth",
+  "toon_grass"
+ ],
+ "spots": 6,
+ "things": 404,
+ "tris": 195724,
+ "uses": [],
+ "walk": 4300
+}

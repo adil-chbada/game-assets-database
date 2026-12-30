@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_elf/t_elf.glb" id="1_18vm8"]
+
+[node name="TElf" type="Node3D" unique_id=154282317]
+metadata/model_id = "t_elf"
+
+[node name="Model" parent="." unique_id=1012781766 instance=ExtResource("1_18vm8")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=621802508]
+autoplay = &"idle"
+
+[editable path="Model"]

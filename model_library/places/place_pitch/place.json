@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "toon_tree_big": 24
+ },
+ "draws": 95,
+ "id": "place_pitch",
+ "kits": {
+  "sports": {
+   "ball_football": 1,
+   "bench_team": 2,
+   "cone_flat": 6,
+   "corner_flag": 4,
+   "floodlight": 4,
+   "goal_football": 2,
+   "goal_small": 2,
+   "pitch_football": 1,
+   "scoreboard": 1,
+   "stand_seats": 23
+  }
+ },
+ "low": -0.155374094843864,
+ "materials": [
+  "toon_grass_dark"
+ ],
+ "spots": 12,
+ "things": 70,
+ "tris": 114500,
+ "uses": [
+  "toon_tree_big"
+ ],
+ "walk": 426
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/surgeon/surgeon.glb" id="1_kx2o5"]
+
+[node name="Surgeon" type="Node3D" unique_id=1581975712]
+metadata/model_id = "surgeon"
+
+[node name="Model" parent="." unique_id=100400575 instance=ExtResource("1_kx2o5")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=154163717]
+autoplay = &"idle"
+
+[editable path="Model"]

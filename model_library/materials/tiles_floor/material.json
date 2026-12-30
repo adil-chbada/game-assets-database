@@ -1,0 +1,20 @@
+{
+ "id": "tiles_floor",
+ "name_ar": "زليج ديال الأرض",
+ "name_en": "Floor Tiles 06",
+ "use": "floor",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/floor_tiles_06",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-stone",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

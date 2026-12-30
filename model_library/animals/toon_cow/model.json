@@ -1,0 +1,151 @@
+{
+ "id": "toon_cow",
+ "name_ar": "بقرة كرتون",
+ "name_en": "Cartoon cow",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Farm Animals Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Cow.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 1.48,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.083,
+   "loop": true,
+   "speed": 0.72,
+   "measured": 0.809,
+   "slip": 0.168
+  },
+  "run": {
+   "seconds": 1.417,
+   "loop": true,
+   "speed": 2.14,
+   "measured": 2.987,
+   "slip": 0.873
+  },
+  "jump": {
+   "seconds": 1.708,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_cow.tscn",
+ "verdict": "بسيط بزاف وخفيف بزاف",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/toon_cow_v0.glb",
+   "bytes": 397012.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "death",
+    "idle",
+    "jump",
+    "run",
+    "Walk",
+    "walk"
+   ],
+   "tris": 796,
+   "verts": 400.0,
+   "bones": 39,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 69416,
+    "total": 69416,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "toon_cow.glb",
+   "bytes": 380940.0,
+   "changes": [
+    "جوج ولا 3 مواد ولاو وحدة",
+    "39 عظم ولاو أقل",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "death",
+    "attack",
+    "hit"
+   ],
+   "tris": 796,
+   "verts": 400.0,
+   "bones": 28,
+   "surfaces": 1,
+   "vram": {
+    "textures": 200,
+    "meshes": 85620,
+    "total": 85820,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable"
+ ]
+}

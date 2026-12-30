@@ -1,0 +1,155 @@
+{
+ "id": "city_industrial",
+ "name_ar": "معامل ومستودعات",
+ "name_en": "Factories and warehouses",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/city-kit-industrial",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "city-kit-industrial",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "city_industrial.tscn",
+ "group": "city",
+ "pieces": 37,
+ "show": [
+  {
+   "id": "building_d",
+   "size": [
+    7.07,
+    11.32,
+    11.36
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    -0.72
+   ]
+  },
+  {
+   "id": "building_l",
+   "size": [
+    16.67,
+    15.4,
+    14.96
+   ],
+   "low": 0.0,
+   "at": [
+    -3.37,
+    1.79
+   ]
+  },
+  {
+   "id": "building_s",
+   "size": [
+    16.96,
+    6.69,
+    7.33
+   ],
+   "low": 0.0,
+   "at": [
+    -0.08,
+    0.0
+   ]
+  },
+  {
+   "id": "detail_tank",
+   "size": [
+    6.78,
+    3.32,
+    4.12
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "solar_panel_portrait",
+   "size": [
+    3.35,
+    3.28,
+    5.19
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "37 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/city_industrial.zip",
+   "bytes": 546742,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 35390,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 65,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "city_industrial.tscn",
+   "bytes": 1098452,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 3 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 35390,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 65,
+   "vram": {
+    "textures": 174776,
+    "meshes": 1965578,
+    "total": 2140354,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "urban"
+ ]
+}

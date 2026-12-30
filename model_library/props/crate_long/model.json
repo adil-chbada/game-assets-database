@@ -1,0 +1,98 @@
+{
+ "id": "crate_long",
+ "name_ar": "صندوق ديال اللوح طويل",
+ "name_en": "Long wooden crate",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/wooden_crate_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "wooden_crate_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.35,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "crate_long.tscn",
+ "verdict": "واجد للماب",
+ "group": "market",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/crate_long_v0.glb",
+   "bytes": 2274864.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 6576,
+   "verts": 4686.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 115392,
+    "total": 2212584,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "crate_long.glb",
+   "bytes": 244460.0,
+   "changes": [
+    "نقصنا المثلثات من 6,576 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1340.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 71376,
+    "total": 464632,
+    "texture_count": 3,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.82,
+  0.35,
+  0.41
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "low_poly",
+  "management",
+  "market",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "moss_rock_flat",
+ "name_ar": "حجرة مبسطة بالخز",
+ "name_en": "Flat mossy rock",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kless Gyzen (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/rock_moss_set_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-5",
+ "source_file": "rock_moss_set_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.261,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "moss_rock_flat.tscn",
+ "verdict": "مزيانة للغابة",
+ "group": "rocks",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/moss_rock_flat_v0.glb",
+   "bytes": 1122420.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 10996,
+   "verts": 6192.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 167912,
+    "total": 2265104,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "moss_rock_flat.glb",
+   "bytes": 579540.0,
+   "changes": [
+    "نقصنا المثلثات من 10,996 لـ 1,500، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 722.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 45852,
+    "total": 1618756,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

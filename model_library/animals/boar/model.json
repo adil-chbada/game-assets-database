@@ -1,0 +1,157 @@
+{
+ "id": "boar",
+ "name_ar": "حلوف الغابة",
+ "name_en": "Wild boar",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "changed_from_ours",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Pig_Pink_01/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py, tools/beast_moves.py)"
+ ],
+ "height": 0.79,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "graze": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.667,
+   "loop": true,
+   "speed": 0.826,
+   "stretch": 0.985,
+   "drop": 0.06
+  },
+  "trot": {
+   "seconds": 0.333,
+   "loop": true,
+   "speed": 2.112,
+   "stretch": 0.979,
+   "drop": 0.06
+  },
+  "run": {
+   "seconds": 0.3,
+   "loop": true,
+   "speed": 4.583,
+   "stretch": 1.413,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 0.933,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "boar.tscn",
+ "verdict": "كيهاجم براسو",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "../pig/original/pig_v0.glb",
+   "bytes": 3868120.0,
+   "changes": [
+    "هي نفس الأصلية ديال حلوف"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 1646,
+   "verts": 825.0,
+   "bones": 31,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 56296,
+    "total": 8444944,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "boar.glb",
+   "bytes": 877688.0,
+   "changes": [
+    "خدينا حلوف من المكتبة",
+    "الجلد ولا كحل بالشعر الخشين، زدنا ليه النياب والظهر عالي",
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 1718,
+   "verts": 825.0,
+   "bones": 31,
+   "surfaces": 3,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 68752,
+    "total": 1641656,
+    "texture_count": 3,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "combat",
+  "forest",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "air": [
+  [
+   "night",
+   -20
+  ],
+  [
+   "wind",
+   -20
+  ]
+ ],
+ "id": "future",
+ "order": 5,
+ "name_ar": "كوكب المستقبل",
+ "name_en": "Planet of the future",
+ "about": "روبويات وفضائيين فالليل، والنباتات كيضويو",
+ "style": "cartoon",
+ "eras": [
+  "future"
+ ],
+ "ball": {
+  "land_a": "#4a3a8c",
+  "land_b": "#2aa7a0",
+  "sea": "#141a44",
+  "air": "#9d8cff",
+  "cloud": "#6f7bd8",
+  "hard": 1.0,
+  "seed": 93.0
+ },
+ "accent": "#58d6d0",
+ "sky": {
+  "type": "toon",
+  "top": "#090d26",
+  "middle": "#232a68",
+  "low": "#6b4a96",
+  "cloud": "#3c3f86",
+  "cloud_shade": "#23265c",
+  "cloudiness": 0.42,
+  "stars": 0.9
+ },
+ "sun": {
+  "yaw": 132,
+  "pitch": -46,
+  "color": "#cdd6ff",
+  "energy": 0.95
+ },
+ "ambient": {
+  "energy": 0.8,
+  "color": "#8a90b8"
+ },
+ "fog": {
+  "color": "#3a3578",
+  "density": 0.004,
+  "aerial": 0.0
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.1,
+  "white": 4.0,
+  "saturation": 1.02,
+  "contrast": 1.03
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#2a3350",
+  "grass_b": "#34455f",
+  "path_a": "#8a86a0",
+  "path_b": "#716d8c",
+  "rock_a": "#5a5690",
+  "hills": 8.0,
+  "seed": 82
+ },
+ "simple": {
+  "sun": 0.85,
+  "ambient_energy": 1.0,
+  "web": 0.8
+ },
+ "start_as": "mech_scout",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.0,
+   "wander": 2.4
+  },
+  {
+   "kind": "machines",
+   "angle": 180,
+   "spread": 86,
+   "from": 14,
+   "rows": 2,
+   "gap": 7.5,
+   "wander": 3.0
+  },
+  {
+   "kind": "creatures",
+   "angle": 0,
+   "spread": 70,
+   "from": 22,
+   "rows": 1,
+   "gap": 7.0,
+   "wander": 2.5
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 88,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "glow_tree",
+   "count": 18,
+   "from": 44,
+   "to": 112,
+   "scale": [
+    0.7,
+    1.0
+   ],
+   "solid": 0.6,
+   "shade": 2.0
+  },
+  {
+   "id": "glow_pine",
+   "count": 60,
+   "from": 46,
+   "to": 134,
+   "scale": [
+    0.7,
+    1.4
+   ],
+   "solid": 0.35,
+   "shade": 1.6
+  },
+  {
+   "id": "glow_mushroom",
+   "count": 90,
+   "from": 22,
+   "to": 100,
+   "scale": [
+    0.5,
+    1.5
+   ]
+  },
+  {
+   "id": "glow_fern",
+   "count": 170,
+   "from": 20,
+   "to": 95,
+   "scale": [
+    0.8,
+    1.6
+   ]
+  },
+  {
+   "id": "moon_rock",
+   "count": 60,
+   "from": 30,
+   "to": 128,
+   "scale": [
+    0.5,
+    2.2
+   ],
+   "solid": 0.9,
+   "shade": 1.0
+  }
+ ],
+ "grass": {
+  "id": "glow_blades",
+  "count": 15000,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.2
+  ],
+  "tint_a": "#ffffff",
+  "tint_b": "#d8e4ff",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "lamps": 14,
+ "not_groups": [
+  "cube",
+  "mini",
+  "block"
+ ]
+}

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/shutter_door/shutter_door.glb" id="1_leeed"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ikay2"]
+points = PackedVector3Array(0.54571426, 2.4190474, 0.2521095, -0.5590476, -0.019047737, -0.090747625, 0.54571426, -0.019047737, -0.090747625, -0.5590476, 2.4190474, -0.090747625, -0.5590476, 2.1519928, 0.2521095, 0.54571426, 2.4190474, -0.090747625, 0.54571426, -0.019047737, -0.014531046, -0.5590476, -0.019047737, -0.014531046, -0.5590476, 2.4190474, 0.2521095, 0.54571426, 2.1519928, 0.2521095)
+
+[node name="ShutterDoor" type="Node3D" unique_id=293968566]
+metadata/model_id = "shutter_door"
+
+[node name="Model" parent="." unique_id=1632470528 instance=ExtResource("1_leeed")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2060340359]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1572970449]
+shape = SubResource("ConvexPolygonShape3D_ikay2")
+
+[editable path="Model"]

@@ -1,0 +1,79 @@
+{
+ "id": "apart_blue",
+ "name_ar": "دار زرقا ضيقة",
+ "name_en": "Narrow blue house",
+ "kind": "buildings",
+ "style": "realistic",
+ "era": "present",
+ "origin": "assembled",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modular_urban_apartments_facade",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "modular_urban_apartments_facade/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 9.835,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "apart_blue.tscn",
+ "verdict": "3 د الطوابق، كتجي بين جوج عمارات",
+ "group": "city",
+ "materials": [
+  "kit_apart_plaster_blue",
+  "kit_apart_objects",
+  "glass_dark",
+  "kit_apart_trim1",
+  "kit_apart_trim2",
+  "concrete"
+ ],
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "apart_blue.glb",
+   "bytes": 805004.0,
+   "changes": [
+    "ركبناه حنا من القطع ديال المجموعة: الحيوط، البيبان، الشراجم والحواشي",
+    "القطع كانو 185,771 مثلث، ولاو 12,734",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 12734,
+   "verts": 26000.0,
+   "bones": 0,
+   "surfaces": 6,
+   "vram": {
+    "textures": 7864520,
+    "meshes": 544492,
+    "total": 8409012,
+    "texture_count": 15,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  6.85,
+  9.84,
+  12.85
+ ],
+ "tags": [
+  "buildings",
+  "cc0",
+  "city",
+  "open_world",
+  "present",
+  "realistic",
+  "urban"
+ ]
+}

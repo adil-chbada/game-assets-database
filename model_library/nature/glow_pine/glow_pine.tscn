@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/glow_pine/glow_pine.glb" id="1_qo8nq"]
+[ext_resource type="Material" path="res://model_library/nature/glow_pine/glow_pine_leaves1.tres" id="2_gooql"]
+
+[node name="GlowPine" type="Node3D" unique_id=707202583]
+metadata/model_id = "glow_pine"
+
+[node name="Model" parent="." unique_id=1643134886 instance=ExtResource("1_qo8nq")]
+
+[node name="glow_pine" parent="Model" index="0" unique_id=677443001]
+surface_material_override/1 = ExtResource("2_gooql")
+
+[editable path="Model"]

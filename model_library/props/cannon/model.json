@@ -1,0 +1,97 @@
+{
+ "id": "cannon",
+ "name_ar": "مدفع",
+ "name_en": "Cannon",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Yann Kervran (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/cannon_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "cannon_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.774,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cannon.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cannon_v0.glb",
+   "bytes": 3470752.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 41444,
+   "verts": 27972.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 696328,
+    "total": 2793520,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cannon.glb",
+   "bytes": 914860.0,
+   "changes": [
+    "نقصنا المثلثات من 41,444 لـ 4,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4500,
+   "verts": 2740.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 195572,
+    "total": 1768476,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  1.23,
+  0.78,
+  2.3
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fighting",
+  "medieval",
+  "melee",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic",
+  "rpg",
+  "weapon"
+ ]
+}

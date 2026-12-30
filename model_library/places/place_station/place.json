@@ -1,0 +1,48 @@
+{
+ "counts": {},
+ "draws": 163,
+ "id": "place_station",
+ "kits": {
+  "scifi_things": {
+   "prop_ammo": 1,
+   "prop_barrel1": 1,
+   "prop_crate_tarp": 1,
+   "prop_healthpack_tube": 1,
+   "prop_locker": 1
+  },
+  "space_station": {
+   "bed_double": 1,
+   "bed_single": 2,
+   "chair": 4,
+   "chair_armrest": 2,
+   "chair_cushion": 1,
+   "computer_screen": 1,
+   "computer_system": 1,
+   "computer_wide": 1,
+   "container": 1,
+   "container_flat": 1,
+   "container_flat_open": 1,
+   "container_tall": 1,
+   "container_wide": 1,
+   "display_wall_wide": 1,
+   "door_single_closed": 4,
+   "floor": 35,
+   "floor_detail": 5,
+   "floor_panel": 19,
+   "table": 1,
+   "table_display_planet": 1,
+   "table_large": 1,
+   "wall": 43,
+   "wall_banner": 6,
+   "wall_door": 7,
+   "wall_window": 10
+  }
+ },
+ "low": -0.959999978542328,
+ "materials": [],
+ "spots": 8,
+ "things": 156,
+ "tris": 22230,
+ "uses": [],
+ "walk": 659
+}

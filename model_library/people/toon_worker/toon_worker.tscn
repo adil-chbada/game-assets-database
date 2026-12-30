@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/toon_worker/toon_worker.glb" id="1_6lp3i"]
+
+[node name="ToonWorker" type="Node3D" unique_id=2116346537]
+metadata/model_id = "toon_worker"
+
+[node name="Model" parent="." unique_id=1457249789 instance=ExtResource("1_6lp3i")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=665439170]
+autoplay = &"idle"
+
+[editable path="Model"]

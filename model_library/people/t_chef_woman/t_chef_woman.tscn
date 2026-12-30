@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_chef_woman/t_chef_woman_hairmask.png" id="1_hhg8i"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_chef_woman/t_chef_woman.glb" id="2_e48og"]
+
+[node name="TChefWoman" type="Node3D" unique_id=816035931]
+metadata/model_id = "t_chef_woman"
+metadata/hair_mask = ExtResource("1_hhg8i")
+metadata/hair_level = 0.0151
+
+[node name="Model" parent="." unique_id=25768720 instance=ExtResource("2_e48og")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1947840296]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/ladder_iron/ladder_iron.glb" id="1_2jg3f"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_r6e20"]
+points = PackedVector3Array(0.25519395, 1.9656484, 0.055045165, -0.40596902, 1.8555313, -0.018423773, -0.2588945, -0.018369198, -0.018423773, 0.40226847, 6.263398, -0.05516903, -0.40596902, 6.484269, 0.018299907, -0.40596902, 6.263398, -0.05516903, 0.40226847, 2.1126833, -0.05516903, -0.2588945, -0.018369198, 0.055045165, 0.40226847, 6.484269, 0.018299907, 0.25519395, -0.018369198, 0.055045165, -0.40596902, 2.1126833, -0.05516903, 0.25519395, -0.018369198, -0.018423773, -0.2588945, 1.9656484, 0.055045165, 0.40226847, 1.8555313, -0.018423773)
+
+[node name="LadderIron" type="Node3D" unique_id=919892376]
+metadata/model_id = "ladder_iron"
+
+[node name="Model" parent="." unique_id=1635749177 instance=ExtResource("1_2jg3f")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2029868623]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=233186228]
+shape = SubResource("ConvexPolygonShape3D_r6e20")
+
+[editable path="Model"]

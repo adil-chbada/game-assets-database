@@ -1,0 +1,87 @@
+{
+ "id": "dandelion",
+ "name_ar": "هندباء",
+ "name_en": "Dandelion",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/dandelion_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature",
+ "source_file": "dandelion_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.055,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "dandelion.tscn",
+ "verdict": "حدا الطريق",
+ "group": "plants",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/dandelion_v0.glb",
+   "bytes": 2254668.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2604,
+   "verts": 1852.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 45960,
+    "total": 2143152,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "dandelion.glb",
+   "bytes": 502068.0,
+   "changes": [
+    "الوراق كان عندهم إطار كحل: قطعناه",
+    "زدنا ليه الريح"
+   ],
+   "clips": [],
+   "tris": 2604,
+   "verts": 1852.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 524328,
+    "meshes": 65712,
+    "total": 590040,
+    "texture_count": 2,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

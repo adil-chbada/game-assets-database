@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/stool_folding/stool_folding.glb" id="1_uuln4"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_c2vfy"]
+points = PackedVector3Array(0.26284313, 0.4403051, 0.2527249, 0.17875504, 0.0027511884, 0.26968855, 0.2277937, 0.01317209, -0.27754205, 0.2631581, 0.4405693, -0.23549497, -0.22371463, 0.01317209, -0.27754205, -0.2596239, 0.4409846, -0.2359885, -0.18023449, 0.01317209, 0.27824205, -0.2596428, 0.4410005, 0.24516764, -0.22371463, -0.0041978657, -0.2254237, 0.27122116, 0.4212555, 0.260833, 0.2277937, -0.0041978657, -0.2254237, -0.241054, 0.42991838, 0.260833, 0.18436626, 0.01317209, 0.27824205, -0.17526403, 0.0019576766, 0.27066526, -0.21707356, 0.0024427546, -0.26936817, 0.22038564, 0.003211411, -0.26842207, -0.21623056, 0.43980622, 0.25219864)
+
+[node name="StoolFolding" type="Node3D" unique_id=1432307187]
+metadata/model_id = "stool_folding"
+
+[node name="Model" parent="." unique_id=1631580245 instance=ExtResource("1_uuln4")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1735267203]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1279025813]
+shape = SubResource("ConvexPolygonShape3D_c2vfy")
+
+[editable path="Model"]

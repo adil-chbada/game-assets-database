@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/rooster/rooster.glb" id="1_ubiyn"]
+
+[node name="Rooster" type="Node3D" unique_id=473497736]
+metadata/model_id = "rooster"
+
+[node name="Model" parent="." unique_id=1890756659 instance=ExtResource("1_ubiyn")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=2114030050]
+autoplay = &"idle"
+
+[editable path="Model"]

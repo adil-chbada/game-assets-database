@@ -1,0 +1,94 @@
+{
+ "id": "mirror",
+ "name_ar": "مراية",
+ "name_en": "Mirror",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/ornate_mirror_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-decor-and-art",
+ "source_file": "ornate_mirror_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.744,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "mirror.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/mirror_v0.glb",
+   "bytes": 687444.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 14246,
+   "verts": 8978.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 235828,
+    "total": 2333020,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "mirror.glb",
+   "bytes": 260236.0,
+   "changes": [
+    "نقصنا المثلثات من 14,246 لـ 3,999، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 3999,
+   "verts": 2166.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 122354,
+    "total": 515610,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.49,
+  0.74,
+  0.03
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

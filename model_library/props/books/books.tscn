@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/books/books.glb" id="1_n8tyd"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_pnl4n"]
+points = PackedVector3Array(0.27775255, 0.2374, 0.035900407, 0.25972122, 0.22951125, -0.120291, -0.2748762, 0.24069048, -0.12827617, 0.26018906, 0.0065983674, -0.120437205, -0.2661033, 0.24069048, 0.046771433, -0.2748762, -0.004376188, -0.12827617, 0.2504391, 0.0073945248, 0.03836378, -0.2661033, -0.004376188, 0.046771433, 0.26142287, 0.006058572, 0.03130786, 0.24981473, 0.22863777, 0.038162358, -0.2673551, 0.2374, 0.035900407)
+
+[node name="Books" type="Node3D" unique_id=1421970116]
+metadata/model_id = "books"
+
+[node name="Model" parent="." unique_id=1115805535 instance=ExtResource("1_n8tyd")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=125507393]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1315658063]
+shape = SubResource("ConvexPolygonShape3D_pnl4n")
+
+[editable path="Model"]

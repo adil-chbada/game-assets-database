@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_old_lady/t_old_lady_hairmask.png" id="1_aftjg"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_old_lady/t_old_lady.glb" id="2_6ky8l"]
+
+[node name="TOldLady" type="Node3D" unique_id=126158710]
+metadata/model_id = "t_old_lady"
+metadata/hair_mask = ExtResource("1_aftjg")
+metadata/hair_level = 0.3325
+
+[node name="Model" parent="." unique_id=158079226 instance=ExtResource("2_6ky8l")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1385914366]
+autoplay = &"idle"
+
+[editable path="Model"]

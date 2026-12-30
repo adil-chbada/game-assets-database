@@ -1,0 +1,85 @@
+{
+ "id": "rocks_moss",
+ "name_ar": "حجرة بالخز",
+ "name_en": "Mossy rock",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/rock_moss_set_01",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "rock_moss_set_01/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.208,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "rocks_moss.tscn",
+ "verdict": "خفيفة وزوينة",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/rocks_moss_v0.glb",
+   "bytes": 1230260.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 16548,
+   "verts": 8538.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 235896,
+    "total": 2333088,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "rocks_moss.glb",
+   "bytes": 547012.0,
+   "changes": [
+    "نقصنا المثلثات وخلينا نفس التصويرة"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 752.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 31276,
+    "total": 1604180,
+    "texture_count": 3,
+    "lods": 8
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

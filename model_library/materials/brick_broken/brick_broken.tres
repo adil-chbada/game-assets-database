@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/brick_broken/brick_broken_color.jpg" id="1_qb0ch"]
+[ext_resource type="Texture2D" path="res://model_library/materials/brick_broken/brick_broken_normal.jpg" id="2_8ehur"]
+[ext_resource type="Texture2D" path="res://model_library/materials/brick_broken/brick_broken_orm.jpg" id="3_cnvp5"]
+
+[resource]
+resource_name = "brick_broken"
+albedo_texture = ExtResource("1_qb0ch")
+roughness_texture = ExtResource("3_cnvp5")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_8ehur")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+texture_filter = 5

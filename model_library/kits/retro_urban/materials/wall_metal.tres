@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_urban/textures/metal_wall.png" id="1_l8kp3"]
+
+[resource]
+resource_name = "wall_metal"
+albedo_texture = ExtResource("1_l8kp3")

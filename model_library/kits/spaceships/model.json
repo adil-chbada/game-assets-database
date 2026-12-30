@@ -1,0 +1,155 @@
+{
+ "id": "spaceships",
+ "name_ar": "مراكب ديال الفضاء",
+ "name_en": "Spaceships",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "future",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/lowpoly-spaceships-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "lowpoly-spaceships-pack",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "spaceships.tscn",
+ "group": "space",
+ "pieces": 11,
+ "show": [
+  {
+   "id": "challenger",
+   "size": [
+    10.0,
+    2.88,
+    9.69
+   ],
+   "low": -0.78,
+   "at": [
+    0.0,
+    1.94
+   ]
+  },
+  {
+   "id": "executioner",
+   "size": [
+    11.0,
+    2.03,
+    10.1
+   ],
+   "low": -0.85,
+   "at": [
+    0.0,
+    1.67
+   ]
+  },
+  {
+   "id": "insurgent",
+   "size": [
+    6.1,
+    3.15,
+    12.0
+   ],
+   "low": -1.02,
+   "at": [
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "id": "pancake",
+   "size": [
+    8.0,
+    1.98,
+    6.27
+   ],
+   "low": -0.74,
+   "at": [
+    0.0,
+    0.66
+   ]
+  },
+  {
+   "id": "striker",
+   "size": [
+    5.38,
+    2.87,
+    9.0
+   ],
+   "low": -1.53,
+   "at": [
+    0.0,
+    0.73
+   ]
+  }
+ ],
+ "verdict": "11 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/spaceships.zip",
+   "bytes": 922662,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 32064,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 11,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "spaceships.tscn",
+   "bytes": 14664509,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 12 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 32064,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 11,
+   "vram": {
+    "textures": 7689704,
+    "meshes": 1351116,
+    "total": 9040820,
+    "texture_count": 11,
+    "lods": 2
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "future",
+  "kits",
+  "modular_kit",
+  "scifi",
+  "space",
+  "space_station"
+ ]
+}

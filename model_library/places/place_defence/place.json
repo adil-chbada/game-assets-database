@@ -1,0 +1,36 @@
+{
+ "counts": {},
+ "draws": 150,
+ "id": "place_defence",
+ "kits": {
+  "tower_defense": {
+   "enemy_ufo_a": 1,
+   "enemy_ufo_b": 1,
+   "enemy_ufo_c": 1,
+   "enemy_ufo_d": 1,
+   "tile": 76,
+   "tile_corner_square": 11,
+   "tile_crystal": 3,
+   "tile_hill": 3,
+   "tile_rock": 4,
+   "tile_spawn": 1,
+   "tile_spawn_end": 1,
+   "tile_straight": 24,
+   "tile_tree": 17,
+   "tower_round_build_a": 1,
+   "tower_round_build_b": 1,
+   "tower_round_build_c": 1,
+   "tower_square_build_a": 1,
+   "tower_square_build_b": 1
+  }
+ },
+ "low": -1.29999995231628,
+ "materials": [
+  "toon_earth"
+ ],
+ "spots": 15,
+ "things": 149,
+ "tris": 22820,
+ "uses": [],
+ "walk": 707
+}

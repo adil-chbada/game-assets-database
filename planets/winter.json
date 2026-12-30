@@ -1,0 +1,217 @@
+{
+ "air": [
+  [
+   "wind",
+   -11
+  ]
+ ],
+ "id": "winter",
+ "order": 6,
+ "name_ar": "كوكب الثلج",
+ "name_en": "Winter planet",
+ "about": "نفس الموديلات تحت الثلج، باش تشوفهم فجو آخر",
+ "style": "cartoon",
+ "eras": [
+  "present",
+  "past"
+ ],
+ "ball": {
+  "land_a": "#f4f9ff",
+  "land_b": "#b9d6ee",
+  "sea": "#4a8fd0",
+  "air": "#dff2ff",
+  "cloud": "#ffffff",
+  "hard": 1.0,
+  "seed": 44.0
+ },
+ "accent": "#7fd0ff",
+ "sky": {
+  "type": "toon",
+  "top": "#5f8fc4",
+  "middle": "#a9cbe6",
+  "low": "#eef4f8",
+  "cloudiness": 0.7
+ },
+ "sun": {
+  "yaw": 205,
+  "pitch": -24,
+  "color": "#ffe9d2",
+  "energy": 1.05
+ },
+ "ambient": {
+  "energy": 0.8,
+  "color": "#b9cfee"
+ },
+ "fog": {
+  "color": "#dbe8f4",
+  "density": 0.0052,
+  "aerial": 0.2
+ },
+ "tonemap": {
+  "mode": "filmic",
+  "exposure": 1.0,
+  "white": 4.0,
+  "saturation": 1.0,
+  "contrast": 1.0
+ },
+ "ground": {
+  "painted": true,
+  "grass_a": "#dfe9f5",
+  "grass_b": "#f3f8ff",
+  "path_a": "#b7c3d6",
+  "path_b": "#a3b2c9",
+  "rock_a": "#8d98ad",
+  "hills": 10.0,
+  "seed": 23
+ },
+ "simple": {
+  "sun": 0.75,
+  "ambient_energy": 0.85,
+  "web": 0.5
+ },
+ "start_as": "toon_worker",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.0,
+   "wander": 2.4
+  },
+  {
+   "kind": "animals",
+   "angle": 90,
+   "spread": 66,
+   "from": 20,
+   "rows": 1,
+   "gap": 9.0,
+   "wander": 5.5
+  },
+  {
+   "kind": "creatures",
+   "angle": 0,
+   "spread": 84,
+   "from": 22,
+   "rows": 2,
+   "gap": 6.0,
+   "wander": 3.0
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 88,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "toon_pine",
+   "count": 150,
+   "from": 34,
+   "to": 138,
+   "scale": [
+    0.7,
+    1.5
+   ],
+   "solid": 0.35,
+   "shade": 2.0,
+   "snow": 0.95
+  },
+  {
+   "id": "toon_tree_big",
+   "count": 14,
+   "from": 50,
+   "to": 120,
+   "scale": [
+    0.7,
+    1.1
+   ],
+   "solid": 0.5,
+   "shade": 2.8,
+   "snow": 0.95
+  },
+  {
+   "id": "toon_rock",
+   "count": 60,
+   "from": 28,
+   "to": 125,
+   "scale": [
+    0.5,
+    2.2
+   ],
+   "solid": 0.9,
+   "shade": 1.2,
+   "snow": 0.9
+  },
+  {
+   "id": "toon_grass",
+   "count": 160,
+   "from": 14,
+   "to": 85,
+   "scale": [
+    0.5,
+    0.9
+   ],
+   "snow": 0.95
+  }
+ ],
+ "grass": {
+  "id": "toon_blades",
+  "count": 3500,
+  "radius": 80,
+  "scale": [
+   0.5,
+   0.9
+  ],
+  "tint_a": "#d8e6f4",
+  "tint_b": "#ffffff",
+  "fade": [
+   36,
+   55
+  ]
+ },
+ "only": [
+  "t_viking",
+  "t_viking_woman",
+  "t_elf",
+  "t_wizard",
+  "t_kimono_woman",
+  "t_old_gentleman",
+  "t_casual_two",
+  "t_doctor_woman",
+  "barbarian",
+  "mage",
+  "toon_woman",
+  "toon_wolf",
+  "toon_fox",
+  "toon_dog",
+  "toon_sheep",
+  "toon_llama",
+  "monster_panda",
+  "monster_ghost",
+  "slime",
+  "toon_blades",
+  "toon_fern",
+  "toon_flowers",
+  "toon_bush",
+  "toon_pine",
+  "toon_grass",
+  "toon_twisted",
+  "toon_tree_big",
+  "toon_tree",
+  "toon_rock",
+  "toon_mushroom",
+  "monster_yeti",
+  "polar_bear",
+  "penguin"
+ ],
+ "petals": {
+  "count": 520,
+  "color": "#ffffff"
+ }
+}

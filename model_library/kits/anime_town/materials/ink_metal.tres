@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_5o3yj"]
+
+[resource]
+resource_name = "ink_metal"
+render_priority = 0
+shader = ExtResource("1_5o3yj")
+shader_parameter/color = Color(0.6039216, 0.6392157, 0.70980394, 1)
+shader_parameter/line = Color(0.6039216, 0.6392157, 0.70980394, 1)
+shader_parameter/pattern = 0
+shader_parameter/size = Vector2(1, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

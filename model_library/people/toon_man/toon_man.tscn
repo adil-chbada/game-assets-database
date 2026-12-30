@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/toon_man/toon_man_hairmask.png" id="1_73fcw"]
+[ext_resource type="PackedScene" path="res://model_library/people/toon_man/toon_man.glb" id="2_gnso2"]
+
+[node name="ToonMan" type="Node3D" unique_id=956982623]
+metadata/model_id = "toon_man"
+metadata/hair_mask = ExtResource("1_73fcw")
+metadata/hair_level = 0.0497
+
+[node name="Model" parent="." unique_id=2015239131 instance=ExtResource("2_gnso2")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=997553251]
+autoplay = &"idle"
+
+[editable path="Model"]

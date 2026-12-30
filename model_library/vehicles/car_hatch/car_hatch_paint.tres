@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/car_paint.gdshader" id="1_dbl87"]
+[ext_resource type="Texture2D" path="res://model_library/vehicles/car_hatch/car_hatch_paintmask.jpg" id="2_2ivvn"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_dbl87")
+shader_parameter/paint = Color(0.809, 0.248, 0.206, 1)
+shader_parameter/mask_tex = ExtResource("2_2ivvn")
+shader_parameter/dust = null
+shader_parameter/rust = null
+shader_parameter/rust_deep = null
+shader_parameter/dirt = null

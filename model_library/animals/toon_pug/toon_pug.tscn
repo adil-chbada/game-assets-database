@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/toon_pug/toon_pug.glb" id="1_jdhcw"]
+
+[node name="ToonPug" type="Node3D" unique_id=801260895]
+metadata/model_id = "toon_pug"
+
+[node name="Model" parent="." unique_id=1980090694 instance=ExtResource("1_jdhcw")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1500893898]
+autoplay = &"idle"
+
+[editable path="Model"]

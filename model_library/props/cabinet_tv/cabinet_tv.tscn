@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/cabinet_tv/cabinet_tv.glb" id="1_yhmf3"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_q5nl7"]
+points = PackedVector3Array(-1.160324, -0.019355536, -0.29406515, 1.1156659, 0.6795, 0.14334291, 1.2391131, 0.096845984, 0.17034698, 1.2391131, 0.096845984, -0.37150252, -1.1144657, 0.6795, -0.34449846, -1.2379129, 0.096845984, 0.17034698, -1.1144657, 0.6795, 0.14334291, 1.1156659, 0.6795, -0.34449846, 1.1615242, -0.019355536, 0.13162827, -1.2379129, 0.096845984, -0.37150252, -1.160324, -0.019355536, 0.13162827, 1.1615242, -0.019355536, -0.29406515)
+
+[node name="CabinetTv" type="Node3D" unique_id=1099544000]
+metadata/model_id = "cabinet_tv"
+
+[node name="Model" parent="." unique_id=472977365 instance=ExtResource("1_yhmf3")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=518401905]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=521190812]
+shape = SubResource("ConvexPolygonShape3D_q5nl7")
+
+[editable path="Model"]

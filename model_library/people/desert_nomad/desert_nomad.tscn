@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/desert_nomad/desert_nomad.glb" id="1"]
+
+[node name="DesertNomad" type="Node3D"]
+metadata/model_id = "desert_nomad"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

@@ -1,0 +1,119 @@
+{
+ "id": "anime_cyber_trooper",
+ "name_ar": "مقاتل سايبر أنمي",
+ "name_en": "Anime cyber trooper",
+ "kind": "people",
+ "style": "anime",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib PBR Studio (v1.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave3_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.76,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.8,
+   "loop": true,
+   "speed": 1.65
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 4.4
+  },
+  "attack": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.45,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.9,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "anime_cyber_trooper.tscn",
+ "verdict": "موديل PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، PBR v1.5",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:24:10",
+   "file": "anime_cyber_trooper.glb",
+   "bytes": 323900.0,
+   "changes": [
+    "موديل جديد لسد ثغرات مصفوفة العوالم والحقب",
+    "خامات PBR كاملة (Albedo + Normal + MetallicRoughness) وحركات -loop"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 464,
+   "verts": 762.0,
+   "bones": 0,
+   "surfaces": 17,
+   "vram": {
+    "textures": 983040,
+    "meshes": 36576,
+    "total": 1019616,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "anime",
+  "can_melee",
+  "cc0",
+  "combat",
+  "customizable",
+  "education",
+  "fps",
+  "future",
+  "hero",
+  "low_poly",
+  "military",
+  "mobile_friendly",
+  "npc",
+  "people",
+  "rpg",
+  "scifi",
+  "space",
+  "story",
+  "strategy",
+  "walkable"
+ ]
+}

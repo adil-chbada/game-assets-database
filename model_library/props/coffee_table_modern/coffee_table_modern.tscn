@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/coffee_table_modern/coffee_table_modern.glb" id="1_85ncl"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_auyo0"]
+points = PackedVector3Array(-0.29242563, 0.0002487552, -0.5261773, 0.29349798, 0.38476112, 0.5357806, 0.23929475, 0.38576972, 0.5943063, -0.24096759, 0.38361815, -0.58794916, 0.28846815, -8.326673e-17, -0.5268643, -0.23829614, 2.7755576e-17, 0.5811728, -0.29457292, 0.3826207, 0.5298691, 0.28846815, -2.7755576e-17, 0.52666426, 0.29349798, 0.38476112, -0.53598064, 0.2339575, 1.6905187e-06, -0.58136773, -0.29457292, 0.3826207, -0.5300691, -0.28626928, 0.0042888634, 0.51481915, 0.23929474, 0.38576972, -0.5945063, -0.23829614, 1.110223e-16, -0.58137286, -0.2409676, 0.38361818, 0.5877492, 0.23395734, 1.8251706e-06, 0.5811673)
+
+[node name="CoffeeTableModern" type="Node3D" unique_id=1722603202]
+metadata/model_id = "coffee_table_modern"
+
+[node name="Model" parent="." unique_id=1208882022 instance=ExtResource("1_85ncl")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2022434203]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=2089957998]
+shape = SubResource("ConvexPolygonShape3D_auyo0")
+
+[editable path="Model"]

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/sidewalk/sidewalk_color.jpg" id="1_wcx71"]
+[ext_resource type="Texture2D" path="res://model_library/materials/sidewalk/sidewalk_normal.jpg" id="2_yspmv"]
+[ext_resource type="Texture2D" path="res://model_library/materials/sidewalk/sidewalk_orm.jpg" id="3_rkuxw"]
+
+[resource]
+resource_name = "sidewalk"
+albedo_texture = ExtResource("1_wcx71")
+roughness_texture = ExtResource("3_rkuxw")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_yspmv")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

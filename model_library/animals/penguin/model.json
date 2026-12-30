@@ -1,0 +1,183 @@
+{
+ "id": "penguin",
+ "name_ar": "بطريق",
+ "name_en": "Penguin",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.04,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.7
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 1.66
+  },
+  "attack": {
+   "seconds": 0.65,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 2.2
+  }
+ },
+ "face_shapes": [],
+ "scene": "penguin.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "land",
+ "size": [
+  0.55,
+  1.04,
+  0.49
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/penguin_v1.glb",
+   "bytes": 37440,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "swim",
+    "walk"
+   ],
+   "tris": 672,
+   "verts": 567,
+   "bones": 0,
+   "surfaces": 8,
+   "vram": {
+    "textures": 0,
+    "meshes": 50400,
+    "total": 50400,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/penguin_v2.glb",
+   "bytes": 200924.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run, swim",
+    "إضافة خرائط UV (8 أسطح) وتيكستور PNG إجرائي (3 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "swim",
+    "walk"
+   ],
+   "tris": 672,
+   "verts": 567.0,
+   "bones": 0,
+   "surfaces": 8,
+   "vram": {
+    "textures": 262144,
+    "meshes": 50400,
+    "total": 312544,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:57",
+   "file": "penguin.glb",
+   "bytes": 261872.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "swim",
+    "walk"
+   ],
+   "tris": 672,
+   "verts": 567.0,
+   "bones": 0,
+   "surfaces": 8,
+   "vram": {
+    "textures": 589824,
+    "meshes": 50400,
+    "total": 640224,
+    "texture_count": 9,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_gx3pt"]
+
+[resource]
+resource_name = "ink_wall_blue"
+render_priority = 0
+shader = ExtResource("1_gx3pt")
+shader_parameter/color = Color(0.76862746, 0.8627451, 0.9372549, 1)
+shader_parameter/line = Color(0.6509804, 0.7647059, 0.8627451, 1)
+shader_parameter/pattern = 3
+shader_parameter/size = Vector2(0.25, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

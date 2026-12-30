@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/rocks_shore/rocks_shore.glb" id="1_5in2c"]
+
+[node name="RocksShore" type="Node3D" unique_id=2094828210]
+metadata/model_id = "rocks_shore"
+
+[node name="Model" parent="." unique_id=1919523405 instance=ExtResource("1_5in2c")]
+
+[editable path="Model"]

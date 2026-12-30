@@ -1,0 +1,155 @@
+{
+ "id": "tower_defense",
+ "name_ar": "الدفاع بالأبراج",
+ "name_en": "Tower defence",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/tower-defense-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "tower-defense-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tower_defense.tscn",
+ "group": "strategy",
+ "pieces": 160,
+ "show": [
+  {
+   "id": "enemy_ufo_d_weapon",
+   "size": [
+    1.9,
+    1.27,
+    1.9
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "snow_tile_slope",
+   "size": [
+    2.0,
+    0.8,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tile_dirt",
+   "size": [
+    2.0,
+    0.2,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tower_round_bottom_b",
+   "size": [
+    2.0,
+    1.2,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tower_square_roof_c",
+   "size": [
+    2.0,
+    2.43,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "160 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/tower_defense.zip",
+   "bytes": 1096765,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 59780,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 173,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "tower_defense.tscn",
+   "bytes": 1844087,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 59780,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 173,
+   "vram": {
+    "textures": 174776,
+    "meshes": 3390656,
+    "total": 3565432,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "kits",
+  "medieval",
+  "modular_kit",
+  "past",
+  "strategy",
+  "tower_defense"
+ ]
+}

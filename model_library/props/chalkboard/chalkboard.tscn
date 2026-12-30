@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/chalkboard/chalkboard.glb" id="1_2d240"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_5l476"]
+points = PackedVector3Array(0.42265704, 1.4556807, -0.07266062, -0.45659998, 0.013220886, -0.37843484, 0.44746765, 0.012766194, -0.37866935, 0.44927603, 0.009799488, 0.3647627, -0.47177613, 1.5208261, 0.08773155, -0.45659998, 0.013220886, 0.36310512, 0.46236664, 1.5208261, 0.08773155, -0.43206653, 1.4556807, -0.07266062, -0.43321374, 0.073471546, 0.36652264, 0.42380425, 0.073471546, 0.36652264, -0.42169675, 0.15593429, -0.34890133, 0.41228727, 0.15593429, -0.34890133)
+
+[node name="Chalkboard" type="Node3D" unique_id=1305493387]
+metadata/model_id = "chalkboard"
+
+[node name="Model" parent="." unique_id=1091092866 instance=ExtResource("1_2d240")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=143605912]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1183360066]
+shape = SubResource("ConvexPolygonShape3D_5l476")
+
+[editable path="Model"]

@@ -1,0 +1,148 @@
+{
+ "id": "pet_lion",
+ "name_ar": "سبع مكعب",
+ "name_en": "Cube lion",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "Cube Pets",
+ "source_page": "https://opengameart.org/content/cube-pets",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "GLB format/animal-lion.glb",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [
+  "المشية والجري من نفس الباقة، CC0",
+  "الوقفة، القفزة، الماكلة، الضربة والموت صايبناهم حنا (tools/moves.py)"
+ ],
+ "height": 1.0,
+ "flies": false,
+ "clips": {
+  "walk": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 1.0,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "run": {
+   "seconds": 0.292,
+   "loop": true,
+   "speed": 2.6,
+   "measured": 0.062,
+   "slip": 0.062
+  },
+  "idle": {
+   "seconds": 2.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.583,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.583,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.792,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "pet_lion.tscn",
+ "verdict": "خفيف بزاف، مزيان لألعاب التلفون",
+ "group": "cube",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/pet_lion_v0.glb",
+   "bytes": 106112.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "run",
+    "walk"
+   ],
+   "tris": 784,
+   "verts": 1378.0,
+   "bones": 8,
+   "surfaces": 6,
+   "vram": {
+    "textures": 174776,
+    "meshes": 65336,
+    "total": 240112,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "pet_lion.glb",
+   "bytes": 119408.0,
+   "changes": [
+    "ردينا القياس بالمتر",
+    "القطع اللي كانو مفرقين تجمعو فجسم واحد: طلب رسم واحد فبلاصة 6"
+   ],
+   "clips": [
+    "walk",
+    "run",
+    "idle",
+    "jump",
+    "eat",
+    "attack",
+    "death"
+   ],
+   "tris": 784,
+   "verts": 1378.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 70016,
+    "total": 244792,
+    "texture_count": 1,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "casual",
+  "cc0",
+  "city",
+  "combat",
+  "low_poly",
+  "mobile_friendly",
+  "pet",
+  "story",
+  "walkable"
+ ]
+}

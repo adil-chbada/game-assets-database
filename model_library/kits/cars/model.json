@@ -1,0 +1,156 @@
+{
+ "id": "cars",
+ "name_ar": "سيارات وكاميونات",
+ "name_en": "Cars and trucks",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/car-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "car-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cars.tscn",
+ "group": "vehicles",
+ "pieces": 50,
+ "show": [
+  {
+   "id": "debris_bumper",
+   "size": [
+    2.27,
+    0.7,
+    0.79
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "debris_spoiler_a",
+   "size": [
+    1.93,
+    0.53,
+    0.42
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "kart_ooli",
+   "size": [
+    1.71,
+    2.33,
+    2.5
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.2
+   ]
+  },
+  {
+   "id": "taxi",
+   "size": [
+    2.63,
+    2.62,
+    4.81
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    -0.04
+   ]
+  },
+  {
+   "id": "wheel_tractor_back",
+   "size": [
+    0.94,
+    1.53,
+    1.53
+   ],
+   "low": -0.77,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "50 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cars.zip",
+   "bytes": 1109227,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 65235,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 166,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cars.tscn",
+   "bytes": 1951590,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 65235,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 166,
+   "vram": {
+    "textures": 174776,
+    "meshes": 3586612,
+    "total": 3761388,
+    "texture_count": 1,
+    "lods": 6
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "driving",
+  "kits",
+  "modular_kit",
+  "present",
+  "racing",
+  "vehicle"
+ ]
+}

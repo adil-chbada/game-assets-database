@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/donkey/donkey.glb" id="1_jvh3p"]
+
+[node name="Donkey" type="Node3D" unique_id=941095525]
+metadata/model_id = "donkey"
+
+[node name="Model" parent="." unique_id=1162052977 instance=ExtResource("1_jvh3p")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1326677038]
+autoplay = &"idle"
+
+[editable path="Model"]

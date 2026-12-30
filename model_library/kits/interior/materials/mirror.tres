@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Mirror"
+albedo_color = Color(0.86, 0.9, 0.92, 1)
+metallic = 0.6
+roughness = 0.05
+emission_enabled = true
+emission = Color(0, 0, 0.2716998, 1)
+emission_energy_multiplier = 1.6

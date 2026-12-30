@@ -1,0 +1,86 @@
+{
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "rocks",
+ "hair": false,
+ "height": 3.298,
+ "id": "rocks_coast",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature",
+ "moves_from": [],
+ "name_ar": "صخور على البحر",
+ "name_en": "Coast rocks",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "rocks_coast.tscn",
+ "source": "Poly Haven",
+ "source_file": "coast_rocks_01/1k/",
+ "source_page": "https://polyhaven.com/a/coast_rocks_01",
+ "style": "realistic",
+ "tags": [
+  "beach",
+  "cc0",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "كبيرة بزاف، 60 متر",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 21917040.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/rocks_coast_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 1.0,
+   "tris": 679936.0,
+   "v": 0.0,
+   "verts": 348785.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 13752096.0,
+    "texture_count": 3.0,
+    "textures": 2097192.0,
+    "total": 15849288.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1575392.0,
+   "changes": [
+    "نقصنا المثلثات من 679,936 لـ 14,998، والضو باقي ديال الأصل",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "rocks_coast.glb",
+   "label": "ديالنا",
+   "surfaces": 1.0,
+   "tris": 14998.0,
+   "v": 1.0,
+   "verts": 7587.0,
+   "vram": {
+    "lods": 1.0,
+    "meshes": 574260.0,
+    "texture_count": 3.0,
+    "textures": 1572904.0,
+    "total": 2147164.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "sea_floor",
+ "name_ar": "قاع البحر: مرجان، عشب، صدف",
+ "name_en": "Sea floor: corals, weeds, shells",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/own_kits.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "sea_floor.tscn",
+ "group": "sea",
+ "pieces": 35,
+ "show": [
+  {
+   "id": "anemone_pink",
+   "size": [
+    0.54,
+    0.36,
+    0.55
+   ],
+   "low": 0.0,
+   "at": [
+    0.01,
+    0.0
+   ]
+  },
+  {
+   "id": "coral_branch_pink",
+   "size": [
+    0.86,
+    0.95,
+    1.02
+   ],
+   "low": 0.0,
+   "at": [
+    0.23,
+    0.01
+   ]
+  },
+  {
+   "id": "coral_table_pink",
+   "size": [
+    1.54,
+    0.56,
+    1.49
+   ],
+   "low": 0.0,
+   "at": [
+    0.21,
+    -0.14
+   ]
+  },
+  {
+   "id": "sea_urchin",
+   "size": [
+    0.39,
+    0.29,
+    0.39
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "sponge_tube_violet",
+   "size": [
+    0.27,
+    0.89,
+    0.4
+   ],
+   "low": 0.0,
+   "at": [
+    -0.03,
+    -0.1
+   ]
+  }
+ ],
+ "verdict": "35 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "sea_floor.tscn",
+   "bytes": 1510649,
+   "changes": [
+    "صايبناه كامل من الصفر، بالقياسات الحقيقية",
+    "كل قطعة مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 1 ديال المواد"
+   ],
+   "clips": [],
+   "tris": 45374,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 35,
+   "vram": {
+    "textures": 0,
+    "meshes": 2658252,
+    "total": 2658252,
+    "texture_count": 0,
+    "lods": 7
+   }
+  }
+ ],
+ "tags": [
+  "any",
+  "cartoon",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "ocean",
+  "pirate",
+  "underwater"
+ ]
+}

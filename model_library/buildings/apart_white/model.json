@@ -1,0 +1,80 @@
+{
+ "author": "James Ray Cock (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "city",
+ "hair": false,
+ "height": 12.835,
+ "id": "apart_white",
+ "kind": "buildings",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "materials": [
+  "kit_apart_plaster_white",
+  "kit_apart_objects",
+  "glass_dark",
+  "kit_apart_trim1",
+  "kit_apart_trim2",
+  "concrete"
+ ],
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "moves_from": [],
+ "name_ar": "عمارة بيضا",
+ "name_en": "White apartment building",
+ "origin": "assembled",
+ "redistribute": true,
+ "scene": "apart_white.tscn",
+ "size": [
+  15.85,
+  12.84,
+  12.85
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_urban_apartments_facade/1k/",
+ "source_page": "https://polyhaven.com/a/modular_urban_apartments_facade",
+ "style": "realistic",
+ "tags": [
+  "buildings",
+  "cc0",
+  "city",
+  "open_world",
+  "present",
+  "realistic",
+  "urban"
+ ],
+ "verdict": "4 د الطوابق، مزيانة لشارع ديال كازا",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 1697604.0,
+   "changes": [
+    "ركبناه حنا من القطع ديال المجموعة: الحيوط، البيبان، الشراجم والحواشي",
+    "القطع كانو 364,755 مثلث، ولاو 26,928",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "apart_white.glb",
+   "label": "ديالنا",
+   "surfaces": 6.0,
+   "tris": 26928.0,
+   "v": 1.0,
+   "verts": 54137.0,
+   "vram": {
+    "lods": 3.0,
+    "meshes": 1131188.0,
+    "texture_count": 15.0,
+    "textures": 7864520.0,
+    "total": 8995708.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "tree_olive",
+ "name_ar": "شجرة زيتون قديمة",
+ "name_en": "Old olive-like tree",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/island_tree_01",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "island_tree_01/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 5.068,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "tree_olive.tscn",
+ "verdict": "من 1.6 مليون مثلث لأقل من 8 آلاف، وكتبان مزيانة من 3 أمتار لفوق",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/tree_olive_v0.glb",
+   "bytes": 67185708.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 1599403,
+   "verts": 1303928.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 6291576,
+    "meshes": 39847122,
+    "total": 46138698,
+    "texture_count": 9,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "tree_olive.glb",
+   "bytes": 2420284.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "الجذع والغصان تنقصو",
+    "زدنا ليها الريح",
+    "نقصنا حجم 4 تصاور لـ 512px باش نخففو VRAM",
+    "نقصنا حجم 3 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "tris": 7812,
+   "verts": 9271.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262151,
+    "meshes": 258114,
+    "total": 520265,
+    "texture_count": 8,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/terrazzo/terrazzo_color.jpg" id="1_dptbn"]
+[ext_resource type="Texture2D" path="res://model_library/materials/terrazzo/terrazzo_normal.jpg" id="2_qoy0p"]
+[ext_resource type="Texture2D" path="res://model_library/materials/terrazzo/terrazzo_orm.jpg" id="3_x5us4"]
+
+[resource]
+resource_name = "terrazzo"
+albedo_texture = ExtResource("1_dptbn")
+roughness_texture = ExtResource("3_x5us4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_qoy0p")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+texture_filter = 5

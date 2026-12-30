@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_pirate_woman/t_pirate_woman_hairmask.png" id="1_mn0cu"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_pirate_woman/t_pirate_woman.glb" id="2_qwwux"]
+
+[node name="TPirateWoman" type="Node3D" unique_id=605079191]
+metadata/model_id = "t_pirate_woman"
+metadata/hair_mask = ExtResource("1_mn0cu")
+metadata/hair_level = 0.1329
+
+[node name="Model" parent="." unique_id=1342138706 instance=ExtResource("2_qwwux")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1687461118]
+autoplay = &"idle"
+
+[editable path="Model"]

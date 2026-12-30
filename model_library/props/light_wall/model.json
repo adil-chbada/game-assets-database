@@ -1,0 +1,94 @@
+{
+ "id": "light_wall",
+ "name_ar": "ضو ديال الحيط",
+ "name_en": "Wall lamp",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kuutti Siitonen (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/industrial_wall_lamp",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-lighting",
+ "source_file": "industrial_wall_lamp/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.43,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "light_wall.tscn",
+ "verdict": "واجد للماب",
+ "group": "lights",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/light_wall_v0.glb",
+   "bytes": 4708556.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 4446,
+   "verts": 3588.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4893448,
+    "meshes": 84244,
+    "total": 4977692,
+    "texture_count": 7,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "light_wall.glb",
+   "bytes": 333096.0,
+   "changes": [
+    "نقصنا المثلثات من 4,446 لـ 1,500، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 1500,
+   "verts": 768.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 961288,
+    "meshes": 54016,
+    "total": 1015304,
+    "texture_count": 7,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.27,
+  0.43,
+  0.14
+ ],
+ "tags": [
+  "cc0",
+  "horror",
+  "indoor",
+  "lighting",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic"
+ ]
+}

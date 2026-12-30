@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/rack_wide/rack_wide.glb" id="1_wskpn"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rmryi"]
+points = PackedVector3Array(-0.9200845, 0.04089809, -0.45642355, 1.358071, 2.2832377, 0.2555, 1.3774524, 0.011696684, 0.26155666, 1.4080595, 2.3324404, -0.47525948, -0.9301137, 2.2829845, 0.25541958, -0.98035944, 2.3324404, -0.47525948, -0.95032454, 0.011133412, 0.26173547, 1.347967, 0.040718485, -0.45648056)
+
+[node name="RackWide" type="Node3D" unique_id=887211359]
+metadata/model_id = "rack_wide"
+
+[node name="Model" parent="." unique_id=2060767900 instance=ExtResource("1_wskpn")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1189886362]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1342641697]
+shape = SubResource("ConvexPolygonShape3D_rmryi")
+
+[editable path="Model"]

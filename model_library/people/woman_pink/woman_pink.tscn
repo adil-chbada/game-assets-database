@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_pink/woman_pink_hairmask.png" id="1_i82do"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_pink/woman_pink.glb" id="2_yqixm"]
+[ext_resource type="Material" path="res://model_library/people/woman_pink/woman_pink_hair.tres" id="3_sjbmi"]
+
+[node name="WomanPink" type="Node3D" unique_id=33596591]
+metadata/model_id = "woman_pink"
+metadata/hair_mask = ExtResource("1_i82do")
+metadata/hair_level = 0.2039
+
+[node name="Model" parent="." unique_id=679906625 instance=ExtResource("2_yqixm")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(679906625, 221256222) index="0" unique_id=1090939849]
+surface_material_override/1 = ExtResource("3_sjbmi")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=411652169]
+autoplay = &"idle"
+
+[editable path="Model"]

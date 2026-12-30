@@ -1,0 +1,102 @@
+{
+ "id": "place_prison",
+ "name_ar": "حبس",
+ "name_en": "Prison",
+ "kind": "places",
+ "style": "realistic",
+ "era": "present",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Alexander Otterbeck, Yann Kervran، GurJas Studios، James Ray Cock, Jurita Burger، Josh Dean، MP، UM JOORIN، Ulan Cabanilla",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_prison.tscn",
+ "group": "places",
+ "games": "الهروب، التسلل، الأكشن",
+ "things": 22,
+ "uses": [
+  "camera_security",
+  "crate_open",
+  "gate_iron",
+  "light_caged",
+  "payphone",
+  "stool_folding",
+  "table_round",
+  "trash_can_rust",
+  "tyre"
+ ],
+ "kits": {},
+ "materials": [
+  "cloth_cream",
+  "cloth_ochre",
+  "concrete",
+  "concrete_worn",
+  "lamp_warm",
+  "lamp_white",
+  "metal_plate",
+  "paint_green",
+  "steel"
+ ],
+ "spots": 10,
+ "walk": 453,
+ "low": -0.300000011920929,
+ "light": "inside",
+ "around": "#5c5a54",
+ "under": "realistic",
+ "verdict": "كيصلح لـ الهروب، التسلل، الأكشن",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_prison.tscn",
+   "bytes": 281492,
+   "changes": [
+    "ركبناه من 22 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 59119,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 35,
+   "vram": {
+    "textures": 11098016,
+    "meshes": 1543040,
+    "total": 12641056,
+    "texture_count": 44,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "horror",
+  "indoor",
+  "places",
+  "playable_map",
+  "present",
+  "realistic",
+  "stealth",
+  "zombie"
+ ]
+}

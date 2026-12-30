@@ -1,0 +1,122 @@
+{
+ "id": "fish_tall",
+ "name_ar": "حوتة زرقا",
+ "name_en": "Blue tropical fish",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Fish Pack",
+ "source_page": "https://opengameart.org/content/animated-fish",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Fish2.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 0.128,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.2,
+   "loop": true,
+   "speed": 0.0
+  },
+  "swim": {
+   "seconds": 0.7,
+   "loop": true,
+   "speed": 1.6
+  },
+  "bite": {
+   "seconds": 0.45,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.6,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "fish_tall.tscn",
+ "verdict": "مزيانة للبحر السخون",
+ "group": "water",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/fish_tall_v0.glb",
+   "bytes": 49152.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 502,
+   "verts": 253.0,
+   "bones": 11,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 35052,
+    "total": 35052,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "fish_tall.glb",
+   "bytes": 56148.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "bite",
+    "death",
+    "idle",
+    "swim"
+   ],
+   "tris": 542,
+   "verts": 297.0,
+   "bones": 8,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 46316,
+    "total": 46612,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "floats": 1.1,
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "any",
+  "can_melee",
+  "can_swim",
+  "cartoon",
+  "cc0",
+  "combat",
+  "low_poly",
+  "marine",
+  "mobile_friendly",
+  "ocean",
+  "underwater"
+ ]
+}

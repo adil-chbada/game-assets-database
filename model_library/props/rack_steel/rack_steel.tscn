@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/rack_steel/rack_steel.glb" id="1_ughjy"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_dorti"]
+points = PackedVector3Array(0.27064574, 2.0603101, 0.25122988, -0.29383275, 0.053275228, -0.2505288, -0.28603253, 0.08100939, 0.2513, 0.27916744, 0.050990462, -0.2511, -0.29383275, 2.0883248, -0.2505288, 0.27916744, 2.0906096, -0.2511, -0.28603253, 2.0605905, 0.2513, 0.27064574, 0.081289835, 0.25122988)
+
+[node name="RackSteel" type="Node3D" unique_id=1872777990]
+metadata/model_id = "rack_steel"
+
+[node name="Model" parent="." unique_id=955417515 instance=ExtResource("1_ughjy")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1633083114]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=374497782]
+shape = SubResource("ConvexPolygonShape3D_dorti")
+
+[editable path="Model"]

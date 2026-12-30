@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_knight_silver/t_knight_silver.glb" id="1_d8ro5"]
+
+[node name="TKnightSilver" type="Node3D" unique_id=812872110]
+metadata/model_id = "t_knight_silver"
+
+[node name="Model" parent="." unique_id=1285473829 instance=ExtResource("1_d8ro5")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=809116233]
+autoplay = &"idle"
+
+[editable path="Model"]

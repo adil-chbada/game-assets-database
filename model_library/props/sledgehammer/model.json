@@ -1,0 +1,96 @@
+{
+ "id": "sledgehammer",
+ "name_ar": "مطرقة كبيرة",
+ "name_en": "Sledgehammer",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Dylan Guzman (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/sledgehammer_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-tools-and-equipment",
+ "source_file": "sledgehammer_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.006,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "sledgehammer.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/sledgehammer_v0.glb",
+   "bytes": 1783284.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2596,
+   "verts": 1603.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 41400,
+    "total": 2138592,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "sledgehammer.glb",
+   "bytes": 185788.0,
+   "changes": [
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2596,
+   "verts": 1603.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 56568,
+    "total": 449824,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.21,
+  1.01,
+  0.09
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fighting",
+  "low_poly",
+  "melee",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "rpg",
+  "weapon"
+ ]
+}

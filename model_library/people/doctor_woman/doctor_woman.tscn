@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/doctor_woman/doctor_woman_hairmask.png" id="1_oxi60"]
+[ext_resource type="PackedScene" path="res://model_library/people/doctor_woman/doctor_woman.glb" id="2_um35e"]
+[ext_resource type="Material" path="res://model_library/people/doctor_woman/doctor_woman_hair.tres" id="3_3qs3k"]
+
+[node name="DoctorWoman" type="Node3D" unique_id=507782344]
+metadata/model_id = "doctor_woman"
+metadata/hair_mask = ExtResource("1_oxi60")
+metadata/hair_level = 0.0173
+
+[node name="Model" parent="." unique_id=1003182563 instance=ExtResource("2_um35e")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(1003182563, 1794568975) index="0" unique_id=1738649084]
+surface_material_override/1 = ExtResource("3_3qs3k")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1755545108]
+autoplay = &"idle"
+
+[editable path="Model"]

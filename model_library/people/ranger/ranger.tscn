@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/ranger/ranger.glb" id="1_t86d3"]
+
+[node name="Ranger" type="Node3D" unique_id=2137148255]
+metadata/model_id = "ranger"
+
+[node name="Model" parent="." unique_id=2009769624 instance=ExtResource("1_t86d3")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=903127923]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,156 @@
+{
+ "id": "buildings",
+ "name_ar": "عمارات كاملة",
+ "name_en": "Whole buildings",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/lowpoly-buildings-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "lowpoly-buildings-pack",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "buildings.tscn",
+ "group": "city",
+ "pieces": 26,
+ "show": [
+  {
+   "id": "1story_roundroof",
+   "size": [
+    5.63,
+    6.43,
+    5.74
+   ],
+   "low": -0.04,
+   "at": [
+    -0.02,
+    0.0
+   ]
+  },
+  {
+   "id": "2story_center",
+   "size": [
+    6.54,
+    7.39,
+    6.75
+   ],
+   "low": -0.01,
+   "at": [
+    0.0,
+    0.46
+   ]
+  },
+  {
+   "id": "2story_sign",
+   "size": [
+    5.82,
+    7.44,
+    5.82
+   ],
+   "low": -0.04,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "3story_balcony",
+   "size": [
+    5.83,
+    11.37,
+    6.77
+   ],
+   "low": -0.01,
+   "at": [
+    0.0,
+    0.48
+   ]
+  },
+  {
+   "id": "4story_wide_2doors",
+   "size": [
+    18.44,
+    13.91,
+    7.28
+   ],
+   "low": -0.07,
+   "at": [
+    0.0,
+    0.73
+   ]
+  }
+ ],
+ "verdict": "26 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/buildings.zip",
+   "bytes": 3309861,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 124628,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 26,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "buildings.tscn",
+   "bytes": 4377202,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 11 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)",
+    "البنايات لبسناهم 10 ديال الألوان ديال صاحبهم"
+   ],
+   "clips": [],
+   "tris": 124628,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 26,
+   "vram": {
+    "textures": 6960,
+    "meshes": 7433292,
+    "total": 7440252,
+    "texture_count": 10,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "city",
+  "kits",
+  "modular_kit",
+  "open_world",
+  "present",
+  "urban"
+ ]
+}

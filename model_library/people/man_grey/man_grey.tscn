@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_grey/man_grey_hairmask.png" id="1_41kmh"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_grey/man_grey.glb" id="2_dm4kg"]
+
+[node name="ManGrey" type="Node3D" unique_id=1763808014]
+metadata/model_id = "man_grey"
+metadata/hair_mask = ExtResource("1_41kmh")
+metadata/hair_level = 0.0455
+
+[node name="Model" parent="." unique_id=602602098 instance=ExtResource("2_dm4kg")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=647970248]
+autoplay = &"idle"
+
+[editable path="Model"]

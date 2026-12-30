@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/dandelion/dandelion.glb" id="1_gryxu"]
+[ext_resource type="Material" path="res://model_library/nature/dandelion/dandelion_leaves0.tres" id="2_7cp7p"]
+
+[node name="Dandelion" type="Node3D" unique_id=1684882618]
+metadata/model_id = "dandelion"
+
+[node name="Model" parent="." unique_id=2104569818 instance=ExtResource("1_gryxu")]
+
+[node name="dandelion" parent="Model" index="0" unique_id=1875651179]
+surface_material_override/0 = ExtResource("2_7cp7p")
+
+[editable path="Model"]

@@ -1,0 +1,182 @@
+{
+ "id": "giant_spider",
+ "name_ar": "عنكبوت عملاق",
+ "name_en": "Giant spider boss",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib UV procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.35,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.8
+  },
+  "run": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 3.8
+  },
+  "attack": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.6,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "giant_spider.tscn",
+ "verdict": "صايبناه حنا بتيكستور UV وخفيف للعب",
+ "group": "boss",
+ "size": [
+  2.66,
+  1.35,
+  2.32
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/giant_spider_v1.glb",
+   "bytes": 132644,
+   "changes": [
+    "موديل جديد بتيكستور UV مدمج فـ GLB"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1920,
+   "verts": 2622,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 262144,
+    "meshes": 176064,
+    "total": 438208,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/giant_spider_v2.glb",
+   "bytes": 132688.0,
+   "changes": [
+    "تثبيت الموديل فوق الأرض (Y=0 بدل -0.07m) وتصحيح الطول لـ 1.35m",
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1920,
+   "verts": 2622.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 262144,
+    "meshes": 176064,
+    "total": 438208,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:08",
+   "file": "giant_spider.glb",
+   "bytes": 153024.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 2 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 1920,
+   "verts": 2622.0,
+   "bones": 0,
+   "surfaces": 10,
+   "vram": {
+    "textures": 327680,
+    "meshes": 176064,
+    "total": 503744,
+    "texture_count": 5,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "animated",
+  "boss",
+  "can_melee",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "horror",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "realistic",
+  "rpg",
+  "walkable"
+ ]
+}

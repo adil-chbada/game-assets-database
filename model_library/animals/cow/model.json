@@ -1,0 +1,157 @@
+{
+ "id": "cow",
+ "name_ar": "بقرة",
+ "name_en": "Cow",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Cow_Brown_01/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 1.458,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "graze": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.967,
+   "loop": true,
+   "speed": 1.211,
+   "stretch": 1.05,
+   "drop": 0.06
+  },
+  "trot": {
+   "seconds": 0.533,
+   "loop": true,
+   "speed": 3.096,
+   "stretch": 0.99,
+   "drop": 0.06
+  },
+  "run": {
+   "seconds": 0.467,
+   "loop": true,
+   "speed": 6.716,
+   "stretch": 1.42,
+   "drop": 0.072
+  },
+  "attack": {
+   "seconds": 0.933,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.5,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "cow.tscn",
+ "verdict": "مزيانة للفيرمة",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/cow_v0.glb",
+   "bytes": 3045780.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run"
+   ],
+   "tris": 2564,
+   "verts": 1284.0,
+   "bones": 41,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 82748,
+    "total": 8471396,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "cow.glb",
+   "bytes": 819380.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "graze",
+    "walk",
+    "trot",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 2564,
+   "verts": 1284.0,
+   "bones": 39,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 97988,
+    "total": 1670892,
+    "texture_count": 3,
+    "lods": 8
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_melee",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

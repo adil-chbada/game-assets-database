@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/bench_wood/bench_wood.glb" id="1_4a1l7"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kd1gh"]
+points = PackedVector3Array(-0.5600643, 0.010484814, -0.30782914, 0.55722964, 0.86608046, -0.2329961, 0.5652832, 0.78476506, 0.07934611, 0.571656, 0.010491214, -0.30782574, -0.5535041, 0.015508446, 0.1667863, -0.5647006, 0.88068455, -0.3276, 0.5630719, 0.01706469, 0.16589701, -0.5561332, 0.6632631, 0.16793674, 0.5974302, 0.526917, -0.33684602, 0.56745327, 0.6631537, 0.16781422, -0.5536935, 0.7847713, 0.07934901, 0.5763006, 0.88068455, -0.3276, -0.5858302, 0.526917, -0.33684602, -0.545647, 0.86609375, -0.233001)
+
+[node name="BenchWood" type="Node3D" unique_id=1533502883]
+metadata/model_id = "bench_wood"
+
+[node name="Model" parent="." unique_id=1541379390 instance=ExtResource("1_4a1l7")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1598577471]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1815372679]
+shape = SubResource("ConvexPolygonShape3D_kd1gh")
+
+[editable path="Model"]

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/energy_blade/energy_blade.glb" id="1"]
+
+[node name="EnergyBlade" type="Node3D"]
+metadata/model_id = "energy_blade"
+
+[node name="Model" parent="." instance=ExtResource("1")]

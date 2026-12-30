@@ -1,0 +1,99 @@
+{
+ "id": "pistol",
+ "name_ar": "مسدس",
+ "name_en": "Pistol",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Mateusz Sadek (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/service_pistol",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "service_pistol/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.129,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "pistol.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/pistol_v0.glb",
+   "bytes": 2548592.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 7556,
+   "verts": 8224.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 187096,
+    "total": 2284288,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "pistol.glb",
+   "bytes": 342056.0,
+   "changes": [
+    "خدينا هاد القطعة بوحدها من المجموعة",
+    "نقصنا المثلثات من 7,556 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1361.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 96246,
+    "total": 489502,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.22,
+  0.13,
+  0.03
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "firearm",
+  "fps",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "weapon",
+  "zombie"
+ ]
+}

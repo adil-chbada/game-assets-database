@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mini_soldier/mini_soldier.glb" id="1_fs3lt"]
+
+[node name="MiniSoldier" type="Node3D" unique_id=332617564]
+metadata/model_id = "mini_soldier"
+
+[node name="Model" parent="." unique_id=1483465872 instance=ExtResource("1_fs3lt")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1768856589]
+autoplay = &"idle"
+
+[editable path="Model"]

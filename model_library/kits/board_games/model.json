@@ -1,0 +1,137 @@
+{
+ "id": "board_games",
+ "name_ar": "ألعاب الطاولة: شطرنج، ورق، نرد",
+ "name_en": "Board games: chess, cards, dice",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Blender",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/own_kits.py",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "board_games.tscn",
+ "group": "board",
+ "pieces": 116,
+ "show": [
+  {
+   "id": "card_clubs_j",
+   "size": [
+    0.06,
+    0.0,
+    0.09
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "card_hearts_6",
+   "size": [
+    0.06,
+    0.0,
+    0.09
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "checker_black",
+   "size": [
+    0.03,
+    0.01,
+    0.03
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "dice_cup",
+   "size": [
+    0.08,
+    0.09,
+    0.08
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "domino_6_0",
+   "size": [
+    0.02,
+    0.01,
+    0.05
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "116 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "board_games.tscn",
+   "bytes": 969527,
+   "changes": [
+    "صايبناه كامل من الصفر، بالقياسات الحقيقية",
+    "كل قطعة مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 1 ديال المواد"
+   ],
+   "clips": [],
+   "tris": 64432,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 116,
+   "vram": {
+    "textures": 0,
+    "meshes": 2639280,
+    "total": 2639280,
+    "texture_count": 0,
+    "lods": 6
+   }
+  }
+ ],
+ "tags": [
+  "board_game",
+  "cartoon",
+  "casual",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "present"
+ ]
+}

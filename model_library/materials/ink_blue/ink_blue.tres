@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_r4mtg"]
+
+[resource]
+resource_name = "ink_blue"
+render_priority = 0
+shader = ExtResource("1_r4mtg")
+shader_parameter/color = Color(0.23137255, 0.49803922, 0.81960785, 1)
+shader_parameter/line = Color(0.23137255, 0.49803922, 0.81960785, 1)
+shader_parameter/pattern = 0
+shader_parameter/size = Vector2(1, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

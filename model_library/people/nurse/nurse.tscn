@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/nurse/nurse_hairmask.png" id="1_aotog"]
+[ext_resource type="PackedScene" path="res://model_library/people/nurse/nurse.glb" id="2_vscjd"]
+[ext_resource type="Material" path="res://model_library/people/nurse/nurse_hair.tres" id="3_r8i0q"]
+
+[node name="Nurse" type="Node3D" unique_id=2029553186]
+metadata/model_id = "nurse"
+metadata/hair_mask = ExtResource("1_aotog")
+metadata/hair_level = 0.0098
+
+[node name="Model" parent="." unique_id=251356075 instance=ExtResource("2_vscjd")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(251356075, 668671266) index="0" unique_id=767884860]
+surface_material_override/1 = ExtResource("3_r8i0q")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1433291921]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/stump/stump.glb" id="1_0hj0c"]
+
+[node name="Stump" type="Node3D" unique_id=1965029053]
+metadata/model_id = "stump"
+
+[node name="Model" parent="." unique_id=1413048716 instance=ExtResource("1_0hj0c")]
+
+[editable path="Model"]

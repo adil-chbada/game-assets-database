@@ -1,0 +1,362 @@
+{
+ "author": "Rocketbox Studios, published by Microsoft",
+ "clips": {
+  "attack": {
+   "loop": false,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "carry": {
+   "loop": true,
+   "seconds": 2.0,
+   "speed": 0.959
+  },
+  "cheer": {
+   "loop": false,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "clap": {
+   "loop": true,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "crouch": {
+   "loop": true,
+   "seconds": 2.933,
+   "speed": 0.0
+  },
+  "crouch_walk": {
+   "loop": true,
+   "seconds": 2.0,
+   "speed": 0.69
+  },
+  "dance": {
+   "loop": true,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "death": {
+   "loop": false,
+   "seconds": 2.4,
+   "speed": 0.0
+  },
+  "eat": {
+   "loop": false,
+   "seconds": 1.333,
+   "speed": 0.0
+  },
+  "get_up": {
+   "loop": false,
+   "seconds": 1.533,
+   "speed": 0.0
+  },
+  "hit": {
+   "loop": false,
+   "seconds": 0.333,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "loop": false,
+   "seconds": 0.4,
+   "speed": 0.0
+  },
+  "idle": {
+   "loop": true,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "jump_air": {
+   "loop": true,
+   "seconds": 2.5,
+   "speed": 0.0
+  },
+  "jump_land": {
+   "loop": false,
+   "seconds": 1.267,
+   "speed": 0.0
+  },
+  "jump_start": {
+   "loop": false,
+   "seconds": 1.333,
+   "speed": 0.0
+  },
+  "kneel_work": {
+   "loop": false,
+   "seconds": 5.2,
+   "speed": 0.0
+  },
+  "knockback": {
+   "loop": false,
+   "seconds": 0.833,
+   "speed": 0.0
+  },
+  "look_around": {
+   "loop": true,
+   "seconds": 4.633,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "loop": false,
+   "seconds": 0.833,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "loop": true,
+   "seconds": 0.167,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "loop": true,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "loop": false,
+   "seconds": 1.667,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "loop": false,
+   "seconds": 0.633,
+   "speed": 0.0
+  },
+  "punch": {
+   "loop": false,
+   "seconds": 0.867,
+   "speed": 0.0
+  },
+  "push": {
+   "loop": true,
+   "seconds": 2.667,
+   "speed": 0.575
+  },
+  "roll": {
+   "loop": false,
+   "seconds": 1.467,
+   "speed": 0.0
+  },
+  "run": {
+   "loop": true,
+   "seconds": 0.733,
+   "speed": 2.88
+  },
+  "sit": {
+   "loop": true,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "sprint": {
+   "loop": true,
+   "seconds": 0.6,
+   "speed": 5.839
+  },
+  "talk": {
+   "loop": true,
+   "seconds": 5.0,
+   "speed": 0.0
+  },
+  "throw": {
+   "loop": false,
+   "seconds": 1.433,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "loop": true,
+   "seconds": 1.267,
+   "speed": 0.0
+  },
+  "walk": {
+   "loop": true,
+   "seconds": 1.2,
+   "speed": 1.012
+  },
+  "walk_fast": {
+   "loop": true,
+   "seconds": 1.067,
+   "speed": 1.495
+  },
+  "wave": {
+   "loop": false,
+   "seconds": 2.833,
+   "speed": 0.0
+  }
+ },
+ "commercial": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "downloaded": "2026-12-27",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "hair": false,
+ "height": 1.854,
+ "id": "police_officer",
+ "kind": "people",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "lod_tuned": true,
+ "mirror": "",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "name_ar": "بوليسي",
+ "name_en": "Police officer",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "police_officer.tscn",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_file": "Assets/Avatars/Professions/Police_Male_03/",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "style": "realistic",
+ "tags": [
+  "action",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_shoot",
+  "can_sit",
+  "can_talk",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "fps",
+  "hero",
+  "mit",
+  "npc",
+  "open_world",
+  "people",
+  "police",
+  "present",
+  "realistic",
+  "story",
+  "survival",
+  "walkable"
+ ],
+ "verdict": "أثقل واحد فالناس الواقعيين، 12 ألف مثلث",
+ "versions": [
+  {
+   "bones": 80.0,
+   "bytes": 12001508.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "date": "2026-12-27",
+   "file": "original/police_officer_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 4.0,
+   "tris": 12445.0,
+   "v": 0.0,
+   "verts": 6321.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 475334.0,
+    "texture_count": 12.0,
+    "textures": 23068832.0,
+    "total": 23544166.0
+   }
+  },
+  {
+   "bones": 55.0,
+   "bytes": 4533016.0,
+   "changes": [
+    "جمعنا المواد فوحدة ولا جوج",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "نقصنا العظام من 80 لـ 55 بسميات Godot",
+    "زدنا 36 حركة: المشية، الضربة، المسدس، الهزة والدفعة"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "date": "2026-12-27",
+   "file": "police_officer.glb",
+   "label": "ديالنا",
+   "surfaces": 1.0,
+   "tris": 12445.0,
+   "v": 1.0,
+   "verts": 6321.0,
+   "vram": {
+    "lods": 6.0,
+    "meshes": 548758.0,
+    "texture_count": 3.0,
+    "textures": 3932248.0,
+    "total": 4481006.0
+   }
+  }
+ ]
+}

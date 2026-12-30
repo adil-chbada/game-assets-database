@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_casual_two_woman/t_casual_two_woman_hairmask.png" id="1_uc1i3"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_casual_two_woman/t_casual_two_woman.glb" id="2_lcfye"]
+
+[node name="TCasualTwoWoman" type="Node3D" unique_id=757889730]
+metadata/model_id = "t_casual_two_woman"
+metadata/hair_mask = ExtResource("1_uc1i3")
+metadata/hair_level = 0.0852
+
+[node name="Model" parent="." unique_id=576418455 instance=ExtResource("2_lcfye")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1598718937]
+autoplay = &"idle"
+
+[editable path="Model"]

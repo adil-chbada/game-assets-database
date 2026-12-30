@@ -1,0 +1,149 @@
+{
+ "id": "sparrow",
+ "name_ar": "برطال",
+ "name_en": "Sparrow",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Bird_Sparrow_01/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 0.137,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "peck": {
+   "seconds": 3.2,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.3,
+   "loop": true,
+   "speed": 0.29,
+   "stretch": 1.182,
+   "drop": 0.06
+  },
+  "run": {
+   "seconds": 0.267,
+   "loop": true,
+   "speed": 0.916,
+   "stretch": 1.516,
+   "drop": 0.06
+  },
+  "attack": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.1,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "sparrow.tscn",
+ "verdict": "على الأرض غير",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/sparrow_v0.glb",
+   "bytes": 2829524.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "peck",
+    "walk",
+    "run"
+   ],
+   "tris": 1242,
+   "verts": 623.0,
+   "bones": 41,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 45116,
+    "total": 8433764,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "sparrow.glb",
+   "bytes": 728880.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "peck",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 1242,
+   "verts": 623.0,
+   "bones": 29,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 52112,
+    "total": 1625016,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "bird",
+  "can_melee",
+  "combat",
+  "forest",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

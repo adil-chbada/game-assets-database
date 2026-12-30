@@ -1,0 +1,2285 @@
+{
+"street_lamp": {
+"file": "/home/user/dl/ph/street_lamp_01/1k/street_lamp_01_1k.gltf",
+"mesh": [
+"street_lamp_01"
+],
+"tris": 6300,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 3.87,
+"had": 30610
+},
+"wall_lamp": {
+"file": "/home/user/dl/ph/street_lamp_02/1k/street_lamp_02_1k.gltf",
+"mesh": [
+"street_lamp_02"
+],
+"tris": 6300,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.68,
+"had": 20338
+},
+"car_covered": {
+"file": "/home/user/dl/ph/covered_car/1k/covered_car_1k.gltf",
+"mesh": [
+"covered_car",
+"covered_car_wheel_01",
+"covered_car_wheel_02",
+"covered_car_wheel_03",
+"covered_car_wheel_04"
+],
+"tris": 9000,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 4.38,
+"had": 12592
+},
+"hydrant": {
+"file": "/home/user/dl/ph/fire_hydrant/1k/fire_hydrant_1k.gltf",
+"mesh": [
+"fire_hydrant",
+"fire_hydrant_cap_01",
+"fire_hydrant_cap_02",
+"fire_hydrant_cap_03",
+"fire_hydrant_chain"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.8,
+"had": 43158
+},
+"manhole": {
+"file": "/home/user/dl/ph/water_manhole_cover/1k/water_manhole_cover_1k.gltf",
+"mesh": [
+"water_manhole_cover",
+"water_manhole_cover_frame"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.69,
+"had": 6301
+},
+"barrier_concrete": {
+"file": "/home/user/dl/ph/concrete_road_barrier/1k/concrete_road_barrier_1k.gltf",
+"mesh": [
+"concrete_road_barrier"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.55,
+"had": 60928
+},
+"barrier_tall": {
+"file": "/home/user/dl/ph/concrete_road_barrier_02/1k/concrete_road_barrier_02_1k.gltf",
+"mesh": [
+"concrete_road_barrier_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.57,
+"had": 23822
+},
+"trash_can": {
+"file": "/home/user/dl/ph/metal_trash_can/1k/metal_trash_can_1k.gltf",
+"mesh": [
+"metal_trash_can",
+"metal_trash_can_handle_left",
+"metal_trash_can_handle_right",
+"metal_trash_can_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.91,
+"had": 6428
+},
+"trash_bag": {
+"file": "/home/user/dl/ph/trashbag/1k/trashbag_1k.gltf",
+"mesh": [
+"trashbag"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.57,
+"had": 4482
+},
+"utility_box": {
+"file": "/home/user/dl/ph/utility_box_02/1k/utility_box_02_1k.gltf",
+"mesh": [
+"utility_box_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.12,
+"had": 6268
+},
+"power_box": {
+"file": "/home/user/dl/ph/power_box_01/1k/power_box_01_1k.gltf",
+"mesh": [
+"power_box_01_box",
+"power_box_01_door"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.5,
+"had": 21272
+},
+"aircon": {
+"file": "/home/user/dl/ph/exterior_aircon_unit/1k/exterior_aircon_unit_1k.gltf",
+"mesh": [
+"exterior_aircon_unit_rusted"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.93,
+"had": 9493
+},
+"tyre": {
+"file": "/home/user/dl/ph/old_tyre/1k/old_tyre_1k.gltf",
+"mesh": [
+"old_tyre"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.6,
+"had": 2880
+},
+"payphone": {
+"file": "/home/user/dl/ph/korean_public_payphone_01/1k/korean_public_payphone_01_1k.gltf",
+"mesh": [
+"korean_public_payphone_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.74,
+"had": 48132
+},
+"camera_security": {
+"file": "/home/user/dl/ph/security_camera_01/1k/security_camera_01_1k.gltf",
+"mesh": [
+"security_camera_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.55,
+"had": 13571
+},
+"shutter_door": {
+"file": "/home/user/dl/ph/rollershutter_door/1k/rollershutter_door_1k.gltf",
+"mesh": [
+"rollershutter_door"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.4,
+"had": 552
+},
+"shutter_graffiti": {
+"file": "/home/user/dl/ph/rollershutter_door/1k/rollershutter_door_1k.gltf",
+"mesh": [
+"rollershutter_door_graffiti"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.4,
+"had": 552
+},
+"shutter_wide": {
+"file": "/home/user/dl/ph/rollershutter_window_01/1k/rollershutter_window_01_1k.gltf",
+"mesh": [
+"rollershutter_window_01"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.1,
+"had": 552
+},
+"fire_escape": {
+"file": "/home/user/dl/ph/modular_fire_escape/1k/modular_fire_escape_1k.gltf",
+"mesh": [
+"modular_fire_escape_platform_bottom",
+"modular_fire_escape_platform_middle",
+"modular_fire_escape_platform_railing",
+"modular_fire_escape_railing_bottom",
+"modular_fire_escape_railing_middle",
+"modular_fire_escape_stairs"
+],
+"tris": 12600,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 9.75,
+"had": 10690,
+"asm": [
+[
+"modular_fire_escape_platform_bottom",
+0,
+0,
+0
+],
+[
+"modular_fire_escape_railing_bottom",
+0,
+0,
+-1.0
+],
+[
+"modular_fire_escape_stairs",
+0,
+0,
+-1.98
+],
+[
+"modular_fire_escape_platform_middle",
+0,
+0,
+-4.0
+],
+[
+"modular_fire_escape_railing_middle",
+0,
+0,
+-5.0
+],
+[
+"modular_fire_escape_platform_railing",
+0,
+0,
+-4.88
+]
+]
+},
+"gate_iron": {
+"file": "/home/user/dl/ph/large_iron_gate/1k/large_iron_gate_1k.gltf",
+"mesh": [
+"large_iron_gate",
+"large_iron_gate_bolt",
+"large_iron_gate_left_door",
+"large_iron_gate_right_door"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.95,
+"had": 38140
+},
+"fence_link": {
+"file": "/home/user/dl/ph/modular_chainlink_fence/1k/modular_chainlink_fence_1k.gltf",
+"mesh": [
+"modular_chainlink_fence_double"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.37,
+"had": 3054
+},
+"fence_post": {
+"file": "/home/user/dl/ph/modular_chainlink_fence/1k/modular_chainlink_fence_1k.gltf",
+"mesh": [
+"modular_chainlink_fence_post"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.52,
+"had": 1134
+},
+"bench_street": {
+"file": "/home/user/dl/ph/modular_street_seating/1k/modular_street_seating_1k.gltf",
+"mesh": [
+"arm_rest_01",
+"back_support_l",
+"back_support_r",
+"crossbar",
+"legs_single",
+"seat",
+"seat_back"
+],
+"tris": 6300,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.22,
+"had": 5898,
+"asm": [
+[
+"seat",
+0,
+0,
+0
+],
+[
+"seat_back",
+0,
+0,
+0
+],
+[
+"crossbar",
+0,
+0,
+0
+],
+[
+"legs_single",
+0.4,
+0,
+0
+],
+[
+"legs_single",
+1.72,
+0,
+0
+],
+[
+"arm_rest_01",
+0.3,
+0,
+0
+],
+[
+"arm_rest_01",
+2.02,
+0,
+0
+],
+[
+"back_support_r",
+0.2,
+0,
+0
+],
+[
+"back_support_l",
+-0.2,
+0,
+0
+]
+]
+},
+"bench_wood": {
+"file": "/home/user/dl/ph/painted_wooden_bench/1k/painted_wooden_bench_1k.gltf",
+"mesh": [
+"painted_wooden_bench"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.16,
+"had": 630
+},
+"crate_long": {
+"file": "/home/user/dl/ph/wooden_crate_01/1k/wooden_crate_01_1k.gltf",
+"mesh": [
+"wooden_crate_01",
+"wooden_crate_01_latch",
+"wooden_crate_01_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.83,
+"had": 6576
+},
+"crate_open": {
+"file": "/home/user/dl/ph/wooden_crate_02/1k/wooden_crate_02_1k.gltf",
+"mesh": [
+"wooden_crate_02_crate",
+"wooden_crate_02_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.17,
+"had": 5176
+},
+"crate_plastic": {
+"file": "/home/user/dl/ph/plastic_crate_02/1k/plastic_crate_02_1k.gltf",
+"mesh": [
+"plastic_crate_02"
+],
+"tris": 3500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.51,
+"had": 5840
+},
+"crate_bread": {
+"file": "/home/user/dl/ph/plastic_crate_01/1k/plastic_crate_01_1k.gltf",
+"mesh": [
+"plastic_crate_01"
+],
+"tris": 7000,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.41,
+"had": 18320
+},
+"basket": {
+"file": "/home/user/dl/ph/wicker_basket_01/1k/wicker_basket_01_1k.gltf",
+"mesh": [
+"wicker_basket_01"
+],
+"tris": 4000,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.38,
+"had": 22276
+},
+"basket_deep": {
+"file": "/home/user/dl/ph/wicker_basket_02/1k/wicker_basket_02_1k.gltf",
+"mesh": [
+"wicker_basket_02_base"
+],
+"tris": 700,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.22,
+"had": 11338
+},
+"barrel_wood": {
+"file": "/home/user/dl/ph/wooden_barrels_01/1k/wooden_barrels_01_1k.gltf",
+"mesh": [
+"wooden_barrels_01_barrel01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.92,
+"had": 11184
+},
+"barrel_broken": {
+"file": "/home/user/dl/ph/wooden_barrels_01/1k/wooden_barrels_01_1k.gltf",
+"mesh": [
+"wooden_barrels_01_piece01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.88,
+"had": 4160
+},
+"apple": {
+"file": "/home/user/dl/ph/food_apple_01/1k/food_apple_01_1k.gltf",
+"mesh": [
+"food_apple_01"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.1,
+"had": 7012
+},
+"lime": {
+"file": "/home/user/dl/ph/food_lime_01/1k/food_lime_01_1k.gltf",
+"mesh": [
+"food_lime_01"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.08,
+"had": 8100
+},
+"lemon": {
+"file": "/home/user/dl/ph/lemon/1k/lemon_1k.gltf",
+"mesh": [
+"lemon"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.1,
+"had": 4012
+},
+"pear": {
+"file": "/home/user/dl/ph/food_pears_asian_01/1k/food_pears_asian_01_1k.gltf",
+"mesh": [
+"food_pears_asian_01_a"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.09,
+"had": 2604
+},
+"pomegranate": {
+"file": "/home/user/dl/ph/food_pomegranate_01/1k/food_pomegranate_01_1k.gltf",
+"mesh": [
+"food_pomegranate_01"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.12,
+"had": 8142
+},
+"avocado": {
+"file": "/home/user/dl/ph/food_avocado_01/1k/food_avocado_01_1k.gltf",
+"mesh": [
+"food_avocado_01"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.14,
+"had": 7743
+},
+"bananas": {
+"file": "/home/user/dl/ph/bananas/1k/bananas_1k.gltf",
+"mesh": [
+"bananas_bunch"
+],
+"tris": 700,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.22,
+"had": 25876
+},
+"onion": {
+"file": "/home/user/dl/ph/yellow_onion/1k/yellow_onion_1k.gltf",
+"mesh": [
+"yellow_onion"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.09,
+"had": 5444
+},
+"sweet_potato": {
+"file": "/home/user/dl/ph/sweet_potato/1k/sweet_potato_1k.gltf",
+"mesh": [
+"sweet_potato"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.1,
+"had": 2042
+},
+"cash_register": {
+"file": "/home/user/dl/ph/CashRegister_01/1k/CashRegister_01_1k.gltf",
+"mesh": [
+"CashRegister_011_drawer",
+"CashRegister_01_body"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.63,
+"had": 9927
+},
+"coffee_cart": {
+"file": "/home/user/dl/ph/CoffeeCart_01/1k/CoffeeCart_01_1k.gltf",
+"mesh": [
+"CoffeeCart_01_cart",
+"CoffeeCart_01_mugs",
+"CoffeeCart_01_props"
+],
+"tris": 6300,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.17,
+"had": 27659
+},
+"brass_pot": {
+"file": "/home/user/dl/ph/brass_pot_01/1k/brass_pot_01_1k.gltf",
+"mesh": [
+"brass_pot_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.3,
+"had": 3760
+},
+"brass_pan": {
+"file": "/home/user/dl/ph/brass_pan_01/1k/brass_pan_01_1k.gltf",
+"mesh": [
+"brass_pan_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.45,
+"had": 4340
+},
+"brass_vase": {
+"file": "/home/user/dl/ph/brass_vase_01/1k/brass_vase_01_1k.gltf",
+"mesh": [
+"brass_vase_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.69,
+"had": 21440
+},
+"brass_vase_low": {
+"file": "/home/user/dl/ph/brass_vase_02/1k/brass_vase_02_1k.gltf",
+"mesh": [
+"brass_vase_02"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.53,
+"had": 6890
+},
+"ceramic_vase": {
+"file": "/home/user/dl/ph/ceramic_vase_01/1k/ceramic_vase_01_1k.gltf",
+"mesh": [
+"ceramic_vase_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.4,
+"had": 10296
+},
+"ceramic_vase_round": {
+"file": "/home/user/dl/ph/ceramic_vase_02/1k/ceramic_vase_02_1k.gltf",
+"mesh": [
+"ceramic_vase_02"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.31,
+"had": 11128
+},
+"jug": {
+"file": "/home/user/dl/ph/jug_01/1k/jug_01_1k.gltf",
+"mesh": [
+"jug_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.28,
+"had": 5770
+},
+"shelves_display": {
+"file": "/home/user/dl/ph/wooden_display_shelves_01/1k/wooden_display_shelves_01_1k.gltf",
+"mesh": [
+"wooden_display_shelves_01",
+"wooden_display_shelves_01_drawer_01",
+"wooden_display_shelves_01_drawer_02",
+"wooden_display_shelves_01_drawer_03"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.56,
+"had": 3174
+},
+"hand_truck": {
+"file": "/home/user/dl/ph/hand_truck/1k/hand_truck_1k.gltf",
+"mesh": [
+"hand_truck"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.4,
+"had": 13220
+},
+"cement_bag": {
+"file": "/home/user/dl/ph/cement_bag/1k/cement_bag_1k.gltf",
+"mesh": [
+"cement_bag"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.7,
+"had": 844
+},
+"planter": {
+"file": "/home/user/dl/ph/planter_box_01/1k/planter_box_01_1k.gltf",
+"mesh": [
+"planter_box_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.91,
+"had": 8094
+},
+"planter_long": {
+"file": "/home/user/dl/ph/planter_box_02/1k/planter_box_02_1k.gltf",
+"mesh": [
+"planter_box_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.25,
+"had": 10944
+},
+"stool_folding": {
+"file": "/home/user/dl/ph/folding_wooden_stool/1k/folding_wooden_stool_1k.gltf",
+"mesh": [
+"folding_wooden_stool"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.55,
+"had": 6324
+},
+"sofa": {
+"file": "/home/user/dl/ph/Sofa_01/1k/Sofa_01_1k.gltf",
+"mesh": [
+"Sofa_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.57,
+"had": 4101
+},
+"sofa_leather": {
+"file": "/home/user/dl/ph/sofa_02/1k/sofa_02_1k.gltf",
+"mesh": [
+"sofa_02_Base",
+"sofa_02_Seat"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.81,
+"had": 2728
+},
+"armchair": {
+"file": "/home/user/dl/ph/ArmChair_01/1k/ArmChair_01_1k.gltf",
+"mesh": [
+"ArmChair_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.07,
+"had": 5626
+},
+"coffee_table": {
+"file": "/home/user/dl/ph/CoffeeTable_01/1k/CoffeeTable_01_1k.gltf",
+"mesh": [
+"CoffeeTable_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.54,
+"had": 10404
+},
+"coffee_table_modern": {
+"file": "/home/user/dl/ph/modern_coffee_table_01/1k/modern_coffee_table_01_1k.gltf",
+"mesh": [
+"modern_coffee_table_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.2,
+"had": 4504
+},
+"tv_old": {
+"file": "/home/user/dl/ph/Television_01/1k/Television_01_1k.gltf",
+"mesh": [
+"Television_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.6,
+"had": 1918
+},
+"bed_gothic": {
+"file": "/home/user/dl/ph/GothicBed_01/1k/GothicBed_01_1k.gltf",
+"mesh": [
+"GothicBed_01"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.04,
+"had": 18745
+},
+"bed": {
+"file": "/home/user/dl/ph/old_bed_frame/1k/old_bed_frame_1k.gltf",
+"mesh": [
+"old_bed_frame"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.0,
+"had": 49990
+},
+"day_bed": {
+"file": "/home/user/dl/ph/vintage_day_bed/1k/vintage_day_bed_1k.gltf",
+"mesh": [
+"vintage_day_bed"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.97,
+"had": 2715
+},
+"nightstand": {
+"file": "/home/user/dl/ph/ClassicNightstand_01/1k/ClassicNightstand_01_1k.gltf",
+"mesh": [
+"ClassicNightstand_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.7,
+"had": 2002
+},
+"bookshelf": {
+"file": "/home/user/dl/ph/wooden_bookshelf_worn/1k/wooden_bookshelf_worn_1k.gltf",
+"mesh": [
+"wooden_bookshelf_worn"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.06,
+"had": 10106
+},
+"dining_table": {
+"file": "/home/user/dl/ph/dining_table/1k/dining_table_1k.gltf",
+"mesh": [
+"dining_table",
+"dining_table_cloth"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.26,
+"had": 1048
+},
+"dining_chair": {
+"file": "/home/user/dl/ph/dining_chair_02/1k/dining_chair_02_1k.gltf",
+"mesh": [
+"dining_chair_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.97,
+"had": 22013
+},
+"cabinet_low": {
+"file": "/home/user/dl/ph/painted_wooden_cabinet/1k/painted_wooden_cabinet_1k.gltf",
+"mesh": [
+"painted_wooden_cabinet",
+"painted_wooden_cabinet_door_01",
+"painted_wooden_cabinet_door_02",
+"painted_wooden_cabinet_drawer_01",
+"painted_wooden_cabinet_drawer_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.19,
+"had": 2227
+},
+"cabinet_tall": {
+"file": "/home/user/dl/ph/painted_wooden_cabinet_02/1k/painted_wooden_cabinet_02_1k.gltf",
+"mesh": [
+"painted_wooden_cabinet_02",
+"painted_wooden_cabinet_02_door",
+"painted_wooden_cabinet_02_drawer"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.57,
+"had": 966
+},
+"cabinet_tv": {
+"file": "/home/user/dl/ph/modern_wooden_cabinet/1k/modern_wooden_cabinet_1k.gltf",
+"mesh": [
+"modern_wooden_cabinet_body",
+"modern_wooden_cabinet_door_l",
+"modern_wooden_cabinet_door_r"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.44,
+"had": 24976
+},
+"drawers": {
+"file": "/home/user/dl/ph/drawer_cabinet/1k/drawer_cabinet_1k.gltf",
+"mesh": [
+"drawer_cabinet",
+"drawer_cabinet_drawer_01",
+"drawer_cabinet_drawer_02",
+"drawer_cabinet_drawer_03",
+"drawer_cabinet_drawer_04"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.88,
+"had": 26406
+},
+"stove": {
+"file": "/home/user/dl/ph/electric_stove/1k/electric_stove_1k.gltf",
+"mesh": [
+"dial_1",
+"dial_2",
+"dial_3",
+"dial_4",
+"dial_5",
+"dial_6",
+"door_top",
+"grid",
+"handle_bottom_attachment",
+"hinge_bottom_attachment_left",
+"hinge_bottom_attachment_right",
+"hinge_bottom_rotator_left",
+"hinge_bottom_rotator_right",
+"hinge_top_attachment_left",
+"hinge_top_attachment_right",
+"hinge_top_rotator_left",
+"hinge_top_rotator_right",
+"sheet",
+"stovetop"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.86,
+"had": 13914
+},
+"microwave": {
+"file": "/home/user/dl/ph/vintage_microwave/1k/vintage_microwave_1k.gltf",
+"mesh": [
+"vintage_microwave"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.07,
+"had": 8120
+},
+"kettle": {
+"file": "/home/user/dl/ph/vintage_electric_kettle/1k/vintage_electric_kettle_1k.gltf",
+"mesh": [
+"vintage_electric_kettle"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.32,
+"had": 14838
+},
+"pot_enamel": {
+"file": "/home/user/dl/ph/pot_enamel_01/1k/pot_enamel_01_1k.gltf",
+"mesh": [
+"pot_enamel_01_base",
+"pot_enamel_01_lid"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.26,
+"had": 11416
+},
+"tea_set": {
+"file": "/home/user/dl/ph/tea_set_01/1k/tea_set_01_1k.gltf",
+"mesh": [
+"tea_set_01_teapot_01",
+"tea_set_01_teapot_01_lid"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.27,
+"had": 12144
+},
+"ceiling_fan": {
+"file": "/home/user/dl/ph/ceiling_fan/1k/ceiling_fan_1k.gltf",
+"mesh": [
+"ceiling_fan",
+"ceiling_fan_blades"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.46,
+"had": 16356
+},
+"desk_lamp": {
+"file": "/home/user/dl/ph/desk_lamp_arm_01/1k/desk_lamp_arm_01_1k.gltf",
+"mesh": [
+"desk_lamp_arm_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.89,
+"had": 24102
+},
+"ceiling_lamp": {
+"file": "/home/user/dl/ph/modern_ceiling_lamp_01/1k/modern_ceiling_lamp_01_1k.gltf",
+"mesh": [
+"modern_ceiling_lamp_01"
+],
+"tris": 3639,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.95,
+"had": 5602
+},
+"picture_tall": {
+"file": "/home/user/dl/ph/hanging_picture_frame_01/1k/hanging_picture_frame_01_1k.gltf",
+"mesh": [
+"hanging_picture_frame_01"
+],
+"tris": 3639,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.84,
+"had": 2586
+},
+"picture_wide": {
+"file": "/home/user/dl/ph/hanging_picture_frame_02/1k/hanging_picture_frame_02_1k.gltf",
+"mesh": [
+"hanging_picture_frame_02"
+],
+"tris": 3639,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.75,
+"had": 3678
+},
+"mirror": {
+"file": "/home/user/dl/ph/ornate_mirror_01/1k/ornate_mirror_01_1k.gltf",
+"mesh": [
+"ornate_mirror_01"
+],
+"tris": 4000,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.74,
+"had": 14246
+},
+"wall_clock": {
+"file": "/home/user/dl/ph/wall_clock/1k/wall_clock_1k.gltf",
+"mesh": [
+"wall_clock",
+"wall_clock_hours_hand",
+"wall_clock_minute_hand",
+"wall_clock_second_hand"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.32,
+"had": 3658
+},
+"grandfather_clock": {
+"file": "/home/user/dl/ph/vintage_grandfather_clock_01/1k/vintage_grandfather_clock_01_1k.gltf",
+"mesh": [
+"vintage_grandfather_clock_01_Body",
+"vintage_grandfather_clock_01_HourHand",
+"vintage_grandfather_clock_01_MinuteHand"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.19,
+"had": 8582
+},
+"books": {
+"file": "/home/user/dl/ph/book_encyclopedia_set_01/1k/book_encyclopedia_set_01_1k.gltf",
+"mesh": [
+"book_encyclopedia_set_01_book01",
+"book_encyclopedia_set_01_book02",
+"book_encyclopedia_set_01_book03",
+"book_encyclopedia_set_01_book04",
+"book_encyclopedia_set_01_book05",
+"book_encyclopedia_set_01_book06",
+"book_encyclopedia_set_01_book07",
+"book_encyclopedia_set_01_book08",
+"book_encyclopedia_set_01_book09",
+"book_encyclopedia_set_01_book10",
+"book_encyclopedia_set_01_book11",
+"book_encyclopedia_set_01_book12",
+"book_encyclopedia_set_01_book13",
+"book_encyclopedia_set_01_book14",
+"book_encyclopedia_set_01_book15",
+"book_encyclopedia_set_01_book16",
+"book_encyclopedia_set_01_book17",
+"book_encyclopedia_set_01_book18",
+"book_encyclopedia_set_01_book19",
+"book_encyclopedia_set_01_book20"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.55,
+"had": 67306
+},
+"pillows": {
+"file": "/home/user/dl/ph/throw_pillows_01/1k/throw_pillows_01_1k.gltf",
+"mesh": [
+"throw_pillows_01_pillow01",
+"throw_pillows_01_pillow02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.02,
+"had": 6362
+},
+"plant_pot_big": {
+"file": "/home/user/dl/ph/potted_plant_01/1k/potted_plant_01_1k.gltf",
+"mesh": [
+"potted_plant_01_leaves",
+"potted_plant_01_pebbles",
+"potted_plant_01_pot",
+"potted_plant_01_stem"
+],
+"tris": 6000,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.34,
+"had": 176226
+},
+"plant_pot": {
+"file": "/home/user/dl/ph/potted_plant_02/1k/potted_plant_02_1k.gltf",
+"mesh": [
+"potted_plant_02_dirt",
+"potted_plant_02_leaves",
+"potted_plant_02_pot"
+],
+"tris": 4500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.84,
+"had": 69806
+},
+"plant_small": {
+"file": "/home/user/dl/ph/potted_plant_04/1k/potted_plant_04_1k.gltf",
+"mesh": [
+"potted_plant_04_dirt",
+"potted_plant_04_ground",
+"potted_plant_04_plant",
+"potted_plant_04_pot"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.27,
+"had": 8929
+},
+"chair_plastic": {
+"file": "/home/user/dl/ph/plastic_monobloc_chair_01/1k/plastic_monobloc_chair_01_1k.gltf",
+"mesh": [
+"plastic_monobloc_chair_01"
+],
+"tris": 3000,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.88,
+"had": 3356
+},
+"table_round": {
+"file": "/home/user/dl/ph/round_wooden_table_01/1k/round_wooden_table_01_1k.gltf",
+"mesh": [
+"round_wooden_table_01",
+"round_wooden_table_01_bolts"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.4,
+"had": 8640
+},
+"cafe_table": {
+"file": "/home/user/dl/ph/outdoor_table_chair_set_01/1k/outdoor_table_chair_set_01_1k.gltf",
+"mesh": [
+"outdoor_table_chair_set_01_table"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.73,
+"had": 2324
+},
+"cafe_chair": {
+"file": "/home/user/dl/ph/outdoor_table_chair_set_01/1k/outdoor_table_chair_set_01_1k.gltf",
+"mesh": [
+"outdoor_table_chair_set_01_chair_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.86,
+"had": 3752
+},
+"rack_steel": {
+"file": "/home/user/dl/ph/steel_frame_shelves_02/1k/steel_frame_shelves_02_1k.gltf",
+"mesh": [
+"steel_frame_shelves_02"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.14,
+"had": 4348
+},
+"rack_wide": {
+"file": "/home/user/dl/ph/steel_frame_shelves_03/1k/steel_frame_shelves_03_1k.gltf",
+"mesh": [
+"steel_frame_shelves_03",
+"steel_frame_shelves_03_drawer_01",
+"steel_frame_shelves_03_drawer_02",
+"steel_frame_shelves_03_drawer_03"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.35,
+"had": 8396
+},
+"rack_worn": {
+"file": "/home/user/dl/ph/worn_metal_rack/1k/worn_metal_rack_1k.gltf",
+"mesh": [
+"worn_metal_rack"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.9,
+"had": 6372
+},
+"box_cardboard": {
+"file": "/home/user/dl/ph/cardboard_box_01/1k/cardboard_box_01_1k.gltf",
+"mesh": [
+"cardboard_box_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.52,
+"had": 16952
+},
+"barrel_steel": {
+"file": "/home/user/dl/ph/Barrel_01/1k/Barrel_01_1k.gltf",
+"mesh": [
+"Barrel_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.88,
+"had": 2682
+},
+"barrel_blue": {
+"file": "/home/user/dl/ph/Barrel_02/1k/Barrel_02_1k.gltf",
+"mesh": [
+"Barrel_02"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.88,
+"had": 2688
+},
+"barrel_plastic": {
+"file": "/home/user/dl/ph/barrel_03/1k/barrel_03_1k.gltf",
+"mesh": [
+"barrel_03"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.93,
+"had": 1473
+},
+"propane": {
+"file": "/home/user/dl/ph/propane_tank/1k/propane_tank_1k.gltf",
+"mesh": [
+"propane_tank"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.55,
+"had": 5238
+},
+"jerrycan": {
+"file": "/home/user/dl/ph/metal_jerrycan/1k/metal_jerrycan_1k.gltf",
+"mesh": [
+"metal_jerrycan"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.46,
+"had": 20022
+},
+"sign_wet": {
+"file": "/home/user/dl/ph/WetFloorSign_01/1k/WetFloorSign_01_1k.gltf",
+"mesh": [
+"WetFloorSign_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.63,
+"had": 228
+},
+"fire_alarm": {
+"file": "/home/user/dl/ph/fire_alarm/1k/fire_alarm_1k.gltf",
+"mesh": [
+"fire_alarm",
+"fire_alarm_lever"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.14,
+"had": 2705
+},
+"extinguisher": {
+"file": "/home/user/dl/ph/korean_fire_extinguisher_01/1k/korean_fire_extinguisher_01_1k.gltf",
+"mesh": [
+"korean_fire_extinguisher_01"
+],
+"tris": 2100,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.66,
+"had": 9913
+},
+"light_caged": {
+"file": "/home/user/dl/ph/caged_hanging_light/1k/caged_hanging_light_1k.gltf",
+"mesh": [
+"caged_hanging_light"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.16,
+"had": 22893
+},
+"light_tube": {
+"file": "/home/user/dl/ph/mounted_fluorescent_lights/1k/mounted_fluorescent_lights_1k.gltf",
+"mesh": [
+"mounted_fluorescent_lights_f"
+],
+"tris": 1200,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.91,
+"had": 4340
+},
+"light_pendant": {
+"file": "/home/user/dl/ph/hanging_industrial_lamp/1k/hanging_industrial_lamp_1k.gltf",
+"mesh": [
+"hanging_industrial_lamp"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.36,
+"had": 9530
+},
+"light_wall": {
+"file": "/home/user/dl/ph/industrial_wall_lamp/1k/industrial_wall_lamp_1k.gltf",
+"mesh": [
+"industrial_wall_lamp"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.43,
+"had": 4446
+},
+"oil_lamp": {
+"file": "/home/user/dl/ph/vintage_oil_lamp/1k/vintage_oil_lamp_1k.gltf",
+"mesh": [
+"vintage_oil_lamp",
+"vintage_oil_lamp_flame",
+"vintage_oil_lamp_glass"
+],
+"tris": 3639,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.81,
+"had": 7208
+},
+"lantern_wood": {
+"file": "/home/user/dl/ph/wooden_lantern_01/1k/wooden_lantern_01_1k.gltf",
+"mesh": [
+"wooden_lantern_01",
+"wooden_lantern_01_door",
+"wooden_lantern_01_handle"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.53,
+"had": 8321
+},
+"tool_cart": {
+"file": "/home/user/dl/ph/tool_cart/1k/tool_cart_1k.gltf",
+"mesh": [
+"tool_cart"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.27,
+"had": 29394
+},
+"tool_chest": {
+"file": "/home/user/dl/ph/metal_tool_chest/1k/metal_tool_chest_1k.gltf",
+"mesh": [
+"metal_tool_chest_chest",
+"metal_tool_chest_handle_left",
+"metal_tool_chest_handle_right",
+"metal_tool_chest_hinge_chest",
+"metal_tool_chest_hinge_lid",
+"metal_tool_chest_lid",
+"metal_tool_chest_lock"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.69,
+"had": 13360
+},
+"generator": {
+"file": "/home/user/dl/ph/portable_generator/1k/portable_generator_1k.gltf",
+"mesh": [
+"portable_generator",
+"portable_generator_dial",
+"portable_generator_switch",
+"portable_generator_toggle"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.82,
+"had": 26419
+},
+"storage_cart": {
+"file": "/home/user/dl/ph/industrial_storage_cart/1k/industrial_storage_cart_1k.gltf",
+"mesh": [
+"industrial_storage_cart"
+],
+"tris": 4500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.6,
+"had": 18902
+},
+"crate_military": {
+"file": "/home/user/dl/ph/old_military_crate/1k/old_military_crate_1k.gltf",
+"mesh": [
+"old_military_crate_a",
+"old_military_crate_cloth_a",
+"old_military_crate_latch_a",
+"old_military_crate_lid_a",
+"old_military_crate_loop_a"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.81,
+"had": 10476
+},
+"crate_ammo": {
+"file": "/home/user/dl/ph/wooden_military_crate/1k/wooden_military_crate_1k.gltf",
+"mesh": [
+"wooden_military_crate",
+"wooden_military_crate_latch",
+"wooden_military_crate_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.24,
+"had": 22986
+},
+"crane": {
+"file": "/home/user/dl/ph/overhead_crane/1k/overhead_crane_1k.gltf",
+"mesh": [
+"overhead_crane",
+"overhead_crane_rails",
+"overhead_crane_winch"
+],
+"tris": 9000,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 12.49,
+"had": 89964
+},
+"air_duct": {
+"file": "/home/user/dl/ph/modular_airduct_rectangular_01/1k/modular_airduct_rectangular_01_1k.gltf",
+"mesh": [
+"modular_airduct_rectangular_01_tripple_01"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.8,
+"had": 3176
+},
+"air_vent": {
+"file": "/home/user/dl/ph/modular_airduct_rectangular_01/1k/modular_airduct_rectangular_01_1k.gltf",
+"mesh": [
+"modular_airduct_rectangular_01_vent_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.55,
+"had": 390
+},
+"pipe": {
+"file": "/home/user/dl/ph/modular_industrial_pipes_01/1k/modular_industrial_pipes_01_1k.gltf",
+"mesh": [
+"modular_industrial_pipes_01_pipe02"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.95,
+"had": 648
+},
+"pipe_bend": {
+"file": "/home/user/dl/ph/modular_industrial_pipes_01/1k/modular_industrial_pipes_01_1k.gltf",
+"mesh": [
+"modular_industrial_pipes_01_pipe05"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.6,
+"had": 984
+},
+"school_desk": {
+"file": "/home/user/dl/ph/SchoolDesk_01/1k/SchoolDesk_01_1k.gltf",
+"mesh": [
+"SchoolDesk_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.88,
+"had": 4162
+},
+"school_chair": {
+"file": "/home/user/dl/ph/SchoolChair_01/1k/SchoolChair_01_1k.gltf",
+"mesh": [
+"SchoolChair_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.01,
+"had": 5072
+},
+"office_desk": {
+"file": "/home/user/dl/ph/metal_office_desk/1k/metal_office_desk_1k.gltf",
+"mesh": [
+"metal_office_desk",
+"metal_office_desk_drawer_01",
+"metal_office_desk_drawer_02",
+"metal_office_desk_drawer_03",
+"metal_office_desk_drawer_04",
+"metal_office_desk_drawer_05",
+"metal_office_desk_drawer_06",
+"metal_office_desk_tray_01",
+"metal_office_desk_tray_02"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.0,
+"had": 6898
+},
+"chalkboard": {
+"file": "/home/user/dl/ph/standing_chalkboard_01/1k/standing_chalkboard_01_1k.gltf",
+"mesh": [
+"standing_chalkboard_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.51,
+"had": 2372
+},
+"laptop": {
+"file": "/home/user/dl/ph/classic_laptop/1k/classic_laptop_1k.gltf",
+"mesh": [
+"classic_laptop",
+"classic_laptop_screen",
+"classic_laptop_stand"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.66,
+"had": 14450
+},
+"wheelchair": {
+"file": "/home/user/dl/ph/wheelchair_01/1k/wheelchair_01_1k.gltf",
+"mesh": [
+"wheelchair_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.1,
+"had": 40252
+},
+"suitcase": {
+"file": "/home/user/dl/ph/vintage_suitcase/1k/vintage_suitcase_1k.gltf",
+"mesh": [
+"vintage_suitcase_01_bottom",
+"vintage_suitcase_01_clasp",
+"vintage_suitcase_01_handle",
+"vintage_suitcase_01_top"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.69,
+"had": 8237
+},
+"pistol": {
+"file": "/home/user/dl/ph/service_pistol/1k/service_pistol_1k.gltf",
+"mesh": [
+"service_pistol_hammer_a",
+"service_pistol_pistol_a",
+"service_pistol_slide_a",
+"service_pistol_trigger_a"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.22,
+"had": 7556
+},
+"rifle": {
+"file": "/home/user/dl/ph/bolt_action_rifle_7_62/1k/bolt_action_rifle_7_62_1k.gltf",
+"mesh": [
+"bolt_action_rifle_7_62",
+"bolt_action_rifle_7_62_bolt_a",
+"bolt_action_rifle_7_62_bolt_b",
+"bolt_action_rifle_7_62_bullet_54mm",
+"bolt_action_rifle_7_62_scope",
+"bolt_action_rifle_7_62_trigger",
+"bolt_action_rifle_7_62_wrap"
+],
+"tris": 3639,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.23,
+"had": 19985
+},
+"machete": {
+"file": "/home/user/dl/ph/machete/1k/machete_1k.gltf",
+"mesh": [
+"machete"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.75,
+"had": 3032
+},
+"bat": {
+"file": "/home/user/dl/ph/baseball_bat/1k/baseball_bat_1k.gltf",
+"mesh": [
+"baseball_bat"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.91,
+"had": 2672
+},
+"crowbar": {
+"file": "/home/user/dl/ph/crowbar_01/1k/crowbar_01_1k.gltf",
+"mesh": [
+"crowbar_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.56,
+"had": 2300
+},
+"axe": {
+"file": "/home/user/dl/ph/wooden_axe/1k/wooden_axe_1k.gltf",
+"mesh": [
+"wooden_axe"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.63,
+"had": 3348
+},
+"hatchet": {
+"file": "/home/user/dl/ph/hatchet/1k/hatchet_1k.gltf",
+"mesh": [
+"hatchet"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.29,
+"had": 5250
+},
+"sledgehammer": {
+"file": "/home/user/dl/ph/sledgehammer_01/1k/sledgehammer_01_1k.gltf",
+"mesh": [
+"sledgehammer_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.01,
+"had": 2596
+},
+"flashlight": {
+"file": "/home/user/dl/ph/vintage_flashlight/1k/vintage_flashlight_1k.gltf",
+"mesh": [
+"vintage_flashlight"
+],
+"tris": 3500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.31,
+"had": 10562
+},
+"medkit": {
+"file": "/home/user/dl/ph/medical_box/1k/medical_box_1k.gltf",
+"mesh": [
+"medical_box",
+"medical_box_handle",
+"medical_box_latch",
+"medical_box_latch_rings",
+"medical_box_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.53,
+"had": 3718
+},
+"ammo_box": {
+"file": "/home/user/dl/ph/ammo_box/1k/ammo_box_1k.gltf",
+"mesh": [
+"ammo_box",
+"ammo_box_handle",
+"ammo_box_handle_ring_a",
+"ammo_box_handle_ring_b",
+"ammo_box_latch"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.26,
+"had": 4382
+},
+"grenade": {
+"file": "/home/user/dl/ph/stick_grenade/1k/stick_grenade_1k.gltf",
+"mesh": [
+"stick_grenade"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.38,
+"had": 4612
+},
+"katana": {
+"file": "/home/user/dl/ph/antique_katana_01/1k/antique_katana_01_1k.gltf",
+"mesh": [
+"antique_katana_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.0,
+"had": 6670
+},
+"sword": {
+"file": "/home/user/dl/ph/antique_estoc/1k/antique_estoc_1k.gltf",
+"mesh": [
+"antique_estoc"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.49,
+"had": 8246
+},
+"shield": {
+"file": "/home/user/dl/ph/kite_shield/1k/kite_shield_1k.gltf",
+"mesh": [
+"kite_shield_body",
+"kite_shield_clamps_and_bolts",
+"kite_shield_metal_trim"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.4,
+"had": 10306
+},
+"mace": {
+"file": "/home/user/dl/ph/ornate_medieval_mace/1k/ornate_medieval_mace_1k.gltf",
+"mesh": [
+"ornate_medieval_mace"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.63,
+"had": 14762
+},
+"war_hammer": {
+"file": "/home/user/dl/ph/ornate_war_hammer/1k/ornate_war_hammer_1k.gltf",
+"mesh": [
+"ornate_war_hammer"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.71,
+"had": 5192
+},
+"cannon": {
+"file": "/home/user/dl/ph/cannon_01/1k/cannon_01_1k.gltf",
+"mesh": [
+"cannon_01_ball_01",
+"cannon_01_ball_02",
+"cannon_01_ball_03",
+"cannon_01_barrel",
+"cannon_01_frame",
+"cannon_01_pusherblock",
+"cannon_01_wheel_01",
+"cannon_01_wheel_02",
+"cannon_01_wheel_03",
+"cannon_01_wheel_04"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.3,
+"had": 41444
+},
+"chest": {
+"file": "/home/user/dl/ph/treasure_chest/1k/treasure_chest_1k.gltf",
+"mesh": [
+"treasure_chest_bottom",
+"treasure_chest_handle_left",
+"treasure_chest_handle_right",
+"treasure_chest_lid",
+"treasure_chest_lock"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.96,
+"had": 103330
+},
+"fire_pit": {
+"file": "/home/user/dl/ph/stone_fire_pit/1k/stone_fire_pit_1k.gltf",
+"mesh": [
+"stone_fire_pit"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.45,
+"had": 3887
+},
+"castle_door": {
+"file": "/home/user/dl/ph/large_castle_door/1k/large_castle_door_1k.gltf",
+"mesh": [
+"large_castle_door_frame",
+"large_castle_door_left",
+"large_castle_door_right"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 2.96,
+"had": 12640
+},
+"statue": {
+"file": "/home/user/dl/ph/gothic_statue/1k/gothic_statue_1k.gltf",
+"mesh": [
+"gothic_statue"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 1.74,
+"had": 27739
+},
+"bust": {
+"file": "/home/user/dl/ph/marble_bust_01/1k/marble_bust_01_1k.gltf",
+"mesh": [
+"marble_bust_01"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.51,
+"had": 17456
+},
+"lion_head": {
+"file": "/home/user/dl/ph/lion_head/1k/lion_head_1k.gltf",
+"mesh": [
+"lion_head"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.44,
+"had": 47214
+},
+"gnome": {
+"file": "/home/user/dl/ph/garden_gnome/1k/garden_gnome_1k.gltf",
+"mesh": [
+"garden_gnome"
+],
+"tris": 1500,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.6,
+"had": 28858
+},
+"spinning_wheel": {
+"file": "/home/user/dl/ph/spinning_wheel_01/1k/spinning_wheel_01_1k.gltf",
+"mesh": [
+"spinning_wheel_01"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.02,
+"had": 52023
+},
+"ladder": {
+"file": "/home/user/dl/ph/wooden_ladder/1k/wooden_ladder_1k.gltf",
+"mesh": [
+"wooden_ladder_steps",
+"wooden_ladder_supports"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 1.33,
+"had": 8492
+},
+"pier": {
+"file": "/home/user/dl/ph/modular_wooden_pier/1k/modular_wooden_pier_1k.gltf",
+"mesh": [
+"modular_wooden_pier_section_02"
+],
+"tris": 4500,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 3.84,
+"had": 11758
+},
+"ship_large": {
+"file": "/home/user/dl/ph/dutch_ship_large_01/1k/dutch_ship_large_01_1k.gltf",
+"mesh": [
+"dutch_ship_large_01_hull",
+"dutch_ship_large_01_rigging",
+"dutch_ship_large_01_sails"
+],
+"tris": 36400,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 34.25,
+"had": 110616
+},
+"ship_medium": {
+"file": "/home/user/dl/ph/dutch_ship_medium/1k/dutch_ship_medium_1k.gltf",
+"mesh": [
+"dutch_ship_medium_hull",
+"dutch_ship_medium_rigging",
+"dutch_ship_medium_sails"
+],
+"tris": 36400,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 24.66,
+"had": 69162
+},
+"trash_can_rust": {
+"file": "/home/user/dl/ph/metal_trash_can/1k/metal_trash_can_1k.gltf",
+"mesh": [
+"metal_trash_can_rust",
+"metal_trash_can_rust_handle_left",
+"metal_trash_can_rust_handle_right",
+"metal_trash_can_rust_lid"
+],
+"tris": 2600,
+"texsize": 512,
+"metal": true,
+"keepn": true,
+"size": 0.91,
+"had": 7532
+},
+"tea_cup": {
+"file": "/home/user/dl/ph/tea_set_01/1k/tea_set_01_1k.gltf",
+"mesh": [
+"tea_set_01_cup_small_01"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.13,
+"had": 4156
+},
+"plate": {
+"file": "/home/user/dl/ph/tea_set_01/1k/tea_set_01_1k.gltf",
+"mesh": [
+"tea_set_01_plate_large_circular_03"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.19,
+"had": 3168
+},
+"ladder_iron": {
+"file": "/home/user/dl/ph/modular_fire_escape/1k/modular_fire_escape_1k.gltf",
+"mesh": [
+"modular_fire_escape_ladder_bottom"
+],
+"tris": 9000,
+"texsize": 1024,
+"metal": true,
+"keepn": true,
+"size": 6.47,
+"had": 632
+},
+"magazine": {
+"file": "/home/user/dl/ph/service_pistol/1k/service_pistol_1k.gltf",
+"mesh": [
+"service_pistol_magazine_loaded"
+],
+"tris": 2600,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.11,
+"had": 9094
+},
+"banana": {
+"file": "/home/user/dl/ph/bananas/1k/bananas_1k.gltf",
+"mesh": [
+"bananas_a"
+],
+"tris": 700,
+"texsize": 256,
+"metal": true,
+"keepn": true,
+"size": 0.18,
+"had": 4884
+}
+}

@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_24mj5"]
+
+[resource]
+resource_name = "ink_awning_blue"
+render_priority = 0
+shader = ExtResource("1_24mj5")
+shader_parameter/color = Color(0.24705882, 0.5254902, 0.7882353, 1)
+shader_parameter/line = Color(1, 0.9647059, 0.91764706, 1)
+shader_parameter/pattern = 4
+shader_parameter/size = Vector2(0.6, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

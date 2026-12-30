@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/mini_zombie/mini_zombie.glb" id="1_c11x7"]
+
+[node name="MiniZombie" type="Node3D" unique_id=658411760]
+metadata/model_id = "mini_zombie"
+
+[node name="Model" parent="." unique_id=218470000 instance=ExtResource("1_c11x7")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1259191075]
+autoplay = &"idle"
+
+[editable path="Model"]

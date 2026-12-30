@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_cowgirl/t_cowgirl_hairmask.png" id="1_5q0dq"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_cowgirl/t_cowgirl.glb" id="2_4mfw6"]
+
+[node name="TCowgirl" type="Node3D" unique_id=316392495]
+metadata/model_id = "t_cowgirl"
+metadata/hair_mask = ExtResource("1_5q0dq")
+metadata/hair_level = 0.1878
+
+[node name="Model" parent="." unique_id=1799511005 instance=ExtResource("2_4mfw6")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=175732845]
+autoplay = &"idle"
+
+[editable path="Model"]

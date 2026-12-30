@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/tree_quiver/tree_quiver.glb" id="1_8saxh"]
+
+[node name="TreeQuiver" type="Node3D" unique_id=185784]
+metadata/model_id = "tree_quiver"
+
+[node name="Model" parent="." unique_id=1245077271 instance=ExtResource("1_8saxh")]
+
+[editable path="Model"]

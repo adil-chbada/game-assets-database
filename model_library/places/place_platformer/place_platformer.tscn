@@ -1,0 +1,465 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_tvkpt"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_grass_large.scn" id="2_7wgm6"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_grass_overhang_large.scn" id="3_0d8yk"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_moving_blue.scn" id="4_ln4un"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_snow_large.scn" id="5_2c170"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_snow.scn" id="6_vsrsb"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/ladder.scn" id="7_0p4w2"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/coin_gold.scn" id="8_w23qy"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/coin_silver.scn" id="9_w4sxd"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/tree.scn" id="10_0xc41"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/tree_pine.scn" id="11_l7cra"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/sign.scn" id="12_eivgd"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/flowers.scn" id="13_evyv4"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/grass.scn" id="14_sphuf"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/rocks.scn" id="15_socco"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/fence_straight.scn" id="16_3r4it"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/trap_spikes_large.scn" id="17_h6lvj"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/spring.scn" id="18_hudwr"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/crate.scn" id="19_p8qxx"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/tree_pine_snow.scn" id="20_wjveb"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/tree_snow.scn" id="21_58wdy"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/saw.scn" id="22_777px"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/heart.scn" id="23_kp7ix"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/flag.scn" id="24_kdk0r"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/chest.scn" id="25_tn6h6"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/key.scn" id="26_dxp40"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/door_rotate_large.scn" id="27_86l11"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/star.scn" id="28_qwkbm"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/mushrooms.scn" id="29_5v4mx"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/barrel.scn" id="30_8vk5i"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/bomb.scn" id="31_7wdyj"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/pipe.scn" id="32_30nph"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/lever.scn" id="33_x7ktp"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/character_oozi.scn" id="34_jbeke"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/character_oobi.scn" id="35_ebqbe"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_grass_large_tall.scn" id="36_lsrxl"]
+[ext_resource type="PackedScene" path="res://model_library/kits/platformer/pieces/block_grass_hexagon.scn" id="37_pc1lv"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_platformer/place_platformer_walk.res" id="38_srk0k"]
+
+[node name="PlacePlatformer" type="Node3D" unique_id=1079002108]
+script = ExtResource("1_tvkpt")
+metadata/model_id = "place_platformer"
+metadata/low = -6.185562
+
+[node name="Props" type="Node3D" parent="." unique_id=1078029116]
+
+[node name="block_grass_large_1" parent="Props" unique_id=172288383 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -1, -2)
+
+[node name="block_grass_large_2" parent="Props" unique_id=326261552 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -1, 0)
+
+[node name="block_grass_overhang_large_1" parent="Props" unique_id=567503685 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -1, 2)
+
+[node name="block_grass_large_3" parent="Props" unique_id=1859145734 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, -1, -2)
+
+[node name="block_grass_large_4" parent="Props" unique_id=1218292443 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, -1, 0)
+
+[node name="block_grass_overhang_large_2" parent="Props" unique_id=1682935312 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, -1, 2)
+
+[node name="block_grass_large_5" parent="Props" unique_id=1099652159 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, -1, -2)
+
+[node name="block_grass_large_6" parent="Props" unique_id=337746003 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, -1, 0)
+
+[node name="block_grass_overhang_large_3" parent="Props" unique_id=2019634333 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, -1, 2)
+
+[node name="block_grass_large_7" parent="Props" unique_id=1911131965 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, -1, -2)
+
+[node name="block_grass_large_8" parent="Props" unique_id=88560438 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, -1, 0)
+
+[node name="block_grass_overhang_large_4" parent="Props" unique_id=1886442880 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, -1, 2)
+
+[node name="block_grass_large_9" parent="Props" unique_id=140505510 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, -1, 0)
+
+[node name="block_grass_large_10" parent="Props" unique_id=1129824953 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.6, -0.4, 0)
+
+[node name="block_grass_large_11" parent="Props" unique_id=854506571 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2, 0.2, 0)
+
+[node name="block_grass_overhang_large_5" parent="Props" unique_id=1853968901 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.8, -1)
+
+[node name="block_grass_overhang_large_6" parent="Props" unique_id=976277000 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.8, 1)
+
+[node name="block_grass_overhang_large_7" parent="Props" unique_id=743395142 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.8, -1)
+
+[node name="block_grass_overhang_large_8" parent="Props" unique_id=869494009 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.8, 1)
+
+[node name="block_grass_overhang_large_9" parent="Props" unique_id=838311534 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.8, -1)
+
+[node name="block_grass_overhang_large_10" parent="Props" unique_id=970636148 instance=ExtResource("3_0d8yk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.8, 1)
+
+[node name="block_moving_blue_1" parent="Props" unique_id=67855757 instance=ExtResource("4_ln4un")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.4, 0)
+
+[node name="block_moving_blue_2" parent="Props" unique_id=1537496014 instance=ExtResource("4_ln4un")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 2, 0)
+
+[node name="block_snow_large_1" parent="Props" unique_id=1584047769 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.4, -1)
+
+[node name="block_snow_large_2" parent="Props" unique_id=598013115 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.4, 1)
+
+[node name="block_snow_large_3" parent="Props" unique_id=984507094 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.4, -1)
+
+[node name="block_snow_large_4" parent="Props" unique_id=552078273 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.4, 1)
+
+[node name="block_snow_large_5" parent="Props" unique_id=1747672461 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.4, -1)
+
+[node name="block_snow_large_6" parent="Props" unique_id=1463175638 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.4, 1)
+
+[node name="block_snow_large_7" parent="Props" unique_id=2123230959 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.4, -1)
+
+[node name="block_snow_large_8" parent="Props" unique_id=280706070 instance=ExtResource("5_2c170")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.4, 1)
+
+[node name="block_snow_1" parent="Props" unique_id=1996695225 instance=ExtResource("6_vsrsb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.6, 2.8, 0)
+
+[node name="block_snow_2" parent="Props" unique_id=805435239 instance=ExtResource("6_vsrsb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.3, 3.3, 1.5416931)
+
+[node name="block_snow_3" parent="Props" unique_id=174148577 instance=ExtResource("6_vsrsb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 3.8, 0.8248022)
+
+[node name="block_snow_4" parent="Props" unique_id=205474558 instance=ExtResource("6_vsrsb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.7, 4.3, -1.1004258)
+
+[node name="block_snow_5" parent="Props" unique_id=1937334741 instance=ExtResource("6_vsrsb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.4, 4.8, -1.4135275)
+
+[node name="block_grass_large_12" parent="Props" unique_id=680666232 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 5.4, -3)
+
+[node name="block_grass_large_13" parent="Props" unique_id=802890429 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 5.4, -1)
+
+[node name="block_grass_large_14" parent="Props" unique_id=192691628 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 5.4, 1)
+
+[node name="block_grass_large_15" parent="Props" unique_id=499314476 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 5.4, 3)
+
+[node name="block_grass_large_16" parent="Props" unique_id=781537153 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 5.4, -3)
+
+[node name="block_grass_large_17" parent="Props" unique_id=523288594 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 5.4, -1)
+
+[node name="block_grass_large_18" parent="Props" unique_id=845382549 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 5.4, 1)
+
+[node name="block_grass_large_19" parent="Props" unique_id=443670519 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 5.4, 3)
+
+[node name="block_grass_large_20" parent="Props" unique_id=1243863480 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 5.4, -3)
+
+[node name="block_grass_large_21" parent="Props" unique_id=1442912194 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 5.4, -1)
+
+[node name="block_grass_large_22" parent="Props" unique_id=334972666 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 5.4, 1)
+
+[node name="block_grass_large_23" parent="Props" unique_id=1038021902 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 5.4, 3)
+
+[node name="block_grass_large_24" parent="Props" unique_id=1845254035 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 5.4, -3)
+
+[node name="block_grass_large_25" parent="Props" unique_id=985385212 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 5.4, -1)
+
+[node name="block_grass_large_26" parent="Props" unique_id=1479881923 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 5.4, 1)
+
+[node name="block_grass_large_27" parent="Props" unique_id=226778250 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 5.4, 3)
+
+[node name="block_grass_large_28" parent="Props" unique_id=1431988638 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 5.4, -3)
+
+[node name="block_grass_large_29" parent="Props" unique_id=568867373 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 5.4, -1)
+
+[node name="block_grass_large_30" parent="Props" unique_id=348045414 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 5.4, 1)
+
+[node name="block_grass_large_31" parent="Props" unique_id=1199554536 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 5.4, 3)
+
+[node name="block_grass_large_32" parent="Props" unique_id=1321137840 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 6.4, -9)
+
+[node name="block_grass_large_33" parent="Props" unique_id=142907977 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 6.4, -7)
+
+[node name="block_grass_large_34" parent="Props" unique_id=2128511113 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 6.4, -5)
+
+[node name="block_grass_large_35" parent="Props" unique_id=1309893053 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 6.4, -9)
+
+[node name="block_grass_large_36" parent="Props" unique_id=675054157 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 6.4, -7)
+
+[node name="block_grass_large_37" parent="Props" unique_id=580848748 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 6.4, -5)
+
+[node name="block_grass_large_38" parent="Props" unique_id=1940088991 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 6.4, -9)
+
+[node name="block_grass_large_39" parent="Props" unique_id=464141102 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 6.4, -7)
+
+[node name="block_grass_large_40" parent="Props" unique_id=185321255 instance=ExtResource("2_7wgm6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 6.4, -5)
+
+[node name="ladder_1" parent="Props" unique_id=336290778 instance=ExtResource("7_0p4w2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 6.4, -4)
+
+[node name="coin_gold_1" parent="Props" unique_id=1070704873 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -17.5, 1.08, 0)
+
+[node name="coin_gold_2" parent="Props" unique_id=226404118 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.45, 1.7179961, 0.3865306)
+
+[node name="coin_gold_3" parent="Props" unique_id=1406427346 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -15.4, 2.0003085, 0.59126985)
+
+[node name="coin_gold_4" parent="Props" unique_id=943494598 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -14.35, 1.8404279, 0.5179256)
+
+[node name="coin_gold_5" parent="Props" unique_id=957904609 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.3, 2.0175123, 0.2009929)
+
+[node name="coin_gold_6" parent="Props" unique_id=1531856677 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.25, 2.5065181, -0.21046993)
+
+[node name="coin_gold_7" parent="Props" unique_id=1647777315 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -11.2, 2.5516586, -0.52294546)
+
+[node name="coin_gold_8" parent="Props" unique_id=1120301987 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10.15, 2.2660882, -0.5894716)
+
+[node name="coin_gold_9" parent="Props" unique_id=255222983 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -9.1, 2.9002006, -0.37875998)
+
+[node name="coin_gold_10" parent="Props" unique_id=621886691 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.05, 3.173934, 0.01008834)
+
+[node name="coin_gold_11" parent="Props" unique_id=958602348 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7, 3.007271, 0.39419195)
+
+[node name="coin_gold_12" parent="Props" unique_id=1689999254 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.95, 3.2025216, 0.59290093)
+
+[node name="coin_gold_13" parent="Props" unique_id=2099731589 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.9, 3.6845617, 0.5127593)
+
+[node name="coin_gold_14" parent="Props" unique_id=809979417 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -3.85, 3.7211902, 0.19145902)
+
+[node name="coin_gold_15" parent="Props" unique_id=650819170 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.8, 3.4521737, -0.21988748)
+
+[node name="coin_gold_16" parent="Props" unique_id=1658527231 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.75, 4.0822706, -0.5278174)
+
+[node name="coin_gold_17" parent="Props" unique_id=347395436 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.7, 4.3473945, -0.58750665)
+
+[node name="coin_gold_18" parent="Props" unique_id=47699527 instance=ExtResource("8_w23qy")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.35, 4.174044, -0.37088227)
+
+[node name="coin_silver_1" parent="Props" unique_id=1030831625 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 14.6, 4.4, 0)
+
+[node name="coin_silver_2" parent="Props" unique_id=1292700005 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.3, 4.9, 1.5416931)
+
+[node name="coin_silver_3" parent="Props" unique_id=1203940948 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 18, 5.4, 0.8248022)
+
+[node name="coin_silver_4" parent="Props" unique_id=1476406089 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.7, 5.9, -1.1004258)
+
+[node name="coin_silver_5" parent="Props" unique_id=1347916635 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 21.4, 6.4, -1.4135275)
+
+[node name="coin_silver_6" parent="Props" unique_id=353654887 instance=ExtResource("9_w4sxd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.1, 6.9, 0.34419197)
+
+[node name="tree_1" parent="Props" unique_id=41845290 instance=ExtResource("10_0xc41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.6, 0, -2.4)
+
+[node name="tree_pine_1" parent="Props" unique_id=971242093 instance=ExtResource("11_l7cra")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.5, 0, -2.6)
+
+[node name="sign_1" parent="Props" unique_id=1744821592 instance=ExtResource("12_eivgd")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -21.8, 0, -1.2)
+
+[node name="flowers_1" parent="Props" unique_id=682133830 instance=ExtResource("13_evyv4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, 0, 1.6)
+
+[node name="grass_1" parent="Props" unique_id=975806609 instance=ExtResource("14_sphuf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.4, 0, 0.8)
+
+[node name="rocks_1" parent="Props" unique_id=1283606629 instance=ExtResource("15_socco")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.4, 0, 1.8)
+
+[node name="fence_straight_1" parent="Props" unique_id=393192823 instance=ExtResource("16_3r4it")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.4, 0, -2.9)
+
+[node name="trap_spikes_large_1" parent="Props" unique_id=1139394042 instance=ExtResource("17_h6lvj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.8, 0.4)
+
+[node name="spring_1" parent="Props" unique_id=940900124 instance=ExtResource("18_hudwr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8, 1.8, -0.8)
+
+[node name="crate_1" parent="Props" unique_id=1995192681 instance=ExtResource("19_p8qxx")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, -6.8, 1.8, -1.2)
+
+[node name="crate_2" parent="Props" unique_id=787744712 instance=ExtResource("19_p8qxx")]
+transform = Transform3D(0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, 0.99026805, -6.2, 1.8, -1.3)
+
+[node name="crate_3" parent="Props" unique_id=1628522385 instance=ExtResource("19_p8qxx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 2.3, -1.25)
+
+[node name="tree_pine_snow_1" parent="Props" unique_id=124565693 instance=ExtResource("20_wjveb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.4, -1.4)
+
+[node name="tree_snow_1" parent="Props" unique_id=1124863095 instance=ExtResource("21_58wdy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.4, 1.2)
+
+[node name="saw_1" parent="Props" unique_id=1905392146 instance=ExtResource("22_777px")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.4, 3.4, 0.1)
+
+[node name="heart_1" parent="Props" unique_id=1660048309 instance=ExtResource("23_kp7ix")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10.8, 3.9, -0.8)
+
+[node name="flag_1" parent="Props" unique_id=1183025520 instance=ExtResource("24_kdk0r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 6.4, 0)
+
+[node name="chest_1" parent="Props" unique_id=706779092 instance=ExtResource("25_tn6h6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 7.4, -8)
+
+[node name="key_1" parent="Props" unique_id=380148880 instance=ExtResource("26_dxp40")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 7.8, -5.4)
+
+[node name="door_rotate_large_1" parent="Props" unique_id=409315033 instance=ExtResource("27_86l11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 6.4, -4)
+
+[node name="star_1" parent="Props" unique_id=1448136640 instance=ExtResource("28_qwkbm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 8, -6.6)
+
+[node name="tree_2" parent="Props" unique_id=1517809457 instance=ExtResource("10_0xc41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 6.4, 2.6)
+
+[node name="tree_3" parent="Props" unique_id=47120400 instance=ExtResource("10_0xc41")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 6.4, -2.8)
+
+[node name="mushrooms_1" parent="Props" unique_id=603280659 instance=ExtResource("29_5v4mx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 6.4, 2.6)
+
+[node name="barrel_1" parent="Props" unique_id=1805404958 instance=ExtResource("30_8vk5i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.2, 6.4, -2.6)
+
+[node name="bomb_1" parent="Props" unique_id=1342066273 instance=ExtResource("31_7wdyj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.4, 6.4, 1.6)
+
+[node name="pipe_1" parent="Props" unique_id=257000068 instance=ExtResource("32_30nph")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.8, 6.4, 2.4)
+
+[node name="lever_1" parent="Props" unique_id=88373574 instance=ExtResource("33_x7ktp")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24.8, 6.4, -1)
+
+[node name="character_oozi_1" parent="Props" unique_id=1203865359 instance=ExtResource("34_jbeke")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 29.4, 6.4, 1)
+
+[node name="character_oobi_1" parent="Props" unique_id=1954636645 instance=ExtResource("35_ebqbe")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 6.6, 3.4, 0.8)
+
+[node name="block_grass_large_tall_1" parent="Props" unique_id=402025465 instance=ExtResource("36_lsrxl")]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, 34, -3.5, -2)
+
+[node name="block_grass_hexagon_1" parent="Props" unique_id=228193050 instance=ExtResource("37_pc1lv")]
+transform = Transform3D(1.2256712, 0, 1.0284601, 0, 1.6, 0, -1.0284601, 0, 1.2256712, 29.444864, -0.9103719, 7.5)
+
+[node name="block_snow_large_9" parent="Props" unique_id=1410828415 instance=ExtResource("5_2c170")]
+transform = Transform3D(0.27783716, 0, 1.5756924, 0, 1.6, 0, -1.5756924, 0, 0.27783716, 17, -6.1147275, 14.454483)
+
+[node name="block_grass_large_tall_2" parent="Props" unique_id=876892290 instance=ExtResource("36_lsrxl")]
+transform = Transform3D(-0.80000013, 0, 1.3856406, 0, 1.6, 0, -1.3856406, 0, -0.80000013, 2.0818996e-15, -3.4495583, 17)
+
+[node name="block_grass_hexagon_2" parent="Props" unique_id=490512287 instance=ExtResource("37_pc1lv")]
+transform = Transform3D(-1.5035082, 0, 0.54723233, 0, 1.6, 0, -0.54723233, 0, -1.5035082, -17, -0.9362033, 14.454483)
+
+[node name="block_snow_large_10" parent="Props" unique_id=1453619454 instance=ExtResource("5_2c170")]
+transform = Transform3D(-1.5035082, 0, -0.5472323, 0, 1.6, 0, 0.5472323, 0, -1.5035082, -29.444864, -6.139087, 7.5)
+
+[node name="block_grass_large_tall_3" parent="Props" unique_id=1395099195 instance=ExtResource("36_lsrxl")]
+transform = Transform3D(-0.7999999, 0, -1.3856407, 0, 1.6, 0, 1.3856407, 0, -0.7999999, -34, -3.3991308, -2)
+
+[node name="block_grass_hexagon_3" parent="Props" unique_id=1796302583 instance=ExtResource("37_pc1lv")]
+transform = Transform3D(0.27783704, 0, -1.5756924, 0, 1.6, 0, 1.5756924, 0, 0.27783704, -29.444864, -0.9627595, -11.5)
+
+[node name="block_snow_large_11" parent="Props" unique_id=956283617 instance=ExtResource("5_2c170")]
+transform = Transform3D(1.2256709, 0, -1.0284604, 0, 1.6, 0, 1.0284604, 0, 1.2256709, -17, -6.162701, -18.454483)
+
+[node name="block_grass_large_tall_4" parent="Props" unique_id=502347588 instance=ExtResource("36_lsrxl")]
+transform = Transform3D(1.6, 0, 2.797529e-07, 0, 1.6, 0, -2.797529e-07, 0, 1.6, -6.2456987e-15, -3.348732, -21)
+
+[node name="block_grass_hexagon_4" parent="Props" unique_id=245578394 instance=ExtResource("37_pc1lv")]
+transform = Transform3D(1.2256712, 0, 1.0284603, 0, 1.6, 0, -1.0284603, 0, 1.2256712, 17, -0.9900331, -18.454483)
+
+[node name="block_snow_large_12" parent="Props" unique_id=1084251028 instance=ExtResource("5_2c170")]
+transform = Transform3D(0.27783725, 0, 1.5756924, 0, 1.6, 0, -1.5756924, 0, 0.27783725, 29.444864, -6.185562, -11.5)
+
+[node name="Spots" type="Node3D" parent="." unique_id=573588285]
+
+[node name="start_1" type="Marker3D" parent="Spots" unique_id=1289706680]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -27, 0, 0)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=334417904]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 8, 3.4, 1)
+
+[node name="enemy_2" type="Marker3D" parent="Spots" unique_id=672761547]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, 28, 6.4, -1.6)
+
+[node name="item_1" type="Marker3D" parent="Spots" unique_id=1895647978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.8, 0.6)
+
+[node name="item_2" type="Marker3D" parent="Spots" unique_id=197461534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 7.4, -8)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1876369588]
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=1277893010]
+navigation_mesh = ExtResource("38_srk0k")

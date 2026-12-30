@@ -1,0 +1,149 @@
+{
+ "id": "dragon_small",
+ "name_ar": "تنين حمر",
+ "name_en": "Red dragon",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Animated Monster Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-monsters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Dragon.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.654,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "fly": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.875,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack_two": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.208,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "dragon_small.tscn",
+ "verdict": "عدو طاير، ضربتين والموت",
+ "group": "air",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/dragon_small_v0.glb",
+   "bytes": 324804.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "attack",
+    "attack_two",
+    "death",
+    "idle",
+    "hit"
+   ],
+   "tris": 1344,
+   "verts": 678.0,
+   "bones": 33,
+   "surfaces": 6,
+   "vram": {
+    "textures": 0,
+    "meshes": 136632,
+    "total": 136632,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "dragon_small.glb",
+   "bytes": 308280.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "العينين تلصقو مع الراس",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "fly",
+    "attack",
+    "attack_two",
+    "hit",
+    "death"
+   ],
+   "tris": 1344,
+   "verts": 678.0,
+   "bones": 27,
+   "surfaces": 1,
+   "vram": {
+    "textures": 392,
+    "meshes": 136456,
+    "total": 136848,
+    "texture_count": 1,
+    "lods": 0
+   }
+  }
+ ],
+ "floats": 0.5,
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "bird",
+  "can_fly",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "rpg",
+  "survival",
+  "tower_defense",
+  "wildlife"
+ ]
+}

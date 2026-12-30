@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/water.gdshader" id="1_ct3t7"]
+
+[resource]
+resource_name = "water"
+render_priority = 0
+shader = ExtResource("1_ct3t7")
+shader_parameter/deep = null
+shader_parameter/light = null
+shader_parameter/speed = null
+shader_parameter/size = null
+shader_parameter/rough = null

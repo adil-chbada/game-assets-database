@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_urban/textures/windows.png" id="1_nalmu"]
+
+[resource]
+resource_name = "windows"
+albedo_texture = ExtResource("1_nalmu")

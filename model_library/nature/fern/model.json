@@ -1,0 +1,86 @@
+{
+ "id": "fern",
+ "name_ar": "نبتة ديال الأرض",
+ "name_en": "Ground plant",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/fern_02",
+ "mirror": "https://github.com/zuujis-cc0",
+ "source_file": "fern_02/1k/",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.428,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "fern.tscn",
+ "verdict": "مزيانة حدا الشجر",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/fern_v0.glb",
+   "bytes": 1696784.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 2384,
+   "verts": 1660.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 41312,
+    "total": 2138504,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "fern.glb",
+   "bytes": 363444.0,
+   "changes": [
+    "زدنا ليها الريح",
+    "نقينا الجناب ديال الوراق"
+   ],
+   "clips": [],
+   "tris": 2384,
+   "verts": 1660.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 58372,
+    "total": 1631276,
+    "texture_count": 3,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "forest",
+  "low_poly",
+  "mobile_friendly",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ]
+}

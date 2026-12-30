@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/man_denim/man_denim_hairmask.png" id="1_grotr"]
+[ext_resource type="PackedScene" path="res://model_library/people/man_denim/man_denim.glb" id="2_drhnm"]
+
+[node name="ManDenim" type="Node3D" unique_id=1791665100]
+metadata/model_id = "man_denim"
+metadata/hair_mask = ExtResource("1_grotr")
+metadata/hair_level = 0.0053
+
+[node name="Model" parent="." unique_id=619862686 instance=ExtResource("2_drhnm")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=631790639]
+autoplay = &"idle"
+
+[editable path="Model"]

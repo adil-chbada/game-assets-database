@@ -1,0 +1,153 @@
+{
+ "id": "skate",
+ "name_ar": "حلبة السكيت",
+ "name_en": "Skate park",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/mini-skate",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "mini-skate",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "skate.tscn",
+ "group": "sport",
+ "pieces": 42,
+ "show": [
+  {
+   "id": "bowl_corner_outer_low",
+   "size": [
+    1.5,
+    0.6,
+    1.5
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "half_pipe_low",
+   "size": [
+    1.5,
+    0.6,
+    1.5
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "pallet",
+   "size": [
+    0.75,
+    0.24,
+    0.75
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "rail_slope",
+   "size": [
+    0.16,
+    0.67,
+    1.5
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "structure_platform",
+   "size": [
+    1.5,
+    1.2,
+    0.75
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    -0.37
+   ]
+  }
+ ],
+ "verdict": "42 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/skate.zip",
+   "bytes": 250840,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 8504,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 48,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "skate.tscn",
+   "bytes": 364394,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 8504,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 48,
+   "vram": {
+    "textures": 174776,
+    "meshes": 565456,
+    "total": 740232,
+    "texture_count": 1,
+    "lods": 4
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "kits",
+  "modular_kit",
+  "present",
+  "sports"
+ ]
+}

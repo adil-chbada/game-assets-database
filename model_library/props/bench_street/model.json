@@ -1,0 +1,99 @@
+{
+ "author": "Stuart Attenborrow (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "street",
+ "hair": false,
+ "height": 0.867,
+ "id": "bench_street",
+ "kind": "props",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-furniture",
+ "moves_from": [],
+ "name_ar": "بنك ديال المحطة",
+ "name_en": "Metal bench",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "bench_street.tscn",
+ "size": [
+  1.86,
+  0.87,
+  0.67
+ ],
+ "source": "Poly Haven",
+ "source_file": "modular_street_seating/1k/",
+ "source_page": "https://polyhaven.com/a/modular_street_seating",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "furniture",
+  "indoor",
+  "open_world",
+  "present",
+  "props",
+  "realistic",
+  "story",
+  "urban"
+ ],
+ "verdict": "واجد للماب",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 5967956.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/bench_street_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 4.0,
+   "tris": 8908.0,
+   "v": 0.0,
+   "verts": 7442.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 205168.0,
+    "texture_count": 9.0,
+    "textures": 6291576.0,
+    "total": 6496744.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 1964268.0,
+   "changes": [
+    "كان مفرق قطع قطع: ركبناه",
+    "نقصنا المثلثات من 8,908 لـ 6,300، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب",
+    "نقصنا حجم 8 تصاور لـ 512px باش نخففو VRAM",
+    "نقصنا حجم 5 تصاور لـ 512px باش نخففو VRAM"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "bench_street.glb",
+   "label": "ديالنا",
+   "surfaces": 4.0,
+   "tris": 6300.0,
+   "v": 1.0,
+   "verts": 3312.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 158004.0,
+    "texture_count": 12.0,
+    "textures": 393226.0,
+    "total": 551230.0
+   }
+  }
+ ]
+}

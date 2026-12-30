@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_r3vy5"]
+
+[resource]
+resource_name = "ink_petals"
+render_priority = 0
+shader = ExtResource("1_r3vy5")
+shader_parameter/color = Color(0.9764706, 0.7764706, 0.84705883, 1)
+shader_parameter/line = Color(0.9529412, 0.6666667, 0.7764706, 1)
+shader_parameter/pattern = 6
+shader_parameter/size = Vector2(0.25, 0.25)
+shader_parameter/glow = null
+shader_parameter/shade = null

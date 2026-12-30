@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/rpg_cleric/rpg_cleric.glb" id="1_65qah"]
+
+[node name="RpgCleric" type="Node3D" unique_id=1952527776]
+metadata/model_id = "rpg_cleric"
+
+[node name="Model" parent="." unique_id=1123641426 instance=ExtResource("1_65qah")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1505325612]
+autoplay = &"idle"
+
+[editable path="Model"]

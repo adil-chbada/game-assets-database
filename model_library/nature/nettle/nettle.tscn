@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/nettle/nettle.glb" id="1_kxq7h"]
+[ext_resource type="Material" path="res://model_library/nature/nettle/nettle_leaves0.tres" id="2_ij3ey"]
+
+[node name="Nettle" type="Node3D" unique_id=1028541268]
+metadata/model_id = "nettle"
+
+[node name="Model" parent="." unique_id=1118441262 instance=ExtResource("1_kxq7h")]
+
+[node name="nettle" parent="Model" index="0" unique_id=1369811272]
+surface_material_override/0 = ExtResource("2_ij3ey")
+
+[editable path="Model"]

@@ -1,0 +1,150 @@
+{
+ "id": "toon_sheep",
+ "name_ar": "حولي كرتون",
+ "name_en": "Cartoon sheep",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Farm Animals Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Sheep.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والموت مأخودين من البقرة ديال نفس الباقة وتقادو على القد ديالو",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 0.998,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.083,
+   "loop": true,
+   "speed": 0.62,
+   "measured": 0.523,
+   "slip": 0.243
+  },
+  "run": {
+   "seconds": 1.417,
+   "loop": true,
+   "speed": 2.117,
+   "measured": 2.117,
+   "slip": 0.622
+  },
+  "death": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_sheep.tscn",
+ "verdict": "مزيان للضيعة",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_sheep_v0.glb",
+   "bytes": 168824.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump"
+   ],
+   "tris": 612,
+   "verts": 307.0,
+   "bones": 35,
+   "surfaces": 2,
+   "vram": {
+    "textures": 0,
+    "meshes": 53112,
+    "total": 53112,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_sheep.glb",
+   "bytes": 307232.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump",
+    "walk",
+    "run",
+    "death",
+    "attack",
+    "hit"
+   ],
+   "tris": 652,
+   "verts": 351.0,
+   "bones": 24,
+   "surfaces": 1,
+   "vram": {
+    "textures": 152,
+    "meshes": 68592,
+    "total": 68744,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

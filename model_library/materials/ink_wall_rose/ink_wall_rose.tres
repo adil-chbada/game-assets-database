@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_wpbmb"]
+
+[resource]
+resource_name = "ink_wall_rose"
+render_priority = 0
+shader = ExtResource("1_wpbmb")
+shader_parameter/color = Color(0.9647059, 0.83137256, 0.79607844, 1)
+shader_parameter/line = Color(0.8862745, 0.70980394, 0.6784314, 1)
+shader_parameter/pattern = 3
+shader_parameter/size = Vector2(0.25, 1)
+shader_parameter/glow = null
+shader_parameter/shade = null

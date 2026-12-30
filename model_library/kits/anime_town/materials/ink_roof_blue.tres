@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_nyqxk"]
+
+[resource]
+resource_name = "ink_roof_blue"
+render_priority = 0
+shader = ExtResource("1_nyqxk")
+shader_parameter/color = Color(0.3019608, 0.41568628, 0.6117647, 1)
+shader_parameter/line = Color(0.2, 0.27058825, 0.43529412, 1)
+shader_parameter/pattern = 2
+shader_parameter/size = Vector2(0.32, 0.36)
+shader_parameter/glow = null
+shader_parameter/shade = null

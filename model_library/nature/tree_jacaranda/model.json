@@ -1,0 +1,87 @@
+{
+ "author": "Rico Cilliers, Rob Tuytel (Poly Haven)",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "plants",
+ "hair": false,
+ "height": 20.542,
+ "id": "tree_jacaranda",
+ "kind": "nature",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "lod_tuned": true,
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-nature-3",
+ "moves_from": [],
+ "name_ar": "شجرة كبيرة ديال الظل",
+ "name_en": "Large shade tree",
+ "origin": "downloaded_changed",
+ "redistribute": true,
+ "scene": "tree_jacaranda.tscn",
+ "source": "Poly Haven",
+ "source_file": "jacaranda_tree/1k/",
+ "source_page": "https://polyhaven.com/a/jacaranda_tree",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "forest",
+  "nature",
+  "present",
+  "realistic",
+  "survival"
+ ],
+ "verdict": "20 متر، أكبر شجرة عندنا",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 245566908.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "original/tree_jacaranda_v0.glb",
+   "label": "الأصلية",
+   "surfaces": 3.0,
+   "tris": 3863832.0,
+   "v": 0.0,
+   "verts": 3680496.0,
+   "vram": {
+    "lods": 0.0,
+    "meshes": 132081300.0,
+    "texture_count": 9.0,
+    "textures": 6291576.0,
+    "total": 138372876.0
+   }
+  },
+  {
+   "bones": 0.0,
+   "bytes": 3105632.0,
+   "changes": [
+    "الوراق ولاو صور مجموعة على بطاقات عوض ورقة بورقة",
+    "من 3,863,832 مثلث لـ 6,998",
+    "زدنا ليها الريح"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "tree_jacaranda.glb",
+   "label": "ديالنا",
+   "surfaces": 3.0,
+   "tris": 6998.0,
+   "v": 1.0,
+   "verts": 9246.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 421466.0,
+    "texture_count": 8.0,
+    "textures": 4194424.0,
+    "total": 4615890.0
+   }
+  }
+ ]
+}

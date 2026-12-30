@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/plant_broad/plant_broad.glb" id="1_evw6y"]
+
+[node name="PlantBroad" type="Node3D" unique_id=846082055]
+metadata/model_id = "plant_broad"
+
+[node name="Model" parent="." unique_id=919868233 instance=ExtResource("1_evw6y")]
+
+[editable path="Model"]

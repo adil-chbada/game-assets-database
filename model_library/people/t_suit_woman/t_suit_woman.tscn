@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/t_suit_woman/t_suit_woman_hairmask.png" id="1_atdk5"]
+[ext_resource type="PackedScene" path="res://model_library/people/t_suit_woman/t_suit_woman.glb" id="2_gwula"]
+
+[node name="TSuitWoman" type="Node3D" unique_id=1539005504]
+metadata/model_id = "t_suit_woman"
+metadata/hair_mask = ExtResource("1_atdk5")
+metadata/hair_level = 0.0343
+
+[node name="Model" parent="." unique_id=701695179 instance=ExtResource("2_gwula")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1442821141]
+autoplay = &"idle"
+
+[editable path="Model"]

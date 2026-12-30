@@ -1,0 +1,81 @@
+{
+ "author": "Kawakib",
+ "clips": {},
+ "commercial": true,
+ "credit_required": false,
+ "credit_text": "",
+ "downloaded": "2026-12-28",
+ "era": "present",
+ "face_shapes": [],
+ "flies": false,
+ "group": "vehicles",
+ "hair": false,
+ "height": 1.972,
+ "id": "car_4x4",
+ "kind": "vehicles",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "lod_tuned": true,
+ "mirror": "",
+ "moves_from": [],
+ "name_ar": "كاط كاط",
+ "name_en": "Off-road car",
+ "origin": "made",
+ "paint": [
+  0.373,
+  0.41,
+  0.323
+ ],
+ "redistribute": true,
+ "scene": "car_4x4.tscn",
+ "size": [
+  2.22,
+  1.97,
+  4.69
+ ],
+ "source": "صايبناه هنا بـ Blender",
+ "source_file": "tools/cars.py",
+ "source_page": "",
+ "style": "realistic",
+ "tags": [
+  "cc0",
+  "city",
+  "drivable",
+  "driving",
+  "open_world",
+  "paintable",
+  "present",
+  "racing",
+  "realistic",
+  "urban",
+  "vehicle",
+  "vehicles"
+ ],
+ "verdict": "للصحرا والغابة، بالرف والرويضة لور",
+ "versions": [
+  {
+   "bones": 0.0,
+   "bytes": 770536.0,
+   "changes": [
+    "صاوبناها من الصفر بالأرقام، بلا ماركة",
+    "الرويضات بوحدهم: كيدورو وكيتلواو",
+    "الصباغة كتاخد أي لون، والغبرة كتقدر تنقص ولا تزاد"
+   ],
+   "clips": [],
+   "date": "2026-12-28",
+   "file": "car_4x4.glb",
+   "label": "ديالنا",
+   "surfaces": 7.0,
+   "tris": 18040.0,
+   "v": 1.0,
+   "verts": 10096.0,
+   "vram": {
+    "lods": 4.0,
+    "meshes": 630348.0,
+    "texture_count": 3.0,
+    "textures": 699960.0,
+    "total": 1330308.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/fence_link/fence_link.glb" id="1_tjhav"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_pmgky"]
+points = PackedVector3Array(0.94325876, 2.3888094, -0.043309525, -0.9752095, -0.018809557, 0.03192857, 0.9809809, 0.018897891, 0.03192857, -0.9752095, 2.3888094, 0.03192857, -0.9752095, 0.018897891, -0.043309525, 0.9809809, 0.018897891, -0.043309525, 0.9809809, 2.3508663, 0.03192857, -0.9752095, 2.3508663, -0.043309525, 0.9809809, 2.3508663, -0.043309525, 0.94325876, 2.3888094, 0.03192857, 0.94325876, -0.018809557, 0.03192857, -0.93748736, 2.3888094, -0.043309525)
+
+[node name="FenceLink" type="Node3D" unique_id=1267183382]
+metadata/model_id = "fence_link"
+
+[node name="Model" parent="." unique_id=489186715 instance=ExtResource("1_tjhav")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=606407181]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=420179863]
+shape = SubResource("ConvexPolygonShape3D_pmgky")
+
+[editable path="Model"]

@@ -1,0 +1,33 @@
+{
+ "counts": {
+  "bench_wood": 3
+ },
+ "draws": 22,
+ "id": "place_ring",
+ "kits": {
+  "sports": {
+   "barbell": 1,
+   "boxing_ring": 1,
+   "dumbbell": 5,
+   "glove_boxing": 2,
+   "podium": 1,
+   "punching_bag": 2,
+   "trophy_cup": 1,
+   "weight_bench": 1
+  }
+ },
+ "low": -0.100000001490116,
+ "materials": [
+  "planks",
+  "plaster_grey",
+  "plaster_white",
+  "wood_floor"
+ ],
+ "spots": 5,
+ "things": 17,
+ "tris": 10374,
+ "uses": [
+  "bench_wood"
+ ],
+ "walk": 202
+}

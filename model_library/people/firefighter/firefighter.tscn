@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/firefighter/firefighter.glb" id="1_h5r4x"]
+
+[node name="Firefighter" type="Node3D" unique_id=1975116086]
+metadata/model_id = "firefighter"
+
+[node name="Model" parent="." unique_id=1416819218 instance=ExtResource("1_h5r4x")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1451406808]
+autoplay = &"idle"
+
+[editable path="Model"]

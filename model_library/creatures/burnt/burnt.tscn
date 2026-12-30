@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/burnt/burnt.glb" id="1_pfnql"]
+
+[node name="Burnt" type="Node3D" unique_id=746728043]
+metadata/model_id = "burnt"
+
+[node name="Model" parent="." unique_id=2096004924 instance=ExtResource("1_pfnql")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=752897985]
+autoplay = &"idle"
+
+[editable path="Model"]

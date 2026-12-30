@@ -1,0 +1,155 @@
+{
+ "id": "toy_cars",
+ "name_ar": "سيارات لعب وحلبة",
+ "name_en": "Toy cars and track",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kenney",
+ "source": "OpenGameArt",
+ "source_page": "https://opengameart.org/content/toy-car-kit",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-kenney-3d-art",
+ "source_file": "toy-car-kit",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kenney (kenney.nl) (not required)",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "toy_cars.tscn",
+ "group": "racing",
+ "pieces": 106,
+ "show": [
+  {
+   "id": "supports_wide_clamp",
+   "size": [
+    8.8,
+    1.4,
+    4.0
+   ],
+   "low": -0.4,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "track_narrow_straight_skew_right_side",
+   "size": [
+    4.33,
+    4.33,
+    17.6
+   ],
+   "low": -6.0,
+   "at": [
+    -0.16,
+    8.0
+   ]
+  },
+  {
+   "id": "track_striped_narrow_straight_skew_right",
+   "size": [
+    4.33,
+    3.68,
+    17.6
+   ],
+   "low": -5.41,
+   "at": [
+    -0.17,
+    8.0
+   ]
+  },
+  {
+   "id": "track_striped_wide_straight_skew_right",
+   "size": [
+    8.17,
+    6.51,
+    17.6
+   ],
+   "low": -6.83,
+   "at": [
+    -0.09,
+    8.0
+   ]
+  },
+  {
+   "id": "track_wide_straight_skew_right",
+   "size": [
+    8.17,
+    6.51,
+    17.6
+   ],
+   "low": -6.83,
+   "at": [
+    -0.09,
+    8.0
+   ]
+  }
+ ],
+ "verdict": "106 قطعة على ستيل واحد، واجدة تركب بيها ماب",
+ "versions": [
+  {
+   "v": 0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toy_cars.zip",
+   "bytes": 524696,
+   "changes": [
+    "كيف جات من عند صاحبها"
+   ],
+   "clips": [],
+   "tris": 28804,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 138,
+   "vram": {}
+  },
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toy_cars.tscn",
+   "bytes": 1042954,
+   "changes": [
+    "كل قطعة تردات بالمتر، على قد الناس ديالنا",
+    "كل قطعة ولات مشهد بوحدها فيها الجسم اللي كيتوقف عليه اللاعب",
+    "الطقم كامل كيتقاسم 2 ديال المواد",
+    "زدنا شبكة واجدة باش ترسم الماب بالقطع (GridMap)"
+   ],
+   "clips": [],
+   "tris": 28804,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 138,
+   "vram": {
+    "textures": 174776,
+    "meshes": 1604008,
+    "total": 1778784,
+    "texture_count": 1,
+    "lods": 3
+   }
+  }
+ ],
+ "tags": [
+  "cartoon",
+  "cc0",
+  "driving",
+  "kits",
+  "modular_kit",
+  "present",
+  "racing",
+  "vehicle"
+ ]
+}

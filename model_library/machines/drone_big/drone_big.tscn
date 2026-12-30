@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/machines/drone_big/drone_big.glb" id="1_322cp"]
+
+[node name="DroneBig" type="Node3D" unique_id=1394415973]
+metadata/model_id = "drone_big"
+
+[node name="Model" parent="." unique_id=957305691 instance=ExtResource("1_322cp")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1163749348]
+autoplay = &"idle"
+
+[editable path="Model"]

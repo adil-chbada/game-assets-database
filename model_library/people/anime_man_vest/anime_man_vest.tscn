@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/anime_man_vest/anime_man_vest_hairmask.png" id="1_wwysc"]
+[ext_resource type="PackedScene" path="res://model_library/people/anime_man_vest/anime_man_vest.glb" id="2_q0jqb"]
+[ext_resource type="Material" path="res://model_library/people/anime_man_vest/anime_man_vest_drawn0.tres" id="3_af2mx"]
+[ext_resource type="Material" path="res://model_library/people/anime_man_vest/anime_man_vest_drawn1.tres" id="4_ryjsj"]
+
+[node name="AnimeManVest" type="Node3D" unique_id=1716211757]
+metadata/model_id = "anime_man_vest"
+metadata/hair_mask = ExtResource("1_wwysc")
+metadata/hair_level = 0.2791
+
+[node name="Model" parent="." unique_id=465994635 instance=ExtResource("2_q0jqb")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(465994635, 541852196) index="0" unique_id=976469742]
+surface_material_override/0 = ExtResource("3_af2mx")
+surface_material_override/1 = ExtResource("4_ryjsj")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1325823361]
+autoplay = &"idle"
+
+[editable path="Model"]

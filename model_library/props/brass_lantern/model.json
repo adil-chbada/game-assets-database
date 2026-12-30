@@ -1,0 +1,67 @@
+{
+ "id": "brass_lantern",
+ "name_ar": "فانوس نحاسي مغربي",
+ "name_en": "Moroccan brass lantern",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib PBR Studio (v1.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave3_assets.py",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 0.66,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "brass_lantern.tscn",
+ "verdict": "موديل PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، PBR v1.5",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:24:10",
+   "file": "brass_lantern.glb",
+   "bytes": 148904.0,
+   "changes": [
+    "موديل جديد لسد ثغرات مصفوفة العوالم والحقب",
+    "خامات PBR كاملة (Albedo + Normal + MetallicRoughness) وحركات -loop"
+   ],
+   "clips": [],
+   "tris": 144,
+   "verts": 224.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 393216,
+    "meshes": 10752,
+    "total": 403968,
+    "texture_count": 6,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "horror",
+  "indoor",
+  "lighting",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic"
+ ]
+}

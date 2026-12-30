@@ -1,0 +1,181 @@
+{
+ "id": "anime_demon",
+ "name_ar": "شيطان أنمي",
+ "name_en": "Anime shadow demon",
+ "kind": "creatures",
+ "style": "anime",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 2.14,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.0,
+   "loop": true,
+   "speed": 1.6
+  },
+  "run": {
+   "seconds": 0.6,
+   "loop": true,
+   "speed": 3.8
+  },
+  "attack": {
+   "seconds": 0.65,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.35,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "anime_demon.tscn",
+ "verdict": "صايبناه حنا، خفيف وواجد للعب",
+ "group": "fantasy",
+ "size": [
+  1.82,
+  2.14,
+  0.47
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/anime_demon_v1.glb",
+   "bytes": 43628,
+   "changes": [
+    "صايبناه حنا من الصفر بالقياسات المضبوطة وبلا رخصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 540,
+   "verts": 957,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 0,
+    "meshes": 56544,
+    "total": 56544,
+    "texture_count": 0,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/anime_demon_v2.glb",
+   "bytes": 198520.0,
+   "changes": [
+    "تفعيل تكرار الحركات بسلاسة (-loop): idle, walk, run",
+    "إضافة خرائط UV (9 أسطح) وتيكستور PNG إجرائي (3 خامات) لتحسين الواقعية"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 540,
+   "verts": 957.0,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 262144,
+    "meshes": 56544,
+    "total": 318688,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:18:58",
+   "file": "anime_demon.glb",
+   "bytes": 242016.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 540,
+   "verts": 957.0,
+   "bones": 0,
+   "surfaces": 9,
+   "vram": {
+    "textures": 589824,
+    "meshes": 56544,
+    "total": 646368,
+    "texture_count": 9,
+    "lods": 1
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "animated",
+  "anime",
+  "can_melee",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "dungeon",
+  "enemy",
+  "fantasy",
+  "hero",
+  "horror",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "rpg",
+  "walkable"
+ ]
+}

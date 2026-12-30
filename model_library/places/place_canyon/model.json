@@ -1,0 +1,103 @@
+{
+ "id": "place_canyon",
+ "name_ar": "وادي فالصحرا",
+ "name_en": "Desert canyon",
+ "kind": "places",
+ "style": "realistic",
+ "era": "any",
+ "origin": "assembled",
+ "author": "حنا، بقطع ديال Dario Barresi, James Ray Cock, Rico Cilliers، Dario Barresi, Jenelle van Heerden، Dario Barresi, Rico Cilliers، Greg Zaal, Rico Cilliers، James Ray Cock، James Ray Cock, Jenelle van Heerden، James Ray Cock, Yann Kervran، Kuutti Siitonen، Rico Cilliers",
+ "source": "مكتبتنا",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.2
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_canyon.tscn",
+ "group": "places",
+ "games": "المغامرة، الإطلاق، السباق",
+ "things": 114,
+ "uses": [
+  "barrel_broken",
+  "boulder",
+  "boulder_big",
+  "boulder_flat",
+  "boulder_long",
+  "cannon",
+  "ceramic_vase",
+  "chest",
+  "cliff_long",
+  "crate_long",
+  "fort_wall_broken",
+  "gazania",
+  "heath",
+  "jug",
+  "tree_quiver",
+  "tree_quiver_small"
+ ],
+ "kits": {},
+ "materials": [
+  "terrain_desert"
+ ],
+ "spots": 9,
+ "walk": 3591,
+ "low": -1.00312554836273,
+ "light": "day",
+ "around": "#c79a62",
+ "under": "realistic",
+ "verdict": "كيصلح لـ المغامرة، الإطلاق، السباق",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "place_canyon.tscn",
+   "bytes": 575150,
+   "changes": [
+    "ركبناه من 114 ديال القطع ديال المكتبة",
+    "فيه بلايص البداية والعدو والحوايج، وطريق المشي ديال الأعداء واجدة"
+   ],
+   "clips": [],
+   "tris": 356527,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 100,
+   "vram": {
+    "textures": 22763544,
+    "meshes": 2136646,
+    "total": 24900190,
+    "texture_count": 53,
+    "lods": 7
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "any",
+  "cc0",
+  "desert",
+  "driving",
+  "fantasy",
+  "places",
+  "playable_map",
+  "racing",
+  "realistic",
+  "rpg",
+  "survival"
+ ]
+}

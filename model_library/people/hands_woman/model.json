@@ -1,0 +1,201 @@
+{
+ "id": "hands_woman",
+ "name_ar": "يدين ديال بنت",
+ "name_en": "Hands, woman",
+ "kind": "people",
+ "style": "realistic",
+ "era": "present",
+ "origin": "changed_from_ours",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Adults/Female_Adult_05/",
+ "downloaded": "2026-12-28",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "نفس الحركات ديال الشخصية"
+ ],
+ "height": 0.0,
+ "flies": false,
+ "clips": {
+  "attack": {
+   "seconds": 1.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_aim": {
+   "seconds": 0.167,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "pistol_reload": {
+   "seconds": 1.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pistol_shoot": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.875,
+   "loop": false,
+   "speed": 0.0
+  },
+  "push": {
+   "seconds": 2.667,
+   "loop": true,
+   "speed": 0.0
+  },
+  "throw": {
+   "seconds": 1.417,
+   "loop": false,
+   "speed": 0.0
+  },
+  "torch_idle": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "idle": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "hands_woman.tscn",
+ "verdict": "لألعاب إطلاق النار من عين اللاعب",
+ "group": "hands",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "../woman_jeans/original/woman_jeans_v0.glb",
+   "bytes": 15119092.0,
+   "changes": [
+    "هي نفس الأصلية ديال امرأة بالجينز"
+   ],
+   "clips": [
+    "idle",
+    "look_around",
+    "walk",
+    "walk_fast",
+    "run",
+    "sprint",
+    "talk",
+    "wave",
+    "dance",
+    "sit",
+    "cheer",
+    "clap",
+    "jump_start",
+    "jump_air",
+    "jump_land",
+    "punch",
+    "hit",
+    "death",
+    "roll",
+    "pick_up",
+    "attack",
+    "throw",
+    "crouch",
+    "crouch_walk",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "eat",
+    "kneel_work",
+    "torch_idle",
+    "carry",
+    "push",
+    "pistol_idle",
+    "pistol_aim",
+    "pistol_shoot",
+    "pistol_reload"
+   ],
+   "tris": 8288,
+   "verts": 4570.0,
+   "bones": 80,
+   "surfaces": 3,
+   "vram": {
+    "textures": 22369728,
+    "meshes": 317328,
+    "total": 22687056,
+    "texture_count": 7,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "hands_woman.glb",
+   "bytes": 1410064.0,
+   "changes": [
+    "قطعنا اليدين من امرأة بالجينز",
+    "الصفر ولا بين العينين: لصقهم مع الكاميرا وصافي",
+    "بقاو 11 حركة: المسدس، الضربة، الرمية وغيرهم"
+   ],
+   "clips": [
+    "attack",
+    "pick_up",
+    "pistol_aim",
+    "pistol_idle",
+    "pistol_reload",
+    "pistol_shoot",
+    "punch",
+    "push",
+    "throw",
+    "torch_idle",
+    "idle"
+   ],
+   "tris": 2024,
+   "verts": 1293.0,
+   "bones": 42,
+   "surfaces": 1,
+   "vram": {
+    "textures": 3145784,
+    "meshes": 86244,
+    "total": 3232028,
+    "texture_count": 3,
+    "lods": 7
+   }
+  }
+ ],
+ "floats": 1.5,
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "can_shoot",
+  "combat",
+  "customizable",
+  "fps",
+  "fps_hands",
+  "low_poly",
+  "mit",
+  "people",
+  "present",
+  "realistic"
+ ]
+}

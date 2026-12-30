@@ -1,0 +1,20 @@
+{
+ "id": "corrugated",
+ "name_ar": "قصدير",
+ "name_en": "Corrugated Iron 02",
+ "use": "wall",
+ "metres": 2.0,
+ "origin": "downloaded_changed",
+ "author": "Jenelle van Heerden, Sergej Majboroda (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/corrugated_iron_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-metal",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": true
+}

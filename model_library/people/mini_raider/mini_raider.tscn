@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/mini_raider/mini_raider.glb" id="1_by2n2"]
+
+[node name="MiniRaider" type="Node3D" unique_id=776764934]
+metadata/model_id = "mini_raider"
+
+[node name="Model" parent="." unique_id=1435330557 instance=ExtResource("1_by2n2")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1117771295]
+autoplay = &"idle"
+
+[editable path="Model"]

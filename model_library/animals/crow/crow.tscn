@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/crow/crow.glb" id="1_4kowv"]
+
+[node name="Crow" type="Node3D" unique_id=797758958]
+metadata/model_id = "crow"
+
+[node name="Model" parent="." unique_id=741410690 instance=ExtResource("1_4kowv")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=1537737140]
+autoplay = &"idle"
+
+[editable path="Model"]

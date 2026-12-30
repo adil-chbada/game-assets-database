@@ -1,0 +1,20 @@
+{
+ "id": "wall_paint",
+ "name_ar": "حيط مصبوغ",
+ "name_en": "Painted Plaster Wall",
+ "use": "wall",
+ "metres": 2.5,
+ "origin": "downloaded_changed",
+ "author": "Amal Kumar (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/painted_plaster_wall",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-textures-concrete-2",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-28",
+ "base": "",
+ "metallic": false
+}

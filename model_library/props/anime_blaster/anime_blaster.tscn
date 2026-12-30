@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/anime_blaster/anime_blaster.glb" id="1"]
+
+[node name="AnimeBlaster" type="Node3D"]
+metadata/model_id = "anime_blaster"
+
+[node name="Model" parent="." instance=ExtResource("1")]

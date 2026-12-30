@@ -1,0 +1,120 @@
+extends Node3D
+var g: Node3D
+var name_ := ""
+func _ready() -> void:
+	name_ = OS.get_cmdline_user_args()[0]
+	g = load("res://main.tscn").instantiate()
+	add_child(g)
+	seed(3)
+	await get_tree().create_timer(1.0).timeout
+	var h: CharacterBody3D = g.hero
+	if h.has_method("_ground"):
+		await _drive(h)
+		return
+	shot(0)
+	var n := 1
+	var t := 0.0
+	var next := 0.0
+	var ag := NavigationAgent3D.new()
+	ag.path_desired_distance = 0.35
+	ag.target_desired_distance = 0.3
+	h.add_child(ag)
+	var far := 0.0
+	var kept: Node3D = null
+	var was := h.global_position
+	var secs := float(OS.get_cmdline_user_args()[1])
+	while t < secs and not g._done:
+		await get_tree().physics_frame
+		t += 1.0 / 60.0
+		far += Vector2(h.global_position.x - was.x, h.global_position.z - was.z).length()
+		was = h.global_position
+		var goal: Node3D = kept if is_instance_valid(kept) and (kept is Area3D and kept.visible or kept is StarterFoe and kept.alive()) else null
+		for x: Node3D in get_tree().get_nodes_in_group("foes") + g.get_children().filter(func(c: Node) -> bool: return c is Area3D and c.visible):
+			if x is StarterFoe and not x.alive(): continue
+			if x is StarterFoe and x._awake and x.global_position.distance_to(h.global_position) < 6.0 and not goal is StarterFoe: goal = x
+			if goal == kept and goal != null: continue
+			if goal == null or x.global_position.distance_to(h.global_position) < goal.global_position.distance_to(h.global_position): goal = x
+		if goal == null: break
+		kept = goal
+		ag.target_position = goal.global_position
+		var d := (ag.get_next_path_position() - h.global_position).slide(Vector3.UP)
+		var to := goal.global_position - h.global_position
+		if h.view in [0, 2]:
+			h.yaw = atan2(-d.x, -d.z) if to.length() > (8.0 if h.gun else 2.5) or goal is Area3D else atan2(-to.x, -to.z)
+			h.pitch = -0.12 if h.view == 0 else atan2(goal.global_position.y + 1.2 - h.cam.global_position.y, to.slide(Vector3.UP).length()) if goal is StarterFoe else 0.0
+		var clear: bool = goal is Area3D or h.get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(h.global_position + Vector3.UP * 1.4, goal.global_position + Vector3.UP * 1.2, 1)).is_empty()
+		if h.view == 0 and h.gun and goal is StarterFoe and clear:
+			var c: Vector3 = goal.global_position + Vector3.UP * 1.1 - h.cam.global_position
+			h.yaw = atan2(-c.x, -c.z)
+			h.pitch = atan2(c.y, c.slide(Vector3.UP).length())
+		var local := d.rotated(Vector3.UP, -h.yaw)
+		h._stick = Vector2(local.x, local.z).normalized() * (0.9 if goal is Area3D or not clear or to.length() > (6.0 if h.gun else 1.3) else 0.0)
+		if h.view == 3:
+			h._stick = Vector2(0.96, 0)
+			var ahead := h.get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(h.global_position + Vector3(0.45, 0.3, 0), h.global_position + Vector3(0.45, -0.6, 0), 1))
+			if h.is_on_floor() and (ahead.is_empty() or h.is_on_wall()): h.velocity.y = 7.6
+		if goal is StarterFoe and clear and to.length() < (9.0 if h.gun else 1.9) and h._busy <= 0.0:
+			if h.view == 1 or h.view == 3 or h.view == 0: h.body.rotation.y = atan2(to.x, to.z)
+			next -= 1.0 / 60.0
+			if next <= 0.0:
+				next = 0.3
+				if h.view == 1: # the mouse is not there in a test
+					h.get_viewport().warp_mouse(h.cam.unproject_position(goal.global_position + Vector3.UP * 0.9))
+				h.hit()
+				if n < 3:
+					await get_tree().create_timer(0.16).timeout
+					shot(n)
+					n += 1
+	shot(3)
+	for i in h.get_slide_collision_count(): print(name_, ": hits ", h.get_slide_collision(i).get_collider(), " ", h.get_slide_collision(i).get_normal(), " at ", h.get_slide_collision(i).get_position(), " v ", h.velocity, h.get_real_velocity())
+	print(name_, ": at ", h.global_position, " stick ", h._stick, " yaw ", h.yaw, " next ", ag.get_next_path_position(), " busy ", h._busy, " wall ", h.is_on_wall(), " goal ", ag.target_position)
+	await get_tree().create_timer(0.3).timeout
+	print("%s: %.0f s, walked %.0f m, health %.0f, found %d of %d, foes left %d%s" % [name_, t, far, h.hp, g._found, g._items, g._left, ", over" if g._done else ""])
+	get_tree().quit()
+func shot(i: int) -> void:
+	if DisplayServer.get_name() == "headless": return
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_jpg("/tmp/s/st_%s_%d.jpg" % [name_, i])
+
+func _drive(h: Node) -> void:
+	shot(0)
+	var ag := NavigationAgent3D.new()
+	ag.path_desired_distance = 3.0
+	h.add_child(ag)
+	var t := 0.0
+	var far := 0.0
+	var was: Vector3 = h.global_position
+	var stuck := 0.0
+	var rev := 0.0
+	var top := 0.0
+	var n := 1
+	while t < float(OS.get_cmdline_user_args()[1]) and not g._done:
+		await get_tree().physics_frame
+		t += 1.0 / 60.0
+		var goal: Node3D = null
+		for x: Node3D in get_tree().get_nodes_in_group("foes") + g.get_children().filter(func(c: Node) -> bool: return c is Area3D and c.visible):
+			if x is StarterFoe and not x.alive(): continue
+			if goal == null or x.global_position.distance_to(h.global_position) < goal.global_position.distance_to(h.global_position): goal = x
+		if goal == null: break
+		ag.target_position = goal.global_position
+		var d: Vector3 = h.to_local(ag.get_next_path_position())
+		var step: float = h.global_position.distance_to(was)
+		far += step
+		was = h.global_position
+		top = maxf(top, h.speed)
+		if rev > 0.0: rev -= 1.0 / 60.0
+		elif step < 0.012: stuck += 1.0 / 60.0
+		else: stuck = 0.0
+		if stuck > 0.8:
+			stuck = 0.0
+			rev = 1.4
+		var back := rev > 0.0
+		h._stick = Vector2(-clampf(atan2(d.x, d.z) * 1.6, -1, 1) * (-1.0 if back else 1.0), -1.0 if back else 0.0)
+		h._go = not back and h.speed < (9.0 if absf(d.x) < absf(d.z) else 4.0)
+		if n < 3 and t > 3.0 * n:
+			shot(n)
+			n += 1
+	shot(3)
+	await get_tree().create_timer(0.2).timeout
+	print("%s: %.0f s, drove %.0f m, best %.0f km/h, health %.0f, found %d of %d, foes left %d%s at %s" % [name_, t, far, top * 3.6, h.hp, g._found, g._items, g._left, ", over" if g._done else "", h.global_position])
+	get_tree().quit()

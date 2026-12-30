@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/moss_rock_small/moss_rock_small.glb" id="1_bhtat"]
+
+[node name="MossRockSmall" type="Node3D" unique_id=1426336254]
+metadata/model_id = "moss_rock_small"
+
+[node name="Model" parent="." unique_id=1404176454 instance=ExtResource("1_bhtat")]
+
+[editable path="Model"]

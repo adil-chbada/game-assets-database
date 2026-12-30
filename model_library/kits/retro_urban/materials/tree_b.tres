@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/retro_urban/textures/treeb.png" id="1_l6yb0"]
+
+[resource]
+resource_name = "treeB"
+transparency = 1
+albedo_texture = ExtResource("1_l6yb0")
+roughness = 0.1

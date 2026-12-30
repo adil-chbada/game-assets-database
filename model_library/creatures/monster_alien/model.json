@@ -1,0 +1,174 @@
+{
+ "id": "monster_alien",
+ "name_ar": "وحش فضائي",
+ "name_en": "Alien monster",
+ "kind": "creatures",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Cute Animated Monsters Pack",
+ "source_page": "https://opengameart.org/content/textured-cute-monster-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art-2",
+ "source_file": "FBX/Alien.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.234,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 2.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.542,
+   "loop": true,
+   "speed": 1.3,
+   "measured": 0.0,
+   "slip": 0.0
+  },
+  "jump": {
+   "seconds": 0.542,
+   "loop": false,
+   "speed": 0.0
+  },
+  "dance": {
+   "seconds": 0.833,
+   "loop": true,
+   "speed": 0.0
+  },
+  "bite": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "bite_place": {
+   "seconds": 0.667,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.375,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 0.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "yes": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 0.0
+  },
+  "no": {
+   "seconds": 0.5,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "monster_alien.tscn",
+ "verdict": "خفيف وفيه شخصية",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/monster_alien_v0.glb",
+   "bytes": 345104.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "bite",
+    "bite_place",
+    "dance",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "no",
+    "walk",
+    "yes"
+   ],
+   "tris": 1720,
+   "verts": 933.0,
+   "bones": 11,
+   "surfaces": 2,
+   "vram": {
+    "textures": 174776,
+    "meshes": 62108,
+    "total": 236884,
+    "texture_count": 1,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "monster_alien.glb",
+   "bytes": 324540.0,
+   "changes": [
+    "حيدنا العظام اللي ما كيديرو والو",
+    "سميات الحركات توحدو"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "jump",
+    "dance",
+    "bite",
+    "bite_place",
+    "hit",
+    "death",
+    "yes",
+    "no"
+   ],
+   "tris": 1720,
+   "verts": 933.0,
+   "bones": 7,
+   "surfaces": 1,
+   "vram": {
+    "textures": 174776,
+    "meshes": 72224,
+    "total": 247000,
+    "texture_count": 1,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "alien",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "low_poly",
+  "mobile_friendly",
+  "monster",
+  "present",
+  "scifi",
+  "space",
+  "tower_defense",
+  "walkable"
+ ]
+}

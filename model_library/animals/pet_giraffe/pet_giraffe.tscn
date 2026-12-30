@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/pet_giraffe/pet_giraffe.glb" id="1_kpiau"]
+
+[node name="PetGiraffe" type="Node3D" unique_id=1409286609]
+metadata/model_id = "pet_giraffe"
+
+[node name="Model" parent="." unique_id=774540635 instance=ExtResource("1_kpiau")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=37359375]
+autoplay = &"idle"
+
+[editable path="Model"]

@@ -1,0 +1,38 @@
+t_kimono_woman|بنت بالكيمونو|Woman in a kimono|past|martial|Kimono_Female
+t_kimono_man|لاعب كاراطي|Karate fighter|any|martial|Kimono_Male
+t_ninja|نينجا|Ninja|past|martial|Ninja_Male
+t_ninja_woman|نينجا بنت|Ninja woman|past|martial|Ninja_Female
+t_ninja_sand|نينجا الصحرا|Desert ninja|past|martial|Ninja_Sand
+t_pirate|قرصان|Pirate|past|pirates|Pirate_Male
+t_pirate_woman|قرصانة|Pirate woman|past|pirates|Pirate_Female
+t_cowboy|كاوبوي|Cowboy|past|west|Cowboy_Male
+t_cowgirl|كاوغيرل|Cowgirl|past|west|Cowboy_Female
+t_viking|فايكينغ|Viking|past|fantasy|Viking_Male
+t_viking_woman|فايكينغ مرا|Viking woman|past|fantasy|Viking_Female
+t_witch|ساحرة بالطربوش|Witch|past|fantasy|Witch
+t_wizard|ساحر باللحية|Bearded wizard|past|fantasy|Wizard
+t_elf|قزم أخضر|Elf|past|fantasy|Elf
+t_goblin|غول صغير|Goblin|past|fantasy|Goblin_Male
+t_goblin_woman|غولة صغيرة|Goblin woman|past|fantasy|Goblin_Female
+t_knight_gold|فارس مذهب|Golden knight|past|fantasy|Knight_Golden_Male
+t_knight_silver|فارس بالدرع|Silver knight|past|fantasy|Knight_Male
+t_old_gentleman|سي محترم بالقبعة|Old gentleman|past|old times|OldClassy_Male
+t_old_lady|للا شايبة بالقبعة|Old lady in a top hat|past|old times|OldClassy_Female
+t_chef|طباخ كرتون|Cartoon cook|present|work|Chef_Male
+t_chef_woman|طباخة كرتون|Cartoon cook, woman|present|work|Chef_Female
+t_doctor_old|طبيب شايب|Old doctor|present|work|Doctor_Male_Old
+t_doctor_woman|طبيبة كرتون|Cartoon doctor, woman|present|work|Doctor_Female_Young
+t_doctor_man|طبيب كرتون|Cartoon doctor|present|work|Doctor_Male_Young
+t_soldier|عسكري كرتون|Cartoon soldier|present|army|Soldier_Male
+t_soldier_woman|عسكرية كرتون|Cartoon soldier, woman|present|army|Soldier_Female
+t_soldier_blue|عسكري أزرق|Blue soldier|present|army|BlueSoldier_Male
+t_suit_man|موظف بالكوستيم|Man in a suit|present|town|Suit_Male
+t_suit_woman|موظفة بالكوستيم|Woman in a suit|present|town|Suit_Female
+t_worker_woman|خدامة بالكاسك|Builder, woman|present|work|Worker_Female
+t_casual_two|شاب بتيشورت موف|Young man, purple shirt|present|town|Casual2_Male
+t_casual_two_woman|شابة بتيشورت حمر|Young woman, red shirt|present|town|Casual2_Female
+t_casual_three|شاب بلا كمام|Man in a sleeveless shirt|present|town|Casual3_Male
+t_casual_three_woman|شابة بلا كمام|Woman in a sleeveless shirt|present|town|Casual3_Female
+t_bald|راجل صلع بالشورط|Bald man in shorts|present|town|Casual_Bald
+t_zombie_man|زومبي كرتون|Cartoon zombie|present|undead|Zombie_Male
+t_zombie_woman|زومبية كرتون|Cartoon zombie woman|present|undead|Zombie_Female

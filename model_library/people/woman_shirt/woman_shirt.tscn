@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/people/woman_shirt/woman_shirt_hairmask.png" id="1_flgpt"]
+[ext_resource type="PackedScene" path="res://model_library/people/woman_shirt/woman_shirt.glb" id="2_4h3xu"]
+[ext_resource type="Material" path="res://model_library/people/woman_shirt/woman_shirt_hair.tres" id="3_dkioa"]
+
+[node name="WomanShirt" type="Node3D" unique_id=1112539579]
+metadata/model_id = "woman_shirt"
+metadata/hair_mask = ExtResource("1_flgpt")
+metadata/hair_level = 0.0123
+
+[node name="Model" parent="." unique_id=813195070 instance=ExtResource("2_4h3xu")]
+
+[node name="Body" parent="Model/Skeleton/Skeleton3D" parent_id_path=PackedInt32Array(813195070, 1064082910) index="0" unique_id=697182368]
+surface_material_override/1 = ExtResource("3_dkioa")
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=45715649]
+autoplay = &"idle"
+
+[editable path="Model"]

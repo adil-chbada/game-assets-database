@@ -1,0 +1,1247 @@
+{
+	"folder": "city-kit-roads",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "bridge_pillar_wide",
+			"low": 0.0,
+			"size": [
+				1.12,
+				4.0,
+				1.12
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "bridge_pillar",
+			"low": 0.0,
+			"size": [
+				0.8,
+				4.0,
+				0.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "construction_barrier",
+			"low": 0.0,
+			"size": [
+				1.08,
+				1.04,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "construction_cone",
+			"low": 0.0,
+			"size": [
+				0.6,
+				0.75,
+				0.6
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "construction_fence",
+			"low": 0.0,
+			"size": [
+				0.6,
+				1.43,
+				3.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "construction_light",
+			"low": 0.0,
+			"size": [
+				0.6,
+				1.87,
+				0.6
+			]
+		},
+		{
+			"at": [
+				0.06,
+				0.0
+			],
+			"id": "dumpster",
+			"low": 0.0,
+			"parts": 3,
+			"size": [
+				2.2,
+				1.68,
+				2.96
+			]
+		},
+		{
+			"at": [
+				-0.06,
+				0.0
+			],
+			"id": "electricity_pole_single",
+			"low": 0.0,
+			"size": [
+				0.63,
+				4.2,
+				1.71
+			]
+		},
+		{
+			"at": [
+				-0.06,
+				0.0
+			],
+			"id": "electricity_pole_wide",
+			"low": 0.0,
+			"size": [
+				8.63,
+				4.2,
+				1.71
+			]
+		},
+		{
+			"at": [
+				-0.06,
+				0.0
+			],
+			"id": "electricity_pole",
+			"low": 0.0,
+			"size": [
+				4.63,
+				4.2,
+				1.71
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.47
+			],
+			"id": "electricity_side_single",
+			"low": 0.0,
+			"size": [
+				0.51,
+				4.2,
+				3.44
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.61
+			],
+			"id": "electricity_side_wide",
+			"low": 0.0,
+			"size": [
+				8.51,
+				4.2,
+				3.44
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.61
+			],
+			"id": "electricity_side",
+			"low": 0.0,
+			"size": [
+				4.51,
+				4.2,
+				3.44
+			]
+		},
+		{
+			"at": [
+				-0.26,
+				0.01
+			],
+			"id": "electricity_wires_wide",
+			"low": 3.18,
+			"size": [
+				8.06,
+				0.84,
+				1.48
+			]
+		},
+		{
+			"at": [
+				-0.26,
+				0.01
+			],
+			"id": "electricity_wires",
+			"low": 3.5,
+			"size": [
+				4.05,
+				0.52,
+				1.48
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "light_curved_cross",
+			"low": 0.0,
+			"size": [
+				3.2,
+				5.4,
+				3.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "light_curved_double",
+			"low": 0.0,
+			"size": [
+				0.4,
+				5.4,
+				3.2
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.7
+			],
+			"id": "light_curved",
+			"low": 0.0,
+			"size": [
+				0.4,
+				5.4,
+				1.8
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "light_square_cross",
+			"low": 0.0,
+			"size": [
+				3.4,
+				4.8,
+				3.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "light_square_double",
+			"low": 0.0,
+			"size": [
+				0.4,
+				4.8,
+				3.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.75
+			],
+			"id": "light_square",
+			"low": 0.0,
+			"size": [
+				0.4,
+				4.8,
+				1.9
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bend_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bend_sidewalk",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bend_square_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bend_square",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bend",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_bridge",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_crossing",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_crossroad_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_crossroad_line",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_crossroad_path",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_crossroad",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_curve_barrier",
+			"low": 0.0,
+			"size": [
+				16.0,
+				0.64,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_curve_intersection_barrier",
+			"low": 0.0,
+			"size": [
+				16.0,
+				0.64,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_curve_intersection",
+			"low": 0.0,
+			"size": [
+				16.0,
+				0.16,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_curve_pavement",
+			"low": 0.0,
+			"size": [
+				16.0,
+				0.16,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_curve",
+			"low": 0.0,
+			"size": [
+				16.0,
+				0.16,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_driveway_double_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_driveway_double",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_driveway_single_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_driveway_single",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_end_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_end_round_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_end_round",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_end",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_intersection_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_intersection_line",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_intersection_path",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_intersection",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_roundabout_barrier",
+			"low": 0.0,
+			"size": [
+				24.0,
+				0.64,
+				24.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_roundabout",
+			"low": 0.0,
+			"size": [
+				24.0,
+				0.16,
+				24.0
+			]
+		},
+		{
+			"at": [
+				-1.24,
+				0.0
+			],
+			"id": "road_side_barrier",
+			"low": 0.0,
+			"size": [
+				10.48,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-1.24,
+				0.0
+			],
+			"id": "road_side_entry_barrier",
+			"low": 0.0,
+			"size": [
+				10.48,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.24
+			],
+			"id": "road_side_entry",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				10.48
+			]
+		},
+		{
+			"at": [
+				-1.24,
+				0.0
+			],
+			"id": "road_side_exit_barrier",
+			"low": 0.0,
+			"size": [
+				10.48,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.24
+			],
+			"id": "road_side_exit",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				10.48
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.24
+			],
+			"id": "road_side",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				10.48
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.82
+			],
+			"id": "road_sign_empty_hanging",
+			"low": 0.0,
+			"size": [
+				0.72,
+				3.8,
+				2.36
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_sign_empty",
+			"low": 0.0,
+			"size": [
+				0.4,
+				3.8,
+				0.4
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				0.0
+			],
+			"id": "road_sign_object_stop",
+			"low": -0.5,
+			"size": [
+				0.62,
+				1.01,
+				1.01
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.6
+			],
+			"id": "road_sign_object_street",
+			"low": -0.24,
+			"size": [
+				0.34,
+				0.48,
+				1.54
+			]
+		},
+		{
+			"at": [
+				-0.01,
+				0.0
+			],
+			"id": "road_sign_object_warning",
+			"low": -0.53,
+			"size": [
+				0.62,
+				1.07,
+				1.07
+			]
+		},
+		{
+			"at": [
+				-0.1,
+				0.0
+			],
+			"id": "road_sign_stop",
+			"low": 0.0,
+			"size": [
+				0.62,
+				3.95,
+				1.11
+			]
+		},
+		{
+			"at": [
+				-0.59,
+				0.58
+			],
+			"id": "road_sign_street",
+			"low": 0.0,
+			"size": [
+				1.57,
+				3.8,
+				1.57
+			]
+		},
+		{
+			"at": [
+				-0.1,
+				0.0
+			],
+			"id": "road_sign_warning",
+			"low": 0.0,
+			"size": [
+				0.62,
+				3.99,
+				1.18
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				2.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_curve_barrier",
+			"low": 0.0,
+			"size": [
+				16.0,
+				4.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_curve",
+			"low": 0.0,
+			"size": [
+				16.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_flat_curve",
+			"low": 0.0,
+			"size": [
+				16.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_flat_high",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_flat",
+			"low": 0.0,
+			"size": [
+				8.0,
+				2.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_high_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant_high",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_slant",
+			"low": 0.0,
+			"size": [
+				8.0,
+				2.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_split_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_split",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				16.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_square_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_square",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_straight_barrier_end",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_straight_barrier_half",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_straight_barrier",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.64,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_straight_half",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "road_straight",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.33,
+				0.0
+			],
+			"id": "sign_highway_detailed",
+			"low": 0.0,
+			"size": [
+				1.06,
+				6.58,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.33,
+				0.0
+			],
+			"id": "sign_highway_wide",
+			"low": 0.0,
+			"size": [
+				1.06,
+				5.66,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.33,
+				0.0
+			],
+			"id": "sign_highway",
+			"low": 0.0,
+			"size": [
+				1.06,
+				5.66,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_high",
+			"low": 0.0,
+			"size": [
+				8.0,
+				2.0,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_low",
+			"low": 0.0,
+			"size": [
+				8.0,
+				0.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_slant",
+			"low": 0.0,
+			"size": [
+				8.0,
+				2.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "tile_slanthigh",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.16,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.11,
+				-0.82
+			],
+			"id": "traffic_light_hanging",
+			"low": 0.0,
+			"size": [
+				0.94,
+				4.07,
+				2.36
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				0.0
+			],
+			"id": "traffic_light_object_hanging",
+			"low": -0.57,
+			"size": [
+				0.78,
+				1.15,
+				0.49
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				0.0
+			],
+			"id": "traffic_light_object_horizontal",
+			"low": -0.24,
+			"size": [
+				0.78,
+				0.49,
+				1.15
+			]
+		},
+		{
+			"at": [
+				-0.09,
+				0.0
+			],
+			"id": "traffic_light_object_vertical",
+			"low": -0.57,
+			"size": [
+				0.78,
+				1.15,
+				0.49
+			]
+		},
+		{
+			"at": [
+				-0.11,
+				0.0
+			],
+			"id": "traffic_light",
+			"low": 0.0,
+			"size": [
+				0.94,
+				4.12,
+				0.72
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 8.0,
+	"surfaces_before": 97,
+	"surfaces_now": 97,
+	"tris": 17146
+}

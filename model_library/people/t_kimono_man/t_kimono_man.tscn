@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/t_kimono_man/t_kimono_man.glb" id="1_1ca1r"]
+
+[node name="TKimonoMan" type="Node3D" unique_id=1286804475]
+metadata/model_id = "t_kimono_man"
+
+[node name="Model" parent="." unique_id=1711946364 instance=ExtResource("1_1ca1r")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=479314003]
+autoplay = &"idle"
+
+[editable path="Model"]

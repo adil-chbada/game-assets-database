@@ -1,0 +1,53 @@
+pet_bunny|animal-bunny|0.42|قنية مكعب|Cube bunny|any|cube
+pet_cat|animal-cat|0.45|مش مكعب|Cube cat|any|cube
+pet_caterpillar|animal-caterpillar|0.35|دودة مكعب|Cube caterpillar|any|cube
+pet_chick|animal-chick|0.36|فلوس مكعب|Cube chick|any|cube
+pet_cow|animal-cow|1.0|بقرة مكعب|Cube cow|any|cube
+pet_dog|animal-dog|0.55|كلب مكعب|Cube dog|any|cube
+pet_elephant|animal-elephant|1.5|فيل مكعب|Cube elephant|any|cube
+pet_fish|animal-fish|0.4|حوتة مكعب|Cube fish|any|cube
+pet_giraffe|animal-giraffe|2.0|زرافة مكعب|Cube giraffe|any|cube
+pet_hog|animal-hog|0.7|خنزير بري مكعب|Cube boar|any|cube
+pet_lion|animal-lion|1.0|سبع مكعب|Cube lion|any|cube
+pet_monkey|animal-monkey|0.7|قرد مكعب|Cube monkey|any|cube
+pet_parrot|animal-parrot|0.45|ببغاء مكعب|Cube parrot|any|cube
+pet_pig|animal-pig|0.6|حلوف مكعب|Cube pig|any|cube
+pet_tiger|animal-tiger|0.95|نمر مكعب|Cube tiger|any|cube
+mini_alien|character-alien|1.1|فضائي صغير|Mini alien|future|mini
+mini_female_a|character-female-a|1.1|بنت سمرا صغيرة|Mini woman, dark hair|present|mini
+mini_female_b|character-female-b|1.1|بنت بالأصفر صغيرة|Mini woman, yellow shirt|present|mini
+mini_female_c|character-female-c|1.1|بنت بالأزرق صغيرة|Mini woman, blue shirt|present|mini
+mini_female_d|character-female-d|1.1|موظفة صغيرة|Mini office woman|present|mini
+mini_female_e|character-female-e|1.1|طبيبة صغيرة|Mini doctor|present|mini
+mini_female_f|character-female-f|1.1|بنت بشعر طويل، صغيرة|Mini woman, long hair|present|mini
+mini_knight|character-knight|1.1|فارس صغير|Mini knight|past|mini
+mini_male_a|character-male-a|1.1|ولد بالنظاظر، صغير|Mini man, glasses|present|mini
+mini_male_b|character-male-b|1.1|راجل باللحية الحمرا، صغير|Mini man, red beard|present|mini
+mini_male_c|character-male-c|1.1|بوليسي صغير|Mini policeman|present|mini
+mini_male_d|character-male-d|1.1|موظف صغير|Mini office man|present|mini
+mini_male_e|character-male-e|1.1|كاتب صغير|Mini clerk|present|mini
+mini_male_f|character-male-f|1.1|ولد بالأخضر، صغير|Mini man, green shirt|present|mini
+mini_male_g|character-male-g|1.1|قرصان صغير|Mini man with an eye patch|past|mini
+mini_raider|character-raider|1.1|قاطع طريق صغير|Mini raider|any|mini
+mini_robot|character-robot|1.1|روبو صغير|Mini robot|future|mini
+mini_soldier|character-soldier|1.1|عسكري صغير|Mini soldier|present|mini
+mini_worker|character-worker|1.1|خدام صغير|Mini worker|present|mini
+mini_zombie|character-zombie|1.1|زومبي صغير|Mini zombie|present|mini
+block_a|character-a|1.7|راجل باللحية، مربع|Blocky man with a beard|present|block
+block_b|character-b|1.7|شاب بالهودي الحمر، مربع|Blocky man, red hoodie|present|block
+block_c|character-c|1.7|لاعب گيمز، مربع|Blocky gamer|present|block
+block_d|character-d|1.7|مانيكان ديال التجارب، مربع|Blocky crash dummy|present|block
+block_e|character-e|1.7|بنت بالموف، مربعة|Blocky woman, purple|present|block
+block_f|character-f|1.7|بنت بالأخضر، مربعة|Blocky woman, green|present|block
+block_g|character-g|1.7|روبو حمر، مربع|Blocky red robot|future|block
+block_h|character-h|1.7|روبو موف، مربع|Blocky purple robot|future|block
+block_i|character-i|1.7|عالم شايب، مربع|Blocky scientist|present|block
+block_j|character-j|1.7|بوليسي، مربع|Blocky policeman|present|block
+block_k|character-k|1.7|حطاب، مربع|Blocky woodsman|present|block
+block_l|character-l|1.7|زومبي بالكوستيم، مربع|Blocky zombie|present|block
+block_m|character-m|1.7|مستكشف، مربع|Blocky explorer|present|block
+block_n|character-n|1.7|بنت بالكيمونو، مربعة|Blocky woman in a kimono|past|block
+block_o|character-o|1.7|غول أخضر، مربع|Blocky ogre|past|block
+block_p|character-p|1.7|قرصان، مربع|Blocky pirate|past|block
+block_q|character-q|1.7|راجل بالكوستيم، مربع|Blocky man in a suit|present|block
+block_r|character-r|1.7|نينجا، مربع|Blocky ninja|past|block

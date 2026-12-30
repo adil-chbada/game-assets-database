@@ -1,0 +1,79 @@
+{
+ "id": "fort_walkway",
+ "name_ar": "ممر بالأقواس",
+ "name_en": "Fort walkway with arches",
+ "kind": "buildings",
+ "style": "realistic",
+ "era": "past",
+ "origin": "assembled",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modular_fort_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "modular_fort_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 7.533,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "fort_walkway.tscn",
+ "verdict": "الأقواس كيبانو مزيان",
+ "group": "fort",
+ "materials": [
+  "kit_fort_wall",
+  "kit_fort_trim",
+  "kit_fort_plaster"
+ ],
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "fort_walkway.glb",
+   "bytes": 131232.0,
+   "changes": [
+    "قطعة وحدة من المجموعة، بوحدها",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2654,
+   "verts": 3369.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 4718712,
+    "meshes": 122856,
+    "total": 4841568,
+    "texture_count": 9,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  3.37,
+  7.7,
+  14.56
+ ],
+ "tags": [
+  "buildings",
+  "castle",
+  "cc0",
+  "fantasy",
+  "low_poly",
+  "medieval",
+  "open_world",
+  "past",
+  "realistic",
+  "rpg",
+  "urban"
+ ]
+}

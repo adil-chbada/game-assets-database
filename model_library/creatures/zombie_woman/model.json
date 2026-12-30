@@ -1,0 +1,206 @@
+{
+ "id": "zombie_woman",
+ "name_ar": "زومبية",
+ "name_en": "Zombie woman",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Avatars/Adults/Female_Adult_08/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "Microsoft Rocketbox motion capture, MIT",
+  "Universal Animation Library 1 and 2, Quaternius, CC0"
+ ],
+ "height": 1.735,
+ "flies": false,
+ "clips": {
+  "run": {
+   "seconds": 0.767,
+   "loop": true,
+   "speed": 2.765
+  },
+  "idle": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.333,
+   "loop": true,
+   "speed": 1.02
+  },
+  "attack": {
+   "seconds": 1.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.333,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit_head": {
+   "seconds": 0.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "knockback": {
+   "seconds": 0.833,
+   "loop": false,
+   "speed": 0.0
+  },
+  "get_up": {
+   "seconds": 1.533,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 2.4,
+   "loop": false,
+   "speed": 0.0
+  },
+  "eat": {
+   "seconds": 1.333,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "zombie_woman.tscn",
+ "verdict": "مزيانة للمجموعات الكبار",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/zombie_woman_v0.glb",
+   "bytes": 10855652.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "run",
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "death",
+    "eat"
+   ],
+   "tris": 8276,
+   "verts": 4516.0,
+   "bones": 80,
+   "surfaces": 3,
+   "vram": {
+    "textures": 22369728,
+    "meshes": 308280,
+    "total": 22678008,
+    "texture_count": 7,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "النسخة 1",
+   "date": "2026-12-27",
+   "file": "original/zombie_woman_v1.glb",
+   "bytes": 1716640.0,
+   "changes": [
+    "خدينا إنسان عادي ورجعناه زومبي: الجلد شاحب، دم، جروح وعينين بيضين، كلشي مصبوغ بالكود",
+    "نقصناه لـ 5000 مثلث باش تقدر تدير منو بزاف",
+    "مادة وحدة وتصويرة وحدة",
+    "55 عظم بسميات Godot",
+    "10 حركات ديال الزومبي، والجري مخلط من جوج حركات"
+   ],
+   "clips": [
+    "run",
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "death",
+    "eat"
+   ],
+   "tris": 5000.0,
+   "verts": 2863.0,
+   "bones": 55.0,
+   "surfaces": 2.0,
+   "vram": {
+    "textures": 2446760.0,
+    "meshes": 228564.0,
+    "total": 2675324.0,
+    "texture_count": 4.0,
+    "lods": 5.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، ديالنا دابا",
+   "date": "2026-12-27",
+   "file": "zombie_woman.glb",
+   "bytes": 1694116.0,
+   "changes": [
+    "زدنا الجرح والدم على الكتاف والظهر: هادشي اللي كيبان فالألعاب اللي الكاميرا ديالها من الفوق"
+   ],
+   "clips": [
+    "run",
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "hit_head",
+    "knockback",
+    "get_up",
+    "death",
+    "eat"
+   ],
+   "tris": 5000,
+   "verts": 2863.0,
+   "bones": 55,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2446760,
+    "meshes": 228564,
+    "total": 2675324,
+    "texture_count": 4,
+    "lods": 5
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_melee",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "horror",
+  "mit",
+  "monster",
+  "present",
+  "realistic",
+  "survival",
+  "undead",
+  "walkable",
+  "zombie"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "effects",
+ "name_ar": "مؤثرات: نار، دخان، انفجار، سحر",
+ "name_en": "Effects: fire, smoke, explosions, magic",
+ "kind": "kits",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "صايبناه هنا بـ Godot",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_effects.gd",
+ "downloaded": "2026-12-28",
+ "licence": "ديالنا",
+ "licence_url": "",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 2.6,
+ "size": [
+  3.6,
+  2.6,
+  1.6
+ ],
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "effects.tscn",
+ "group": "effects",
+ "pieces": 32,
+ "show": [
+  {
+   "id": "fire",
+   "size": [
+    1.0,
+    1.79999995231628,
+    1.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "explosion",
+   "size": [
+    3.0,
+    3.0,
+    3.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "portal",
+   "size": [
+    2.0,
+    2.40000009536743,
+    0.5
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "shield_bubble",
+   "size": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "poison_cloud",
+   "size": [
+    3.0,
+    1.39999997615814,
+    3.0
+   ],
+   "low": 0.0,
+   "at": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "verdict": "32 مؤثر واجد، كيخدمو فالحاسوب والتلفون والمتصفح",
+ "versions": [
+  {
+   "v": 1,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "effects.tscn",
+   "bytes": 55278,
+   "changes": [
+    "صايبناهم كاملين من الصفر، التصاور ديالهم حتى هي",
+    "كل واحد كيتزاد بسطر واحد: Effect.at(...)",
+    "جزيئات خفيفة كتخدم فالمتصفح"
+   ],
+   "clips": [],
+   "tris": 4028,
+   "verts": 0,
+   "bones": 0,
+   "surfaces": 32,
+   "vram": {
+    "textures": 0,
+    "meshes": 0,
+    "total": 0,
+    "texture_count": 0,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "action",
+  "any",
+  "cartoon",
+  "cc0",
+  "fps",
+  "horror",
+  "kits",
+  "modular_kit",
+  "racing",
+  "rpg",
+  "vfx"
+ ]
+}

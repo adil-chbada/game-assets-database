@@ -1,0 +1,150 @@
+{
+ "id": "toon_llama",
+ "name_ar": "لاما",
+ "name_en": "Llama",
+ "kind": "animals",
+ "style": "cartoon",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "Farm Animals Pack",
+ "source_page": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Llama.fbx",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0",
+  "المشية والجري والموت مأخودين من البقرة ديال نفس الباقة وتقادو على القد ديالو",
+  "الهجمة، الضربة والموت صايبناهم حنا (tools/toon_fight.py)"
+ ],
+ "height": 1.746,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.25,
+   "loop": true,
+   "speed": 0.0
+  },
+  "jump": {
+   "seconds": 1.125,
+   "loop": false,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 2.083,
+   "loop": true,
+   "speed": 0.82,
+   "measured": 0.707,
+   "slip": 0.133
+  },
+  "run": {
+   "seconds": 1.417,
+   "loop": true,
+   "speed": 1.807,
+   "measured": 1.807,
+   "slip": 1.282
+  },
+  "death": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.8,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.467,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "toon_llama.tscn",
+ "verdict": "مزيانة للضيعة",
+ "group": "land",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/toon_llama_v0.glb",
+   "bytes": 175768.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump"
+   ],
+   "tris": 662,
+   "verts": 332.0,
+   "bones": 35,
+   "surfaces": 3,
+   "vram": {
+    "textures": 0,
+    "meshes": 57652,
+    "total": 57652,
+    "texture_count": 0,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "toon_llama.glb",
+   "bytes": 304624.0,
+   "changes": [
+    "المواد كاملين ولاو وحدة",
+    "زدنا ليه العينين: الأصل بلا بيهم",
+    "ردينا القياس بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "jump",
+    "walk",
+    "run",
+    "death",
+    "attack",
+    "hit"
+   ],
+   "tris": 682,
+   "verts": 354.0,
+   "bones": 23,
+   "surfaces": 1,
+   "vram": {
+    "textures": 296,
+    "meshes": 72684,
+    "total": 72980,
+    "texture_count": 1,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

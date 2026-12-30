@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_roundtiles_basecolor.png" id="1_v4j32"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_roundtiles_normal.png" id="2_vse56"]
+[ext_resource type="Texture2D" path="res://model_library/kits/village/textures/t_roundtiles_roughness.png" id="3_da7iv"]
+
+[resource]
+resource_name = "MI_RoundTiles"
+albedo_texture = ExtResource("1_v4j32")
+roughness_texture = ExtResource("3_da7iv")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_vse56")

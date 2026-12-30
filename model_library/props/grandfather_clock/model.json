@@ -1,0 +1,93 @@
+{
+ "id": "grandfather_clock",
+ "name_ar": "مكانة كبيرة",
+ "name_en": "Grandfather clock",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "James Ray Cock, Yann Kervran (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-electronics-and-appliances",
+ "source_file": "vintage_grandfather_clock_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 2.191,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "grandfather_clock.tscn",
+ "verdict": "واجد للماب",
+ "group": "decor",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/grandfather_clock_v0.glb",
+   "bytes": 3833776.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 8582,
+   "verts": 8929.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2796256,
+    "meshes": 200468,
+    "total": 2996724,
+    "texture_count": 4,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "grandfather_clock.glb",
+   "bytes": 1161640.0,
+   "changes": [
+    "نقصنا المثلثات من 8,582 لـ 4,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4498,
+   "verts": 2696.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 2446744,
+    "meshes": 157180,
+    "total": 2603924,
+    "texture_count": 5,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.63,
+  2.19,
+  0.43
+ ],
+ "tags": [
+  "cc0",
+  "furniture",
+  "indoor",
+  "medieval",
+  "past",
+  "props",
+  "realistic",
+  "story"
+ ]
+}

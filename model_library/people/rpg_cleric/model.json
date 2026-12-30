@@ -1,0 +1,190 @@
+{
+ "id": "rpg_cleric",
+ "name_ar": "كاهن بالعصا",
+ "name_en": "Masked cleric",
+ "kind": "people",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Quaternius",
+ "source": "RPG Characters",
+ "source_page": "https://opengameart.org/content/lowpoly-rpg-characters",
+ "mirror": "https://github.com/zuujis-cc0/opengameart-quaternius-3d-art",
+ "source_file": "FBX/Cleric.fbx",
+ "downloaded": "2026-12-27",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Quaternius, quaternius.com (not required)",
+ "moves_from": [
+  "من نفس الباقة، CC0"
+ ],
+ "height": 1.641,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 3.125,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 1.25,
+   "loop": true,
+   "speed": 0.969,
+   "measured": 0.969,
+   "slip": 0.484
+  },
+  "run": {
+   "seconds": 0.875,
+   "loop": true,
+   "speed": 2.988,
+   "measured": 2.988,
+   "slip": 1.434
+  },
+  "roll": {
+   "seconds": 1.0,
+   "loop": false,
+   "speed": 0.0
+  },
+  "punch": {
+   "seconds": 0.75,
+   "loop": false,
+   "speed": 0.0
+  },
+  "pick_up": {
+   "seconds": 1.25,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.625,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.167,
+   "loop": false,
+   "speed": 0.0
+  },
+  "cast": {
+   "seconds": 1.208,
+   "loop": true,
+   "speed": 0.0
+  },
+  "cast_big": {
+   "seconds": 1.458,
+   "loop": false,
+   "speed": 0.0
+  },
+  "attack": {
+   "seconds": 0.75,
+   "loop": false,
+   "speed": 0.0
+  },
+  "idle_alert": {
+   "seconds": 1.667,
+   "loop": true,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "rpg_cleric.tscn",
+ "verdict": "الوجه بلا عينين، حسن من الفوق ولا من بعيد",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/rpg_cleric_v0.glb",
+   "bytes": 1811396.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle_alert",
+    "death",
+    "idle",
+    "Idle_Weapon",
+    "pick_up",
+    "punch",
+    "hit",
+    "RecieveHit_Attacking",
+    "roll",
+    "run",
+    "Run_Weapon",
+    "cast",
+    "cast_big",
+    "attack",
+    "walk"
+   ],
+   "tris": 5104,
+   "verts": 2833.0,
+   "bones": 44,
+   "surfaces": 4,
+   "vram": {
+    "textures": 873840,
+    "meshes": 301532,
+    "total": 1175372,
+    "texture_count": 2,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "rpg_cleric.glb",
+   "bytes": 991456.0,
+   "changes": [
+    "4 حتى 8 د القطع ولاو وحدة، والسلاح بوحدو تقدر تحيدو",
+    "44 عظم ولاو 30",
+    "نقصنا التصويرة لـ 512"
+   ],
+   "clips": [
+    "idle",
+    "walk",
+    "run",
+    "roll",
+    "punch",
+    "pick_up",
+    "hit",
+    "death",
+    "cast",
+    "cast_big",
+    "attack",
+    "idle_alert"
+   ],
+   "tris": 5104,
+   "verts": 2833.0,
+   "bones": 30,
+   "surfaces": 2,
+   "vram": {
+    "textures": 218480,
+    "meshes": 323972,
+    "total": 542452,
+    "texture_count": 2,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "customizable",
+  "fantasy",
+  "hero",
+  "medieval",
+  "mobile_friendly",
+  "npc",
+  "past",
+  "people",
+  "rpg",
+  "walkable"
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "air": [
+  [
+   "wind",
+   -17
+  ],
+  [
+   "birds",
+   -19
+  ]
+ ],
+ "id": "realistic",
+ "order": 1,
+ "name_ar": "كوكب الواقع",
+ "name_en": "Real planet",
+ "about": "ناس وحيوانات وشجر قريبين للحقيقة",
+ "style": "realistic",
+ "eras": [
+  "present",
+  "past",
+  "future"
+ ],
+ "ball": {
+  "land_a": "#4d6b2f",
+  "land_b": "#a08a5a",
+  "sea": "#153c5c",
+  "air": "#8fc4ff",
+  "cloud": "#ffffff",
+  "hard": 0.0,
+  "seed": 3.0
+ },
+ "accent": "#e8b45a",
+ "sky": {
+  "type": "hdri",
+  "file": "res://planets/realistic/sky.hdr",
+  "energy": 1.0,
+  "turn": 200
+ },
+ "sun": {
+  "yaw": 128,
+  "pitch": -40,
+  "color": "#fff0d8",
+  "energy": 1.9
+ },
+ "ambient": {
+  "energy": 0.85
+ },
+ "fog": {
+  "color": "#b9c9d8",
+  "density": 0.0016,
+  "aerial": 0.15
+ },
+ "tonemap": {
+  "mode": "agx",
+  "exposure": 1.12,
+  "white": 6.0,
+  "saturation": 1.0,
+  "contrast": 1.04
+ },
+ "ground": {
+  "painted": false,
+  "folder": "res://planets/realistic/",
+  "grass_tint": "#93c288",
+  "dry_tint": "#fff0cc",
+  "path_tint": "#f6e8d2",
+  "hills": 5.5,
+  "seed": 11
+ },
+ "simple": {
+  "sun": 0.85,
+  "ambient": "#c2cfe4",
+  "ambient_energy": 0.95,
+  "sky": 1.5,
+  "web": 0.72,
+  "web_sky": 0.75
+ },
+ "start_as": "man_hoodie",
+ "zones": [
+  {
+   "kind": "people",
+   "angle": 180,
+   "spread": 86,
+   "from": 13,
+   "rows": 2,
+   "gap": 5.2,
+   "wander": 2.4
+  },
+  {
+   "kind": "animals",
+   "angle": 90,
+   "spread": 74,
+   "from": 21,
+   "rows": 2,
+   "gap": 9.0,
+   "wander": 6.0
+  },
+  {
+   "kind": "creatures",
+   "angle": 0,
+   "spread": 70,
+   "from": 24,
+   "rows": 2,
+   "gap": 6.0,
+   "wander": 3.0
+  },
+  {
+   "kind": "nature",
+   "angle": 270,
+   "spread": 84,
+   "from": 17,
+   "rows": 2,
+   "gap": 7.0,
+   "wander": 0.0
+  },
+  {
+   "kind": "machines",
+   "angle": 45,
+   "spread": 55,
+   "from": 24,
+   "rows": 1,
+   "gap": 6.0,
+   "wander": 2.0
+  }
+ ],
+ "scatter": [
+  {
+   "id": "tree_olive",
+   "count": 46,
+   "from": 44,
+   "to": 118,
+   "scale": [
+    0.8,
+    1.45
+   ],
+   "solid": 0.35,
+   "shade": 2.6
+  },
+  {
+   "id": "tree_savanna",
+   "count": 34,
+   "from": 48,
+   "to": 122,
+   "scale": [
+    0.9,
+    1.5
+   ],
+   "solid": 0.25,
+   "shade": 2.4
+  },
+  {
+   "id": "tree_fir",
+   "count": 64,
+   "from": 62,
+   "to": 138,
+   "scale": [
+    0.8,
+    1.6
+   ],
+   "solid": 0.3,
+   "shade": 2.2
+  },
+  {
+   "id": "shrub",
+   "count": 170,
+   "from": 26,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.5
+   ],
+   "shade": 0.8
+  },
+  {
+   "id": "fern",
+   "count": 240,
+   "from": 20,
+   "to": 90,
+   "scale": [
+    0.7,
+    1.4
+   ],
+   "shade": 0.4
+  },
+  {
+   "id": "boulder",
+   "count": 26,
+   "from": 36,
+   "to": 125,
+   "scale": [
+    0.6,
+    2.4
+   ],
+   "solid": 0.9,
+   "shade": 1.2
+  },
+  {
+   "id": "rocks_moss",
+   "count": 34,
+   "from": 30,
+   "to": 115,
+   "scale": [
+    0.6,
+    1.6
+   ],
+   "shade": 1.1
+  },
+  {
+   "id": "tree_fir_tall",
+   "count": 26,
+   "from": 66,
+   "to": 140,
+   "scale": [
+    0.9,
+    1.3
+   ],
+   "solid": 0.35,
+   "shade": 2.6
+  },
+  {
+   "id": "tree_jacaranda",
+   "count": 3,
+   "from": 85,
+   "to": 120,
+   "scale": [
+    0.55,
+    0.75
+   ],
+   "solid": 1.2,
+   "shade": 7.0
+  },
+  {
+   "id": "cliff_long",
+   "count": 5,
+   "from": 95,
+   "to": 125,
+   "scale": [
+    1.0,
+    1.5
+   ],
+   "solid": 6.0,
+   "shade": 5.0
+  },
+  {
+   "id": "boulder_big",
+   "count": 16,
+   "from": 40,
+   "to": 110,
+   "scale": [
+    0.7,
+    1.5
+   ],
+   "solid": 1.2,
+   "shade": 1.5
+  },
+  {
+   "id": "daisy",
+   "count": 120,
+   "from": 12,
+   "to": 60,
+   "scale": [
+    0.9,
+    1.6
+   ]
+  },
+  {
+   "id": "periwinkle",
+   "count": 90,
+   "from": 12,
+   "to": 60,
+   "scale": [
+    0.9,
+    1.5
+   ]
+  }
+ ],
+ "grass": {
+  "id": "grass_blades",
+  "count": 60000,
+  "radius": 80,
+  "scale": [
+   0.6,
+   1.25
+  ],
+  "tint_a": "#b4d49a",
+  "tint_b": "#e6dcae",
+  "fade": [
+   34,
+   52
+  ]
+ },
+ "not_ids": [
+  "cliff_coast",
+  "rocks_coast",
+  "cliff_long",
+  "tree_jacaranda"
+ ],
+ "not_groups": [
+  "hands"
+ ],
+ "kinds": [
+  "people",
+  "animals",
+  "creatures",
+  "machines",
+  "nature"
+ ]
+}

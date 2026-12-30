@@ -1,0 +1,97 @@
+{
+ "id": "crate_plastic",
+ "name_ar": "صندوق ديال البلاستيك",
+ "name_en": "Plastic crate",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Fabi_G (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/plastic_crate_02",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-containers-and-storage",
+ "source_file": "plastic_crate_02/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 0.254,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "crate_plastic.tscn",
+ "verdict": "واجد للماب",
+ "group": "market",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/crate_plastic_v0.glb",
+   "bytes": 2523256.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 5840,
+   "verts": 4744.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 110960,
+    "total": 2208152,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "crate_plastic.glb",
+   "bytes": 326224.0,
+   "changes": [
+    "نقصنا المثلثات من 5,840 لـ 3,498، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 3498,
+   "verts": 1747.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 393256,
+    "meshes": 155828,
+    "total": 549084,
+    "texture_count": 3,
+    "lods": 1
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.51,
+  0.25,
+  0.41
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "management",
+  "market",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/dirt/dirt_color.jpg" id="1_fy7p5"]
+[ext_resource type="Texture2D" path="res://model_library/materials/dirt/dirt_normal.jpg" id="2_dbuar"]
+[ext_resource type="Texture2D" path="res://model_library/materials/dirt/dirt_orm.jpg" id="3_ouwa2"]
+
+[resource]
+resource_name = "dirt"
+albedo_texture = ExtResource("1_fy7p5")
+roughness_texture = ExtResource("3_ouwa2")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_dbuar")
+uv1_scale = Vector3(0.33333334, 0.33333334, 0.33333334)
+texture_filter = 5

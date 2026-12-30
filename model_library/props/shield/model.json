@@ -1,0 +1,98 @@
+{
+ "id": "shield",
+ "name_ar": "درع",
+ "name_en": "Kite shield",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Ulan Cabanilla (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/kite_shield",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-weapons",
+ "source_file": "kite_shield/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.394,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "shield.tscn",
+ "verdict": "واجد للماب",
+ "group": "weapons",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/shield_v0.glb",
+   "bytes": 3818704.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 10306,
+   "verts": 7124.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 4194384,
+    "meshes": 178668,
+    "total": 4373052,
+    "texture_count": 6,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "shield.glb",
+   "bytes": 402304.0,
+   "changes": [
+    "نقصنا المثلثات من 10,306 لـ 2,600، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2600,
+   "verts": 1491.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 786512,
+    "meshes": 84960,
+    "total": 871472,
+    "texture_count": 6,
+    "lods": 3
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.54,
+  1.39,
+  0.13
+ ],
+ "tags": [
+  "action",
+  "cc0",
+  "combat",
+  "fighting",
+  "low_poly",
+  "medieval",
+  "melee",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic",
+  "rpg",
+  "weapon"
+ ]
+}

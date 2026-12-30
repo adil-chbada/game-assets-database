@@ -1,0 +1,146 @@
+{
+ "id": "speedboat",
+ "name_ar": "قارب سريع",
+ "name_en": "Speedboat",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib UV procedural",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "",
+ "downloaded": "2026-12-30",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Kawakib (CC0, not required)",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "height": 1.9,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "speedboat.tscn",
+ "verdict": "صايبناه حنا بتيكستور UV وخفيف للعب",
+ "group": "vehicles",
+ "size": [
+  2.0,
+  1.9,
+  5.87
+ ],
+ "hair": false,
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1 (قبل التحسين)",
+   "date": "2026-12-30",
+   "file": "history/speedboat_v1.glb",
+   "bytes": 11524,
+   "changes": [
+    "موديل جديد بتيكستور UV مدمج فـ GLB"
+   ],
+   "clips": [],
+   "tris": 96,
+   "verts": 216,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262144,
+    "meshes": 11520,
+    "total": 273664,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، تحسين AI",
+   "date": "2026-12-30",
+   "file": "history/speedboat_v2.glb",
+   "bytes": 11556.0,
+   "changes": [
+    "تثبيت الموديل فوق الأرض (Y=0 بدل -0.53m) وتصحيح الطول لـ 1.90m"
+   ],
+   "clips": [],
+   "tris": 96,
+   "verts": 216.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 262144,
+    "meshes": 11520,
+    "total": 273664,
+    "texture_count": 1,
+    "lods": 1
+   }
+  },
+  {
+   "v": 3.0,
+   "label": "النسخة 3، خامات PBR 3D",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T02:19:09",
+   "file": "history/speedboat_v3.glb",
+   "bytes": 14208.0,
+   "changes": [
+    "ترقية لخامات PBR كاملة بـ 3 خرائط (Albedo + Normal + MetallicRoughness) لـ 3 خامات",
+    "حفظ النسخة v2 فـ history/ للمقارنة الثلاثية (v1 | v2 | v3)"
+   ],
+   "clips": [],
+   "tris": 96,
+   "verts": 216.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 458752,
+    "meshes": 11520,
+    "total": 470272,
+    "texture_count": 7,
+    "lods": 1
+   }
+  },
+  {
+   "v": 4.0,
+   "label": "النسخة 4، تنعيم عضوي",
+   "date": "2026-12-30",
+   "timestamp": "2026-12-30T03:30:14",
+   "file": "speedboat.glb",
+   "bytes": 33300.0,
+   "changes": [
+    "تنعيم عضوي للشكل (Midpoint Subdivision + Laplacian Smoothing + Smooth Normals: 384 مثلث)"
+   ],
+   "clips": [],
+   "tris": 384,
+   "verts": 468.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 458752,
+    "meshes": 22464,
+    "total": 481216,
+    "texture_count": 7,
+    "lods": 1
+   }
+  }
+ ],
+ "paint": "#f0f4f8",
+ "tags": [
+  "cc0",
+  "city",
+  "driving",
+  "low_poly",
+  "mobile_friendly",
+  "ocean",
+  "paintable",
+  "pirate",
+  "present",
+  "realistic",
+  "ship",
+  "vehicle",
+  "vehicles"
+ ]
+}

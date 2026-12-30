@@ -1,0 +1,532 @@
+{
+	"folder": "modular-cave-kit",
+	"materials": 2,
+	"pieces": [
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_corner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.4,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_end",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.05,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_intersection",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.05,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_junction",
+			"low": 0.0,
+			"size": [
+				4.01,
+				4.05,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-2.0,
+				0.0
+			],
+			"id": "corridor_transition",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.05,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_wide_corner",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.4,
+				8.0
+			]
+		},
+		{
+			"at": [
+				-0.06,
+				0.0
+			],
+			"id": "corridor_wide_end",
+			"low": 0.0,
+			"size": [
+				8.12,
+				4.4,
+				8.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_wide_intersection",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.05,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.06
+			],
+			"id": "corridor_wide_junction",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.4,
+				8.12
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor_wide",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.4,
+				8.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "corridor",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.05,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate_metal_bars",
+			"low": 0.0,
+			"parts": 2,
+			"size": [
+				4.4,
+				4.4,
+				1.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate_overhang",
+			"low": 3.25,
+			"size": [
+				4.0,
+				0.8,
+				2.05
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate_rock",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.05,
+				2.45
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "gate",
+			"low": 0.0,
+			"size": [
+				4.4,
+				4.4,
+				1.4
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "ladder",
+			"low": 0.0,
+			"size": [
+				1.15,
+				2.9,
+				0.28
+			]
+		},
+		{
+			"at": [
+				0.06,
+				0.06
+			],
+			"id": "room_corner",
+			"low": 0.0,
+			"size": [
+				12.12,
+				4.4,
+				12.12
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_large_variation",
+			"low": 0.0,
+			"size": [
+				20.0,
+				4.4,
+				20.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_large",
+			"low": 0.0,
+			"size": [
+				20.0,
+				4.4,
+				20.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_small_variation",
+			"low": 0.0,
+			"size": [
+				12.0,
+				4.4,
+				12.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_small",
+			"low": 0.0,
+			"size": [
+				12.0,
+				4.4,
+				12.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_wide_variation",
+			"low": 0.0,
+			"size": [
+				20.0,
+				4.4,
+				12.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "room_wide",
+			"low": 0.0,
+			"size": [
+				20.0,
+				4.4,
+				12.23
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-2.0
+			],
+			"id": "stairs_wide",
+			"low": 0.0,
+			"size": [
+				8.0,
+				8.55,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-2.0
+			],
+			"id": "stairs",
+			"low": 0.0,
+			"size": [
+				4.0,
+				8.55,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_corner",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.4,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.05,
+				0.11
+			],
+			"id": "template_detail",
+			"low": 0.0,
+			"size": [
+				2.64,
+				4.35,
+				2.81
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_big",
+			"low": 0.0,
+			"size": [
+				8.0,
+				4.35,
+				8.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_detail_a",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.1,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_detail",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.1,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_layer_hole",
+			"low": 0.0,
+			"size": [
+				4.04,
+				3.09,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_layer_raised",
+			"low": 0.0,
+			"size": [
+				4.02,
+				3.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor_layer",
+			"low": 0.0,
+			"size": [
+				4.02,
+				0.5,
+				4.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				0.0
+			],
+			"id": "template_floor",
+			"low": 0.0,
+			"size": [
+				4.0,
+				0.0,
+				4.0
+			]
+		},
+		{
+			"at": [
+				-0.5,
+				-0.5
+			],
+			"id": "template_wall_corner",
+			"low": 0.0,
+			"size": [
+				1.0,
+				4.05,
+				1.0
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.89
+			],
+			"id": "template_wall_detail_a",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.4,
+				2.02
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.9
+			],
+			"id": "template_wall_half",
+			"low": 0.0,
+			"size": [
+				2.0,
+				4.05,
+				1.81
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.56
+			],
+			"id": "template_wall_stairs",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.5,
+				1.13
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-0.56
+			],
+			"id": "template_wall_top",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.5,
+				1.13
+			]
+		},
+		{
+			"at": [
+				0.0,
+				-1.08
+			],
+			"id": "template_wall",
+			"low": 0.0,
+			"size": [
+				4.0,
+				4.05,
+				2.16
+			]
+		}
+	],
+	"repo": "k",
+	"scale": 1.0,
+	"surfaces_before": 41,
+	"surfaces_now": 41,
+	"tris": 62704
+}

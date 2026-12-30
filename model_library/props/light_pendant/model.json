@@ -1,0 +1,94 @@
+{
+ "id": "light_pendant",
+ "name_ar": "ضو معلق",
+ "name_en": "Hanging lamp",
+ "kind": "props",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Kuutti Siitonen (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/hanging_industrial_lamp",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-lighting",
+ "source_file": "hanging_industrial_lamp/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 1.355,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "light_pendant.tscn",
+ "verdict": "واجد للماب",
+ "group": "lights",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/light_pendant_v0.glb",
+   "bytes": 3245768.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 9530,
+   "verts": 8971.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3495320,
+    "meshes": 202956,
+    "total": 3698276,
+    "texture_count": 5,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "light_pendant.glb",
+   "bytes": 349092.0,
+   "changes": [
+    "نقصنا المثلثات من 9,530 لـ 2,599، والضو باقي ديال الأصل",
+    "التصاور ولاو 512 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2599,
+   "verts": 1333.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 568200,
+    "meshes": 106038,
+    "total": 674238,
+    "texture_count": 6,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  0.55,
+  1.36,
+  0.55
+ ],
+ "tags": [
+  "cc0",
+  "horror",
+  "indoor",
+  "lighting",
+  "low_poly",
+  "mobile_friendly",
+  "present",
+  "props",
+  "realistic"
+ ]
+}

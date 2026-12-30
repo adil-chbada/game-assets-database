@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/grandfather_clock/grandfather_clock.glb" id="1_lci80"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_8cnh1"]
+points = PackedVector3Array(0.03873464, 2.2081873, 0.18338251, -0.3436873, -0.0169518, -0.2686873, -0.3436873, -0.0169518, 0.11381969, 0.3170302, -0.0169518, -0.2686873, -0.3436873, 2.0687757, -0.2686873, 0.3170302, 2.0687757, -0.2686873, 0.24737546, -0.0169518, 0.18338251, -0.3436873, 2.0687757, 0.18338251, 0.3170302, 2.0687757, 0.18338251, -0.27409723, -0.0169518, 0.18338251, 0.3170302, -0.0169518, 0.11381969, -0.1349818, 2.2081873, -0.2686873, 0.10826002, 2.2081873, -0.2686873, -0.16977683, 2.1731167, 0.18338251, 0.14305505, 2.1731167, 0.18338251, -0.06545642, 2.2081873, 0.18338251, -0.20457186, 2.1731167, -0.2686873, 0.17785007, 2.1731167, -0.2686873, -0.2393022, 2.1382637, 0.18338251, 0.21258043, 2.1382637, 0.18338251, 0.3170302, 1.9992878, 0.18338251, -0.3436873, 1.9992878, 0.18338251)
+
+[node name="GrandfatherClock" type="Node3D" unique_id=298462584]
+metadata/model_id = "grandfather_clock"
+
+[node name="Model" parent="." unique_id=1798248539 instance=ExtResource("1_lci80")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=375098186]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1066018893]
+shape = SubResource("ConvexPolygonShape3D_8cnh1")
+
+[editable path="Model"]

@@ -1,0 +1,149 @@
+{
+ "id": "rooster",
+ "name_ar": "فروج",
+ "name_en": "Rooster",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "present",
+ "origin": "downloaded_changed",
+ "author": "Rocketbox Studios, published by Microsoft",
+ "source": "Microsoft Rocketbox Avatar Library",
+ "source_page": "https://github.com/microsoft/Microsoft-Rocketbox",
+ "mirror": "",
+ "source_file": "Assets/Animals/Bird_Rooster_Brown_01/",
+ "downloaded": "2026-12-27",
+ "licence": "MIT",
+ "licence_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": true,
+ "credit_text": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License",
+ "moves_from": [
+  "حركات ديالنا، مكتوبة بالكود (tools/rb_animal.py)"
+ ],
+ "height": 0.541,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "seconds": 6.0,
+   "loop": true,
+   "speed": 0.0
+  },
+  "peck": {
+   "seconds": 3.2,
+   "loop": true,
+   "speed": 0.0
+  },
+  "walk": {
+   "seconds": 0.633,
+   "loop": true,
+   "speed": 0.616,
+   "stretch": 0.985,
+   "drop": 0.0
+  },
+  "run": {
+   "seconds": 0.367,
+   "loop": true,
+   "speed": 1.949,
+   "stretch": 1.038,
+   "drop": 0.06
+  },
+  "attack": {
+   "seconds": 0.7,
+   "loop": false,
+   "speed": 0.0
+  },
+  "hit": {
+   "seconds": 0.5,
+   "loop": false,
+   "speed": 0.0
+  },
+  "death": {
+   "seconds": 1.1,
+   "loop": false,
+   "speed": 0.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "rooster.tscn",
+ "verdict": "كيحرك راسو مع المشية وكينقب",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-27",
+   "file": "original/rooster_v0.glb",
+   "bytes": 1694880.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [
+    "idle",
+    "peck",
+    "walk",
+    "run"
+   ],
+   "tris": 1696,
+   "verts": 850.0,
+   "bones": 29,
+   "surfaces": 1,
+   "vram": {
+    "textures": 8388648,
+    "meshes": 59456,
+    "total": 8448104,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-27",
+   "file": "rooster.glb",
+   "bytes": 584984.0,
+   "changes": [
+    "صايبنا ليه الحركات كاملين حنا، الأصل كان واقف بلا حركة",
+    "زدنا ليه الهجوم، الضربة والموت، والرجلين كيبقاو لاصقين فالأرض",
+    "نقصنا التصاور من 2048 لـ 1024",
+    "ولات عندو خريطة ديال الضو من التصويرة ديال الحفر"
+   ],
+   "clips": [
+    "idle",
+    "peck",
+    "walk",
+    "run",
+    "attack",
+    "hit",
+    "death"
+   ],
+   "tris": 1696,
+   "verts": 850.0,
+   "bones": 28,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 69524,
+    "total": 1642428,
+    "texture_count": 3,
+    "lods": 6
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "bird",
+  "can_melee",
+  "combat",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "mit",
+  "mobile_friendly",
+  "present",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

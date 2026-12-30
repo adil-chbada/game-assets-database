@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/goat/goat.glb" id="1_r6e0c"]
+
+[node name="Goat" type="Node3D" unique_id=1785271569]
+metadata/model_id = "goat"
+
+[node name="Model" parent="." unique_id=1462342655 instance=ExtResource("1_r6e0c")]
+
+[node name="AnimationPlayer" parent="Model" index="1" unique_id=525681078]
+autoplay = &"idle"
+
+[editable path="Model"]

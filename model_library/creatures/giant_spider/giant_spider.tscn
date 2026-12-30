@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/giant_spider/giant_spider.glb" id="1"]
+
+[node name="GiantSpider" type="Node3D"]
+metadata/model_id = "giant_spider"
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[editable path="Model"]

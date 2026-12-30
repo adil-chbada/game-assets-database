@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_trim1/kit_apart_trim1_color.jpg" id="1_m41mm"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_trim1/kit_apart_trim1_normal.jpg" id="2_3e67h"]
+[ext_resource type="Texture2D" path="res://model_library/materials/kit_apart_trim1/kit_apart_trim1_orm.jpg" id="3_g44en"]
+
+[resource]
+resource_name = "kit_apart_trim1"
+albedo_texture = ExtResource("1_m41mm")
+roughness_texture = ExtResource("3_g44en")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_3e67h")
+texture_filter = 5

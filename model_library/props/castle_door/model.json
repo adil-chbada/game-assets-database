@@ -1,0 +1,94 @@
+{
+ "id": "castle_door",
+ "name_ar": "باب ديال القلعة",
+ "name_en": "Castle door",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "downloaded_changed",
+ "author": "Tina (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/large_castle_door",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "large_castle_door/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 2.965,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "castle_door.tscn",
+ "verdict": "واجد للماب",
+ "group": "street",
+ "versions": [
+  {
+   "v": 0.0,
+   "label": "الأصلية",
+   "date": "2026-12-28",
+   "file": "original/castle_door_v0.glb",
+   "bytes": 3288460.0,
+   "changes": [
+    "كيف جات من عند صاحبها، تحولت غير لـ GLB وتردات بالمتر"
+   ],
+   "clips": [],
+   "tris": 12640,
+   "verts": 10831.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 2097192,
+    "meshes": 263088,
+    "total": 2360280,
+    "texture_count": 3,
+    "lods": 0
+   }
+  },
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "castle_door.glb",
+   "bytes": 1064960.0,
+   "changes": [
+    "نقصنا المثلثات من 12,640 لـ 4,499، والضو باقي ديال الأصل",
+    "التصاور ولاو 1024 على حساب القد ديالو",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 4497,
+   "verts": 2719.0,
+   "bones": 0,
+   "surfaces": 1,
+   "vram": {
+    "textures": 1572904,
+    "meshes": 154008,
+    "total": 1726912,
+    "texture_count": 3,
+    "lods": 4
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  2.01,
+  2.96,
+  0.3
+ ],
+ "tags": [
+  "cc0",
+  "city",
+  "medieval",
+  "mobile_friendly",
+  "open_world",
+  "past",
+  "props",
+  "realistic",
+  "urban"
+ ]
+}

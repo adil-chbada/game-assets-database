@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/office_desk/office_desk.glb" id="1_kdved"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_3liu1"]
+points = PackedVector3Array(0.7934265, 0.65071285, 0.34495765, -0.9373786, 0.18519999, -0.58540857, 0.9600631, 0.7868152, -0.6119974, 0.7225747, 0.005351077, -0.52339476, -0.73265296, 0, 0.20395365, -0.96025246, 0.78681093, 0.28793326, 0.937368, 0.18519999, 0.2611108, 0.96005243, 0.78681093, 0.28793326, -0.76180595, 0.26992205, 0.34495765, 0.7324529, -5.551115e-17, 0.20395365, -0.72277474, 0.0053510736, -0.52339476, -0.96026313, 0.7868152, -0.6119974, 0.937368, 0.18519999, -0.58540857, -0.9373786, 0.18519999, 0.2611108, 0.7616059, 0.26992205, 0.34495765, -0.79362655, 0.65071285, 0.34495765, 0.7934265, 0.42849067, 0.34495765)
+
+[node name="OfficeDesk" type="Node3D" unique_id=57282971]
+metadata/model_id = "office_desk"
+
+[node name="Model" parent="." unique_id=367797779 instance=ExtResource("1_kdved")]
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=966560786]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1905043852]
+shape = SubResource("ConvexPolygonShape3D_3liu1")
+
+[editable path="Model"]

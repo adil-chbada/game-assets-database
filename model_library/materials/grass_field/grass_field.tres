@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_field/grass_field_color.jpg" id="1_x3dha"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_field/grass_field_normal.jpg" id="2_aqqrd"]
+[ext_resource type="Texture2D" path="res://model_library/materials/grass_field/grass_field_orm.jpg" id="3_v8021"]
+
+[resource]
+resource_name = "grass_field"
+albedo_texture = ExtResource("1_x3dha")
+roughness_texture = ExtResource("3_v8021")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2_aqqrd")
+uv1_scale = Vector3(0.32258067, 0.32258067, 0.32258067)
+texture_filter = 5

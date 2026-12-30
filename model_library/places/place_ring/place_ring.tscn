@@ -1,0 +1,187 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_6dycd"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/boxing_ring.scn" id="2_wji8q"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/punching_bag.scn" id="3_kbdqp"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/weight_bench.scn" id="4_huths"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/barbell.scn" id="5_jbycn"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/dumbbell.scn" id="6_lt4ov"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/podium.scn" id="7_e08xw"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/trophy_cup.scn" id="8_8qmcq"]
+[ext_resource type="PackedScene" path="res://model_library/kits/sports/pieces/glove_boxing.scn" id="9_674cr"]
+[ext_resource type="PackedScene" path="res://model_library/props/bench_wood/bench_wood.tscn" id="10_hdpru"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_ring/place_ring_walls.res" id="11_skypk"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_ring/place_ring_ceiling.res" id="12_f06fp"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_ring/place_ring_walk.res" id="13_mo0kg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3e76j"]
+size = Vector3(20, 0.1, 16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0bw3o"]
+size = Vector3(20.3, 4.8, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sbb0y"]
+size = Vector3(0.3, 4.8, 16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3so5q"]
+size = Vector3(0.3, 4.8, 16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0jlyb"]
+size = Vector3(0.8, 0.74, 1.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5u0ka"]
+size = Vector3(20, 0.2, 16)
+
+[node name="PlaceRing" type="Node3D" unique_id=1093342410]
+script = ExtResource("1_6dycd")
+metadata/model_id = "place_ring"
+metadata/low = -0.1
+
+[node name="Props" type="Node3D" parent="." unique_id=208041101]
+
+[node name="boxing_ring_1" parent="Props" unique_id=1228112064 instance=ExtResource("2_wji8q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.4)
+
+[node name="punching_bag_1" parent="Props" unique_id=1752155441 instance=ExtResource("3_kbdqp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.3, 0, -5.6)
+
+[node name="punching_bag_2" parent="Props" unique_id=1461748584 instance=ExtResource("3_kbdqp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2, 0, -5.6)
+
+[node name="weight_bench_1" parent="Props" unique_id=989246693 instance=ExtResource("4_huths")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.6, 0, -5.2)
+
+[node name="barbell_1" parent="Props" unique_id=1998927017 instance=ExtResource("5_jbycn")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.1, 0.95, -5.2)
+
+[node name="dumbbell_1" parent="Props" unique_id=2015663464 instance=ExtResource("6_lt4ov")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -2.6)
+
+[node name="dumbbell_2" parent="Props" unique_id=617693106 instance=ExtResource("6_lt4ov")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -2.1)
+
+[node name="dumbbell_3" parent="Props" unique_id=1914910204 instance=ExtResource("6_lt4ov")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -1.6)
+
+[node name="dumbbell_4" parent="Props" unique_id=740111504 instance=ExtResource("6_lt4ov")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -1.1)
+
+[node name="dumbbell_5" parent="Props" unique_id=1462105575 instance=ExtResource("6_lt4ov")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -0.6)
+
+[node name="podium_1" parent="Props" unique_id=785724885 instance=ExtResource("7_e08xw")]
+transform = Transform3D(-0.50000006, 0, 0.8660254, 0, 1, 0, -0.8660254, 0, -0.50000006, -7.6, 0, 5.4)
+
+[node name="trophy_cup_1" parent="Props" unique_id=890234838 instance=ExtResource("8_8qmcq")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 8.6, 0.75, 2.6)
+
+[node name="glove_boxing_1" parent="Props" unique_id=1772043115 instance=ExtResource("9_674cr")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, 8.5, 0.75, 2.2)
+
+[node name="glove_boxing_2" parent="Props" unique_id=2127340543 instance=ExtResource("9_674cr")]
+transform = Transform3D(-0.34202006, 0, -0.9396927, 0, 1, 0, 0.9396927, 0, -0.34202006, 8.5, 0.75, 3.05)
+
+[node name="bench_wood_1" parent="Props" unique_id=432837996 instance=ExtResource("10_hdpru")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.2, 0, 5.6)
+
+[node name="bench_wood_2" parent="Props" unique_id=603202984 instance=ExtResource("10_hdpru")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 5.6)
+
+[node name="bench_wood_3" parent="Props" unique_id=1909379931 instance=ExtResource("10_hdpru")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.2, 0, 5.6)
+
+[node name="Spots" type="Node3D" parent="." unique_id=225595093]
+
+[node name="start_1" type="Marker3D" parent="Spots" unique_id=304828443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.06, 0.6)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=2126787680]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.06, -3.2)
+
+[node name="enemy_2" type="Marker3D" parent="Spots" unique_id=1482283437]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.6, 0, -3.6)
+
+[node name="item_1" type="Marker3D" parent="Spots" unique_id=957666561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, 2.6)
+
+[node name="way_1" type="Marker3D" parent="Spots" unique_id=453961011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.4)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=601894000]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1249593917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0)
+shape = SubResource("BoxShape3D_3e76j")
+
+[node name="Shape2" type="CollisionShape3D" parent="Body" unique_id=1775376703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, -8)
+shape = SubResource("BoxShape3D_0bw3o")
+
+[node name="Shape3" type="CollisionShape3D" parent="Body" unique_id=1821111678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2.4, 0)
+shape = SubResource("BoxShape3D_sbb0y")
+
+[node name="Shape4" type="CollisionShape3D" parent="Body" unique_id=2067549683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.4, 0)
+shape = SubResource("BoxShape3D_3so5q")
+
+[node name="Shape5" type="CollisionShape3D" parent="Body" unique_id=1921561358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0.37, 2.6)
+shape = SubResource("BoxShape3D_0jlyb")
+
+[node name="CeilingBody" type="StaticBody3D" parent="." unique_id=632218809]
+
+[node name="Shape" type="CollisionShape3D" parent="CeilingBody" unique_id=113242400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.9, 0)
+shape = SubResource("BoxShape3D_5u0ka")
+
+[node name="Lights" type="Node3D" parent="." unique_id=1773735707]
+
+[node name="Light" type="OmniLight3D" parent="Lights" unique_id=543072824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 4.4, -2.6)
+light_color = Color(1, 0.9411765, 0.8156863, 1)
+light_energy = 4.0
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 11.0
+omni_attenuation = 1.2
+
+[node name="Light2" type="OmniLight3D" parent="Lights" unique_id=1410948090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 4.4, -0.2)
+light_color = Color(1, 0.9411765, 0.8156863, 1)
+light_energy = 4.0
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 11.0
+omni_attenuation = 1.2
+
+[node name="Light3" type="OmniLight3D" parent="Lights" unique_id=706920787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 3.6, 4.5)
+light_color = Color(1, 0.8156863, 0.627451, 1)
+light_energy = 1.6
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Light4" type="OmniLight3D" parent="Lights" unique_id=679865471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 3.6, 4.5)
+light_color = Color(1, 0.8156863, 0.627451, 1)
+light_energy = 1.6
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 8.0
+omni_attenuation = 1.2
+
+[node name="Walls" type="MeshInstance3D" parent="." unique_id=585771692]
+mesh = ExtResource("11_skypk")
+
+[node name="Ceiling" type="MeshInstance3D" parent="." unique_id=1806734964]
+mesh = ExtResource("12_f06fp")
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=1020397058]
+navigation_mesh = ExtResource("13_mo0kg")

@@ -1,0 +1,78 @@
+{
+ "id": "fort_wall",
+ "name_ar": "سور ديال القلعة",
+ "name_en": "Fort wall",
+ "kind": "buildings",
+ "style": "realistic",
+ "era": "past",
+ "origin": "assembled",
+ "author": "Rico Cilliers (Poly Haven)",
+ "source": "Poly Haven",
+ "source_page": "https://polyhaven.com/a/modular_fort_01",
+ "mirror": "https://github.com/zuujis-cc0/polyhaven-models-architecture",
+ "source_file": "modular_fort_01/1k/",
+ "downloaded": "2026-12-28",
+ "licence": "CC0 1.0",
+ "licence_url": "https://polyhaven.com/license",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "Poly Haven (not required)",
+ "moves_from": [],
+ "height": 8.526,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "fort_wall.tscn",
+ "verdict": "كيتلصق مع الباقي",
+ "group": "fort",
+ "materials": [
+  "kit_fort_wall",
+  "kit_fort_trim"
+ ],
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "ديالنا",
+   "date": "2026-12-28",
+   "file": "fort_wall.glb",
+   "bytes": 88344.0,
+   "changes": [
+    "قطعة وحدة من المجموعة، بوحدها",
+    "التصاور مشتركين بين كاع البنايات، ما كيتعاودوش فالذاكرة",
+    "زدنا ليه الجسم اللي كيحبس اللاعب"
+   ],
+   "clips": [],
+   "tris": 2340,
+   "verts": 2228.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 3145808,
+    "meshes": 61764,
+    "total": 3207572,
+    "texture_count": 6,
+    "lods": 2
+   }
+  }
+ ],
+ "hair": false,
+ "size": [
+  4.17,
+  8.53,
+  14.56
+ ],
+ "tags": [
+  "buildings",
+  "castle",
+  "cc0",
+  "fantasy",
+  "low_poly",
+  "medieval",
+  "open_world",
+  "past",
+  "realistic",
+  "rpg",
+  "urban"
+ ]
+}

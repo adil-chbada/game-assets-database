@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://model_library/shared/drawn.gdshader" id="1_3ddxp"]
+
+[resource]
+resource_name = "ink_glass"
+render_priority = 0
+shader = ExtResource("1_3ddxp")
+shader_parameter/color = Color(0.7490196, 0.9098039, 0.9843137, 1)
+shader_parameter/line = Color(0.43529412, 0.7019608, 0.8784314, 1)
+shader_parameter/pattern = 5
+shader_parameter/size = Vector2(1.9, 1.3)
+shader_parameter/glow = 0.12
+shader_parameter/shade = null

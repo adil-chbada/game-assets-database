@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/kits/marble/textures/colormap.png" id="1_03g45"]
+
+[resource]
+resource_name = "colormap"
+albedo_texture = ExtResource("1_03g45")
