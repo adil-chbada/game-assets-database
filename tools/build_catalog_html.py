@@ -239,6 +239,9 @@ const TIMELINE = {timeline_js};
 const PERF = {perf_js};
 const VERFILES = {verfiles_js};
 const BY_ID = Object.fromEntries(DATA.models.map(m => [m.id, m]));
+const IS_LOCAL = location.protocol === "file:" || location.hostname === "127.0.0.1" || location.hostname === "localhost";
+const ASSET_BASE = IS_LOCAL ? "../model_library/" : "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/";
+const THUMB_BASE = (location.pathname.startsWith("/docs/") || location.protocol === "file:") ? "../ui/thumbs/" : "/ui/thumbs/";
 const QUICK = ["zombie","horror","rpg","racing","scifi","drivable","boss","playable_map","modular_kit","mobile_friendly","cc0"];
 let activeTag = "", pickedOnly = false, currentView = "catalog", uiLang = "en";
 let selectedConcept = "zombie_undead", selectedLine = "rocketbox_humanoids";
@@ -321,7 +324,7 @@ async function downloadZipPack() {{
   const files = [], manifest = {{ generated_by: "Kawakib Browser Studio v1.6", models: [] }}, credits = ["# Kawakib Asset Credits\\n"];
   for (const id of picks) {{
     const m = BY_ID[id]; if (!m || m.kind === "kits" || m.kind === "places") continue;
-    const res = await fetch(`../model_library/${{m.path}}/${{id}}.glb`);
+    const res = await fetch(`${{ASSET_BASE}}${{m.path}}/${{id}}.glb`);
     if (res.ok) {{
       files.push({{ name: `${{id}}/${{id}}.glb`, data: new Uint8Array(await res.arrayBuffer()) }});
       manifest.models.push(m);
@@ -377,12 +380,12 @@ function updateDock() {{
 }}
 function chipHtml(id, extra="") {{
   const m = BY_ID[id]; if (!m) return "";
-  return `<span class="mini-chip" onclick="openTree('${{id}}')"><img loading="lazy" src="../ui/thumbs/${{id}}.webp" alt=""/><span>${{m.name_en}}${{extra ? " · " + extra : ""}}</span></span>`;
+  return `<span class="mini-chip" onclick="openTree('${{id}}')"><img loading="lazy" src="${{THUMB_BASE}}${{id}}.webp" alt=""/><span>${{m.name_en}}${{extra ? " · " + extra : ""}}</span></span>`;
 }}
 function nodeCardHtml(id, sub, isCur=false) {{
   const m = BY_ID[id]; if (!m) return "";
   return `<div class="node-card ${{isCur ? "current" : ""}}" onclick="${{isCur ? "" : `openTree('${{id}}')`}}">
-    <img loading="lazy" src="../ui/thumbs/${{id}}.webp" alt="${{m.name_en}}" />
+    <img loading="lazy" src="${{THUMB_BASE}}${{id}}.webp" alt="${{m.name_en}}" />
     <div class="nm">${{m.name_en}}</div>
     <div class="sub">${{sub}}</div>
   </div>`;
@@ -455,10 +458,11 @@ async function openViewer(id, customRel="", sideBySide=false) {{
     if (_vState.root) {{ _vState.scene.remove(_vState.root); _vState.root = null; }}
     _vState.mixer = null; _vState.actions = {{}};
     const loader = new GLTFLoader();
-    const gltf = await loader.loadAsync(`../model_library/${{_vState.glbRel}}`);
+    loader.setCrossOrigin("anonymous");
+    const gltf = await loader.loadAsync(`${{ASSET_BASE}}${{_vState.glbRel}}`);
     const group = new THREE.Group();
     if (sideBySide && vlist.length > 1) {{
-      const prevGltf = await loader.loadAsync(`../model_library/${{vlist[vlist.length - 2].f}}`);
+      const prevGltf = await loader.loadAsync(`${{ASSET_BASE}}${{vlist[vlist.length - 2].f}}`);
       const b0 = new THREE.Box3().setFromObject(gltf.scene);
       const gap = Math.max(b0.getSize(new THREE.Vector3()).x * 0.7 + 0.5, 0.9);
       prevGltf.scene.position.x = -gap;
@@ -533,7 +537,7 @@ function renderTreeBody(id) {{
   let html = `
     <div class="row" style="justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;">
       <div class="row" style="gap:12px;">
-        <img src="../ui/thumbs/${{id}}.webp" style="width:88px;height:88px;object-fit:contain;background:#0f1726;border-radius:8px;" />
+        <img src="${{THUMB_BASE}}${{id}}.webp" style="width:88px;height:88px;object-fit:contain;background:#0f1726;border-radius:8px;" />
         <div>
           <div style="font-size:17px;font-weight:700;">${{m.name_en}} <span class="ar">${{m.name_ar}}</span></div>
           <div class="meta">${{id}} · ${{m.kind}} · ${{m.style}} · ${{m.era}} · ${{m.h}}m · ${{m.tris.toLocaleString()}} tris · ${{m.vram}} MB · ${{m.clips.length}} clips</div>
@@ -643,7 +647,7 @@ function renderTimeline() {{
       return `<span class="${{cls}}">${{role}} v${{c[0]}} (${{c[2].toLocaleString()}}t · ${{c[3]}}MB${{c[4]?"":" · —"}})</span>`;
     }}).join("<span>→</span>");
     html += `<div class="tl-item ${{isUpd ? 'upd' : ''}}">
-      <img loading="lazy" src="../ui/thumbs/${{e.id}}.webp" alt=""/>
+      <img loading="lazy" src="${{THUMB_BASE}}${{e.id}}.webp" alt=""/>
       <div style="flex:1;">
         <div>
           <span class="badge ${{isUpd ? 'good' : 'acc'}}">${{isUpd ? '🔧 UPDATED v'+e.v : '✨ NEW'}}</span>
@@ -736,7 +740,7 @@ function render() {{
     const ln = (LINEAGE.nodes || {{}})[m.id];
     const kids = ln && ln.children ? ln.children.length : 0;
     card.innerHTML = `
-      <img class="thumb" loading="lazy" src="../ui/thumbs/${{m.id}}.webp" alt="${{m.name_en}}" />
+      <img class="thumb" loading="lazy" src="${{THUMB_BASE}}${{m.id}}.webp" alt="${{m.name_en}}" />
       <div class="body">
         <div class="title"><span>${{m.name_en}}</span><span style="color:var(--soft);font-size:11px">${{m.h}}m</span></div>
         <div class="ar">${{m.name_ar}}</div>
