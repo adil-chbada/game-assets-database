@@ -1,0 +1,67 @@
+{
+ "id": "place_haunted_abbey",
+ "name_ar": "دير الكاتدرائية المسكون",
+ "name_en": "Gothic Haunted Abbey & Cathedral",
+ "kind": "places",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Places (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/places_wave7.gd",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 16.9,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_haunted_abbey.tscn",
+ "verdict": "خريطة كاتدرائية قوطية ومقبرة مسكونة قابلة للعب بطاولة خيميائي وفخاخ وأضواء قمرية",
+ "group": "places",
+ "things": 14,
+ "around": "#1c202c",
+ "low": -0.400000005960464,
+ "under": "realistic",
+ "games": "رعب، RPG، زنزانة، مغامرة",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium Map v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:47:41",
+   "file": "place_haunted_abbey.tscn",
+   "bytes": 9369.0,
+   "changes": [
+    "خريطة ثلاثية الأبعاد كاملة جاهزة للعب بـ NavigationMesh و Spots وخامات PBR 512px"
+   ],
+   "clips": [],
+   "tris": 12412,
+   "verts": 24824.0,
+   "bones": 0,
+   "surfaces": 78,
+   "vram": {
+    "textures": 2359296,
+    "meshes": 446832,
+    "total": 2806128,
+    "texture_count": 3,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "cc0",
+  "medieval",
+  "past",
+  "places",
+  "playable_map",
+  "realistic"
+ ]
+}

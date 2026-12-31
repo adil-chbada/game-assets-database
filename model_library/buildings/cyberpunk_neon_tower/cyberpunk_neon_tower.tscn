@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/cyberpunk_neon_tower/cyberpunk_neon_tower.glb" id="1"]
+
+[node name="CyberpunkNeonTower" type="Node3D"]
+metadata/model_id = "cyberpunk_neon_tower"
+
+[node name="Model" parent="." instance=ExtResource("1")]

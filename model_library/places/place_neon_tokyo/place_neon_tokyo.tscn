@@ -1,0 +1,205 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_bw5lg"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/cyberpunk_neon_tower/cyberpunk_neon_tower.tscn" id="2_4kvbq"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/japanese_pagoda_temple/japanese_pagoda_temple.tscn" id="3_2n765"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/anime_torii_gate/anime_torii_gate.tscn" id="4_qsva6"]
+[ext_resource type="PackedScene" path="res://model_library/vehicles/cyber_hypercar/cyber_hypercar.tscn" id="5_ic7so"]
+[ext_resource type="PackedScene" path="res://model_library/vehicles/anime_mecha_bike/anime_mecha_bike.tscn" id="6_s37vo"]
+[ext_resource type="PackedScene" path="res://model_library/props/anime_ramen_stall/anime_ramen_stall.tscn" id="7_kiym2"]
+[ext_resource type="PackedScene" path="res://model_library/props/hologram_war_table/hologram_war_table.tscn" id="8_fh7dx"]
+[ext_resource type="PackedScene" path="res://model_library/props/scifi_holo_console/scifi_holo_console.tscn" id="9_np52e"]
+[ext_resource type="PackedScene" path="res://model_library/props/anime_mana_crystal/anime_mana_crystal.tscn" id="10_q180p"]
+[ext_resource type="PackedScene" path="res://model_library/nature/sakura_blossom_tree/sakura_blossom_tree.tscn" id="11_b3o3n"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_neon_tokyo/place_neon_tokyo_walls.res" id="12_ua65l"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_neon_tokyo/place_neon_tokyo_walk.res" id="13_yi5cv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xtxh6"]
+size = Vector3(36, 0.4, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3cufm"]
+size = Vector3(36, 2.4, 0.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8qjf4"]
+size = Vector3(0.35, 2, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gs4kh"]
+size = Vector3(0.35, 2, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_70oef"]
+size = Vector3(14, 1.8, 0.35)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lmf3p"]
+size = Vector3(14, 1.8, 0.35)
+
+[node name="PlaceNeonTokyo" type="Node3D" unique_id=115906177]
+script = ExtResource("1_bw5lg")
+metadata/model_id = "place_neon_tokyo"
+metadata/low = -0.4
+
+[node name="Props" type="Node3D" parent="." unique_id=1470762688]
+
+[node name="cyberpunk_neon_tower_1" parent="Props" unique_id=1569885342 instance=ExtResource("2_4kvbq")]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -12, 0, -11.8)
+
+[node name="cyberpunk_neon_tower_2" parent="Props" unique_id=1072452039 instance=ExtResource("2_4kvbq")]
+transform = Transform3D(0.9781476, 0, -0.2079117, 0, 1, 0, 0.2079117, 0, 0.9781476, 12, 0, -11.8)
+
+[node name="japanese_pagoda_temple_1" parent="Props" unique_id=2144410752 instance=ExtResource("3_2n765")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -13)
+
+[node name="anime_torii_gate_1" parent="Props" unique_id=786985040 instance=ExtResource("4_qsva6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.2)
+
+[node name="cyber_hypercar_1" parent="Props" unique_id=554666123 instance=ExtResource("5_ic7so")]
+transform = Transform3D(0.9135454, 0, 0.40673664, 0, 1, 0, -0.40673664, 0, 0.9135454, -6.2, 0, 1.2)
+
+[node name="anime_mecha_bike_1" parent="Props" unique_id=91170872 instance=ExtResource("6_s37vo")]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 6.2, 0, 1.8)
+
+[node name="anime_ramen_stall_1" parent="Props" unique_id=2133546530 instance=ExtResource("7_kiym2")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.5, 0, 4.2)
+
+[node name="anime_ramen_stall_2" parent="Props" unique_id=1476402696 instance=ExtResource("7_kiym2")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12.5, 0, -1.8)
+
+[node name="hologram_war_table_1" parent="Props" unique_id=258939683 instance=ExtResource("8_fh7dx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.8)
+
+[node name="scifi_holo_console_1" parent="Props" unique_id=535007083 instance=ExtResource("9_np52e")]
+transform = Transform3D(0.81915206, 0, -0.57357645, 0, 1, 0, 0.57357645, 0, 0.81915206, 7.8, 0, -6.4)
+
+[node name="anime_mana_crystal_1" parent="Props" unique_id=1438195361 instance=ExtResource("10_q180p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2, 0, -9.2)
+
+[node name="anime_mana_crystal_2" parent="Props" unique_id=1197867662 instance=ExtResource("10_q180p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2, 0, -9.2)
+
+[node name="sakura_blossom_tree_1" parent="Props" unique_id=1978733797 instance=ExtResource("11_b3o3n")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -12.2, 0, 11.5)
+
+[node name="sakura_blossom_tree_2" parent="Props" unique_id=1401188488 instance=ExtResource("11_b3o3n")]
+transform = Transform3D(0.30781814, 0, 0.84572333, 0, 0.9, 0, -0.84572333, 0, 0.30781814, 12.2, 0, 11.5)
+
+[node name="sakura_blossom_tree_3" parent="Props" unique_id=89346015 instance=ExtResource("11_b3o3n")]
+transform = Transform3D(0.7361216, 0, 0.425, 0, 0.85, 0, -0.425, 0, 0.7361216, -7.8, 0, -6.8)
+
+[node name="sakura_blossom_tree_4" parent="Props" unique_id=344699907 instance=ExtResource("11_b3o3n")]
+transform = Transform3D(0.7987387, 0, -0.29071712, 0, 0.85, 0, 0.29071712, 0, 0.7987387, 12.2, 0, 5.5)
+
+[node name="Spots" type="Node3D" parent="." unique_id=1658245452]
+
+[node name="start_1" type="Marker3D" parent="Spots" unique_id=1533519241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.5)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=554730016]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -4.5, 0, -4.2)
+
+[node name="enemy_2" type="Marker3D" parent="Spots" unique_id=514500269]
+transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, 4.5, 0, -4.2)
+
+[node name="enemy_3" type="Marker3D" parent="Spots" unique_id=737260500]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -6.8)
+
+[node name="item_1" type="Marker3D" parent="Spots" unique_id=325830202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0, 8.2)
+
+[node name="item_2" type="Marker3D" parent="Spots" unique_id=76608419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 0, 8.2)
+
+[node name="item_3" type="Marker3D" parent="Spots" unique_id=941340543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.2)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2051606691]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=1260648443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+shape = SubResource("BoxShape3D_xtxh6")
+
+[node name="Shape2" type="CollisionShape3D" parent="Body" unique_id=977816993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -18)
+shape = SubResource("BoxShape3D_3cufm")
+
+[node name="Shape3" type="CollisionShape3D" parent="Body" unique_id=2039075304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 1, 0)
+shape = SubResource("BoxShape3D_8qjf4")
+
+[node name="Shape4" type="CollisionShape3D" parent="Body" unique_id=399364960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 1, 0)
+shape = SubResource("BoxShape3D_gs4kh")
+
+[node name="Shape5" type="CollisionShape3D" parent="Body" unique_id=206383909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0.9, 18)
+shape = SubResource("BoxShape3D_70oef")
+
+[node name="Shape6" type="CollisionShape3D" parent="Body" unique_id=279558781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0.9, 18)
+shape = SubResource("BoxShape3D_lmf3p")
+
+[node name="Lights" type="Node3D" parent="." unique_id=650229240]
+
+[node name="Light" type="OmniLight3D" parent="Lights" unique_id=599439610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 4.5, -6.5)
+light_color = Color(0.06666667, 0.93333334, 1, 1)
+light_energy = 3.2
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 18.0
+omni_attenuation = 1.2
+
+[node name="Light2" type="OmniLight3D" parent="Lights" unique_id=639722873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 4.5, -6.5)
+light_color = Color(1, 0.13333334, 0.6666667, 1)
+light_energy = 3.2
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 18.0
+omni_attenuation = 1.2
+
+[node name="Light3" type="OmniLight3D" parent="Lights" unique_id=181454488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 3.8, 6.5)
+light_color = Color(1, 0.2, 0.73333335, 1)
+light_energy = 2.6
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 16.0
+omni_attenuation = 1.2
+
+[node name="Light4" type="OmniLight3D" parent="Lights" unique_id=351149733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 3.8, 6.5)
+light_color = Color(0.06666667, 0.93333334, 1, 1)
+light_energy = 2.6
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 16.0
+omni_attenuation = 1.2
+
+[node name="Light5" type="OmniLight3D" parent="Lights" unique_id=1544139578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, -1.8)
+light_color = Color(0.13333334, 0.9411765, 1, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 14.0
+omni_attenuation = 1.2
+
+[node name="Light6" type="OmniLight3D" parent="Lights" unique_id=1785166850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -11.5)
+light_color = Color(1, 0.6666667, 0.33333334, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 16.0
+omni_attenuation = 1.2
+
+[node name="Walls" type="MeshInstance3D" parent="." unique_id=1595279291]
+mesh = ExtResource("12_ua65l")
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=225606440]
+navigation_mesh = ExtResource("13_yi5cv")

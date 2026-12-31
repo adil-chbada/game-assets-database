@@ -1,0 +1,77 @@
+{
+ "id": "medieval_windmill",
+ "name_ar": "طاحونة هوائية قروية",
+ "name_en": "Animated Medieval Windmill",
+ "kind": "buildings",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "قرية، مزرعة، مغامرة",
+ "height": 9.82,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 6.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "medieval_windmill.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "medieval_windmill.glb",
+   "bytes": 1016876.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [
+    "idle"
+   ],
+   "tris": 2752,
+   "verts": 3792.0,
+   "bones": 0,
+   "surfaces": 7,
+   "vram": {
+    "textures": 3342336,
+    "meshes": 182016,
+    "total": 3524352,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "buildings",
+  "cartoon",
+  "cc0",
+  "city",
+  "low_poly",
+  "medieval",
+  "open_world",
+  "past",
+  "urban"
+ ]
+}

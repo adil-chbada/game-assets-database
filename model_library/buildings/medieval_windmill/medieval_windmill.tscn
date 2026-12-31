@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/medieval_windmill/medieval_windmill.glb" id="1"]
+
+[node name="MedievalWindmill" type="Node3D"]
+metadata/model_id = "medieval_windmill"
+
+[node name="Model" parent="." instance=ExtResource("1")]

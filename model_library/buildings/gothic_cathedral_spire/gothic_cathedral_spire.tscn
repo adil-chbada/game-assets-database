@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/gothic_cathedral_spire/gothic_cathedral_spire.glb" id="1"]
+
+[node name="GothicCathedralSpire" type="Node3D"]
+metadata/model_id = "gothic_cathedral_spire"
+
+[node name="Model" parent="." instance=ExtResource("1")]

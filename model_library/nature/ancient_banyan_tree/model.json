@@ -1,0 +1,64 @@
+{
+ "id": "ancient_banyan_tree",
+ "name_ar": "شجرة بانيان عتيقة",
+ "name_en": "Ancient Banyan Tree",
+ "kind": "nature",
+ "style": "realistic",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "غابة، مغامرة، طبيعة",
+ "height": 6.8,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "ancient_banyan_tree.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "ancient_banyan_tree.glb",
+   "bytes": 899928.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [],
+   "tris": 2964,
+   "verts": 1989.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 2359296,
+    "meshes": 95472,
+    "total": 2454768,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "any",
+  "cc0",
+  "forest",
+  "low_poly",
+  "nature",
+  "realistic",
+  "survival"
+ ]
+}

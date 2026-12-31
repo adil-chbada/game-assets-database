@@ -8,7 +8,7 @@ func _initialize() -> void:
 	for p: String in JSON.parse_string(FileAccess.get_file_as_string("res://model_library/index.json")):
 		index[p.get_file()] = p
 	var only := OS.get_cmdline_user_args()
-	for part: String in ["real", "toon", "wild", "more", "in", "anime"]:
+	for part: String in ["real", "toon", "wild", "more", "in", "anime", "wave7"]:
 		var f := "res://tools/places_%s.gd" % part
 		if not ResourceLoader.exists(f):
 			continue

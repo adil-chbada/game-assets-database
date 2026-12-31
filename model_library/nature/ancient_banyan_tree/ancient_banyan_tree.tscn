@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/ancient_banyan_tree/ancient_banyan_tree.glb" id="1"]
+
+[node name="AncientBanyanTree" type="Node3D"]
+metadata/model_id = "ancient_banyan_tree"
+
+[node name="Model" parent="." instance=ExtResource("1")]

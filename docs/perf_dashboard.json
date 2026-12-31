@@ -1,32 +1,32 @@
 {
   "latest": {
-    "version": "2.5.0",
-    "timestamp": "2026-12-31T01:06:23",
-    "total_entries": 700,
-    "standalone_models": 601,
-    "animated_models": 284,
+    "version": "2.6.0",
+    "timestamp": "2026-12-31T02:48:19",
+    "total_entries": 724,
+    "standalone_models": 621,
+    "animated_models": 293,
     "multi_version_models": 554,
     "models_with_archived_history": 42,
-    "total_tris": 2023521,
-    "avg_tris": 3366.9,
-    "total_vram_mb": 745.75,
-    "avg_vram_mb": 1.24,
+    "total_tris": 2075873,
+    "avg_tris": 3342.8,
+    "total_vram_mb": 798.12,
+    "avg_vram_mb": 1.29,
     "by_style": {
-      "realistic": 393,
-      "cartoon": 263,
-      "anime": 44
+      "realistic": 408,
+      "cartoon": 265,
+      "anime": 51
     },
     "by_kind": {
-      "people": 147,
-      "animals": 66,
-      "nature": 76,
-      "creatures": 46,
+      "people": 151,
+      "animals": 67,
+      "nature": 78,
+      "creatures": 48,
       "machines": 14,
-      "vehicles": 31,
-      "props": 190,
-      "buildings": 31,
+      "vehicles": 34,
+      "props": 193,
+      "buildings": 36,
       "kits": 57,
-      "places": 42
+      "places": 46
     },
     "heaviest_vram": [
       {
@@ -271,6 +271,168 @@
         "buildings": 31,
         "kits": 57,
         "places": 42
+      },
+      "heaviest_vram": [
+        {
+          "id": "warehouse",
+          "kind": "buildings",
+          "vram_mb": 9.4,
+          "tris": 9029
+        },
+        {
+          "id": "apart_ochre",
+          "kind": "buildings",
+          "vram_mb": 8.13,
+          "tris": 15527
+        },
+        {
+          "id": "apart_blue",
+          "kind": "buildings",
+          "vram_mb": 8.02,
+          "tris": 12734
+        },
+        {
+          "id": "anime_man_vest",
+          "kind": "people",
+          "vram_mb": 7.12,
+          "tris": 12937
+        },
+        {
+          "id": "anime_man_dark",
+          "kind": "people",
+          "vram_mb": 7.12,
+          "tris": 12937
+        },
+        {
+          "id": "anime_boy_green",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        },
+        {
+          "id": "anime_boy_dark",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        },
+        {
+          "id": "anime_boy",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        }
+      ],
+      "regressions": []
+    },
+    {
+      "version": "2.5.0",
+      "timestamp": "2026-12-31T02:44:39",
+      "total_entries": 724,
+      "standalone_models": 621,
+      "animated_models": 293,
+      "multi_version_models": 554,
+      "models_with_archived_history": 42,
+      "total_tris": 2074817,
+      "avg_tris": 3341.1,
+      "total_vram_mb": 798.08,
+      "avg_vram_mb": 1.29,
+      "by_style": {
+        "realistic": 408,
+        "cartoon": 265,
+        "anime": 51
+      },
+      "by_kind": {
+        "people": 151,
+        "animals": 67,
+        "nature": 78,
+        "creatures": 48,
+        "machines": 14,
+        "vehicles": 34,
+        "props": 193,
+        "buildings": 36,
+        "kits": 57,
+        "places": 46
+      },
+      "heaviest_vram": [
+        {
+          "id": "warehouse",
+          "kind": "buildings",
+          "vram_mb": 9.4,
+          "tris": 9029
+        },
+        {
+          "id": "apart_ochre",
+          "kind": "buildings",
+          "vram_mb": 8.13,
+          "tris": 15527
+        },
+        {
+          "id": "apart_blue",
+          "kind": "buildings",
+          "vram_mb": 8.02,
+          "tris": 12734
+        },
+        {
+          "id": "anime_man_vest",
+          "kind": "people",
+          "vram_mb": 7.12,
+          "tris": 12937
+        },
+        {
+          "id": "anime_man_dark",
+          "kind": "people",
+          "vram_mb": 7.12,
+          "tris": 12937
+        },
+        {
+          "id": "anime_boy_green",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        },
+        {
+          "id": "anime_boy_dark",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        },
+        {
+          "id": "anime_boy",
+          "kind": "people",
+          "vram_mb": 7.11,
+          "tris": 12980
+        }
+      ],
+      "regressions": []
+    },
+    {
+      "version": "2.6.0",
+      "timestamp": "2026-12-31T02:48:19",
+      "total_entries": 724,
+      "standalone_models": 621,
+      "animated_models": 293,
+      "multi_version_models": 554,
+      "models_with_archived_history": 42,
+      "total_tris": 2075873,
+      "avg_tris": 3342.8,
+      "total_vram_mb": 798.12,
+      "avg_vram_mb": 1.29,
+      "by_style": {
+        "realistic": 408,
+        "cartoon": 265,
+        "anime": 51
+      },
+      "by_kind": {
+        "people": 151,
+        "animals": 67,
+        "nature": 78,
+        "creatures": 48,
+        "machines": 14,
+        "vehicles": 34,
+        "props": 193,
+        "buildings": 36,
+        "kits": 57,
+        "places": 46
       },
       "heaviest_vram": [
         {

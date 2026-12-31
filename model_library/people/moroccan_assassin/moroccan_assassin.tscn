@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/people/moroccan_assassin/moroccan_assassin.glb" id="1"]
+
+[node name="MoroccanAssassin" type="Node3D"]
+metadata/model_id = "moroccan_assassin"
+
+[node name="Model" parent="." instance=ExtResource("1")]

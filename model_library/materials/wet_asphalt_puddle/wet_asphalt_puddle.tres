@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://model_library/materials/wet_asphalt_puddle/wet_asphalt_puddle_color.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wet_asphalt_puddle/wet_asphalt_puddle_normal.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://model_library/materials/wet_asphalt_puddle/wet_asphalt_puddle_orm.jpg" id="3"]
+
+[resource]
+resource_name = "wet_asphalt_puddle"
+albedo_texture = ExtResource("1")
+metallic = 0.0
+metallic_texture = ExtResource("3")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("3")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("2")
+ao_enabled = true
+ao_texture = ExtResource("3")
+ao_texture_channel = 0
+uv1_scale = Vector3(0.3333, 0.3333, 0.3333)
+texture_filter = 5

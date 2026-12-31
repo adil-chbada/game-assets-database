@@ -1,0 +1,20 @@
+{
+ "id": "fresh_powder_snow",
+ "name_ar": "ثلج ناصع جديد",
+ "name_en": "Fresh Powder Snow",
+ "use": "ground",
+ "metres": 3.0,
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 PBR Studio",
+ "source_page": "",
+ "mirror": "",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-31",
+ "base": "",
+ "metallic": false
+}

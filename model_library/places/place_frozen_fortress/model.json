@@ -1,0 +1,66 @@
+{
+ "id": "place_frozen_fortress",
+ "name_ar": "قلعة الجليد القطبية",
+ "name_en": "Arctic Frozen Glacier Fortress",
+ "kind": "places",
+ "style": "realistic",
+ "era": "present",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Places (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/places_wave7.gd",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 7.5,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_frozen_fortress.tscn",
+ "verdict": "خريطة قلعة ثلجية وجليدية قطبية قابلة للعب بكبائن ومركبات ثلجية ومخيم مضاء",
+ "group": "places",
+ "things": 18,
+ "around": "#cfe4f2",
+ "low": -0.400000005960464,
+ "under": "winter",
+ "games": "نجاة، استكشاف، قتال، شتاء",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium Map v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:47:41",
+   "file": "place_frozen_fortress.tscn",
+   "bytes": 9896.0,
+   "changes": [
+    "خريطة ثلاثية الأبعاد كاملة جاهزة للعب بـ NavigationMesh و Spots وخامات PBR 512px"
+   ],
+   "clips": [],
+   "tris": 47166,
+   "verts": 94332.0,
+   "bones": 0,
+   "surfaces": 70,
+   "vram": {
+    "textures": 1572864,
+    "meshes": 1697976,
+    "total": 3270840,
+    "texture_count": 2,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "cc0",
+  "places",
+  "playable_map",
+  "present",
+  "realistic"
+ ]
+}

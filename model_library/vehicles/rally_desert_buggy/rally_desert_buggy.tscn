@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/rally_desert_buggy/rally_desert_buggy.glb" id="1"]
+
+[node name="RallyDesertBuggy" type="Node3D"]
+metadata/model_id = "rally_desert_buggy"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,67 @@
+{
+ "id": "cyberpunk_neon_tower",
+ "name_ar": "برج سايبر نيون",
+ "name_en": "Cyberpunk Neon Skyscraper",
+ "kind": "buildings",
+ "style": "anime",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "سايبر، أنمي، مدينة",
+ "height": 16.58,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cyberpunk_neon_tower.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "cyberpunk_neon_tower.glb",
+   "bytes": 412588.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [],
+   "tris": 1632,
+   "verts": 2298.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 3145728,
+    "meshes": 110304,
+    "total": 3256032,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "anime",
+  "buildings",
+  "cc0",
+  "city",
+  "future",
+  "low_poly",
+  "open_world",
+  "scifi",
+  "space",
+  "urban"
+ ]
+}

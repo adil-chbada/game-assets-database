@@ -704,6 +704,30 @@ Video memory, triangles, draws and bones are read by Godot from the files, so th
 | Interactive Lever Switch | cartoon | any | 204 | 3 | 0 | 0.4 | CC0 1.0 |
 | Interactive Pressure Plate | cartoon | any | 24 | 2 | 0 | 0.4 | CC0 1.0 |
 | Dungeon Floor Spike Trap | realistic | past | 228 | 10 | 0 | 0.4 | CC0 1.0 |
+| Royal Armored Paladin | realistic | past | 4,344 | 20 | 0 | 2.8 | CC0 1.0 |
+| Moroccan Desert Assassin | realistic | past | 3,416 | 22 | 0 | 2.8 | CC0 1.0 |
+| Cyberpunk Neon Samurai | anime | future | 2,800 | 20 | 0 | 2.6 | CC0 1.0 |
+| Shadow Necromancer Mage | cartoon | past | 2,572 | 15 | 0 | 2.5 | CC0 1.0 |
+| Ancient Sand Colossus Boss | realistic | past | 2,592 | 18 | 0 | 2.0 | CC0 1.0 |
+| Crimson Oni Warlord Boss | anime | past | 3,440 | 19 | 0 | 0.9 | CC0 1.0 |
+| Desert Rally Buggy | realistic | present | 3,168 | 5 | 0 | 2.8 | CC0 1.0 |
+| Royal Sailing Galleon | realistic | past | 1,580 | 5 | 0 | 3.3 | CC0 1.0 |
+| Cyberpunk Neon Hypercar | anime | future | 4,048 | 5 | 0 | 2.8 | CC0 1.0 |
+| Armored Warhorse Mount | realistic | past | 2,524 | 16 | 0 | 0.9 | CC0 1.0 |
+| Grand Moroccan Riad Palace | realistic | past | 3,316 | 5 | 0 | 3.4 | CC0 1.0 |
+| Gothic Cathedral Spire | realistic | past | 2,000 | 4 | 0 | 2.6 | CC0 1.0 |
+| Cyberpunk Neon Skyscraper | anime | future | 1,632 | 4 | 0 | 3.1 | CC0 1.0 |
+| Japanese Pagoda Temple | anime | past | 2,132 | 5 | 0 | 2.8 | CC0 1.0 |
+| Animated Medieval Windmill | cartoon | past | 2,752 | 7 | 0 | 3.4 | CC0 1.0 |
+| Ancient Banyan Tree | realistic | any | 2,964 | 3 | 0 | 2.3 | CC0 1.0 |
+| Sakura Cherry Blossom Tree | anime | any | 1,496 | 3 | 0 | 2.3 | CC0 1.0 |
+| Enchanted Alchemist Table | realistic | past | 1,632 | 4 | 0 | 3.1 | CC0 1.0 |
+| Animated Hologram War Table | realistic | future | 2,168 | 7 | 0 | 3.1 | CC0 1.0 |
+| Royal Golden Throne | realistic | past | 1,776 | 4 | 0 | 3.1 | CC0 1.0 |
+| Grand Moroccan Riad Courtyard | realistic | past | 14,876 | 162 | 0 | 4.3 | CC0 1.0 |
+| Cyberpunk Neon Tokyo District | anime | future | 19,064 | 77 | 0 | 2.2 | CC0 1.0 |
+| Arctic Frozen Glacier Fortress | realistic | present | 47,166 | 70 | 0 | 3.1 | CC0 1.0 |
+| Gothic Haunted Abbey & Cathedral | realistic | past | 12,412 | 78 | 0 | 2.7 | CC0 1.0 |
 
 ## Together
 

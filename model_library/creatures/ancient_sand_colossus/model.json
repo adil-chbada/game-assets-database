@@ -1,0 +1,106 @@
+{
+ "id": "ancient_sand_colossus",
+ "name_ar": "عملاق الرمال القديم",
+ "name_en": "Ancient Sand Colossus Boss",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "زعيم، RPG، مغامرة",
+ "height": 3.48,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 2.0
+  },
+  "walk": {
+   "loop": true,
+   "speed": 1.6,
+   "seconds": 1.0
+  },
+  "attack": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 1.0
+  },
+  "hit": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.5
+  },
+  "death": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 1.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "ancient_sand_colossus.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "ancient_sand_colossus.glb",
+   "bytes": 559344.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "walk"
+   ],
+   "tris": 2592,
+   "verts": 2811.0,
+   "bones": 0,
+   "surfaces": 18,
+   "vram": {
+    "textures": 1966080,
+    "meshes": 134928,
+    "total": 2101008,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "boss",
+  "can_melee",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "low_poly",
+  "medieval",
+  "monster",
+  "past",
+  "realistic",
+  "walkable"
+ ]
+}

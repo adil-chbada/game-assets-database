@@ -1,0 +1,20 @@
+{
+ "id": "hammered_brass_gold",
+ "name_ar": "نحاس ذهبي مطروق",
+ "name_en": "Hammered Moroccan Brass",
+ "use": "trim",
+ "metres": 1.0,
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 PBR Studio",
+ "source_page": "",
+ "mirror": "",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-31",
+ "base": "",
+ "metallic": true
+}

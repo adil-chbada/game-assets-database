@@ -1,0 +1,20 @@
+{
+ "id": "moroccan_zellige_blue",
+ "name_ar": "زليج مغربي أزرق",
+ "name_en": "Moroccan Blue Zellige Mosaic",
+ "use": "wall",
+ "metres": 1.5,
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 PBR Studio",
+ "source_page": "",
+ "mirror": "",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-31",
+ "base": "",
+ "metallic": false
+}

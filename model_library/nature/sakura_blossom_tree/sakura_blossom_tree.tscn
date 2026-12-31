@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/nature/sakura_blossom_tree/sakura_blossom_tree.glb" id="1"]
+
+[node name="SakuraBlossomTree" type="Node3D"]
+metadata/model_id = "sakura_blossom_tree"
+
+[node name="Model" parent="." instance=ExtResource("1")]

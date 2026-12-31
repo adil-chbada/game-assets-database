@@ -1,0 +1,38 @@
+{
+ "counts": {
+  "anime_mana_crystal": 2,
+  "anime_mecha_bike": 1,
+  "anime_ramen_stall": 2,
+  "anime_torii_gate": 1,
+  "cyber_hypercar": 1,
+  "cyberpunk_neon_tower": 2,
+  "hologram_war_table": 1,
+  "japanese_pagoda_temple": 1,
+  "sakura_blossom_tree": 4,
+  "scifi_holo_console": 1
+ },
+ "draws": 77,
+ "id": "place_neon_tokyo",
+ "kits": {},
+ "low": -0.400000005960464,
+ "materials": [
+  "cyberpunk_neon_grid",
+  "wet_asphalt_puddle"
+ ],
+ "spots": 7,
+ "things": 16,
+ "tris": 19064,
+ "uses": [
+  "anime_mana_crystal",
+  "anime_mecha_bike",
+  "anime_ramen_stall",
+  "anime_torii_gate",
+  "cyber_hypercar",
+  "cyberpunk_neon_tower",
+  "hologram_war_table",
+  "japanese_pagoda_temple",
+  "sakura_blossom_tree",
+  "scifi_holo_console"
+ ],
+ "walk": 6
+}

@@ -1,0 +1,98 @@
+{
+ "id": "armored_warhorse",
+ "name_ar": "حصان حربي مدرع",
+ "name_en": "Armored Warhorse Mount",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "RPG، فروسية، مغامرة",
+ "height": 2.56,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.6
+  },
+  "walk": {
+   "loop": true,
+   "speed": 2.2,
+   "seconds": 0.84
+  },
+  "run": {
+   "loop": true,
+   "speed": 6.4,
+   "seconds": 0.5
+  },
+  "jump": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.78
+  }
+ },
+ "face_shapes": [],
+ "scene": "armored_warhorse.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "armored_warhorse.glb",
+   "bytes": 376008.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 2524,
+   "verts": 2508.0,
+   "bones": 0,
+   "surfaces": 16,
+   "vram": {
+    "textures": 786432,
+    "meshes": 120384,
+    "total": 906816,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "can_jump",
+  "cc0",
+  "farm_animal",
+  "farming",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "realistic",
+  "survival",
+  "walkable"
+ ]
+}

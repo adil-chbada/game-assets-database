@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/cyber_hypercar/cyber_hypercar.glb" id="1"]
+
+[node name="CyberHypercar" type="Node3D"]
+metadata/model_id = "cyber_hypercar"
+
+[node name="Model" parent="." instance=ExtResource("1")]

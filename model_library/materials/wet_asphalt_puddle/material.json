@@ -1,0 +1,20 @@
+{
+ "id": "wet_asphalt_puddle",
+ "name_ar": "أسفلت مبلل بالمطر",
+ "name_en": "Wet Rainy Asphalt Road",
+ "use": "ground",
+ "metres": 3.0,
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 PBR Studio",
+ "source_page": "",
+ "mirror": "",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "downloaded": "2026-12-31",
+ "base": "",
+ "metallic": false
+}

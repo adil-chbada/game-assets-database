@@ -1,0 +1,38 @@
+{
+ "counts": {
+  "boulder_big": 2,
+  "campfire_logs": 1,
+  "hologram_war_table": 1,
+  "rally_desert_buggy": 1,
+  "scifi_airlock_door": 1,
+  "scifi_cryo_pod": 2,
+  "snowmobile": 1,
+  "snowy_cabin": 3,
+  "tree_fir": 2,
+  "tree_fir_tall": 4
+ },
+ "draws": 70,
+ "id": "place_frozen_fortress",
+ "kits": {},
+ "low": -0.400000005960464,
+ "materials": [
+  "arctic_glacier_ice",
+  "fresh_powder_snow"
+ ],
+ "spots": 7,
+ "things": 18,
+ "tris": 47166,
+ "uses": [
+  "boulder_big",
+  "campfire_logs",
+  "hologram_war_table",
+  "rally_desert_buggy",
+  "scifi_airlock_door",
+  "scifi_cryo_pod",
+  "snowmobile",
+  "snowy_cabin",
+  "tree_fir",
+  "tree_fir_tall"
+ ],
+ "walk": 6
+}

@@ -1,0 +1,228 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://model_library/shared/place.gd" id="1_pfs0m"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/moroccan_grand_riad/moroccan_grand_riad.tscn" id="2_bp428"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/moroccan_minaret_tower/moroccan_minaret_tower.tscn" id="3_65px8"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/moroccan_kasbah_gate/moroccan_kasbah_gate.tscn" id="4_i0hdt"]
+[ext_resource type="PackedScene" path="res://model_library/props/zellige_fountain/zellige_fountain.tscn" id="5_t66wt"]
+[ext_resource type="PackedScene" path="res://model_library/props/golden_throne_chair/golden_throne_chair.tscn" id="6_gwrs3"]
+[ext_resource type="PackedScene" path="res://model_library/buildings/moroccan_riad_arch/moroccan_riad_arch.tscn" id="7_xgywm"]
+[ext_resource type="PackedScene" path="res://model_library/props/souk_carpet_stall/souk_carpet_stall.tscn" id="8_gclgi"]
+[ext_resource type="PackedScene" path="res://model_library/props/moroccan_spice_cones/moroccan_spice_cones.tscn" id="9_oqr2b"]
+[ext_resource type="PackedScene" path="res://model_library/props/mint_tea_set/mint_tea_set.tscn" id="10_56rfq"]
+[ext_resource type="PackedScene" path="res://model_library/props/moroccan_tagine_pot/moroccan_tagine_pot.tscn" id="11_fgmck"]
+[ext_resource type="PackedScene" path="res://model_library/nature/ancient_banyan_tree/ancient_banyan_tree.tscn" id="12_8mtdc"]
+[ext_resource type="PackedScene" path="res://model_library/props/brass_lantern/brass_lantern.tscn" id="13_ss6mw"]
+[ext_resource type="ArrayMesh" path="res://model_library/places/place_grand_riad/place_grand_riad_walls.res" id="14_ybqqc"]
+[ext_resource type="NavigationMesh" path="res://model_library/places/place_grand_riad/place_grand_riad_walk.res" id="15_qktpa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l578l"]
+size = Vector3(34, 0.4, 34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rin8v"]
+size = Vector3(34, 4.6, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_omnk7"]
+size = Vector3(0.45, 4.2, 34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8bkl7"]
+size = Vector3(0.45, 4.2, 34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p3q10"]
+size = Vector3(13.5, 4.2, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l01d5"]
+size = Vector3(7, 0.6, 0.45)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ckhgm"]
+size = Vector3(13.5, 4.2, 0.45)
+
+[node name="PlaceGrandRiad" type="Node3D" unique_id=1247142387]
+script = ExtResource("1_pfs0m")
+metadata/model_id = "place_grand_riad"
+metadata/low = -0.4
+
+[node name="Props" type="Node3D" parent="." unique_id=1174137418]
+
+[node name="moroccan_grand_riad_1" parent="Props" unique_id=1352034576 instance=ExtResource("2_bp428")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -12.6)
+
+[node name="moroccan_minaret_tower_1" parent="Props" unique_id=195926249 instance=ExtResource("3_65px8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.8, 0, -12.8)
+
+[node name="moroccan_minaret_tower_2" parent="Props" unique_id=103202313 instance=ExtResource("3_65px8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.8, 0, -12.8)
+
+[node name="moroccan_kasbah_gate_1" parent="Props" unique_id=979483369 instance=ExtResource("4_i0hdt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 15.8)
+
+[node name="zellige_fountain_1" parent="Props" unique_id=2036859967 instance=ExtResource("5_t66wt")]
+
+[node name="golden_throne_chair_1" parent="Props" unique_id=879173883 instance=ExtResource("6_gwrs3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8.2)
+
+[node name="moroccan_riad_arch_1" parent="Props" unique_id=1921264328 instance=ExtResource("7_xgywm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -7.8, 0, 0)
+
+[node name="moroccan_riad_arch_2" parent="Props" unique_id=83469609 instance=ExtResource("7_xgywm")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.8, 0, 0)
+
+[node name="moroccan_riad_arch_3" parent="Props" unique_id=284971895 instance=ExtResource("7_xgywm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.6)
+
+[node name="souk_carpet_stall_1" parent="Props" unique_id=98435937 instance=ExtResource("8_gclgi")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -12.5, 0, 2.2)
+
+[node name="souk_carpet_stall_2" parent="Props" unique_id=1964320396 instance=ExtResource("8_gclgi")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 12.5, 0, 2.2)
+
+[node name="moroccan_spice_cones_1" parent="Props" unique_id=11119448 instance=ExtResource("9_oqr2b")]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -10.8, 0, 6.8)
+
+[node name="moroccan_spice_cones_2" parent="Props" unique_id=1681769477 instance=ExtResource("9_oqr2b")]
+transform = Transform3D(0.90630776, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, 0.90630776, 10.8, 0, 6.8)
+
+[node name="mint_tea_set_1" parent="Props" unique_id=696522391 instance=ExtResource("10_56rfq")]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, -6.8, 0, -6.2)
+
+[node name="moroccan_tagine_pot_1" parent="Props" unique_id=1824567031 instance=ExtResource("11_fgmck")]
+transform = Transform3D(0.9659258, 0, -0.25881904, 0, 1, 0, 0.25881904, 0, 0.9659258, 6.8, 0, -6.2)
+
+[node name="ancient_banyan_tree_1" parent="Props" unique_id=1964310023 instance=ExtResource("12_8mtdc")]
+transform = Transform3D(0.7987387, 0, 0.29071712, 0, 0.85, 0, -0.29071712, 0, 0.7987387, -12.5, 0, 11.8)
+
+[node name="ancient_banyan_tree_2" parent="Props" unique_id=1520397574 instance=ExtResource("12_8mtdc")]
+transform = Transform3D(0.65113777, 0, -0.54636943, 0, 0.85, 0, 0.54636943, 0, 0.65113777, 12.5, 0, 11.8)
+
+[node name="brass_lantern_1" parent="Props" unique_id=620296265 instance=ExtResource("13_ss6mw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 0, -5.8)
+
+[node name="brass_lantern_2" parent="Props" unique_id=1532059927 instance=ExtResource("13_ss6mw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 0, 5.8)
+
+[node name="brass_lantern_3" parent="Props" unique_id=1534504075 instance=ExtResource("13_ss6mw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0, -5.8)
+
+[node name="brass_lantern_4" parent="Props" unique_id=111700293 instance=ExtResource("13_ss6mw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0, 5.8)
+
+[node name="Spots" type="Node3D" parent="." unique_id=1763800238]
+
+[node name="start_1" type="Marker3D" parent="Spots" unique_id=1500313388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12.2)
+
+[node name="enemy_1" type="Marker3D" parent="Spots" unique_id=1070895911]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -5.2, 0, -2.5)
+
+[node name="enemy_2" type="Marker3D" parent="Spots" unique_id=182868917]
+transform = Transform3D(0.90630776, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, 0.90630776, 5.2, 0, -2.5)
+
+[node name="enemy_3" type="Marker3D" parent="Spots" unique_id=912172443]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -4.8)
+
+[node name="item_1" type="Marker3D" parent="Spots" unique_id=569675665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2, 0, 5.2)
+
+[node name="item_2" type="Marker3D" parent="Spots" unique_id=628845221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2, 0, 5.2)
+
+[node name="item_3" type="Marker3D" parent="Spots" unique_id=1271451945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.4)
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1795790402]
+
+[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=618215567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+shape = SubResource("BoxShape3D_l578l")
+
+[node name="Shape2" type="CollisionShape3D" parent="Body" unique_id=99572217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3, -17)
+shape = SubResource("BoxShape3D_rin8v")
+
+[node name="Shape3" type="CollisionShape3D" parent="Body" unique_id=142702355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 2.1, 0)
+shape = SubResource("BoxShape3D_omnk7")
+
+[node name="Shape4" type="CollisionShape3D" parent="Body" unique_id=358323333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 2.1, 0)
+shape = SubResource("BoxShape3D_8bkl7")
+
+[node name="Shape5" type="CollisionShape3D" parent="Body" unique_id=1898074607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.25, 2.1, 17)
+shape = SubResource("BoxShape3D_p3q10")
+
+[node name="Shape6" type="CollisionShape3D" parent="Body" unique_id=628298960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9, 17)
+shape = SubResource("BoxShape3D_l01d5")
+
+[node name="Shape7" type="CollisionShape3D" parent="Body" unique_id=2008905211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.25, 2.1, 17)
+shape = SubResource("BoxShape3D_ckhgm")
+
+[node name="Lights" type="Node3D" parent="." unique_id=1349013661]
+
+[node name="Light" type="OmniLight3D" parent="Lights" unique_id=1936595716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 2.4, -5.8)
+light_color = Color(1, 0.73333335, 0.4, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 14.0
+omni_attenuation = 1.2
+
+[node name="Light2" type="OmniLight3D" parent="Lights" unique_id=781405591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8, 2.4, 5.8)
+light_color = Color(1, 0.73333335, 0.4, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 14.0
+omni_attenuation = 1.2
+
+[node name="Light3" type="OmniLight3D" parent="Lights" unique_id=1749752787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 2.4, -5.8)
+light_color = Color(1, 0.73333335, 0.4, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 14.0
+omni_attenuation = 1.2
+
+[node name="Light4" type="OmniLight3D" parent="Lights" unique_id=584081569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 2.4, 5.8)
+light_color = Color(1, 0.73333335, 0.4, 1)
+light_energy = 2.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 14.0
+omni_attenuation = 1.2
+
+[node name="Light5" type="OmniLight3D" parent="Lights" unique_id=360953506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, -9.5)
+light_color = Color(1, 0.8156863, 0.53333336, 1)
+light_energy = 2.8
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 16.0
+omni_attenuation = 1.2
+
+[node name="Light6" type="OmniLight3D" parent="Lights" unique_id=476536826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0)
+light_color = Color(0.53333336, 0.8784314, 1, 1)
+light_energy = 1.4
+distance_fade_enabled = true
+distance_fade_begin = 45.0
+distance_fade_length = 12.0
+omni_range = 10.0
+omni_attenuation = 1.2
+
+[node name="Walls" type="MeshInstance3D" parent="." unique_id=1668362522]
+mesh = ExtResource("14_ybqqc")
+
+[node name="Walk" type="NavigationRegion3D" parent="." unique_id=475056023]
+navigation_mesh = ExtResource("15_qktpa")

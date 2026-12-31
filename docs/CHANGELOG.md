@@ -1,5 +1,26 @@
 # Kawakib Changelog
 
+## v2.6.0 (2026-12-31) — Wave 7: Premium Sculpted 3D Models, 4 Playable 3D Maps, 512px PBR Materials & CC0 SFX
+
+### 20 Premium Sculpted PBR 3-Map Models (`tools/make_wave7_models.py` → 720 Models)
+- Built with bespoke 256×256 patterned PBR 3-Map textures (12 procedural material shaders: `plate_armor`, `gold_filigree`, `zellige`, `stone_ashlar`, `wood_planks`, `fabric_weave`, `carbon_fiber`, `neon_circuit`, `bark`, `foliage`, `leather`, `glow_rune`) and smooth-normal sculpted 3D geometry primitives (`lathe_geom`, `bevel_box_geom`, `arch_geom`, `torus_geom`, `curved_blade_geom`, `galleon_hull_geom`, `billowing_sail_geom`, `pagoda_roof_geom`), batched by material to minimize draw calls.
+- **Heroes & Bosses (6)**: `royal_paladin` (8 clips), `moroccan_assassin` (8 clips), `cyber_samurai` (8 clips), `shadow_necromancer` (7 clips), `ancient_sand_colossus` (5 clips), `crimson_oni_warlord` (5 clips).
+- **Vehicles & Mounts (4)**: `rally_desert_buggy`, `royal_galleon_ship`, `cyber_hypercar`, `armored_warhorse` (4 clips).
+- **Landmarks & Architecture (5)**: `moroccan_grand_riad`, `gothic_cathedral_spire`, `cyberpunk_neon_tower`, `japanese_pagoda_temple`, `medieval_windmill` (animated spinning lattice sails).
+- **Nature & Interactive Props (5)**: `ancient_banyan_tree`, `sakura_blossom_tree`, `enchanted_alchemist_table`, `hologram_war_table` (counter-rotating animated hologram rings), `golden_throne_chair`.
+
+### 4 Premium Playable 3D Maps / Places (`tools/places_wave7.gd` → 46 Playable Places, 724 Total Entries!)
+- **`place_grand_riad`**: Sunlit Grand Moroccan Palace Courtyard paved with 512px terracotta & Fez zellige tiles, Berber carpet runners, horseshoe arches, central fountain, souk stalls, brass lanterns, colliders & baked `NavigationMesh`.
+- **`place_neon_tokyo`**: Rain-slicked Cyberpunk Tokyo night avenue with reflective wet-asphalt puddles, neon cyan/magenta skyscrapers, Japanese pagoda shrine, Torii gate, hypercar, mecha bike, ramen stalls & sakura trees.
+- **`place_frozen_fortress`**: Arctic glacial outpost with powder snow, crystal ice courtyard, alpine firs, expedition rally buggy, snowmobile, cozy campfire & sci-fi cryo station.
+- **`place_haunted_abbey`**: Moonlit Gothic Cathedral Spire & abbey courtyard with mossy dungeon cobble, obsidian lava ritual diamond, crimson velvet runner, crypts, enchanted alchemist table & spike traps.
+
+### 12 Seamless 512×512 PBR 3-Map Materials (`132 → 144`) & 12 Synthesized CC0 44.1kHz SFX (`33 → 45`)
+- **Materials (`tools/make_wave7_resources.py`)**: `moroccan_zellige_blue`, `moroccan_terracotta_tile`, `carved_cedar_wood`, `hammered_brass_gold`, `cyberpunk_neon_grid`, `wet_asphalt_puddle`, `arctic_glacier_ice`, `fresh_powder_snow`, `mossy_dungeon_cobble`, `volcanic_obsidian_lava`, `woven_berber_carpet`, `royal_velvet_crimson`.
+- **Sounds (`sounds/`)**: `sword_clash`, `magic_cast`, `boss_roar`, `portal_hum`, `chest_open`, `level_up`, `laser_blast`, `trap_snap`, `wind_desert`, `rain_loop`, `horse_gallop`, `ui_chime`.
+
+---
+
 ## v2.5.0 (2026-12-31) — Wave 6: 700 Models, 100% Grade A/A+, Modular Studio v4, Remote MCP & Medina Shadows
 
 ### 9 High-Value Content Packs (+37 PBR 3-Map Models → 700 Total Entries!) & Building Remaster

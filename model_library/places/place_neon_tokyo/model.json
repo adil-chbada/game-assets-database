@@ -1,0 +1,68 @@
+{
+ "id": "place_neon_tokyo",
+ "name_ar": "شارع طوكيو السايبرنيتيك",
+ "name_en": "Cyberpunk Neon Tokyo District",
+ "kind": "places",
+ "style": "anime",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Places (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/places_wave7.gd",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 16.6,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_neon_tokyo.tscn",
+ "verdict": "خريطة مدينة سايبر نيون يابانية قابلة للعب بأبراج مضيئة ومعبد باغودا وسيارة خارقة",
+ "group": "places",
+ "things": 16,
+ "around": "#11162a",
+ "low": -0.400000005960464,
+ "under": "anime",
+ "games": "أكشن، سايبر، سباق، أنمي",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium Map v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:47:41",
+   "file": "place_neon_tokyo.tscn",
+   "bytes": 9962.0,
+   "changes": [
+    "خريطة ثلاثية الأبعاد كاملة جاهزة للعب بـ NavigationMesh و Spots وخامات PBR 512px"
+   ],
+   "clips": [],
+   "tris": 19064,
+   "verts": 38128.0,
+   "bones": 0,
+   "surfaces": 77,
+   "vram": {
+    "textures": 1572864,
+    "meshes": 686304,
+    "total": 2259168,
+    "texture_count": 2,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "anime",
+  "cc0",
+  "future",
+  "places",
+  "playable_map",
+  "scifi",
+  "space"
+ ]
+}

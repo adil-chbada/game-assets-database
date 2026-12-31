@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/crimson_oni_warlord/crimson_oni_warlord.glb" id="1"]
+
+[node name="CrimsonOniWarlord" type="Node3D"]
+metadata/model_id = "crimson_oni_warlord"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,67 @@
+{
+ "id": "place_grand_riad",
+ "name_ar": "ساحة الرياض المغربي الفخم",
+ "name_en": "Grand Moroccan Riad Courtyard",
+ "kind": "places",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Places (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/places_wave7.gd",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "height": 9.6,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "place_grand_riad.tscn",
+ "verdict": "خريطة قصر ورياض مغربي فخم قابلة للعب بـ Zellige 512px ونوافير وأقواس و NavigationMesh",
+ "group": "places",
+ "things": 21,
+ "around": "#c99768",
+ "low": -0.400000005960464,
+ "under": "realistic",
+ "games": "مغامرة، RPG، تراث، قتال",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium Map v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:47:41",
+   "file": "place_grand_riad.tscn",
+   "bytes": 11245.0,
+   "changes": [
+    "خريطة ثلاثية الأبعاد كاملة جاهزة للعب بـ NavigationMesh و Spots وخامات PBR 512px"
+   ],
+   "clips": [],
+   "tris": 14876,
+   "verts": 29752.0,
+   "bones": 0,
+   "surfaces": 162,
+   "vram": {
+    "textures": 3932160,
+    "meshes": 535536,
+    "total": 4467696,
+    "texture_count": 5,
+    "lods": 0
+   }
+  }
+ ],
+ "tags": [
+  "cc0",
+  "medieval",
+  "past",
+  "places",
+  "playable_map",
+  "realistic"
+ ]
+}

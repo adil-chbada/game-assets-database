@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/ancient_sand_colossus/ancient_sand_colossus.glb" id="1"]
+
+[node name="AncientSandColossus" type="Node3D"]
+metadata/model_id = "ancient_sand_colossus"
+
+[node name="Model" parent="." instance=ExtResource("1")]

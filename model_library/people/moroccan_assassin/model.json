@@ -1,0 +1,128 @@
+{
+ "id": "moroccan_assassin",
+ "name_ar": "مقاتل صحراوي مقنع",
+ "name_en": "Moroccan Desert Assassin",
+ "kind": "people",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "مغامرة، تسلل، قتال",
+ "height": 2.04,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.8
+  },
+  "walk": {
+   "loop": true,
+   "speed": 1.8,
+   "seconds": 0.9
+  },
+  "run": {
+   "loop": true,
+   "speed": 4.8,
+   "seconds": 0.56
+  },
+  "jump": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.75
+  },
+  "attack": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.72
+  },
+  "hit": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.45
+  },
+  "death": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.85
+  },
+  "wave": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 1.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "moroccan_assassin.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "moroccan_assassin.glb",
+   "bytes": 912884.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk",
+    "wave"
+   ],
+   "tris": 3416,
+   "verts": 3376.0,
+   "bones": 0,
+   "surfaces": 22,
+   "vram": {
+    "textures": 2752512,
+    "meshes": 162048,
+    "total": 2914560,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "can_talk",
+  "cc0",
+  "city",
+  "civilian",
+  "combat",
+  "customizable",
+  "hero",
+  "medieval",
+  "npc",
+  "open_world",
+  "past",
+  "people",
+  "realistic",
+  "story",
+  "survival",
+  "walkable"
+ ]
+}

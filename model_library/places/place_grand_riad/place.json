@@ -1,0 +1,45 @@
+{
+ "counts": {
+  "ancient_banyan_tree": 2,
+  "brass_lantern": 4,
+  "golden_throne_chair": 1,
+  "mint_tea_set": 1,
+  "moroccan_grand_riad": 1,
+  "moroccan_kasbah_gate": 1,
+  "moroccan_minaret_tower": 2,
+  "moroccan_riad_arch": 3,
+  "moroccan_spice_cones": 2,
+  "moroccan_tagine_pot": 1,
+  "souk_carpet_stall": 2,
+  "zellige_fountain": 1
+ },
+ "draws": 162,
+ "id": "place_grand_riad",
+ "kits": {},
+ "low": -0.400000005960464,
+ "materials": [
+  "carved_cedar_wood",
+  "moroccan_terracotta_tile",
+  "moroccan_zellige_blue",
+  "stucco",
+  "woven_berber_carpet"
+ ],
+ "spots": 7,
+ "things": 21,
+ "tris": 14876,
+ "uses": [
+  "ancient_banyan_tree",
+  "brass_lantern",
+  "golden_throne_chair",
+  "mint_tea_set",
+  "moroccan_grand_riad",
+  "moroccan_kasbah_gate",
+  "moroccan_minaret_tower",
+  "moroccan_riad_arch",
+  "moroccan_spice_cones",
+  "moroccan_tagine_pot",
+  "souk_carpet_stall",
+  "zellige_fountain"
+ ],
+ "walk": 6
+}

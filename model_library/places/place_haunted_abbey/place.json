@@ -1,0 +1,35 @@
+{
+ "counts": {
+  "ancient_banyan_tree": 2,
+  "cemetery_iron_gate": 1,
+  "enchanted_alchemist_table": 1,
+  "golden_throne_chair": 1,
+  "gothic_cathedral_spire": 1,
+  "gravestone_cluster": 4,
+  "mossy_crypt": 2,
+  "spike_trap_floor": 2
+ },
+ "draws": 78,
+ "id": "place_haunted_abbey",
+ "kits": {},
+ "low": -0.400000005960464,
+ "materials": [
+  "mossy_dungeon_cobble",
+  "royal_velvet_crimson",
+  "volcanic_obsidian_lava"
+ ],
+ "spots": 7,
+ "things": 14,
+ "tris": 12412,
+ "uses": [
+  "ancient_banyan_tree",
+  "cemetery_iron_gate",
+  "enchanted_alchemist_table",
+  "golden_throne_chair",
+  "gothic_cathedral_spire",
+  "gravestone_cluster",
+  "mossy_crypt",
+  "spike_trap_floor"
+ ],
+ "walk": 6
+}

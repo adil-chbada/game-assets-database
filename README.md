@@ -2,7 +2,7 @@
 
 A world that works as a database of 3D models. One planet per style; walk in, look, compare, pick, take out.
 
-Version 2.5.0 — **700 entries** (**57 modular kits** with ~4,905 pieces, **42 playable places**, **132 PBR materials**, **33 CC0 sounds**, **10 planets**, **100% Grade A/A+**). Live Modular Browser Studio v4 + 7 REST/OpenAPI APIs + Godot 4.8 WebAssembly World (`/play/`) + Playable **Medina Shadows** 3D Showcase Game (`/medina-shadows/`) at https://game-assets-database.vercel.app.
+Version 2.6.0 — **724 entries** (**57 modular kits** with ~4,905 pieces, **46 playable places**, **144 PBR materials**, **45 CC0 sounds**, **10 planets**, **100% Grade A/A+/B+**). Live Modular Browser Studio v4 + 7 REST/OpenAPI APIs + Godot 4.8 WebAssembly World (`/play/`) + Playable **Medina Shadows** 3D Showcase Game (`/medina-shadows/`) at https://game-assets-database.vercel.app.
 
 ## Keys
 
@@ -35,7 +35,7 @@ Version 2.5.0 — **700 entries** (**57 modular kits** with ~4,905 pieces, **42 
 - **Native MCP Server (`tools/kawakib_mcp.py`)**: Zero-dependency **14-tool** stdio MCP server for AI coding agents including `build_game_cast` (see `library_tools/AGENT_GUIDE.md`).
 - **Cross-Rig Animation Bank (`tools/retarget_clips.py`)**: Lists shared-rig animation banks, audits missing clips, and transfers bone/node clips non-destructively across same-line characters.
 - **Godot 4 Editor Dock Plugin v2 (`addons/kawakib/`)**: Browse, inspect Timeline & Tree/Swap, import, and 1-click drop into your active 3D scene.
-- **QA, Regression & Versioning Pipeline (`tools/verify_all.sh`, `tools/perf_regression.py`, `tools/model_versions.py`, `tools/visual_qa_sheets.gd`)**: Rebuilds `tags.json`, `piece_tags.json`, `lineage.json`, `timeline.json`, `docs/perf_dashboard.json`, `docs/MODELS.md`, `docs/catalog.html`, and validates all 651 entries (0 errors, 0 warnings).
+- **QA, Regression & Versioning Pipeline (`tools/verify_all.sh`, `tools/perf_regression.py`, `tools/model_versions.py`, `tools/visual_qa_sheets.gd`)**: Rebuilds `tags.json`, `piece_tags.json`, `lineage.json`, `timeline.json`, `docs/perf_dashboard.json`, `docs/MODELS.md`, `docs/catalog.html`, and validates all 724 entries (0 errors, 0 warnings).
 
 ## Where things are
 

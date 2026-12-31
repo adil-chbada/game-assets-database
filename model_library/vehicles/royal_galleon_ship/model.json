@@ -1,0 +1,67 @@
+{
+ "id": "royal_galleon_ship",
+ "name_ar": "سفينة غاليون ملكية",
+ "name_en": "Royal Sailing Galleon",
+ "kind": "vehicles",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "مغامرة، قراصنة، بحر",
+ "height": 7.63,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "royal_galleon_ship.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "royal_galleon_ship.glb",
+   "bytes": 1002828.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [],
+   "tris": 1580,
+   "verts": 1812.0,
+   "bones": 0,
+   "surfaces": 5,
+   "vram": {
+    "textures": 3342336,
+    "meshes": 86976,
+    "total": 3429312,
+    "texture_count": 15,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "medieval",
+  "ocean",
+  "past",
+  "pirate",
+  "realistic",
+  "ship",
+  "vehicle",
+  "vehicles"
+ ]
+}

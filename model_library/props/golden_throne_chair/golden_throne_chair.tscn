@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/golden_throne_chair/golden_throne_chair.glb" id="1"]
+
+[node name="GoldenThroneChair" type="Node3D"]
+metadata/model_id = "golden_throne_chair"
+
+[node name="Model" parent="." instance=ExtResource("1")]

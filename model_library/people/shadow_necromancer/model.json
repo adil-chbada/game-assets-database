@@ -1,0 +1,119 @@
+{
+ "id": "shadow_necromancer",
+ "name_ar": "ساحر الظلال القديم",
+ "name_en": "Shadow Necromancer Mage",
+ "kind": "people",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 7 Premium Collection (v2.6)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave7_models.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "RPG، سحر، مغامرة",
+ "height": 2.21,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.8
+  },
+  "walk": {
+   "loop": true,
+   "speed": 1.8,
+   "seconds": 0.9
+  },
+  "run": {
+   "loop": true,
+   "speed": 4.8,
+   "seconds": 0.56
+  },
+  "jump": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.75
+  },
+  "attack": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.72
+  },
+  "hit": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.45
+  },
+  "death": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.85
+  }
+ },
+ "face_shapes": [],
+ "scene": "shadow_necromancer.tscn",
+ "verdict": "موديل Wave 7 Premium منحوت بخامات PBR 3-Map عالية الدقة وأرضية Y=0",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 7 Premium PBR v2.6",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T02:40:37",
+   "file": "shadow_necromancer.glb",
+   "bytes": 598968.0,
+   "changes": [
+    "نحت ثلاثي الأبعاد متقدم (Lathe / Bevel / Arch / Torus / Curved Hull) بخامات PBR 3-Map مخصصة"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "hit",
+    "idle",
+    "jump",
+    "run",
+    "walk"
+   ],
+   "tris": 2572,
+   "verts": 1974.0,
+   "bones": 0,
+   "surfaces": 15,
+   "vram": {
+    "textures": 2555904,
+    "meshes": 94752,
+    "total": 2650656,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "can_jump",
+  "can_melee",
+  "cartoon",
+  "cc0",
+  "combat",
+  "customizable",
+  "fantasy",
+  "hero",
+  "low_poly",
+  "medieval",
+  "npc",
+  "past",
+  "people",
+  "rpg",
+  "walkable"
+ ]
+}
