@@ -52,4 +52,4 @@ print(f"Created {out} ({os.path.getsize(out)/1048576:.1f} MB)")
 PY
 
 echo "=== Done! ==="
-ls -lh build/win/Kawakib/Kawakib.exe build/win/Kawakib/Kawakib.pck build/win/Kawakib/originals.pck "build/out/kawakib_${V}_windows.zip"
+ls -lh build/win/Kawakib/Kawakib.exe build/win/Kawakib/Kawakib.pck build/win/Kawakib/originals.pck "build/out/kawakib_${V}_windows${ZIP_SUFFIX}.zip"
