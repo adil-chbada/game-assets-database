@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kawakib Studio v2.5 — 700 3D Game Assets, Materials, Sounds & Live Debug Lab</title>
+  <link rel="icon" href="/ui/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/web/styles.css" />
+</head>
+<body>
+<header>
+  <div class="row" style="justify-content:space-between;margin-bottom:10px;">
+    <div class="row">
+      <h1>Kawakib 3D Studio</h1>
+      <span class="badge acc" id="stats">Loading...</span>
+      <button id="tabCatalog" class="primary" data-view="catalog">Catalog</button>
+      <button id="tabPieces" data-view="pieces">🧩 4,905 Pieces</button>
+      <button id="tabStage" data-view="stage">🎬 1:1 Stage</button>
+      <button id="tabMaterials" data-view="materials">🎨 Materials</button>
+      <button id="tabSounds" data-view="sounds">🔊 Sounds</button>
+      <button id="tabTimeline" data-view="timeline">⏱ Timeline</button>
+      <button id="tabMatrix" data-view="matrix">Multiverse</button>
+      <button id="tabLines" data-view="lines">Trees</button>
+      <button id="tabPerf" data-view="perf">📊 Perf & QA</button>
+      <button id="tabApi" data-view="api">⚡ API Docs</button>
+      <a class="cta green" href="/play/">▶ Play 3D World</a>
+      <a class="cta purple" href="/medina-shadows/">🎮 Medina Shadows</a>
+    </div>
+    <div class="row">
+      <button id="langBtn">🌐 عربي</button>
+      <button id="creditsBtn">📜 Credits Cert</button>
+      <button id="submitBtn">➕ Submit</button>
+      <button id="saveColBtn">💾 Save</button>
+      <button id="shareBtn">🔗 Share</button>
+      <button id="clearBtn">Clear</button>
+      <button class="primary" id="zipBtn">⬇ ZIP Pack</button>
+    </div>
+  </div>
+  <div id="catalogControls">
+    <div class="row">
+      <input id="q" placeholder="Search 700 models by English/Arabic name, ID, clip, or tag (e.g. moroccan, boss, anime, trap, snow)..." />
+      <select id="style"><option value="">All Styles</option><option>realistic</option><option>cartoon</option><option>anime</option></select>
+      <select id="kind"><option value="">All Kinds</option><option>people</option><option>animals</option><option>creatures</option><option>machines</option><option>vehicles</option><option>props</option><option>buildings</option><option>nature</option><option>kits</option><option>places</option></select>
+      <select id="era"><option value="">All Eras</option><option>past</option><option>present</option><option>future</option><option>any</option></select>
+      <select id="sort"><option value="id">Sort: Name</option><option value="quality">Quality ↓</option><option value="vram">VRAM ↑</option><option value="tris">Tris ↑</option><option value="clips">Clips ↓</option></select>
+      <button id="onlyPicked">Picked Only</button>
+    </div>
+    <div class="row" id="chips" style="margin-top:8px;"></div>
+  </div>
+</header>
+
+<main>
+  <div id="viewCatalog">
+    <div class="grid" id="grid"></div>
+    <div id="sentinel" style="height:40px;display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:13px;"></div>
+  </div>
+  <div id="viewPieces" class="tab-view"></div>
+  <div id="viewStage" class="tab-view"></div>
+  <div id="viewMaterials" class="tab-view"></div>
+  <div id="viewSounds" class="tab-view"></div>
+  <div id="viewTimeline" class="tab-view"></div>
+  <div id="viewMatrix" class="tab-view"></div>
+  <div id="viewLines" class="tab-view"></div>
+  <div id="viewPerf" class="tab-view"></div>
+  <div id="viewApi" class="tab-view"></div>
+</main>
+
+<div class="dock" id="dock" style="display:none;">
+  <strong id="pickCount"></strong>
+  <span class="badge good" id="vramBudget"></span>
+  <code id="cmdPreview"></code>
+  <button class="primary" id="dockEngine">⚡ Send to Engine</button>
+  <button id="dockStage">🎬 1:1 Stage</button>
+  <button data-copy="godot">Godot</button>
+  <button data-copy="r3f">R3F</button>
+  <button data-copy="unity">Unity</button>
+  <button data-copy="unreal">UE5</button>
+</div>
+
+<div class="modal-bg" id="viewerModal">
+  <div class="modal" style="width:min(1080px,100%);">
+    <div class="modal-head">
+      <strong id="viewerTitle">3D Debug & Simulation Lab</strong>
+      <div class="row">
+        <select id="viewerVer" style="display:none;"></select>
+        <button id="viewerCmpBtn" style="display:none;">Side-by-Side</button>
+        <select id="viewerClip" style="display:none;"></select>
+        <select id="viewerSpeed"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option></select>
+        <select id="viewerCrowd"><option value="1" selected>1× Model</option><option value="10">10× Crowd</option><option value="25">25× Crowd</option><option value="50">50× Crowd</option><option value="100">100× Crowd</option></select>
+        <select id="viewerLight"><option value="studio">Studio</option><option value="sunset">Sunset</option><option value="night">Night</option></select>
+        <button id="viewerWireBtn">Wire</button>
+        <button id="viewerUvBtn">UV</button>
+        <button id="viewerBoneBtn">Bones</button>
+        <button id="viewerBboxBtn">Ruler</button>
+        <button id="viewerTreadBtn">Treadmill</button>
+        <button id="viewerWasdBtn">WASD</button>
+        <button id="viewerSpinBtn" class="primary">Spin</button>
+        <button id="viewerStripBtn">📷 360°</button>
+        <button id="viewerCloseBtn">Esc</button>
+      </div>
+    </div>
+    <div style="position:relative;height:540px;background:#090f1b;">
+      <canvas id="viewerCanvas" style="width:100%;height:100%;display:block;"></canvas>
+      <div id="viewerHud" class="hud-pill">FPS: -- · Draws: -- · Tris: --</div>
+      <div id="viewerMsg" class="overlay-msg"></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="treeModal">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="row"><strong id="treeTitle">Model Details & Lineage</strong><button id="treeBackBtn" style="display:none;">‹ Back</button></div>
+      <button id="treeCloseBtn">Close (Esc)</button>
+    </div>
+    <div class="modal-body" id="treeBody"></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="genericModal">
+  <div class="modal" style="width:min(740px,100%);">
+    <div class="modal-head"><strong id="genericTitle">Modal</strong><button id="genericCloseBtn">Close</button></div>
+    <div class="modal-body" id="genericBody"></div>
+  </div>
+</div>
+
+<script type="module" src="/web/app.js"></script>
+</body>
+</html>

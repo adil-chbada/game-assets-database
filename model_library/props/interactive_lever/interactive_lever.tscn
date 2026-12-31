@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/interactive_lever/interactive_lever.glb" id="1"]
+
+[node name="InteractiveLever" type="Node3D"]
+metadata/model_id = "interactive_lever"
+
+[node name="Model" parent="." instance=ExtResource("1")]

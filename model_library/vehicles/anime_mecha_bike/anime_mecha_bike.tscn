@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/anime_mecha_bike/anime_mecha_bike.glb" id="1"]
+
+[node name="AnimeMechaBike" type="Node3D"]
+metadata/model_id = "anime_mecha_bike"
+
+[node name="Model" parent="." instance=ExtResource("1")]

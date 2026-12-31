@@ -1,0 +1,45 @@
+{
+  "version": "2.5.0",
+  "styles": {
+    "anime": ["anime", "cel", "jrpg", "manga", "shonen", "mecha", "tokyo", "shrine"],
+    "cartoon": ["cartoon", "stylized", "lowpoly", "low-poly", "cozy", "farm", "cute", "toy", "colorful", "arcade"],
+    "realistic": ["realistic", "real", "gritty", "modern", "tactical", "military", "moroccan", "medina", "riad", "souk"]
+  },
+  "eras": {
+    "future": ["future", "scifi", "sci-fi", "cyber", "cyberpunk", "space", "neon", "mech", "mecha", "laser", "plasma", "station", "alien"],
+    "past": ["past", "medieval", "ancient", "knight", "castle", "dungeon", "fantasy", "pirate", "viking", "moroccan", "medina", "riad", "souk", "kasbah", "historical"],
+    "present": ["present", "modern", "city", "urban", "police", "hospital", "school", "street", "contemporary"]
+  },
+  "genres": {
+    "horror": ["horror", "scary", "creepy", "graveyard", "crypt", "ghost", "haunted", "zombie", "undead"],
+    "rpg": ["rpg", "fantasy", "quest", "dungeon", "boss", "knight", "mage", "medina", "adventure"],
+    "racing": ["racing", "race", "drift", "car", "drive", "driving", "bike", "speed", "getaway"],
+    "fps": ["fps", "shooter", "gun", "rifle", "tactical", "sniper", "combat", "military"],
+    "stealth": ["stealth", "spy", "alley", "shadow", "heist", "guard", "night"],
+    "survival": ["survival", "craft", "winter", "arctic", "island", "desert", "forest", "camp"],
+    "farming": ["farm", "farming", "cozy", "crop", "wheat", "pumpkin", "village", "greenhouse"],
+    "platformer": ["platformer", "jump", "trap", "arcade", "coin", "chest"]
+  },
+  "recommended_view": {
+    "racing": "drive",
+    "fps": "first",
+    "platformer": "side",
+    "rpg": "rpg",
+    "stealth": "stealth",
+    "survival": "survival",
+    "horror": "third",
+    "farming": "top"
+  },
+  "role_quotas": {
+    "hero": 1,
+    "enemies": 2,
+    "boss": 1,
+    "npcs": 1,
+    "vehicles": 1,
+    "weapons": 1,
+    "props": 3,
+    "buildings": 1,
+    "places": 1,
+    "kits": 1
+  }
+}

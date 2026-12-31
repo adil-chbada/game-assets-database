@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/spike_trap_floor/spike_trap_floor.glb" id="1"]
+
+[node name="SpikeTrapFloor" type="Node3D"]
+metadata/model_id = "spike_trap_floor"
+
+[node name="Model" parent="." instance=ExtResource("1")]

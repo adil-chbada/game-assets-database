@@ -1,0 +1,92 @@
+{
+ "id": "desert_camel",
+ "name_ar": "جمل الصحراء",
+ "name_en": "Desert Camel Mount",
+ "kind": "animals",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "صحراء، مغامرة، RPG",
+ "height": 2.48,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.4
+  },
+  "walk": {
+   "loop": true,
+   "speed": 1.6,
+   "seconds": 0.8
+  },
+  "run": {
+   "loop": true,
+   "speed": 4.2,
+   "seconds": 0.5
+  }
+ },
+ "face_shapes": [],
+ "scene": "desert_camel.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "desert_camel.glb",
+   "bytes": 229520.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [
+    "idle",
+    "run",
+    "walk"
+   ],
+   "tris": 332,
+   "verts": 415.0,
+   "bones": 0,
+   "surfaces": 12,
+   "vram": {
+    "textures": 589824,
+    "meshes": 19920,
+    "total": 609744,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animals",
+  "animated",
+  "cc0",
+  "desert",
+  "forest",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "realistic",
+  "survival",
+  "walkable",
+  "wildlife"
+ ]
+}

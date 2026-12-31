@@ -19,6 +19,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ML = os.path.join(ROOT, "model_library")
+APP_VERSION = json.load(open(os.path.join(ROOT, "kawakib.config.json"), encoding="utf-8"))["version"]
 
 BUDGETS = {
     "creatures/realistic": (6000, 2.8),
@@ -216,7 +217,7 @@ def main() -> None:
     upgrade_queue.sort(key=lambda x: (x["score"], -x["vram_mb"], x["id"]))
     avg_score = round(sum(v["score"] for v in scores.values()) / max(len(scores), 1), 1)
     out = {
-        "version": "2.0.0",
+        "version": APP_VERSION,
         "model_count": len(scores),
         "avg_score": avg_score,
         "grades": dict(grade_counts),

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/mossy_crypt/mossy_crypt.glb" id="1"]
+
+[node name="MossyCrypt" type="Node3D"]
+metadata/model_id = "mossy_crypt"
+
+[node name="Model" parent="." instance=ExtResource("1")]

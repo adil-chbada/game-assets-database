@@ -10,7 +10,7 @@
  "flies": false,
  "group": "city",
  "hair": false,
- "height": 12.835,
+ "height": 12.84,
  "id": "apart_brick",
  "kind": "buildings",
  "licence": "CC0 1.0",
@@ -44,6 +44,8 @@
   "buildings",
   "cc0",
   "city",
+  "low_poly",
+  "mobile_friendly",
   "open_world",
   "present",
   "realistic",
@@ -62,7 +64,7 @@
    ],
    "clips": [],
    "date": "2026-12-28",
-   "file": "apart_brick.glb",
+   "file": "history/apart_brick_v1.glb",
    "label": "ديالنا",
    "surfaces": 6.0,
    "tris": 23505.0,
@@ -74,6 +76,30 @@
     "texture_count": 15.0,
     "textures": 7864520.0,
     "total": 8860546.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، v2.5 PBR Remaster",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:03:17",
+   "file": "apart_brick.glb",
+   "bytes": 313240.0,
+   "changes": [
+    "إعادة بناء معمارية خفيفة بـ PBR 3-Map (Albedo + Normal + Roughness)",
+    "تقليص المثلثات وVRAM بأكثر من 85% وحذف تكرار النص داخل .tscn"
+   ],
+   "clips": [],
+   "tris": 360,
+   "verts": 720.0,
+   "bones": 0,
+   "surfaces": 30,
+   "vram": {
+    "textures": 786432,
+    "meshes": 34560,
+    "total": 820992,
+    "texture_count": 12,
+    "lods": 0
    }
   }
  ]

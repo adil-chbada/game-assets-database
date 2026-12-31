@@ -1,0 +1,69 @@
+{
+ "id": "moroccan_spice_cones",
+ "name_ar": "أهرامات التوابل المغربية",
+ "name_en": "Moroccan Souk Spice Cones",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "سوق، قصة، RPG",
+ "height": 1.27,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "moroccan_spice_cones.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "moroccan_spice_cones.glb",
+   "bytes": 278068.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [],
+   "tris": 156,
+   "verts": 246.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 786432,
+    "meshes": 11808,
+    "total": 798240,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "city",
+  "fps",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic",
+  "survival",
+  "urban",
+  "zombie"
+ ]
+}

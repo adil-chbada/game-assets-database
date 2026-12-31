@@ -1018,7 +1018,12 @@ render();
 """
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Generated standalone HTML catalog: docs/catalog.html ({os.path.getsize(OUT)/1024:.1f} KB, {len(compact['models'])} models, lineage embedded)")
+    # Also emit lightweight catalog_compact.json for the modular lazy-loading web/ Studio v4
+    wdata = os.path.join(ROOT, "web", "data")
+    os.makedirs(wdata, exist_ok=True)
+    with open(os.path.join(wdata, "catalog_compact.json"), "w", encoding="utf-8") as f:
+        json.dump({"version": compact["version"], "models": compact["models"], "verfiles": ver_files}, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Generated standalone HTML catalog: docs/catalog.html ({os.path.getsize(OUT)/1024:.1f} KB, {len(compact['models'])} models) + web/data/catalog_compact.json")
 
 
 if __name__ == "__main__":

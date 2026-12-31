@@ -17,6 +17,7 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ML = os.path.join(ROOT, "model_library")
+APP_VERSION = json.load(open(os.path.join(ROOT, "kawakib.config.json"), encoding="utf-8"))["version"]
 TAKE = os.path.join(ROOT, "library_tools", "take.py")
 
 TOOLS = [
@@ -465,7 +466,7 @@ def main() -> None:
                 "result": {
                     "protocolVersion": "2024-11-05",
                     "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "kawakib-mcp", "version": "2.0.0"},
+                    "serverInfo": {"name": "kawakib-mcp", "version": APP_VERSION},
                 },
             })
         elif method == "notifications/initialized":

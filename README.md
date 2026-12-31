@@ -2,7 +2,7 @@
 
 A world that works as a database of 3D models. One planet per style; walk in, look, compare, pick, take out.
 
-Version 2.0.0 — **663 entries** (**57 modular kits** with ~4,905 pieces, **42 playable places**, **10 planets**, **33 procedural sounds**, **118 semantic tags**, **27 origin lines**, **59 multiverse concepts**). Live Browser 3D Studio + REST/OpenAPI API + Godot 4.8 WebAssembly World at https://game-assets-database.vercel.app (and `/play/`), or open locally in Godot 4.8 / Windows `.exe` / Android `.apk`.
+Version 2.5.0 — **700 entries** (**57 modular kits** with ~4,905 pieces, **42 playable places**, **132 PBR materials**, **33 CC0 sounds**, **10 planets**, **100% Grade A/A+**). Live Modular Browser Studio v4 + 7 REST/OpenAPI APIs + Godot 4.8 WebAssembly World (`/play/`) + Playable **Medina Shadows** 3D Showcase Game (`/medina-shadows/`) at https://game-assets-database.vercel.app.
 
 ## Keys
 

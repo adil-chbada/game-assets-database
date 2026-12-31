@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/creatures/ghost_wraith/ghost_wraith.glb" id="1"]
+
+[node name="GhostWraith" type="Node3D"]
+metadata/model_id = "ghost_wraith"
+
+[node name="Model" parent="." instance=ExtResource("1")]

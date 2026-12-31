@@ -10,7 +10,7 @@
  "flies": false,
  "group": "city",
  "hair": false,
- "height": 15.835,
+ "height": 15.84,
  "id": "apart_rose",
  "kind": "buildings",
  "licence": "CC0 1.0",
@@ -44,6 +44,8 @@
   "buildings",
   "cc0",
   "city",
+  "low_poly",
+  "mobile_friendly",
   "open_world",
   "present",
   "realistic",
@@ -62,7 +64,7 @@
    ],
    "clips": [],
    "date": "2026-12-28",
-   "file": "apart_rose.glb",
+   "file": "history/apart_rose_v1.glb",
    "label": "ديالنا",
    "surfaces": 6.0,
    "tris": 36440.0,
@@ -74,6 +76,30 @@
     "texture_count": 15.0,
     "textures": 7864520.0,
     "total": 9373124.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، v2.5 PBR Remaster",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:03:17",
+   "file": "apart_rose.glb",
+   "bytes": 324140.0,
+   "changes": [
+    "إعادة بناء معمارية خفيفة بـ PBR 3-Map (Albedo + Normal + Roughness)",
+    "تقليص المثلثات وVRAM بأكثر من 85% وحذف تكرار النص داخل .tscn"
+   ],
+   "clips": [],
+   "tris": 444,
+   "verts": 888.0,
+   "bones": 0,
+   "surfaces": 37,
+   "vram": {
+    "textures": 786432,
+    "meshes": 42624,
+    "total": 829056,
+    "texture_count": 12,
+    "lods": 0
    }
   }
  ]

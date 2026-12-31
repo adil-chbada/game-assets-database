@@ -1,5 +1,22 @@
 # Kawakib Changelog
 
+## v2.5.0 (2026-12-31) — Wave 6: 700 Models, 100% Grade A/A+, Modular Studio v4, Remote MCP & Medina Shadows
+
+### 9 High-Value Content Packs (+37 PBR 3-Map Models → 700 Total Entries!) & Building Remaster
+- **Cartoon Buildings Pack (6)**: `cartoon_bakery`, `cartoon_tavern`, `cartoon_cottage`, `cartoon_police_hq`, `cartoon_lighthouse`, `cartoon_clock_tower`
+- **Anime Expansion Pack (6)**: `anime_spirit_fox`, `anime_spirit_owl`, `anime_mecha_bike`, `anime_torii_gate`, `anime_ramen_stall`, `anime_mana_crystal`
+- **Moroccan / MENA Heritage Pack (5)**: `moroccan_minaret_tower`, `moroccan_kasbah_gate`, `moroccan_tagine_pot`, `moroccan_spice_cones`, `desert_camel`
+- **Winter/Arctic (4)**, **Sci-Fi/Space Station (4)**, **Horror/Graveyard (4)**, **Beach/Pirate (3)**, **Arena Obstacles (2)**, **Interactive Mechanisms (3)**
+- **5 B-Grade Buildings Remastered (`tools/remaster_b_buildings.py`)**: `factory_hall`, `factory_office`, `apart_rose`, `apart_white`, `apart_brick` archived to `history/` and rebuilt as sleek PBR 3-Map models + slim `<1 KB` `.tscn` scenes (**27.6 MB** plain-text bloat reclaimed; **0 B/C grades** across all 700 models!).
+
+### Modular Studio v4, Showcase Game, Remote MCP & 8 Architectural Refactors
+- **Modular `web/` Studio v4 (`web/index.html`, `web/styles.css`, `web/app.js`)**: Replaced the monolithic 1.15 MB inline HTML with lazy-loaded JSONs, true **IntersectionObserver Infinite Scroll** across all 700 models (fixing the 240-card cap), **🎨 132 PBR Materials** tab (`/api/materials`), **🔊 33 CC0 Sounds** tab (`/api/sounds`), **⚡ Interactive API Docs Playground**, **📜 Commercial Safety Certificate & Credits Packager** (`CREDITS.html` + `CREDITS.tscn`), and `/play/?model=<id>` deep linking (`world/main.gd`).
+- **Playable 3D Showcase Game (`web/medina-shadows/index.html`)**: Playable browser game built 100% from Kawakib Moroccan Pack models streamed live from GitHub Raw.
+- **Zero-Clone Remote MCP Package (`packages/kawakib-mcp/`)**: Tiny Bun MCP server querying live Vercel `/api/*` endpoints and downloading only requested `.glb`/`.wav` assets.
+- **Clean Architecture**: Centralized `kawakib.config.json` & shared `model_library/cast_rules.json`, unified CLI (`tools/kawakib.py`), modularized `ui/kit_panel.gd`, `ui/collections_panel.gd`, `library_tools/exporters.py`, and 1-command `tools/release.sh`.
+
+---
+
 ## v2.0.0 (2026-12-30) — Wave 5: AI-Native 3D Platform (All 20 Platform Upgrades)
 
 ### AI, Level Generation & Visual Intelligence

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/vehicles/snowmobile/snowmobile.glb" id="1"]
+
+[node name="Snowmobile" type="Node3D"]
+metadata/model_id = "snowmobile"
+
+[node name="Model" parent="." instance=ExtResource("1")]

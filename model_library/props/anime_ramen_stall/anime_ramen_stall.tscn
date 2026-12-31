@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/anime_ramen_stall/anime_ramen_stall.glb" id="1"]
+
+[node name="AnimeRamenStall" type="Node3D"]
+metadata/model_id = "anime_ramen_stall"
+
+[node name="Model" parent="." instance=ExtResource("1")]

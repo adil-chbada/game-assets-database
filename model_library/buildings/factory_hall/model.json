@@ -10,7 +10,7 @@
  "flies": false,
  "group": "city",
  "hair": false,
- "height": 6.323,
+ "height": 6.32,
  "id": "factory_hall",
  "kind": "buildings",
  "licence": "CC0 1.0",
@@ -47,6 +47,8 @@
   "city",
   "fps",
   "industrial",
+  "low_poly",
+  "mobile_friendly",
   "open_world",
   "present",
   "realistic",
@@ -66,7 +68,7 @@
    ],
    "clips": [],
    "date": "2026-12-28",
-   "file": "factory_hall.glb",
+   "file": "history/factory_hall_v1.glb",
    "label": "ديالنا",
    "surfaces": 7.0,
    "tris": 42938.0,
@@ -78,6 +80,30 @@
     "texture_count": 18.0,
     "textures": 9437424.0,
     "total": 12225884.0
+   }
+  },
+  {
+   "v": 2.0,
+   "label": "النسخة 2، v2.5 PBR Remaster",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:03:17",
+   "file": "factory_hall.glb",
+   "bytes": 301080.0,
+   "changes": [
+    "إعادة بناء معمارية خفيفة بـ PBR 3-Map (Albedo + Normal + Roughness)",
+    "تقليص المثلثات وVRAM بأكثر من 85% وحذف تكرار النص داخل .tscn"
+   ],
+   "clips": [],
+   "tris": 264,
+   "verts": 528.0,
+   "bones": 0,
+   "surfaces": 22,
+   "vram": {
+    "textures": 786432,
+    "meshes": 25344,
+    "total": 811776,
+    "texture_count": 12,
+    "lods": 0
    }
   }
  ]

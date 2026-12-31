@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/cartoon_lighthouse/cartoon_lighthouse.glb" id="1"]
+
+[node name="CartoonLighthouse" type="Node3D"]
+metadata/model_id = "cartoon_lighthouse"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -38,10 +38,18 @@ func _ready() -> void:
 	for a in args:
 		if a.begins_with("--planet="):
 			first = a.get_slice("=", 1)
+	var land_near := ""
 	if OS.has_feature("web"):
 		var q: Variant = JavaScriptBridge.eval("new URLSearchParams(location.search).get('planet')", true)
 		if q is String and Lib.planets.has(q):
 			first = q
+		var qm: Variant = JavaScriptBridge.eval("new URLSearchParams(location.search).get('model')", true)
+		if qm is String and Lib.models.has(qm):
+			land_near = qm
+			for pid: String in Lib.planet_order:
+				if Lib.lives_on(qm, Lib.planets[pid]):
+					first = pid
+					break
 		if JavaScriptBridge.eval("location.hostname", true) == "localhost": # tests on our own machine
 			var st: Variant = JavaScriptBridge.eval("new URLSearchParams(location.search).get('drive')", true)
 			if st is String:
@@ -58,7 +66,7 @@ func _ready() -> void:
 	if not ResourceLoader.exists(Lib.scene_path(Lib.planets[first].start_as)): # only the code is here
 		hud.shade(1.0, "الموديلات ناقصين. حل ملفات models-1 و models-2 فنفس الدوسي ديال البروجي، ومن بعد حل Godot من جديد", 0.0)
 		return
-	await go(first)
+	await go(first, land_near)
 
 func go(id: String, land_near: String = "", as_model: String = "") -> void:
 	mode = "loading"

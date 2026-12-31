@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/anime_torii_gate/anime_torii_gate.glb" id="1"]
+
+[node name="AnimeToriiGate" type="Node3D"]
+metadata/model_id = "anime_torii_gate"
+
+[node name="Model" parent="." instance=ExtResource("1")]

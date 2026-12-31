@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/animals/anime_spirit_fox/anime_spirit_fox.glb" id="1"]
+
+[node name="AnimeSpiritFox" type="Node3D"]
+metadata/model_id = "anime_spirit_fox"
+
+[node name="Model" parent="." instance=ExtResource("1")]

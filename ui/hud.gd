@@ -1090,87 +1090,10 @@ func busy(text: String) -> void:
 
 # ---- interactive kit piece browser
 
-func kit_panel(view: KitView, reset_search := true) -> void:
+func kit_panel(view: KitView, _reset_search := true) -> void:
 	var v := _new_panel("kit", 1, Vector2(360, 0))
 	_head(v, Lib.display_name(view.id))
-	var sr := LineEdit.new()
-	sr.placeholder_text = Lib.t("قلب على قطعة وسط الطقم", "Search pieces in kit")
-	sr.text = view.filter_text
-	sr.clear_button_enabled = true
-	sr.text_submitted.connect(func(s: String) -> void:
-		act.emit("kit_filter", s)
-		sr.release_focus())
-	v.add_child(sr)
-	var nav := UiKit.row(6)
-	nav.add_child(UiKit.button("‹", func() -> void: act.emit("kit_step", -1)))
-	var sel := OptionButton.new()
-	sel.focus_mode = Control.FOCUS_NONE
-	sel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	for i in view.filtered.size():
-		var pid: String = view.filtered[i].id
-		sel.add_item(UiKit.ltr("%d. %s" % [i + 1, pid]))
-	if not view.filtered.is_empty():
-		sel.select(view.at)
-	sel.item_selected.connect(func(i: int) -> void: act.emit("kit_pick_idx", i))
-	nav.add_child(sel)
-	nav.add_child(UiKit.button("›", func() -> void: act.emit("kit_step", 1)))
-	v.add_child(nav)
-	var p := view.current_piece()
-	if not p.is_empty():
-		var sz: Array = p.get("size", [0, 0, 0])
-		v.add_child(UiKit.figure(Lib.t("القطعة", "Piece"), UiKit.ltr(view.current_spec())))
-		v.add_child(UiKit.figure(Lib.t("القياس (متر)", "Size (m)"), UiKit.ltr("%.2f × %.2f × %.2f" % [float(sz[0]), float(sz[1]), float(sz[2])])))
-		v.add_child(UiKit.figure(Lib.t("العدد", "Index"), UiKit.ltr("%d / %d" % [view.at + 1, view.filtered.size()])))
-		var sp := view.current_spec()
-		var picked := Lib.is_piece_picked(sp)
-		var ah := UiKit.row(6)
-		var pb := UiKit.button(Lib.t("معزولة", "Picked") if picked else Lib.t("عزل القطعة", "Pick piece"), func() -> void: act.emit("kit_pick_piece", null), not picked)
-		pb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		ah.add_child(pb)
-		ah.add_child(UiKit.button("take.py", func() -> void: act.emit("kit_copy_piece", null)))
-		v.add_child(ah)
-	else:
-		v.add_child(UiKit.wrap(Lib.t("ما كاين حتى قطعة بهاد السمية", "No matching piece")))
-	v.add_child(UiKit.rule())
-	var dbg := UiKit.row(4)
-	for i in Stage.LIGHTS.size():
-		var lb := UiKit.button(Stage.LIGHTS[i], func() -> void: act.emit("stage_light", i), view.light_mode == i)
-		lb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		dbg.add_child(lb)
-	v.add_child(dbg)
-	var ov := UiKit.row(6)
-	var wb := UiKit.button(Lib.t("شبكة", "Wire"), func() -> void: act.emit("stage_wire", null), view.wireframe)
-	wb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	ov.add_child(wb)
-	var bb := UiKit.button(Lib.t("مقياس ومربع", "Bounds"), func() -> void: act.emit("stage_bounds", null), view.show_bounds)
-	bb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	ov.add_child(bb)
-	v.add_child(ov)
-	v.add_child(UiKit.rule())
-	v.add_child(UiKit.button(Lib.t("🧱 مركب البنايات (%d قطع)" % view.placed_pieces.size(), "🧱 Prefab Composer (%d)" % view.placed_pieces.size()), func() -> void: act.emit("kit_composer", null), view.composer_on))
-	if view.composer_on:
-		v.add_child(UiKit.label(UiKit.ltr("Grid: (%d, %d, %d) · Rot %d°" % [view.grid_cell.x, view.grid_cell.y, view.grid_cell.z, view.piece_yaw_steps * 90]), 12, UiKit.accent))
-		var mv1 := UiKit.row(4)
-		for pair: Array in [["X-", Vector3i(-1, 0, 0)], ["X+", Vector3i(1, 0, 0)], ["Z-", Vector3i(0, 0, -1)], ["Z+", Vector3i(0, 0, 1)], ["Y+", Vector3i(0, 1, 0)], ["Y-", Vector3i(0, -1, 0)]]:
-			var mb := UiKit.button(pair[0], func() -> void: act.emit("kit_move", pair[1]))
-			mb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			mv1.add_child(mb)
-		v.add_child(mv1)
-		var ca := UiKit.row(4)
-		var stb := UiKit.button(Lib.t("حط (Enter)", "Stamp"), func() -> void: act.emit("kit_stamp", null), true)
-		stb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		ca.add_child(stb)
-		ca.add_child(UiKit.button("↻ 90° (R)", func() -> void: act.emit("kit_rot", null)))
-		ca.add_child(UiKit.button(Lib.t("تراجع", "Undo"), func() -> void: act.emit("kit_undo", null)))
-		v.add_child(ca)
-		if not view.placed_pieces.is_empty():
-			var ce := UiKit.row(4)
-			var sv := UiKit.button(Lib.t("حفظ Prefab (.tscn)", "Save Prefab (.tscn)"), func() -> void: act.emit("kit_save_prefab", null), true)
-			sv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			ce.add_child(sv)
-			ce.add_child(UiKit.button(Lib.t("مسح", "Clear"), func() -> void: act.emit("kit_clear", null)))
-			v.add_child(ce)
-	v.add_child(UiKit.button(Lib.t("عزل الطقم كامل", "Pick whole kit"), func() -> void: act.emit("pick_id", view.id)))
+	KitPanel.build(v, view, func(k: String, val: Variant) -> void: act.emit(k, val))
 
 # ---- 1:1 multi-model scale lineup panel
 
@@ -1234,48 +1157,4 @@ func timeline_panel(initial_type: String = "all") -> void:
 func collections_panel() -> void:
 	var v := _new_panel("collections", 0, Vector2(minf(600, root.size.x - 40), minf(520, root.size.y - 40)))
 	_head(v, Lib.t("المجموعات وميزانية الأداء", "Collections & Budget Meter"), "library")
-	var bud := Lib.picks_budget()
-	v.add_child(UiKit.figure(Lib.t("المعزولين دابا", "Current Picks"), UiKit.ltr("%d models" % int(bud.count))))
-	v.add_child(UiKit.figure("VRAM", UiKit.ltr(Lib.mb(bud.vram)), UiKit.GOOD if bud.vram < 32.0 * 1048576.0 else UiKit.WARN))
-	v.add_child(UiKit.figure(Lib.t("المثلثات", "Triangles"), UiKit.ltr(Lib.nice(bud.tris))))
-	v.add_child(UiKit.figure(Lib.t("الحجم على القرص", "Disk Size"), UiKit.ltr(Lib.mb(bud.disk))))
-	var sr := UiKit.row(6)
-	var ne := LineEdit.new()
-	ne.placeholder_text = Lib.t("سمية المجموعة (مثلاً: باقة الزومبي)", "Collection name (e.g. Mobile Zombie Cast)")
-	ne.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	sr.add_child(ne)
-	sr.add_child(UiKit.button(Lib.t("حفظ", "Save"), func() -> void:
-		if Lib.save_collection(ne.text):
-			say(Lib.t("تحفظات المجموعة", "Saved collection"), 2.0)
-			collections_panel()
-		else:
-			say(Lib.t("عزل شي موديلات وكتب سمية", "Pick models and enter a name"), 2.0), true))
-	v.add_child(sr)
-	v.add_child(UiKit.rule())
-	var sc := ScrollContainer.new()
-	sc.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	var box := UiKit.column(6)
-	box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	if Lib.collections.is_empty():
-		box.add_child(UiKit.label(Lib.t("ما كاين حتى مجموعة محفوظة بعد.", "No saved collections yet."), 13, UiKit.SOFT))
-	else:
-		for cname: String in Lib.collections.keys():
-			var c: Dictionary = Lib.collections[cname]
-			var row := UiKit.row(6)
-			var l := UiKit.label("%s (%d)" % [cname, c.get("ids", []).size()], 14, UiKit.TEXT, true)
-			l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-			row.add_child(l)
-			row.add_child(UiKit.button(Lib.t("تحميل", "Load"), func() -> void:
-				Lib.load_collection(cname, true)
-				say(Lib.t("تحملات المجموعة", "Loaded " + cname), 2.0)
-				collections_panel()))
-			row.add_child(UiKit.button("Three.js", func() -> void:
-				DisplayServer.clipboard_set("python3 library_tools/take.py ./assets --format threejs " + " ".join(PackedStringArray(c.get("ids", []))))
-				say(Lib.t("تكوبا أمر Three.js", "Copied Three.js command"), 2.0)))
-			row.add_child(UiKit.button("🗑", func() -> void:
-				Lib.delete_collection(cname)
-				collections_panel()))
-			box.add_child(row)
-	sc.add_child(box)
-	v.add_child(sc)
+	CollectionsPanel.build(v, func(msg: String, sec: float) -> void: say(msg, sec), func() -> void: collections_panel())

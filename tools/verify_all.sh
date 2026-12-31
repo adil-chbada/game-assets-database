@@ -8,13 +8,14 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 GODOT="${GODOT:-$(command -v godot || echo "$HOME/.local/bin/godot")}"
 
-echo "=== [1/5] Building semantic tag, lineage, timeline, quality, visual & perf indexes ==="
+echo "=== [1/5] Building semantic tag, lineage, timeline, quality, visual, materials/sounds & perf indexes ==="
 python3 tools/build_tags.py
 python3 tools/build_lineage.py
 python3 tools/build_timeline.py
 python3 tools/perf_regression.py
 python3 tools/score_quality.py
 python3 tools/visual_search.py --build
+python3 tools/build_materials_sounds.py
 
 echo "=== [2/5] Regenerating docs/MODELS.md and docs/catalog.html ==="
 python3 tools/table.py

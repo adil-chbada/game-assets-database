@@ -1,0 +1,11 @@
+{
+  "name": "kawakib-mcp",
+  "version": "2.5.0",
+  "description": "Zero-clone remote MCP server for Kawakib 3D Game Assets Database (700 CC0/MIT models, 4,905 kit pieces, PBR materials & CC0 SFX).",
+  "type": "module",
+  "bin": {
+    "kawakib-mcp": "./index.js"
+  },
+  "keywords": ["mcp", "3d", "gamedev", "godot", "threejs", "unity", "glb", "assets"],
+  "license": "MIT"
+}

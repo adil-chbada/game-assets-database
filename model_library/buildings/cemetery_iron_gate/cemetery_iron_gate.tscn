@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/cemetery_iron_gate/cemetery_iron_gate.glb" id="1"]
+
+[node name="CemeteryIronGate" type="Node3D"]
+metadata/model_id = "cemetery_iron_gate"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -2,7 +2,13 @@ class_name Exporter
 extends RefCounted
 ## Puts the picked models in a folder that drops into any Godot 4 project.
 ## Supports both local model_library/ copy and On-Demand Cloud Export (GitHub Raw) for Lite builds.
-const CLOUD_BASE := "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/"
+
+static func cloud_base() -> String:
+	if FileAccess.file_exists("res://kawakib.config.json"):
+		var cfg: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://kawakib.config.json"))
+		if cfg is Dictionary and cfg.has("cdn_base"):
+			return str(cfg["cdn_base"])
+	return "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/"
 
 static func raw_root() -> String:
 	if OS.has_feature("editor") or not OS.has_feature("template"):
@@ -169,6 +175,7 @@ static func readme(ids: Array) -> String:
 
 ## Cloud export fallback when local model_library/ is not bundled beside Kawakib.exe (Lite build).
 static func _run_cloud_export(ids: Array, base: String, out: String, sum: Dictionary) -> Dictionary:
+	var cbase := cloud_base()
 	var ps := "# Kawakib Cloud Export Script (Windows PowerShell)\n"
 	var sh := "#!/bin/bash\n# Kawakib Cloud Export Script (Linux/macOS)\nset -e\n"
 	var manifest := []
@@ -179,9 +186,9 @@ static func _run_cloud_export(ids: Array, base: String, out: String, sum: Dictio
 		var rel: String = d.path
 		var dst_dir := out.path_join(rel)
 		DirAccess.make_dir_recursive_absolute(dst_dir)
-		var url_glb := CLOUD_BASE + rel + "/" + id + ".glb"
-		var url_json := CLOUD_BASE + rel + "/model.json"
-		var url_tscn := CLOUD_BASE + rel + "/" + id + ".tscn"
+		var url_glb := cbase + rel + "/" + id + ".glb"
+		var url_json := cbase + rel + "/model.json"
+		var url_tscn := cbase + rel + "/" + id + ".tscn"
 		manifest.append({"id": id, "path": rel, "glb_url": url_glb, "tscn_url": url_tscn, "json_url": url_json})
 		ps += "New-Item -ItemType Directory -Force -Path \"model_library/%s\" | Out-Null\n" % rel
 		ps += "Invoke-WebRequest -Uri \"%s\" -OutFile \"model_library/%s/%s.glb\"\n" % [url_glb, rel, id]
@@ -191,7 +198,7 @@ static func _run_cloud_export(ids: Array, base: String, out: String, sum: Dictio
 		sh += "curl -fsSL \"%s\" -o \"model_library/%s/model.json\"\n" % [url_json, rel]
 	_write(base.path_join("download_from_github.ps1"), ps, sum)
 	_write(base.path_join("download_from_github.sh"), sh, sum)
-	_write(out.path_join("cloud_manifest.json"), JSON.stringify({"cloud_base": CLOUD_BASE, "models": manifest}, " "), sum)
+	_write(out.path_join("cloud_manifest.json"), JSON.stringify({"cloud_base": cbase, "models": manifest}, " "), sum)
 	_write(out.path_join("CREDITS.md"), credits(ids), sum)
 	_write(out.path_join("README.md"), readme(ids) + "\n> Lite Build Cloud Mode: run `download_from_github.ps1` (Windows) or `bash download_from_github.sh` (Linux/macOS) to download the selected `.glb` files from GitHub.\n", sum)
 	return sum

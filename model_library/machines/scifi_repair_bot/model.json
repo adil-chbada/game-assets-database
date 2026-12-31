@@ -1,0 +1,87 @@
+{
+ "id": "scifi_repair_bot",
+ "name_ar": "روبوت إصلاح فضائي",
+ "name_en": "Sci-Fi Repair Drone Bot",
+ "kind": "machines",
+ "style": "realistic",
+ "era": "future",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "خيال علمي، فضاء، روبوت",
+ "height": 1.31,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.0
+  },
+  "walk": {
+   "loop": true,
+   "speed": 2.2,
+   "seconds": 1.0
+  }
+ },
+ "face_shapes": [],
+ "scene": "scifi_repair_bot.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "scifi_repair_bot.glb",
+   "bytes": 219588.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "tris": 316,
+   "verts": 277.0,
+   "bones": 0,
+   "surfaces": 5,
+   "vram": {
+    "textures": 589824,
+    "meshes": 13296,
+    "total": 603120,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "cc0",
+  "drone",
+  "enemy",
+  "future",
+  "low_poly",
+  "machines",
+  "mobile_friendly",
+  "realistic",
+  "robot",
+  "scifi",
+  "space",
+  "walkable"
+ ]
+}

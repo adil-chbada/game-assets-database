@@ -14,6 +14,7 @@ from collections import defaultdict
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ML = os.path.join(ROOT, "model_library")
+APP_VERSION = json.load(open(os.path.join(ROOT, "kawakib.config.json"), encoding="utf-8"))["version"]
 
 TAXONOMY = {
     "style": ["realistic", "cartoon", "anime"],
@@ -521,7 +522,7 @@ def main() -> None:
         tax["custom"] = extra
 
     out = {
-        "version": "2.0.0",
+        "version": APP_VERSION,
         "model_count": len(catalog),
         "tag_count": len(by_tag),
         "taxonomy": tax,
@@ -594,7 +595,7 @@ def main() -> None:
             for tg in sorted_ptags:
                 p_by_tag[tg].append(spec)
     p_out = {
-        "version": "2.0.0",
+        "version": APP_VERSION,
         "piece_count": len(p_catalog),
         "tag_count": len(p_by_tag),
         "by_tag": {k: sorted(v) for k, v in sorted(p_by_tag.items())},

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/scifi_holo_console/scifi_holo_console.glb" id="1"]
+
+[node name="ScifiHoloConsole" type="Node3D"]
+metadata/model_id = "scifi_holo_console"
+
+[node name="Model" parent="." instance=ExtResource("1")]

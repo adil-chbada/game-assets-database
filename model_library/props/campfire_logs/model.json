@@ -1,0 +1,63 @@
+{
+ "id": "campfire_logs",
+ "name_ar": "نار مخيم وحطب",
+ "name_en": "Survival Campfire Logs",
+ "kind": "props",
+ "style": "realistic",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "بقاء، ثلج، غابة",
+ "height": 0.55,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "campfire_logs.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "campfire_logs.glb",
+   "bytes": 212784.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [],
+   "tris": 96,
+   "verts": 160.0,
+   "bones": 0,
+   "surfaces": 4,
+   "vram": {
+    "textures": 589824,
+    "meshes": 7680,
+    "total": 597504,
+    "texture_count": 9,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "any",
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "props",
+  "realistic"
+ ]
+}

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/scifi_airlock_door/scifi_airlock_door.glb" id="1"]
+
+[node name="ScifiAirlockDoor" type="Node3D"]
+metadata/model_id = "scifi_airlock_door"
+
+[node name="Model" parent="." instance=ExtResource("1")]

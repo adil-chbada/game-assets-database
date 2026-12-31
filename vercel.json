@@ -5,9 +5,12 @@
     }
   },
   "rewrites": [
-    { "source": "/", "destination": "/docs/catalog.html" },
+    { "source": "/", "destination": "/web/index.html" },
+    { "source": "/legacy", "destination": "/docs/catalog.html" },
     { "source": "/play", "destination": "/play/index.html" },
     { "source": "/play/", "destination": "/play/index.html" },
+    { "source": "/medina-shadows", "destination": "/web/medina-shadows/index.html" },
+    { "source": "/medina-shadows/", "destination": "/web/medina-shadows/index.html" },
     { "source": "/api/openapi.json", "destination": "/api/openapi" }
   ],
   "headers": [

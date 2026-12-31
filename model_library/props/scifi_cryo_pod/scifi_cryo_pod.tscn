@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/scifi_cryo_pod/scifi_cryo_pod.glb" id="1"]
+
+[node name="ScifiCryoPod" type="Node3D"]
+metadata/model_id = "scifi_cryo_pod"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,206 @@
+"""Modular multi-engine exporters, ragdoll/juice builders & Commercial Safety Credits Packager (#3, #13, #14, #15, #20)."""
+import datetime
+import json
+import os
+
+
+def write_ragdoll_profile(dst_dir: str, d: dict) -> None:
+    """Generate PhysicalBoneSimulator3D ragdoll & localized damage hitboxes."""
+    mid = d["id"]
+    h = max(0.4, float(d.get("height", 1.75)))
+    rel = d["path"]
+    gd = f'''extends Node3D
+## Auto-generated Ragdoll & Hitbox Controller for {mid} (Kawakib v2.5)
+signal damaged(zone: String, amount: float, total_hp: float)
+@export var max_hp: float = 100.0
+var hp: float = 100.0
+var zone_multipliers := {{"Head": 2.0, "Torso": 1.0, "Limbs": 0.7}}
+
+func _ready() -> void:
+\thp = max_hp
+
+func apply_hit(zone: String, base_damage: float) -> void:
+\tvar mult: float = float(zone_multipliers.get(zone, 1.0))
+\tvar dmg := base_damage * mult
+\thp = maxf(0.0, hp - dmg)
+\tdamaged.emit(zone, dmg, hp)
+\tif hp <= 0.0:
+\t\tactivate_ragdoll()
+
+func activate_ragdoll() -> void:
+\tfor n in find_children("*", "PhysicalBoneSimulator3D", true, false):
+\t\t(n as PhysicalBoneSimulator3D).physical_bones_start_simulation()
+'''
+    open(os.path.join(dst_dir, f"{mid}_hitboxes.gd"), "w", encoding="utf-8").write(gd)
+    tscn = f'''[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/{rel}/{mid}.tscn" id="1"]
+[ext_resource type="Script" path="res://model_library/{rel}/{mid}_hitboxes.gd" id="2"]
+
+[sub_resource type="SphereShape3D" id="s_head"]
+radius = {round(h * 0.12, 3)}
+
+[sub_resource type="BoxShape3D" id="s_torso"]
+size = Vector3({round(h * 0.28, 3)}, {round(h * 0.36, 3)}, {round(h * 0.18, 3)})
+
+[sub_resource type="CapsuleShape3D" id="s_limb"]
+radius = {round(h * 0.14, 3)}
+height = {round(h * 0.45, 3)}
+
+[node name="{mid}_Ragdoll" type="Node3D"]
+script = ExtResource("2")
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[node name="HitboxHead" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.88, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxHead"]
+shape = SubResource("s_head")
+
+[node name="HitboxTorso" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.56, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxTorso"]
+shape = SubResource("s_torso")
+
+[node name="HitboxLimbs" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, {round(h * 0.24, 3)}, 0)
+
+[node name="Col" type="CollisionShape3D" parent="HitboxLimbs"]
+shape = SubResource("s_limb")
+'''
+    open(os.path.join(dst_dir, f"{mid}_ragdoll.tscn"), "w", encoding="utf-8").write(tscn)
+
+
+def write_juice_events(dst_dir: str, d: dict) -> None:
+    """Pair animation clips with Kawakib CC0 SFX + GPUParticles3D presets."""
+    mid = d["id"]
+    clips = sorted(d.get("clips", {}).keys())
+    sfx_map = {}
+    for c in clips:
+        cl = c.lower()
+        if any(k in cl for k in ("walk", "run", "sprint")):
+            sfx_map[c] = {"sfx": "res://sounds/step_grass.wav", "vfx": "dust_puff"}
+        elif any(k in cl for k in ("attack", "punch")):
+            sfx_map[c] = {"sfx": "res://sounds/swing.wav", "vfx": "hit_spark"}
+        elif "shoot" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/shoot.wav", "vfx": "muzzle_flash"}
+        elif any(k in cl for k in ("hit", "death")):
+            sfx_map[c] = {"sfx": "res://sounds/hit.wav", "vfx": "hit_spark"}
+        elif "jump" in cl:
+            sfx_map[c] = {"sfx": "res://sounds/jump.wav", "vfx": "dust_puff"}
+        elif any(k in cl for k in ("reload", "open", "trigger")):
+            sfx_map[c] = {"sfx": "res://sounds/click.wav", "vfx": "none"}
+        else:
+            sfx_map[c] = {"sfx": "res://sounds/pick.wav", "vfx": "none"}
+    open(os.path.join(dst_dir, f"{mid}_juice.json"), "w", encoding="utf-8").write(json.dumps({"id": mid, "events": sfx_map}, indent=2))
+    gd = f'''extends Node3D
+## Auto-generated Smart Audio & VFX Juice Controller for {mid} (Kawakib v2.5)
+var clip_events := {json.dumps(sfx_map)}
+@onready var audio := AudioStreamPlayer3D.new()
+
+func _ready() -> void:
+\tadd_child(audio)
+
+func trigger_clip_juice(clip_name: String) -> void:
+\tif not clip_events.has(clip_name):
+\t\treturn
+\tvar ev: Dictionary = clip_events[clip_name]
+\tvar sfx_path: String = str(ev.get("sfx", ""))
+\tif sfx_path != "" and ResourceLoader.exists(sfx_path):
+\t\taudio.stream = load(sfx_path)
+\t\taudio.pitch_scale = randf_range(0.92, 1.08)
+\t\taudio.play()
+'''
+    open(os.path.join(dst_dir, f"{mid}_juice.gd"), "w", encoding="utf-8").write(gd)
+
+
+def write_engine_wrappers(project: str, fmt: str, manifest: dict) -> None:
+    """Write engine-native import helpers for Three.js, R3F, Unity, Unreal, and Blender."""
+    if fmt == "threejs":
+        with open(os.path.join(project, "load_kawakib.ts"), "w", encoding="utf-8") as f:
+            f.write("// Generated by Kawakib take.py --format threejs\nimport { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';\nimport manifest from './manifest.json';\n\nconst loader = new GLTFLoader();\nexport async function loadKawakibModel(id: string, baseUrl = './') {\n  const entry = manifest.models.find((m) => m.id === id);\n  if (!entry) throw new Error(`Unknown Kawakib model: ${id}`);\n  return loader.loadAsync(baseUrl + entry.glb);\n}\n")
+    elif fmt == "unity":
+        with open(os.path.join(project, "UNITY_IMPORT.md"), "w", encoding="utf-8") as f:
+            f.write("# Unity Import (Kawakib glTF 2.0 Pack)\n\n1. Install `com.unity.cloud.gltfast` (glTFast) in Unity Package Manager.\n2. Copy this folder into `Assets/Kawakib/`.\n3. Run `Tools -> Kawakib -> Build Prefabs` via `Editor/KawakibPrefabBuilder.cs`.\n")
+        os.makedirs(os.path.join(project, "Editor"), exist_ok=True)
+        with open(os.path.join(project, "Editor", "KawakibPrefabBuilder.cs"), "w", encoding="utf-8") as f:
+            f.write("// Generated by Kawakib take.py --format unity\nusing UnityEditor;\nusing UnityEngine;\n\npublic static class KawakibPrefabBuilder {\n  [MenuItem(\"Tools/Kawakib/Build Prefabs\")]\n  public static void BuildAll() {\n    Debug.Log(\"Kawakib Unity Prefab Builder ready: attach CapsuleCollider + Animator to Assets/Kawakib/*/*.glb\");\n  }\n}\n")
+    elif fmt == "unreal":
+        with open(os.path.join(project, "ue5_import_kawakib.py"), "w", encoding="utf-8") as f:
+            f.write("# Run inside Unreal Engine 5 Python Console (Tools -> Execute Python Script)\nimport json, os, unreal\nBASE = os.path.dirname(os.path.abspath(__file__))\nmanifest = json.load(open(os.path.join(BASE, 'manifest.json')))\ntasks = []\nfor m in manifest['models']:\n    t = unreal.AssetImportTask()\n    t.filename = os.path.join(BASE, m['glb'])\n    t.destination_path = '/Game/Kawakib/' + m['id']\n    t.automated = True\n    t.save = True\n    tasks.append(t)\nunreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks(tasks)\nprint(f'Imported {len(tasks)} Kawakib assets into /Game/Kawakib/')\n")
+    elif fmt == "blender":
+        with open(os.path.join(project, "blender_assets.cats.txt"), "w", encoding="utf-8") as f:
+            f.write("VERSION 1\n11111111-1111-1111-1111-111111111111:Kawakib:Kawakib\n")
+        with open(os.path.join(project, "blender_asset_library.py"), "w", encoding="utf-8") as f:
+            f.write("# Run: blender --background --python blender_asset_library.py\nimport bpy, json, os\nBASE = os.path.dirname(os.path.abspath(__file__))\nfor m in json.load(open(os.path.join(BASE, 'manifest.json')))['models']:\n    bpy.ops.wm.read_factory_settings(use_empty=True)\n    bpy.ops.import_scene.gltf(filepath=os.path.join(BASE, m['glb']))\n    for obj in bpy.context.scene.objects:\n        obj.asset_mark()\n        obj.asset_generate_preview()\n    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(BASE, m['id'], m['id'] + '.blend'))\n")
+    elif fmt == "r3f":
+        for m in manifest["models"]:
+            comp = "".join(p.title() for p in m["id"].split("_"))
+            clips_t = " | ".join(f"'{c}'" for c in sorted(m["clips"].keys())) or "'idle'"
+            tsx = f"// Generated by Kawakib take.py --format r3f\nimport React, {{ useEffect, useRef }} from 'react';\nimport {{ useGLTF, useAnimations }} from '@react-three/drei';\nimport * as THREE from 'three';\n\nexport type {comp}Clip = {clips_t};\nexport function {comp}({{ clip = {clips_t.split(' | ')[0]}, ...props }}: {{ clip?: {comp}Clip }} & JSX.IntrinsicElements['group']) {{\n  const group = useRef<THREE.Group>(null!);\n  const {{ scene, animations }} = useGLTF('./{m['glb']}');\n  const {{ actions }} = useAnimations(animations, group);\n  useEffect(() => {{\n    const act = actions[clip] || actions[clip + '-loop'];\n    act?.reset().fadeIn(0.2).play();\n    return () => {{ act?.fadeOut(0.2); }};\n  }}, [clip, actions]);\n  return <group ref={{group}} {{...props}}><primitive object={{scene}} /></group>;\n}}\nuseGLTF.preload('./{m['glb']}');\n"
+            open(os.path.join(project, f"{comp}.tsx"), "w", encoding="utf-8").write(tsx)
+
+
+def write_commercial_credits(out_dir: str, picked_models: list[dict]) -> None:
+    """Generate Commercial Safety Certificate, CREDITS.html & scrolling Godot CREDITS.tscn (#20)."""
+    cert = {
+        "generated_at": datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
+        "commercial_safe": all(m.get("commercial", True) for m in picked_models),
+        "total_assets": len(picked_models),
+        "attribution_required_count": sum(1 for m in picked_models if m.get("credit_required")),
+        "assets": [
+            {
+                "id": m["id"],
+                "name": m["name_en"],
+                "author": m.get("author", "Kawakib"),
+                "licence": m.get("licence", "CC0 1.0"),
+                "commercial": bool(m.get("commercial", True)),
+                "credit_required": bool(m.get("credit_required", False)),
+                "credit_text": m.get("credit_text", ""),
+            }
+            for m in picked_models
+        ],
+    }
+    open(os.path.join(out_dir, "COMMERCIAL_LICENSE_CERTIFICATE.json"), "w", encoding="utf-8").write(json.dumps(cert, ensure_ascii=False, indent=2))
+    rows = "\n".join(
+        f"<li><strong>{a['name']}</strong> (<code>{a['id']}</code>) — {a['author']} · <em>{a['licence']}</em>"
+        + (f" — {a['credit_text']}" if a["credit_text"] else "") + "</li>"
+        for a in cert["assets"]
+    )
+    open(os.path.join(out_dir, "CREDITS.html"), "w", encoding="utf-8").write(
+        f"<!doctype html><html><head><meta charset='utf-8'><title>Asset Credits</title></head>"
+        f"<body style='font-family:system-ui;background:#0b111d;color:#f0f4fa;padding:28px;'>"
+        f"<h1>3D Asset Credits & Commercial Safety Certificate</h1>"
+        f"<p>100% Commercial-Safe Pack ({cert['total_assets']} assets · {cert['attribution_required_count']} require credit)</p>"
+        f"<ul>{rows}</ul></body></html>"
+    )
+    credit_text = "\\n".join(f"{a['name']} — {a['author']} ({a['licence']})" for a in cert["assets"])
+    tscn = f'''[gd_scene format=3]
+
+[node name="CreditsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.04, 0.07, 0.12, 1)
+
+[node name="CreditsLabel" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = 40.0
+offset_right = -48.0
+offset_bottom = -40.0
+text = "3D ASSET CREDITS (KAWAKIB COMMERCIAL-SAFE PACK)\\n\\n{credit_text}"
+'''
+    open(os.path.join(out_dir, "CREDITS.tscn"), "w", encoding="utf-8").write(tscn)

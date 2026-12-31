@@ -1,0 +1,101 @@
+{
+ "id": "ghost_wraith",
+ "name_ar": "شبح المقبرة",
+ "name_en": "Haunted Graveyard Wraith",
+ "kind": "creatures",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "رعب، مقبرة، بوس",
+ "height": 2.87,
+ "flies": true,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.6
+  },
+  "fly": {
+   "loop": true,
+   "speed": 3.0,
+   "seconds": 0.8
+  },
+  "attack": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.7
+  },
+  "death": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.8
+  }
+ },
+ "face_shapes": [],
+ "scene": "ghost_wraith.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "ghost_wraith.glb",
+   "bytes": 150864.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [
+    "attack",
+    "death",
+    "fly",
+    "idle"
+   ],
+   "tris": 324,
+   "verts": 289.0,
+   "bones": 0,
+   "surfaces": 5,
+   "vram": {
+    "textures": 393216,
+    "meshes": 13872,
+    "total": 407088,
+    "texture_count": 6,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "action",
+  "animated",
+  "can_fly",
+  "can_melee",
+  "cc0",
+  "combat",
+  "creatures",
+  "customizable",
+  "enemy",
+  "horror",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "monster",
+  "past",
+  "realistic"
+ ]
+}

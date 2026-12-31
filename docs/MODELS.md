@@ -332,13 +332,13 @@ Video memory, triangles, draws and bones are read by Godot from the files, so th
 | Iron ladder | realistic | present | 632 | 1 | 0 | 2.0 → 1.5 | CC0 1.0 |
 | Pistol magazine | realistic | present | 9,094 → 2,600 | 1 | 0 | 2.2 → 0.2 | CC0 1.0 |
 | Banana | realistic | present | 4,884 → 700 | 1 | 0 | 2.1 → 0.1 | CC0 1.0 |
-| White apartment building | realistic | present | 26,928.0 | 6.0 | 0.0 | 8.6 | CC0 1.0 |
+| White apartment building | realistic | present | 26,928.0 → 360 | 6.0 → 30 | 0 | 8.6 → 0.8 | CC0 1.0 |
 | Ochre apartment building | realistic | present | 15,527.0 | 6.0 | 0.0 | 8.1 | CC0 1.0 |
-| Large rose apartment building | realistic | present | 36,440.0 | 6.0 | 0.0 | 8.9 | CC0 1.0 |
+| Large rose apartment building | realistic | present | 36,440.0 → 444 | 6.0 → 37 | 0 | 8.9 → 0.8 | CC0 1.0 |
 | Narrow blue house | realistic | present | 12,734 | 6 | 0 | 8.0 | CC0 1.0 |
-| Terracotta apartment building | realistic | present | 23,505.0 | 6.0 | 0.0 | 8.5 | CC0 1.0 |
-| Factory hall | realistic | present | 42,938.0 | 7.0 | 0.0 | 11.7 | CC0 1.0 |
-| Factory offices | realistic | present | 25,808.0 | 7.0 | 0.0 | 10.1 | CC0 1.0 |
+| Terracotta apartment building | realistic | present | 23,505.0 → 360 | 6.0 → 30 | 0 | 8.5 → 0.8 | CC0 1.0 |
+| Factory hall | realistic | present | 42,938.0 → 264 | 7.0 → 22 | 0 | 11.7 → 0.8 | CC0 1.0 |
+| Factory offices | realistic | present | 25,808.0 → 324 | 7.0 → 27 | 0 | 10.1 → 0.8 | CC0 1.0 |
 | Warehouse | realistic | present | 9,029.0 | 7.0 | 0.0 | 9.4 | CC0 1.0 |
 | Fort tower | realistic | past | 4,772 | 2 | 0 | 3.2 | CC0 1.0 |
 | Fort wall | realistic | past | 2,340 | 2 | 0 | 3.1 | CC0 1.0 |
@@ -667,12 +667,49 @@ Video memory, triangles, draws and bones are read by Godot from the files, so th
 | Cozy Farm Greenhouse | cartoon | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
 | FPS Tactical Rifle | realistic | present | 100 | 6 | 0 | 0.6 | CC0 1.0 |
 | Anime Sci-Fi Plasma Carbine | anime | future | 100 | 6 | 0 | 0.6 | CC0 1.0 |
+| Cartoon Bakery Shop | cartoon | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Medieval Cartoon Tavern | cartoon | past | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Cozy Cartoon Cottage | cartoon | past | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Cartoon Police Station | cartoon | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Cartoon Coastal Lighthouse | cartoon | present | 204 | 8 | 0 | 0.8 | CC0 1.0 |
+| Cartoon Town Clock Tower | cartoon | past | 248 | 8 | 0 | 0.8 | CC0 1.0 |
+| Anime Spirit Fox | anime | past | 172 | 11 | 0 | 0.6 | CC0 1.0 |
+| Anime Spirit Owl | anime | past | 516 | 5 | 0 | 0.4 | CC0 1.0 |
+| Anime Mecha Bike | anime | future | 132 | 5 | 0 | 0.6 | CC0 1.0 |
+| Anime Shrine Torii Gate | anime | past | 228 | 7 | 0 | 0.4 | CC0 1.0 |
+| Anime Ramen Noodle Stall | anime | present | 392 | 8 | 0 | 0.6 | CC0 1.0 |
+| Anime Glowing Mana Crystal | anime | future | 96 | 4 | 0 | 0.4 | CC0 1.0 |
+| Moroccan Minaret Tower | realistic | past | 248 | 8 | 0 | 0.8 | CC0 1.0 |
+| Moroccan Kasbah Fortress Gate | realistic | past | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Traditional Moroccan Tagine | realistic | present | 192 | 3 | 0 | 0.4 | CC0 1.0 |
+| Moroccan Souk Spice Cones | realistic | past | 156 | 4 | 0 | 0.8 | CC0 1.0 |
+| Desert Camel Mount | realistic | past | 332 | 12 | 0 | 0.6 | CC0 1.0 |
+| Snowy Arctic Cabin | realistic | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Arctic Glacier Iceberg | realistic | any | 76 | 3 | 0 | 0.4 | CC0 1.0 |
+| Arctic Snowmobile | realistic | present | 132 | 5 | 0 | 0.6 | CC0 1.0 |
+| Survival Campfire Logs | realistic | any | 96 | 4 | 0 | 0.6 | CC0 1.0 |
+| Sci-Fi Airlock Door | realistic | future | 60 | 5 | 0 | 0.6 | CC0 1.0 |
+| Sci-Fi Cryo Sleep Pod | realistic | future | 144 | 3 | 0 | 0.4 | CC0 1.0 |
+| Sci-Fi Holo Terminal Console | realistic | future | 24 | 2 | 0 | 0.4 | CC0 1.0 |
+| Sci-Fi Repair Drone Bot | realistic | future | 316 | 5 | 0 | 0.6 | CC0 1.0 |
+| Graveyard Wrought-Iron Gate | realistic | past | 180 | 9 | 0 | 0.4 | CC0 1.0 |
+| Mossy Graveyard Crypt | realistic | past | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Graveyard Headstone Cluster | realistic | past | 48 | 4 | 0 | 0.4 | CC0 1.0 |
+| Haunted Graveyard Wraith | realistic | past | 324 | 5 | 0 | 0.4 | CC0 1.0 |
+| Tropical Beach Tiki Hut | cartoon | present | 76 | 6 | 0 | 0.8 | CC0 1.0 |
+| Pirate Ship Cannon | realistic | past | 140 | 4 | 0 | 0.4 | CC0 1.0 |
+| Golden Treasure Chest | cartoon | past | 48 | 4 | 0 | 0.4 | CC0 1.0 |
+| Gladiator Arena Pillar | realistic | past | 72 | 3 | 0 | 0.4 | CC0 1.0 |
+| Explosive Hazard Barrel | realistic | present | 112 | 2 | 0 | 0.4 | CC0 1.0 |
+| Interactive Lever Switch | cartoon | any | 204 | 3 | 0 | 0.4 | CC0 1.0 |
+| Interactive Pressure Plate | cartoon | any | 24 | 2 | 0 | 0.4 | CC0 1.0 |
+| Dungeon Floor Spike Trap | realistic | past | 228 | 10 | 0 | 0.4 | CC0 1.0 |
 
 ## Together
 
 | Group | Models | Triangles | Draws | MB |
 |---|---|---|---|---|
-| all | 526 | 21,328,890.0 → 3,703,433.0 | 9247.0 → 7118.0 | 2363.6 → 737.0 |
+| all | 531 | 21,484,509.0 → 3,705,185.0 | 9279.0 → 7264.0 | 2411.3 → 740.9 |
 | realistic people | 49 | 349,503.0 → 352,263.0 | 177.0 → 121.0 | 837.1 → 174.8 |
 | realistic animals | 17 | 37,665 → 37,665 | 17 → 17 | 137.2 → 26.9 |
 | realistic nature | 45 | 15,655,016.0 → 174,977.0 | 62.0 → 60.0 | 531.7 → 77.9 |
@@ -685,6 +722,7 @@ Video memory, triangles, draws and bones are read by Godot from the files, so th
 | realistic creatures | 9 | 54,932 → 38,552 | 35 → 27 | 125.5 → 17.6 |
 | realistic props | 163 | 2,270,689.0 → 412,226.0 | 213.0 → 213.0 | 435.2 → 126.3 |
 | realistic vehicles | 13 | 194,990.0 → 86,056.0 | 65.0 → 65.0 | 22.3 → 16.2 |
+| realistic buildings | 5 | 155,619.0 → 1,752 | 32.0 → 146 | 47.7 → 3.9 |
 | cartoon kits | 49 | 2,049,929 → 2,049,929 | 7731 → 6294 | 0.0 → 165.9 |
 | anime creatures | 3 | 1,748 → 3,068 | 26 → 26 | 1.1 → 2.1 |
 | anime animals | 1 | 1,440 → 1,440 | 7 → 7 | 0.1 → 0.5 |

@@ -1,0 +1,64 @@
+{
+ "id": "gladiator_pillar",
+ "name_ar": "عمود ساحة القتال",
+ "name_en": "Gladiator Arena Pillar",
+ "kind": "props",
+ "style": "realistic",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "ساحة، قتال، RPG",
+ "height": 5.44,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "gladiator_pillar.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "gladiator_pillar.glb",
+   "bytes": 139692.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [],
+   "tris": 72,
+   "verts": 122.0,
+   "bones": 0,
+   "surfaces": 3,
+   "vram": {
+    "textures": 393216,
+    "meshes": 5856,
+    "total": 399072,
+    "texture_count": 6,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "cc0",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "past",
+  "props",
+  "realistic"
+ ]
+}

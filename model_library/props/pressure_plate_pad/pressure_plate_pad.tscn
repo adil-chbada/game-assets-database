@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/pressure_plate_pad/pressure_plate_pad.glb" id="1"]
+
+[node name="PressurePlatePad" type="Node3D"]
+metadata/model_id = "pressure_plate_pad"
+
+[node name="Model" parent="." instance=ExtResource("1")]

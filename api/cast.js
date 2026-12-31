@@ -1,37 +1,54 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const RAW = "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/";
 let CACHE = null;
-function loadModels() {
+function loadData() {
   if (!CACHE) {
-    const tags = JSON.parse(fs.readFileSync(path.join(process.cwd(), "api", "_data", "tags.json"), "utf8"));
-    CACHE = Object.values(tags.models);
+    const dir = path.join(process.cwd(), "api", "_data");
+    CACHE = {
+      cfg: JSON.parse(fs.readFileSync(path.join(dir, "kawakib.config.json"), "utf8")),
+      rules: JSON.parse(fs.readFileSync(path.join(dir, "cast_rules.json"), "utf8")),
+      models: Object.values(JSON.parse(fs.readFileSync(path.join(dir, "tags.json"), "utf8")).models),
+    };
   }
   return CACHE;
+}
+
+function matchKey(low, dict, fallback) {
+  let best = fallback, bestScore = 0;
+  for (const [k, words] of Object.entries(dict)) {
+    const sc = words.reduce((a, w) => a + (low.includes(w) ? 1 : 0), 0);
+    if (sc > bestScore) { bestScore = sc; best = k; }
+  }
+  return best;
 }
 
 export default function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   const prompt = String(req.query?.prompt || "").trim();
   if (!prompt) return res.status(400).json({ error: "Provide ?prompt=..." });
+  const { cfg, rules, models } = loadData();
   const low = prompt.toLowerCase();
   const budgetMatch = low.match(/under\s+(\d+(?:\.\d+)?)\s*mb/);
   const budget = Number(req.query?.budget) || (budgetMatch ? Number(budgetMatch[1]) : 25);
-  const style = low.includes("anime") ? "anime" : /cartoon|cozy|farm|stylized/.test(low) ? "cartoon" : "realistic";
-  const era = /cyber|scifi|sci-fi|future|neon|space/.test(low) ? "future" : /medieval|moroccan|medina|riad|souk|castle|dungeon|past/.test(low) ? "past" : "present";
 
-  const models = loadModels();
+  const style = matchKey(low, rules.styles, "realistic");
+  const era = matchKey(low, rules.eras, "present");
+  const genre = matchKey(low, rules.genres, "rpg");
+  const view = rules.recommended_view[genre] || "third";
+  const kw = low.split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
+
   const used = new Set();
   let vram = 0;
-  const pick = (kind, kw, maxN) => {
+  const pick = (kind, extraKw, maxN) => {
     const out = [];
     const cand = models
       .filter((m) => m.kind === kind && !used.has(m.id))
       .map((m) => {
-        let s = (m.style === style ? 8 : 0) + (m.era === era ? 5 : 0);
-        const hay = `${m.id} ${(m.tags || []).join(" ")}`.toLowerCase();
-        for (const k of kw) if (hay.includes(k)) s += 6;
+        let s = (m.style === style ? 10 : 0) + (m.era === era ? 6 : m.era === "any" ? 2 : 0);
+        const hay = `${m.id} ${m.name_en} ${(m.tags || []).join(" ")}`.toLowerCase();
+        if (hay.includes(genre)) s += 5;
+        for (const k of [...extraKw, ...kw]) if (hay.includes(k)) s += 6;
         if ((m.clips || []).length) s += 2;
         return { m, s };
       })
@@ -41,25 +58,33 @@ export default function handler(req, res) {
       if (vram + (m.vram_mb || 0) <= budget) {
         used.add(m.id);
         vram += m.vram_mb || 0;
-        out.push({ id: m.id, name_en: m.name_en, vram_mb: m.vram_mb, glb_url: m.kind === "kits" || m.kind === "places" ? null : `${RAW}${m.path}/${m.id}.glb` });
+        out.push({
+          id: m.id, name_en: m.name_en, vram_mb: m.vram_mb,
+          glb_url: m.kind === "kits" || m.kind === "places" ? null : `${cfg.cdn_base}${m.path}/${m.id}.glb`,
+          thumb_url: `${cfg.site_url}/ui/thumbs/${m.id}.webp`,
+        });
       }
     }
     return out;
   };
 
-  const kw = low.split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
+  const q = rules.role_quotas;
   const cast = {
-    hero: pick("people", ["hero", ...kw], 1),
-    enemies: pick("creatures", ["enemy", "zombie", "monster", ...kw], 2),
-    boss: pick("creatures", ["boss", ...kw], 1),
-    vehicles: pick("vehicles", ["drivable", ...kw], 1),
-    props: pick("props", kw, 3),
-    places: pick("places", kw, 1),
+    hero: pick("people", ["hero"], q.hero),
+    npcs: pick("people", ["npc", "civilian", "merchant"], q.npcs),
+    enemies: pick("creatures", ["enemy", "zombie", "monster"], q.enemies),
+    boss: pick("creatures", ["boss"], q.boss),
+    weapons: pick("props", ["weapon", "firearm", "melee", "rifle", "sword"], q.weapons),
+    vehicles: pick("vehicles", ["drivable", "vehicle"], q.vehicles),
+    buildings: pick("buildings", [genre], q.buildings),
+    props: pick("props", [genre], q.props),
+    places: pick("places", [genre], q.places),
+    kits: pick("kits", [genre], q.kits),
   };
   res.status(200).json({
-    version: "2.0.0",
+    version: cfg.version,
     prompt,
-    parsed: { style, era, vram_budget_mb: budget },
+    parsed: { style, era, genre, recommended_view: view, vram_budget_mb: budget },
     total_vram_mb: Number(vram.toFixed(2)),
     within_budget: vram <= budget,
     cast,

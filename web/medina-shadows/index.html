@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Medina Shadows — Playable 3D Showcase Game Built with Kawakib v2.5</title>
+  <style>
+    html,body{margin:0;height:100%;overflow:hidden;background:#1a120d;color:#f8fafc;font-family:system-ui,sans-serif}
+    #hud{position:fixed;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;pointer-events:none;z-index:10}
+    .pill{background:rgba(15,23,42,.82);border:1px solid rgba(232,180,90,.55);border-radius:10px;padding:8px 14px;font-size:14px;pointer-events:auto;backdrop-filter:blur(6px)}
+    .pill a{color:#7dd3fc;text-decoration:none;font-weight:700}
+    #banner{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(12,16,28,.86);z-index:20;text-align:center;padding:20px}
+    #banner h1{margin:0;font-size:36px;color:#e8b45a}
+    #banner button{background:#e8b45a;color:#0b111d;border:none;border-radius:10px;padding:12px 26px;font-size:16px;font-weight:800;cursor:pointer}
+    #controls{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.75);border:1px solid rgba(148,163,184,.3);border-radius:999px;padding:6px 16px;font-size:12.5px;color:#cbd5e1}
+  </style>
+</head>
+<body>
+<div id="hud">
+  <div class="pill"><a href="/">← Kawakib Studio</a> · <strong>Medina Shadows</strong></div>
+  <div class="pill" id="scorePill">Artifacts: 0 / 5 · HP: 100 · FPS: --</div>
+</div>
+<div id="banner">
+  <h1>Medina Shadows</h1>
+  <p style="max-width:480px;color:#cbd5e1;margin:0;">100% built from <strong>Kawakib v2.5</strong> Moroccan Pack models streamed live from GitHub Raw.<br/>Collect all <strong>5 Golden Tea &amp; Lantern Artifacts</strong> in the riad courtyard while dodging the patrolling <strong>Desert Djinn Boss</strong>!</p>
+  <div id="loadMsg" style="color:#7dd3fc;font-size:13px;">Loading 3D Kawakib models...</div>
+  <button id="playBtn" style="display:none;">▶ Play Now (WASD + Shift)</button>
+</div>
+<div id="controls">Move: W A S D / Arrows · Sprint: Shift · Camera follows hero automatically</div>
+<canvas id="c" style="width:100%;height:100%;display:block;"></canvas>
+
+<script type="module">
+import * as THREE from "https://esm.sh/three@0.170.0";
+import { GLTFLoader } from "https://esm.sh/three@0.170.0/examples/jsm/loaders/GLTFLoader.js";
+
+const IS_LOCAL = location.hostname === "127.0.0.1" || location.hostname === "localhost";
+const BASE = IS_LOCAL ? "../../model_library/" : "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/";
+const SND_BASE = IS_LOCAL ? "../../sounds/" : "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/sounds/";
+
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.shadowMap.enabled = true;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x2d1b18);
+scene.fog = new THREE.FogExp2(0x2d1b18, 0.022);
+const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 160);
+scene.add(new THREE.HemisphereLight(0xffd7a8, 0x2a1d24, 1.25));
+const sun = new THREE.DirectionalLight(0xffb56b, 2.2);
+sun.position.set(14, 24, 12); sun.castShadow = true; scene.add(sun);
+
+// Terracotta Moroccan courtyard ground
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(54, 54),
+  new THREE.MeshStandardMaterial({ color: 0x7c5338, roughness: 0.88 })
+);
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+scene.add(new THREE.GridHelper(48, 24, 0xc89650, 0x523624));
+
+const loader = new GLTFLoader();
+loader.setCrossOrigin("anonymous");
+const loadModel = async (rel) => {
+  const g = await loader.loadAsync(BASE + rel);
+  g.scene.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  return g;
+};
+
+let hero, heroMixer, boss, bossMixer;
+const artifacts = [];
+const keys = {};
+let running = false, collected = 0, hp = 100, invuln = 0;
+
+function playSfx(name) {
+  try { new Audio(SND_BASE + name).play().catch(() => {}); } catch {}
+}
+
+window.addEventListener("keydown", e => keys[e.code] = true);
+window.addEventListener("keyup", e => keys[e.code] = false);
+window.addEventListener("resize", () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+async function init() {
+  const [heroG, bossG, archG, fntG, stallG, camelG, teaG, lanternG, towerG] = await Promise.all([
+    loadModel("people/medina_merchant/medina_merchant.glb"),
+    loadModel("creatures/desert_djinn_boss/desert_djinn_boss.glb"),
+    loadModel("buildings/moroccan_riad_arch/moroccan_riad_arch.glb"),
+    loadModel("props/zellige_fountain/zellige_fountain.glb"),
+    loadModel("props/souk_carpet_stall/souk_carpet_stall.glb"),
+    loadModel("animals/desert_camel/desert_camel.glb"),
+    loadModel("props/mint_tea_set/mint_tea_set.glb"),
+    loadModel("props/brass_lantern/brass_lantern.glb"),
+    loadModel("buildings/moroccan_minaret_tower/moroccan_minaret_tower.glb"),
+  ]);
+
+  // Centerpiece courtyard + Moroccan landmarks
+  scene.add(fntG.scene);
+  const archPositions = [[0,0,10,0],[0,0,-10,Math.PI],[10,0,0,Math.PI/2],[-10,0,0,-Math.PI/2]];
+  archPositions.forEach(([x,y,z,ry]) => { const c = archG.scene.clone(true); c.position.set(x,y,z); c.rotation.y = ry; scene.add(c); });
+  [[-15,0,-12,0.5],[15,0,-12,-0.5],[-15,0,12,2.4],[15,0,12,-2.4]].forEach(([x,y,z,ry]) => {
+    const s = stallG.scene.clone(true); s.position.set(x,y,z); s.rotation.y = ry; scene.add(s);
+  });
+  towerG.scene.position.set(0, 0, -20); scene.add(towerG.scene);
+  camelG.scene.position.set(-12, 0, 4); camelG.scene.rotation.y = 0.9; scene.add(camelG.scene);
+
+  // Hero
+  hero = heroG.scene; hero.position.set(0, 0, 16); scene.add(hero);
+  if (heroG.animations?.length) {
+    heroMixer = new THREE.AnimationMixer(hero);
+    heroMixer.clipAction(heroG.animations[0]).play();
+  }
+
+  // Patrolling Desert Djinn Boss
+  boss = bossG.scene; boss.position.set(0, 0, -14); scene.add(boss);
+  if (bossG.animations?.length) {
+    bossMixer = new THREE.AnimationMixer(boss);
+    bossMixer.clipAction(bossG.animations[0]).play();
+  }
+
+  // 5 Collectible glowing Moroccan Artifacts
+  const spots = [[-8,0.8,-7],[8,0.8,-7],[-14,0.8,9],[14,0.8,9],[0,0.8,-15]];
+  spots.forEach(([x,y,z], i) => {
+    const obj = (i % 2 === 0 ? teaG.scene : lanternG.scene).clone(true);
+    obj.position.set(x, y, z); obj.scale.setScalar(1.6);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(0.6, 0.85, 24), new THREE.MeshBasicMaterial({ color: 0xfacc15, side: THREE.DoubleSide }));
+    ring.rotation.x = -Math.PI / 2; ring.position.y = -0.72; obj.add(ring);
+    scene.add(obj);
+    artifacts.push({ obj, taken: false });
+  });
+
+  document.getElementById("loadMsg").textContent = "All 9 Kawakib 3D models streamed & ready!";
+  const btn = document.getElementById("playBtn");
+  btn.style.display = "inline-block";
+  btn.onclick = () => { document.getElementById("banner").style.display = "none"; running = true; };
+}
+
+const clock = new THREE.Clock();
+let fpsF = 0, fpsA = 0, fpsDisp = 60, bossAng = 0;
+
+function animate() {
+  requestAnimationFrame(animate);
+  const dt = Math.min(0.05, clock.getDelta());
+  if (heroMixer) heroMixer.update(dt);
+  if (bossMixer) bossMixer.update(dt);
+
+  if (running && hero) {
+    const sp = (keys["ShiftLeft"] || keys["ShiftRight"] ? 9.5 : 5.5) * dt;
+    let dx = (keys["KeyD"] || keys["ArrowRight"] ? 1 : 0) - (keys["KeyA"] || keys["ArrowLeft"] ? 1 : 0);
+    let dz = (keys["KeyS"] || keys["ArrowDown"] ? 1 : 0) - (keys["KeyW"] || keys["ArrowUp"] ? 1 : 0);
+    if (dx || dz) {
+      const len = Math.hypot(dx, dz); dx /= len; dz /= len;
+      hero.position.x = Math.max(-22, Math.min(22, hero.position.x + dx * sp));
+      hero.position.z = Math.max(-22, Math.min(22, hero.position.z + dz * sp));
+      hero.rotation.y = Math.atan2(dx, dz);
+    }
+    // Boss chases when close, patrols courtyard ring otherwise
+    bossAng += dt * 0.65;
+    const distToHero = boss.position.distanceTo(hero.position);
+    const tx = distToHero < 14 ? hero.position.x : Math.cos(bossAng) * 9.5;
+    const tz = distToHero < 14 ? hero.position.z : Math.sin(bossAng) * 9.5;
+    const bdx = tx - boss.position.x, bdz = tz - boss.position.z, bl = Math.hypot(bdx, bdz) || 1;
+    boss.position.x += (bdx / bl) * 3.8 * dt;
+    boss.position.z += (bdz / bl) * 3.8 * dt;
+    boss.rotation.y = Math.atan2(bdx, bdz);
+
+    if (invuln > 0) invuln -= dt;
+    if (distToHero < 2.1 && invuln <= 0) {
+      hp = Math.max(0, hp - 25); invuln = 1.2; playSfx("hit.wav");
+      if (hp <= 0) {
+        running = false;
+        const b = document.getElementById("banner"); b.style.display = "flex";
+        b.querySelector("h1").textContent = "Defeated by the Djinn!";
+        document.getElementById("playBtn").textContent = "↻ Retry";
+        document.getElementById("playBtn").onclick = () => location.reload();
+      }
+    }
+
+    artifacts.forEach(a => {
+      if (a.taken) return;
+      a.obj.rotation.y += dt * 1.8;
+      if (a.obj.position.distanceTo(hero.position) < 2.0) {
+        a.taken = true; a.obj.visible = false; collected++; playSfx("pick.wav");
+        if (collected >= artifacts.length) {
+          running = false;
+          const b = document.getElementById("banner"); b.style.display = "flex";
+          b.querySelector("h1").textContent = "Victory! Medina Mastered!";
+          document.getElementById("playBtn").textContent = "↻ Play Again";
+          document.getElementById("playBtn").onclick = () => location.reload();
+        }
+      }
+    });
+  }
+
+  if (hero) {
+    camera.position.lerp(new THREE.Vector3(hero.position.x, hero.position.y + 8.5, hero.position.z + 11.5), 0.08);
+    camera.lookAt(hero.position.x, hero.position.y + 1.2, hero.position.z);
+  }
+  renderer.render(scene, camera);
+  fpsF++; fpsA += dt;
+  if (fpsA >= 0.4) {
+    fpsDisp = Math.round(fpsF / fpsA); fpsF = 0; fpsA = 0;
+    document.getElementById("scorePill").textContent = `Artifacts: ${collected} / 5 · HP: ${hp} · FPS: ${fpsDisp}`;
+  }
+}
+
+init().catch(e => { document.getElementById("loadMsg").textContent = "Error: " + e; });
+animate();
+</script>
+</body>
+</html>

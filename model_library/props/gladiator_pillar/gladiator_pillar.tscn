@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/gladiator_pillar/gladiator_pillar.glb" id="1"]
+
+[node name="GladiatorPillar" type="Node3D"]
+metadata/model_id = "gladiator_pillar"
+
+[node name="Model" parent="." instance=ExtResource("1")]

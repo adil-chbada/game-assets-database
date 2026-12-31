@@ -17,6 +17,7 @@ from collections import defaultdict
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ML = os.path.join(ROOT, "model_library")
+APP_VERSION = json.load(open(os.path.join(ROOT, "kawakib.config.json"), encoding="utf-8"))["version"]
 
 
 def ver_summary(mdir: str, v: dict, idx: int) -> dict:
@@ -147,7 +148,7 @@ def main() -> None:
     ]
 
     out = {
-        "version": "2.0.0",
+        "version": APP_VERSION,
         "event_count": len(events),
         "latest_date": days[0]["date"] if days else "",
         "days": days,

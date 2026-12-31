@@ -1,0 +1,67 @@
+{
+ "id": "cartoon_cottage",
+ "name_ar": "كوخ قروي دافئ",
+ "name_en": "Cozy Cartoon Cottage",
+ "kind": "buildings",
+ "style": "cartoon",
+ "era": "past",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [],
+ "games": "مزرعة، قرية، مغامرة",
+ "height": 3.94,
+ "flies": false,
+ "clips": {},
+ "face_shapes": [],
+ "scene": "cartoon_cottage.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "cartoon_cottage.glb",
+   "bytes": 238800.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [],
+   "tris": 76,
+   "verts": 146.0,
+   "bones": 0,
+   "surfaces": 6,
+   "vram": {
+    "textures": 786432,
+    "meshes": 7008,
+    "total": 793440,
+    "texture_count": 12,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "buildings",
+  "cartoon",
+  "cc0",
+  "city",
+  "low_poly",
+  "medieval",
+  "mobile_friendly",
+  "open_world",
+  "past",
+  "urban"
+ ]
+}

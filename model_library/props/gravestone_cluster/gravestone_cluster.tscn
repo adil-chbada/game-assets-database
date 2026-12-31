@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/gravestone_cluster/gravestone_cluster.glb" id="1"]
+
+[node name="GravestoneCluster" type="Node3D"]
+metadata/model_id = "gravestone_cluster"
+
+[node name="Model" parent="." instance=ExtResource("1")]

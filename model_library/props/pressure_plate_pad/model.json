@@ -1,0 +1,80 @@
+{
+ "id": "pressure_plate_pad",
+ "name_ar": "لوحة ضغط تفاعلية",
+ "name_en": "Interactive Pressure Plate",
+ "kind": "props",
+ "style": "cartoon",
+ "era": "any",
+ "origin": "made",
+ "author": "Kawakib",
+ "source": "Kawakib Wave 6 Expansion Packs (v2.5)",
+ "source_page": "",
+ "mirror": "",
+ "source_file": "tools/make_wave6_packs.py",
+ "downloaded": "2026-12-31",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "commercial": true,
+ "redistribute": true,
+ "credit_required": false,
+ "credit_text": "",
+ "moves_from": [
+  "صايبناهم حنا"
+ ],
+ "games": "منصات، RPG، ساحة",
+ "height": 0.18,
+ "flies": false,
+ "clips": {
+  "idle": {
+   "loop": true,
+   "speed": 0.0,
+   "seconds": 1.0
+  },
+  "trigger": {
+   "loop": false,
+   "speed": 0.0,
+   "seconds": 0.6
+  }
+ },
+ "face_shapes": [],
+ "scene": "pressure_plate_pad.tscn",
+ "verdict": "موديل Wave 6 PBR 3-Map (Albedo + Normal + Roughness) جاهز للألعاب",
+ "versions": [
+  {
+   "v": 1.0,
+   "label": "النسخة 1، Wave 6 PBR v2.5",
+   "date": "2026-12-31",
+   "timestamp": "2026-12-31T01:01:52",
+   "file": "pressure_plate_pad.glb",
+   "bytes": 118672.0,
+   "changes": [
+    "موديل Wave 6 Expansion Pack بخامات PBR 3-Map كاملة وأرضية دقيقة Y=0"
+   ],
+   "clips": [
+    "idle",
+    "trigger"
+   ],
+   "tris": 24,
+   "verts": 48.0,
+   "bones": 0,
+   "surfaces": 2,
+   "vram": {
+    "textures": 393216,
+    "meshes": 2304,
+    "total": 395520,
+    "texture_count": 6,
+    "lods": 0
+   }
+  }
+ ],
+ "hair": false,
+ "tags": [
+  "animated",
+  "any",
+  "cartoon",
+  "cc0",
+  "low_poly",
+  "mobile_friendly",
+  "props"
+ ]
+}

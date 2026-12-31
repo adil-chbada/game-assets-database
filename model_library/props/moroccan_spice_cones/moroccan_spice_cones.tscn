@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/props/moroccan_spice_cones/moroccan_spice_cones.glb" id="1"]
+
+[node name="MoroccanSpiceCones" type="Node3D"]
+metadata/model_id = "moroccan_spice_cones"
+
+[node name="Model" parent="." instance=ExtResource("1")]

@@ -1,0 +1,10 @@
+{
+  "name": "Kawakib",
+  "version": "2.5.0",
+  "repo": "adil-chbada/game-assets-database",
+  "site_url": "https://game-assets-database.vercel.app",
+  "cdn_base": "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/model_library/",
+  "sounds_base": "https://raw.githubusercontent.com/adil-chbada/game-assets-database/main/sounds/",
+  "web_packs_base": "https://raw.githubusercontent.com/adil-chbada/game-assets-database/web-packs/",
+  "bridge_url": "http://127.0.0.1:8766"
+}

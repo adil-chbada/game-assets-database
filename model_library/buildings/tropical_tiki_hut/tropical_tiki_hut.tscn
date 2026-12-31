@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/tropical_tiki_hut/tropical_tiki_hut.glb" id="1"]
+
+[node name="TropicalTikiHut" type="Node3D"]
+metadata/model_id = "tropical_tiki_hut"
+
+[node name="Model" parent="." instance=ExtResource("1")]

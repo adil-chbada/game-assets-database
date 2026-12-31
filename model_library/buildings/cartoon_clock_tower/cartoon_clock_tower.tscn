@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://model_library/buildings/cartoon_clock_tower/cartoon_clock_tower.glb" id="1"]
+
+[node name="CartoonClockTower" type="Node3D"]
+metadata/model_id = "cartoon_clock_tower"
+
+[node name="Model" parent="." instance=ExtResource("1")]
